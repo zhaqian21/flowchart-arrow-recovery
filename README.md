@@ -34,3 +34,5 @@ python studio/server.py
 打开 [矢量转换台](http://127.0.0.1:17860) 后上传图片。需要「载入示例」时，可将一张 PNG 放到 `studio/example.png`。远程 GPU 可通过 SSH 将本地 17860 端口转发到服务器的 17860 端口。Windows 上也可用 `studio/forward.py`，它从标准输入读取单行 JSON，字段为 `hostname`、`port`、`username`、`password`、`host_key_sha256`（十六进制）、`local_port` 和 `remote_port`，需要安装 `paramiko`。
 
 前端沿用 Baidu 的 SVG 实时预览脚本，来源和许可证见 [BAIDU-NOTICE.txt](studio/BAIDU-NOTICE.txt)。
+
+模型输出含有同值的重复 XML 属性时，服务会移除多余属性并重新校验，将修复后的 SVG 写入该任务的结果。该任务的模型原文另存于服务器的 `outputs/web/<任务 ID>/raw-output.txt`。矢量校验测试可以用 `python -m unittest discover -s studio -v` 运行，无需下载模型。

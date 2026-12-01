@@ -5,15 +5,15 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Event, Lock
 from time import monotonic
-from xml.etree import ElementTree
 import logging
-import re
 
 from PIL import Image, ImageOps
 from safetensors import safe_open
 from safetensors.torch import load_file
 import torch
 from transformers import AutoModel, AutoTokenizer, StoppingCriteria, StoppingCriteriaList
+
+from svg_output import finalize_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / 'models' / 'Unlimited-SVG'
@@ -24,10 +24,6 @@ _active_progress = ContextVar('generation_progress', default=None)
 
 class GenerationCancelled(Exception):
     """The caller requested cancellation of this conversion."""
-
-
-class IncompleteSVGError(ValueError):
-    """Generation ended before a complete SVG element was available."""
 
 
 class GenerationProgress:
@@ -159,7 +155,7 @@ def load_engine():
     model.generate = generate
     return tokenizer, model
 
-def convert(image, progress=None):
+def convert(image, progress=None, *, raw_output_path=None):
     if progress is None:
         progress = GenerationProgress()
     progress.raise_if_cancelled()
@@ -182,9 +178,7 @@ def convert(image, progress=None):
         finally:
             _active_progress.reset(token)
     progress.raise_if_cancelled()
-    match = re.search(r'<svg\b.*?</svg>', raw, re.DOTALL)
-    if not match: raise IncompleteSVGError('The model returned an incomplete SVG')
-    svg = match.group()
-    root = ElementTree.fromstring(svg)
-    if root.tag.rsplit('}', 1)[-1] != 'svg': raise ValueError('Invalid SVG root')
+    svg, was_repaired = finalize_svg(raw)
+    if was_repaired and raw_output_path is not None:
+        raw_output_path.write_bytes(raw.encode('utf-8'))
     return svg

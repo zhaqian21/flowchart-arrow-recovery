@@ -7,6 +7,7 @@ import logging
 import time
 import uuid
 from urllib.parse import urlsplit
+from xml.etree.ElementTree import ParseError
 
 from PIL import Image, UnidentifiedImageError
 import tornado.httpserver
@@ -14,7 +15,8 @@ import tornado.web
 from tornado.iostream import StreamClosedError
 import torch
 
-from engine import ROOT, GenerationCancelled, GenerationProgress, IncompleteSVGError, convert
+from engine import ROOT, GenerationCancelled, GenerationProgress, convert
+from svg_output import IncompleteSVGError
 
 STUDIO = ROOT / 'studio'
 JOBS = ROOT / 'outputs' / 'web'
@@ -56,16 +58,18 @@ def read_job(job):
         state.update(state='error', error='服务已重新启动，请再次转换。')
     return state
 
-def work(body, progress):
+def work(body, progress, raw_output_path):
     progress.raise_if_cancelled()
     with Image.open(BytesIO(body)) as image:
-        return convert(image, progress)
+        return convert(image, progress, raw_output_path=raw_output_path)
 
 async def run_job(folder, body):
     job = ACTIVE[folder.name]
     error = None
     try:
-        svg = await asyncio.get_running_loop().run_in_executor(POOL, work, body, job.progress)
+        svg = await asyncio.get_running_loop().run_in_executor(
+            POOL, work, body, job.progress, folder / 'raw-output.txt'
+        )
         job.progress.raise_if_cancelled()
         tmp = folder / '.result.tmp'
         tmp.write_text(svg, encoding='utf-8')
@@ -85,6 +89,8 @@ async def run_job(folder, body):
                     error = '已达到生成上限，模型返回的 SVG 仍不完整。'
                 else:
                     error = '模型已结束生成，但返回的 SVG 不完整。'
+            elif isinstance(exc, ParseError):
+                error = '模型生成的 SVG 格式无效，无法自动修复。'
             else:
                 error = '转换失败，请换一张图片重试。'
     finally:
