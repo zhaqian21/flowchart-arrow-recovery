@@ -26,6 +26,8 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 额外开启 `--endpoint-search` 后，源框证据未知也会进入局部候选搜索。改接仍需新源端口、原箭身和原箭尖支持，并比较争议框处的实测穿越笔画与独立入边箭尖。该开关与 `--extraction native --stroke-dedup --endpoint-recheck` 一起使用，默认关闭。[待定端点搜索的 CPU 回归与实际改接统计](experiments/endpoint-search/README.md)
 
+为检验端点搜索能否推广到新图，已完成历史曝光排除、3,833 张候选源图盘点及 60 张主测试图和 60 张备用图的冻结。名单绑定发布者原 PNG，评分以实际正确改接为核心，尚未运行新图推理或恢复评分。[独立验证名单与冻结协议](experiments/independent-validation/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：
