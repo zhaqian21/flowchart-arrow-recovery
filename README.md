@@ -22,6 +22,8 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 后续的 `--stroke-dedup` 沿用原节点处理，把已有箭头和拟补箭头匹配到同一批原始笔画。三张已知真实输出的重复补线由 1 条降为 0，3 条正确补边全部保留，1 条错连仍存在。冲突证据不足的候选单独记录为待判定。该开关与 `--extraction native` 一起使用，默认关闭。[笔画归属去重的实验与使用方法](experiments/stroke-ownership/README.md)
 
+`--endpoint-recheck` 在笔画去重后核验原图局部边界，并在有反证时释放局部框遮罩、追踪替代端点。新样式合成留出的正确补边从 6/12 提高到 9/12；三张已知真实输出中，3 条正确补边全部保留，剩余错连进入待判定，尚未自动改接。该开关默认关闭，并区分真正改接与仅抑制错误新增。[局部端点重判的证据与评测](experiments/local-endpoints/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：

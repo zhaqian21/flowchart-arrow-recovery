@@ -1,0 +1,534 @@
+{
+  "scope": "Previously exposed eight-diagram regression, not heldout. Pending counts endpoint deferrals plus duplicate deferrals.",
+  "method_commit": "bc3767bb3605fb09fa908e0eb553a2ce399cc5d6",
+  "manifest_sha256": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+  "method_source_sha256": {
+    "recover_arrows": "acac1df7f2d5bb260468115c8c89a968b23acae144950d53b55bc1f0bc93a4bb",
+    "recovery_boundary": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "recovery_endpoints": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_recheck": "e72f0e40895fdb2b4cb540af299cf5d2d534994de6dbadf6a6f3d327791ede79",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "summary": {
+    "baseline": {
+      "diagrams": 8,
+      "correct_edges": 5,
+      "reaches_both_nodes": 5,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0,
+      "pending": 0
+    },
+    "recheck": {
+      "diagrams": 8,
+      "correct_edges": 5,
+      "reaches_both_nodes": 5,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0,
+      "pending": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_14.dot",
+      "target": [
+        "Product Recommendation",
+        "Loyalty Points"
+      ],
+      "layout_sha256": "aa550ec0061af27cc59da637255caad00e66a8792b70a14617e824fd59523dbd",
+      "input_sha256": "4648b6395e9c681a3c71a35085ec96772a3d6bf645e0e47ed490eeb9d3a3b4f9",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Product Recommendation",
+              "Loyalty Points"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [
+            [
+              "Product Recommendation",
+              "Loyalty Points"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf"
+        }
+      }
+    },
+    {
+      "source": "graphviz_119.dot",
+      "target": [
+        "Renewable Energy Potential Assessment",
+        "Climate Change Vulnerability Assessment"
+      ],
+      "layout_sha256": "f2974973acb549f995ad939dc0fce9d06986b9520831ed036223591a4a6e7479",
+      "input_sha256": "aae3ba3413379716cec2b926087310760798b12f4fc42576cb589bb197595ffe",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27"
+        }
+      }
+    },
+    {
+      "source": "graphviz_307.dot",
+      "target": [
+        "Cyber Surveillance",
+        "GPS Tracking"
+      ],
+      "layout_sha256": "5f28778f68fa552e6964146c2a5a8f69c195ba9eea5116085a044a70d206cc90",
+      "input_sha256": "ecf54ed799592bf5dd55c27487fabfdf9fb2dab196e623af179b1cb9702846c0",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c"
+        }
+      }
+    },
+    {
+      "source": "graphviz_103.dot",
+      "target": [
+        "Issue Escalation",
+        "Customer Journey Mapping"
+      ],
+      "layout_sha256": "3018b19a28199caa54e7da9a6abbaf3f12b53b0db8e58f875a2e95bc0c6f7aec",
+      "input_sha256": "97f85dc2c53335c5cc9affa19c54853b19c3b3b2ac7b25f7f265e67b38413797",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38"
+        }
+      }
+    },
+    {
+      "source": "graphviz_20.dot",
+      "target": [
+        "Distributed Generation Management",
+        "Grid Balancing"
+      ],
+      "layout_sha256": "4900cb10fdde7db25f931bca88269241aaf1112a811815893483f6765a32b930",
+      "input_sha256": "a0bd5108e64aff33b08ff93951ab7291b121e07098280a0684a9ed863e676e33",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68"
+        }
+      }
+    },
+    {
+      "source": "graphviz_162.dot",
+      "target": [
+        "Nanoscale Imaging",
+        "Regulatory Framework for Nanotech"
+      ],
+      "layout_sha256": "bb3fe4786158ad62ae8d5d622d180086d1db4ad71a953a625ff7d2f5af565441",
+      "input_sha256": "cdafbe292a8df303ae638a54f24f8fe4fd4e8d7b5b564a4fca4e543013f8cb4a",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce"
+        }
+      }
+    },
+    {
+      "source": "graphviz_75.dot",
+      "target": [
+        "Monoclonal Antibody Production",
+        "Data Management and Analysis"
+      ],
+      "layout_sha256": "009fbf6f716334aca4b8b42234551207942ad936e7838c2958d706dd700456a9",
+      "input_sha256": "0df60e12b137625d7d37ed13389949161205cad916f429a7b6d28158908d4bd2",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560"
+        }
+      }
+    },
+    {
+      "source": "graphviz_230.dot",
+      "target": [
+        "Featured Snippets Optimization",
+        "Indexing Content"
+      ],
+      "layout_sha256": "f4fb3c26868acdd2db4e9ccfa4c760089a72b1c54ff6c7ad6d66ae5c7d9964cf",
+      "input_sha256": "5ad35609261fb918c725c2c3bb757a49feb4f8594d3ea3c0bc57ba1a262156ce",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473"
+        }
+      },
+      "recheck": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473"
+        }
+      }
+    }
+  ]
+}
