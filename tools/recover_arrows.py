@@ -12,7 +12,8 @@ import numpy as np
 
 from recovery_inputs import load_inputs
 from recovery_trace import propose_routes
-from recovery_endpoints import orient_route
+from recovery_endpoints import orient_route, _node_attachment, _outward
+from recovery_native import extract_native
 
 
 SVG = "http://www.w3.org/2000/svg"
@@ -95,14 +96,30 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
     return path
 
 
-def recover(png, svg, *, method="v2", trace_geometry=False):
+def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024):
+    if extraction not in {"resized", "native"}:
+        raise ValueError("extraction must be resized or native")
     original = svg.read_bytes()
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
     stages = {}
+    dashes = extract_native(png, inputs, stages, tile_size) if extraction == "native" else None
     geometry = {"route_decisions": []} if trace_geometry else None
     routes = propose_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
-                            rgb=inputs.original_rgb, method=method, stages=stages, geometry=geometry)
+                            rgb=inputs.original_rgb, method=method, stages=stages, geometry=geometry,
+                            extracted_dashes=dashes)
+    if geometry is not None:
+        geometry["routes"] = [dict(points=route.points.tolist(), dash_length=route.dash_length,
+                                   stroke_width=route.stroke_width) for route in routes]
+        geometry["route_end_nodes"] = []
+        for route in routes:
+            attachments = []
+            for points in (route.points, route.points[::-1]):
+                direction = _outward(points, 1.5 * route.dash_length)
+                match = _node_attachment(inputs.nodes, points[0], direction,
+                                         max(8 * inputs.scale, 4 * route.dash_length), route.stroke_width)
+                attachments.append(match[1] if match else None)
+            geometry["route_end_nodes"].append(attachments)
     used_ids = {e.attrib["id"] for e in root.iter() if "id" in e.attrib}
     additions = []
     shafts = list(inputs.predicted_shafts)
@@ -133,7 +150,7 @@ def recover(png, svg, *, method="v2", trace_geometry=False):
     stages.update(rejected_orientation=len(routes)-duplicates-len(additions),
                   rejected_duplicate=duplicates, added=len(additions))
     report = dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
-                  method=method, stages=stages, candidate_count=len(routes),
+                  method=method, extraction=extraction, stages=stages, candidate_count=len(routes),
                   skipped_duplicates=duplicates, added=additions)
     if geometry is not None:
         report["trace_frame"] = dict(scale=inputs.scale, origin=inputs.origin, shift=inputs.registration_shift_px)
@@ -163,10 +180,14 @@ def main():
                    help="choose the frozen baseline (v1) or enable periodic gap matching (v2)")
     p.add_argument("--trace-geometry", action="store_true",
                    help="include dash centers, chain membership and per-candidate decisions in the report")
+    p.add_argument("--extraction", choices=["resized", "native"], default="resized",
+                   help="detect dashes after resizing or in original PNG tiles")
+    p.add_argument("--tile-size", type=int, default=1024, help="native tile core size in pixels")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
-    result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry)
+    result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry,
+                             extraction=args.extraction, tile_size=args.tile_size)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")

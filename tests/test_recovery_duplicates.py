@@ -56,9 +56,10 @@ class DuplicateTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             png, prediction = Path(tmp) / "input.png", Path(tmp) / "prediction.svg"
             png.write_bytes(resvg_py.svg_to_bytes(svg_string=svg(), zoom=2, background="#ffffff"))
-            for missing in (None, *paths):
-                with self.subTest(missing=missing):
-                    prediction.write_text(svg(missing), encoding="utf-8")
-                    _, report = recover(png, prediction, method="v2")
-                    added = [(a["source"], a["target"]) for a in report["added"]]
-                    self.assertEqual(added, [] if missing is None else [missing])
+            for extraction in ("resized", "native"):
+                for missing in (None, *paths):
+                    with self.subTest(missing=missing, extraction=extraction):
+                        prediction.write_text(svg(missing), encoding="utf-8")
+                        _, report = recover(png, prediction, method="v2", extraction=extraction, tile_size=128)
+                        added = [(a["source"], a["target"]) for a in report["added"]]
+                        self.assertEqual(added, [] if missing is None else [missing])

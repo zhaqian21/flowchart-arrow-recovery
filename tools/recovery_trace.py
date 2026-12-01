@@ -34,19 +34,30 @@ class Dash:
     color: np.ndarray | None
 
 
-def _extract_dashes(ink, node_mask, rgb, stages):
+def _extract_dashes(ink, node_mask, rgb, stages, *, max_extent=None, tile_edges=()):
     labels, count = ndimage.label(ink & ~node_mask, np.ones((3, 3), dtype=bool))
     stages["components"] = count
     rejected = dict(size=0, area=0, principal_axis=0, length_to_width=0)
+    if tile_edges:
+        rejected["tile_boundary"] = 0
     stages["rejected_components"] = rejected
     dashes = []
     for label, bounds in enumerate(ndimage.find_objects(labels), 1):
         if bounds is None:
             continue
+        if tile_edges and any((
+            tile_edges[0] and bounds[1].start == 0,
+            tile_edges[1] and bounds[0].start == 0,
+            tile_edges[2] and bounds[1].stop == ink.shape[1],
+            tile_edges[3] and bounds[0].stop == ink.shape[0],
+        )):
+            rejected["tile_boundary"] += 1
+            continue
         height, width = (axis.stop - axis.start for axis in bounds)
         # A repeated dash is short relative to a diagram, but its width is a
         # property of the pen, independent of the surrounding canvas size.
-        if not 3 <= max(height, width) <= max(ink.shape) / 16:
+        limit = max(ink.shape) / 16 if max_extent is None else max_extent
+        if not 3 <= max(height, width) <= limit:
             rejected["size"] += 1
             continue
         yy, xx = np.nonzero(labels[bounds] == label)
@@ -278,7 +289,7 @@ def _bridge_chains(links, dashes, ink, node_mask, rgb, *, periodic=False):
 
 
 def propose_routes(ink, predicted_ink, node_mask, *, rgb=None, method="v2",
-                   stages=None, geometry=None):
+                   stages=None, geometry=None, extracted_dashes=None):
     """Return undirected raster routes, ordered by unexplained traced length.
 
     All masks have the same shape, with True for ink or a masked node region.
@@ -292,13 +303,15 @@ def propose_routes(ink, predicted_ink, node_mask, *, rgb=None, method="v2",
         raise ValueError("method must be v1 or v2")
     if stages is None:
         stages = {}
-    stages.update(components=0, extracted_dashes=0, chains_before=0, chains_after=0,
+    stages.update(chains_before=0, chains_after=0,
                   unchained_dashes_before=0, baseline_bridges=0, periodic_bridges=0,
                   rejected_short=0, rejected_explained=0, proposed=0)
     if geometry is not None:
         geometry.update(dashes_xy=[], chains_before=[], chains_after=[], chain_results=[],
                         proposed_order=[])
-    dashes = _extract_dashes(ink.astype(bool), node_mask.astype(bool), rgb, stages)
+    dashes = extracted_dashes
+    if dashes is None:
+        dashes = _extract_dashes(ink.astype(bool), node_mask.astype(bool), rgb, stages)
     stages["extracted_dashes"] = len(dashes)
     if not dashes:
         return []
