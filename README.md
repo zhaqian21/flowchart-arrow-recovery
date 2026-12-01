@@ -19,3 +19,18 @@ python tools/screen_crossings.py path/to/graph_hard --out screening --review-svg
 - `layout/` 保存命中样本的干净 SVG。`review/` 保存同一布局的编号交点图，编号与该图的 JSON 一致。两类 SVG 都由 `--review-svg` 开启。
 
 交点坐标属于重渲染 SVG 的 graph 分组。发布版 PNG 可能使用不同字体或 Graphviz 版本；用它做评测时，应在原图中沿候选的两条边核实是否相交，另记原图像素坐标。如果选用本地重渲染版做实验，从 `layout/` 的干净 SVG 导出 PNG，向被测模型仅提供 PNG。
+
+## Unlimited-SVG 矢量转换台
+
+转换台用 Baidu Unlimited-SVG 把 PNG、JPEG、WebP 或 BMP 转成 SVG，提供生成预览、token 计数和 SVG 下载。推理使用单张支持 BF16 的 NVIDIA GPU。原图保留宽高比并填充到 2048 × 2048，固定使用贪心解码，最多生成 30,000 token。
+
+按照 [Baidu 官方 Transformers 安装说明](https://github.com/baidu/Unlimited-SVG#transformers) 配好环境，并安装 `tornado`。在当前仓库根目录下载 [公开模型](https://huggingface.co/baidu/Unlimited-SVG) 并启动服务。
+
+```shell
+huggingface-cli download baidu/Unlimited-SVG --local-dir models/Unlimited-SVG
+python studio/server.py
+```
+
+打开 [矢量转换台](http://127.0.0.1:17860) 后上传图片。需要「载入示例」时，可将一张 PNG 放到 `studio/example.png`。远程 GPU 可通过 SSH 将本地 17860 端口转发到服务器的 17860 端口。Windows 上也可用 `studio/forward.py`，它从标准输入读取单行 JSON，字段为 `hostname`、`port`、`username`、`password`、`host_key_sha256`（十六进制）、`local_port` 和 `remote_port`，需要安装 `paramiko`。
+
+前端沿用 Baidu 的 SVG 实时预览脚本，来源和许可证见 [BAIDU-NOTICE.txt](studio/BAIDU-NOTICE.txt)。
