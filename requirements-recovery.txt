@@ -1,0 +1,9 @@
+# Tested CPU environment: Python 3.12.
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+resvg-py==0.5.0
+scipy==1.18.1
+svgelements==1.9.6
+# Used only to select topology-disjoint evaluation cases.
+networkx==3.7

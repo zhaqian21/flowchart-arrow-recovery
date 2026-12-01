@@ -1,0 +1,146 @@
+[
+  {
+    "source": "graphviz_108.dot",
+    "layout": "layout/graphviz_108.svg",
+    "layout_sha256": "2a1feba0ef954c6867e569e51fcb108161a0475f65c89f8a3180285b0ce8283b",
+    "family": "b9880fbdb347f33c0f7453db402a8420",
+    "removed": "edge18",
+    "peer": "edge8",
+    "target": [
+      "Circular Economy Practices",
+      "Material Flow Management"
+    ]
+  },
+  {
+    "source": "graphviz_137.dot",
+    "layout": "layout/graphviz_137.svg",
+    "layout_sha256": "c9b54cf479ec00c74d429f8c2ae6357752c3b0c2c112cc53f014703d3b2341a9",
+    "family": "0c621c39493d9bcce0d990aa8f034fc3",
+    "removed": "edge3",
+    "peer": "edge16",
+    "target": [
+      "Medical Record Keeping",
+      "Wildlife Rehabilitation"
+    ]
+  },
+  {
+    "source": "graphviz_265.dot",
+    "layout": "layout/graphviz_265.svg",
+    "layout_sha256": "cb536c9ea00043352ea60ef2fdf29aa73ff1f1ea761144601bddf4cedac1d13b",
+    "family": "f7f0173c9db79f79eb3a060b9591996b",
+    "removed": "edge13",
+    "peer": "edge15",
+    "target": [
+      "Drone Regulations Compliance",
+      "Ethical Drone Use"
+    ]
+  },
+  {
+    "source": "graphviz_113.dot",
+    "layout": "layout/graphviz_113.svg",
+    "layout_sha256": "3a5afdbb776c2d9ffe18a5083c233ce38e632e7158e8c6ba1af6fc2139613042",
+    "family": "7191b58f49483c72aad43495729f092d",
+    "removed": "edge23",
+    "peer": "edge22",
+    "target": [
+      "Terminal Management",
+      "Ship Registry"
+    ]
+  },
+  {
+    "source": "graphviz_71.dot",
+    "layout": "layout/graphviz_71.svg",
+    "layout_sha256": "04f4f7f5513d5d3d18d6bb481adf3e14398ad50983d297a27e0bbd7a520e3490",
+    "family": "6b128fab39953252506be5415c1dbb45",
+    "removed": "edge21",
+    "peer": "edge22",
+    "target": [
+      "Water Management System",
+      "Cybersecurity for Infrastructure"
+    ]
+  },
+  {
+    "source": "graphviz_66.dot",
+    "layout": "layout/graphviz_66.svg",
+    "layout_sha256": "aa675edbed75a94e9a052dd4a2a81c8466f5ac78ed1a740436715fab8b8270b9",
+    "family": "457a0dd2ecde3281b9aa495ac5030c88",
+    "removed": "edge12",
+    "peer": "edge23",
+    "target": [
+      "Vulnerability Assessment",
+      "Risk Management Framework"
+    ]
+  },
+  {
+    "source": "graphviz_234.dot",
+    "layout": "layout/graphviz_234.svg",
+    "layout_sha256": "8b357ddf054100c135fdb3ba3ed325f0a33a8a106957fd458bbc4b1f492a782f",
+    "family": "bfcbbc30c30a784923a2d2a1a99769d6",
+    "removed": "edge23",
+    "peer": "edge21",
+    "target": [
+      "Privacy Management",
+      "Identity Proofing"
+    ]
+  },
+  {
+    "source": "graphviz_315.dot",
+    "layout": "layout/graphviz_315.svg",
+    "layout_sha256": "4de6cfae6f4290807ee6a16c4074d586504ca7be48e9aa39bcc99d418187a96b",
+    "family": "2d7d429b79e3017ab5c5b41caf18f5b9",
+    "removed": "edge22",
+    "peer": "edge23",
+    "target": [
+      "Habitat Restoration",
+      "Protected Area Management"
+    ]
+  },
+  {
+    "source": "graphviz_266.dot",
+    "layout": "layout/graphviz_266.svg",
+    "layout_sha256": "bf173080a4ea76bc55b94b165bc2872141ccea32a12b0d8247a2285b338ae965",
+    "family": "c8bef8c733ef9431814dbd51f32ce28a",
+    "removed": "edge21",
+    "peer": "edge10",
+    "target": [
+      "Flight Planning Software",
+      "Search and Rescue Operations"
+    ]
+  },
+  {
+    "source": "graphviz_356.dot",
+    "layout": "layout/graphviz_356.svg",
+    "layout_sha256": "cc4be75e9723c87bdaf1cd7a62247a5842ca78d5c5c4818a25062783070ae3f6",
+    "family": "3040fe24b8b278f90e1b00fbe00f0ef4",
+    "removed": "edge17",
+    "peer": "edge14",
+    "target": [
+      "Ethical Implications",
+      "Cell_Free Systems"
+    ]
+  },
+  {
+    "source": "graphviz_29.dot",
+    "layout": "layout/graphviz_29.svg",
+    "layout_sha256": "bdb7ff506a70fb5b4ccbdcbe347eda0ff340a4531fa0b09fc232f85a2ff0d80f",
+    "family": "594717149e28fed9a5dcc70faf08c531",
+    "removed": "edge21",
+    "peer": "edge22",
+    "target": [
+      "Roaming Activation",
+      "Bandwidth Allocation"
+    ]
+  },
+  {
+    "source": "graphviz_167.dot",
+    "layout": "layout/graphviz_167.svg",
+    "layout_sha256": "2ac8946a29efb6dbcf6a8522b54847c6629b191ad57e43ae8ada4c6d7609058c",
+    "family": "d1b900c739b005f265c7553e68efe52f",
+    "removed": "edge13",
+    "peer": "edge16",
+    "target": [
+      "Virtual Tourism Experiences",
+      "User Interface Design"
+    ]
+  }
+]

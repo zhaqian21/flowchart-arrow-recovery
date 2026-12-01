@@ -1,0 +1,157 @@
+"""Propose missing directed dashed arrows from a bitmap and its predicted SVG."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+import xml.etree.ElementTree as ET
+
+import cv2
+import numpy as np
+
+from recovery_inputs import load_inputs
+from recovery_trace import propose_routes
+from recovery_endpoints import orient_route
+
+
+SVG = "http://www.w3.org/2000/svg"
+ET.register_namespace("", SVG)
+ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
+
+
+def tag(name):
+    return f"{{{SVG}}}{name}"
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def arclength_samples(points):
+    pts = np.asarray(points, dtype=float)
+    lengths = np.r_[0, np.linalg.norm(np.diff(pts, axis=0), axis=1).cumsum()]
+    stops = np.linspace(0, lengths[-1], 32)
+    return np.column_stack([np.interp(stops, lengths, axis) for axis in pts.T])
+
+
+def already_drawn(arrow, route, inputs, shafts):
+    """Veto a nearby directed copy, permitting small shifts along node borders."""
+    samples = arclength_samples(arrow.points)
+    nodes = {n.label: n for n in inputs.nodes}
+    # A single dash is shorter than its period. Use the observed period of
+    # the actual dash train as the unit of positional uncertainty.
+    tolerance = max(2 * route.pitch, 4 * route.stroke_width)
+    for shaft in shafts:
+        if len(shaft) < 2:
+            continue
+        # Both ends of the existing shaft must also approach the same nodes
+        # in the same direction. Otherwise two crossing arrows can look close.
+        if any(cv2.pointPolygonTest(nodes[label].contour.astype("float32"),
+                                    tuple(map(float, xy)), True) < -tolerance
+               for xy, label in ((shaft[0], arrow.source), (shaft[-1], arrow.target))):
+            continue
+        other = arclength_samples(shaft)
+        distances = np.linalg.norm(samples[:, None] - other[None, :], axis=2)
+        separation = max(np.median(distances.min(axis=0)), np.median(distances.min(axis=1)))
+        if separation > tolerance:
+            continue
+        # Preserve two separate parallel connections when there is also
+        # independent raster support along the existing route away from the
+        # candidate. Otherwise the near copy is consistent with layout drift.
+        distinct = other[distances.min(axis=0) > 3 * route.stroke_width]
+        if len(distinct) >= len(other) / 2:
+            radius = max(1, round(route.stroke_width))
+            support = []
+            for x, y in np.rint(distinct).astype(int):
+                patch = inputs.ink[max(0,y-radius):y+radius+1, max(0,x-radius):x+radius+1]
+                support.append(patch.any())
+            if np.mean(support) >= 0.5:
+                continue
+        return True
+    return False
+
+
+def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target):
+    number = len(used_ids)
+    marker_id = f"raster-arrow-tip-{number}"
+    while marker_id in used_ids:
+        number += 1
+        marker_id = f"raster-arrow-tip-{number}"
+    used_ids.add(marker_id)
+    defs = root.find(tag("defs"))
+    if defs is None:
+        defs = ET.SubElement(root, tag("defs"))
+    marker = ET.SubElement(defs, tag("marker"), id=marker_id, viewBox="0 0 8 6",
+                           markerWidth=f"{5*width:.3f}", markerHeight=f"{3.75*width:.3f}",
+                           refX="8", refY="3", orient="auto", markerUnits="userSpaceOnUse")
+    ET.SubElement(marker, tag("path"), d="M0 0 L8 3 L0 6 Z", fill=color)
+    path = "M" + " L".join(f"{x:.3f},{y:.3f}" for x, y in points)
+    ET.SubElement(root, tag("path"), d=path, fill="none", stroke=color, attrib={
+        "stroke-width": f"{width:.3f}", "stroke-dasharray": f"{dash:.3f} {max(width, pitch-dash):.3f}",
+        "marker-end": f"url(#{marker_id})", "data-recovery-source": source,
+        "data-recovery-target": target,
+    })
+    return path
+
+
+def recover(png, svg):
+    original = svg.read_bytes()
+    root = ET.fromstring(original)
+    inputs = load_inputs(png, svg)
+    routes = propose_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
+                            rgb=inputs.original_rgb)
+    used_ids = {e.attrib["id"] for e in root.iter() if "id" in e.attrib}
+    additions = []
+    shafts = list(inputs.predicted_shafts)
+    duplicates = 0
+    for route in routes:
+        arrow = orient_route(route, inputs)
+        if arrow is None:
+            continue
+        if already_drawn(arrow, route, inputs, shafts):
+            duplicates += 1
+            continue
+        shafts.append(arrow.points)
+        points = [inputs.to_svg(p) for p in arrow.points]
+        rgb = route.color if route.color is not None else (0, 0, 0)
+        color = "#" + "".join(f"{round(float(channel)):02x}" for channel in rgb)
+        path = add_arrow(root, used_ids, points, color, route.stroke_width/inputs.scale,
+                         route.dash_length/inputs.scale, route.pitch/inputs.scale, arrow.source, arrow.target)
+        additions.append(dict(source=arrow.source, target=arrow.target, d=path,
+                              dashes=route.dash_count, unexplained_fraction=route.novel_fraction,
+                              arrow_score=float(arrow.arrow_score), evidence=arrow.evidence))
+    result = ET.tostring(root, encoding="utf-8") if additions else original
+    return result, dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
+                        candidate_count=len(routes), skipped_duplicates=duplicates, added=additions)
+
+
+def atomic_write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
+        temp = Path(f.name)
+        try:
+            f.write(data)
+            f.close()
+            os.replace(temp, path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("png", type=Path)
+    p.add_argument("prediction", type=Path)
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--report", type=Path, required=True)
+    args = p.parse_args()
+    if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
+        p.error("input, prediction and output paths must be distinct")
+    result, report = recover(args.png, args.prediction)
+    atomic_write(args.out, result)
+    atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
+    print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
+
+
+if __name__ == "__main__":
+    main()
