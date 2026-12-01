@@ -1,0 +1,2099 @@
+{
+  "scope": "Previously exposed real-output regression; new paths require spatial review.",
+  "baseline_commit": "19eb3af8ba1e918a6e69df6929b81791f50c940f",
+  "baseline_sha256": "bff1bc8aab3e6501a1166445b9a6bf87ef2e1688f076f76730a0ee97640975d5",
+  "adjudication_sha256": "db24baf815b2c8faa37b3e3709e83590773c2691b4755a176d420e3aa316366d",
+  "summary": {
+    "pr7": {
+      "correct_new": 3,
+      "wrong": 0,
+      "duplicate": 0,
+      "unadjudicated": 0,
+      "pending": 1,
+      "pending_duplicates": 0
+    },
+    "search": {
+      "correct_new": 4,
+      "wrong": 0,
+      "duplicate": 0,
+      "unadjudicated": 0,
+      "pending": 0,
+      "pending_duplicates": 0
+    },
+    "paired": {
+      "correct_gained": 1,
+      "correct_lost": 0,
+      "correct_reattach_total": 1,
+      "new_correct_reattach": 1,
+      "recovered_from_prior_pending": 1,
+      "new_wrong": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+      "variants": {
+        "pr7": {
+          "added": [
+            {
+              "source_id": "node-25",
+              "target_id": "node-10",
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-25",
+                "target_id": "node-10"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.5156,
+                "clear_fraction": 0.125,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 3,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 3,
+                    "supported": 4,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 5,
+                    "clear": 3,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 4,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 8
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            },
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-2",
+                "target_id": "node-25"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0938,
+                "clear_fraction": 0.0938,
+                "observable_fraction": 0.2969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 2
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 3,
+                    "clear": 1,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 6
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  969.498068384023,
+                  531.0
+                ],
+                [
+                  969.0826667401354,
+                  531.3874532390017
+                ],
+                [
+                  967.6946222790893,
+                  531.5313517463354
+                ],
+                [
+                  967.4820134454563,
+                  531.6085324036791
+                ],
+                [
+                  966.0843548212514,
+                  531.8914675963209
+                ],
+                [
+                  965.7393207259744,
+                  532.00403301931
+                ],
+                [
+                  964.437772789829,
+                  532.2833570100155
+                ],
+                [
+                  964.0279796521944,
+                  532.3921178651395
+                ],
+                [
+                  962.6614737308076,
+                  532.7005547194684
+                ],
+                [
+                  962.348291857535,
+                  532.7545311315009
+                ],
+                [
+                  961.0203509788499,
+                  533.110670580475
+                ],
+                [
+                  960.6349389643855,
+                  533.1612953173532
+                ],
+                [
+                  959.2470129829316,
+                  533.5058601078669
+                ],
+                [
+                  958.9527424001229,
+                  533.548085946666
+                ],
+                [
+                  957.5635746161942,
+                  533.8863264151656
+                ],
+                [
+                  957.2126346677533,
+                  533.9593559456572
+                ],
+                [
+                  955.8486450870748,
+                  534.2776457187639
+                ],
+                [
+                  955.4671598653076,
+                  534.3478154173606
+                ],
+                [
+                  954.1690408515383,
+                  534.6826098025808
+                ],
+                [
+                  953.8193469323404,
+                  534.7557424549834
+                ],
+                [
+                  952.4242863443998,
+                  535.0587736740488
+                ],
+                [
+                  952.1073773067802,
+                  535.1177834951054
+                ],
+                [
+                  950.7791764023542,
+                  535.4657942175045
+                ],
+                [
+                  950.3414382421666,
+                  535.5131827418886
+                ],
+                [
+                  949.0138892260642,
+                  535.8783128592845
+                ],
+                [
+                  948.6939799786161,
+                  535.9219286939059
+                ],
+                [
+                  947.3033384541862,
+                  536.2522608915741
+                ],
+                [
+                  946.9359011604483,
+                  536.3402693729215
+                ],
+                [
+                  945.5655108087058,
+                  536.6322379584567
+                ],
+                [
+                  945.1862866166925,
+                  536.7088857985922
+                ],
+                [
+                  943.8881676029232,
+                  537.0436801838124
+                ],
+                [
+                  943.5381471122636,
+                  537.1087617430499
+                ],
+                [
+                  942.1459347933804,
+                  537.4300945619354
+                ],
+                [
+                  941.8436382522094,
+                  537.492823678834
+                ],
+                [
+                  940.478163021205,
+                  537.8053652725806
+                ],
+                [
+                  940.1342503824366,
+                  537.8895548433165
+                ],
+                [
+                  938.7734771475322,
+                  538.2196826933402
+                ],
+                [
+                  938.4363713798117,
+                  538.2995770237234
+                ],
+                [
+                  937.0398674351369,
+                  538.5919749726673
+                ],
+                [
+                  936.7083880240828,
+                  538.6569247274429
+                ],
+                [
+                  935.3804471453977,
+                  539.013064176417
+                ],
+                [
+                  935.0288905038423,
+                  539.0729453058751
+                ],
+                [
+                  933.6385736109904,
+                  539.4050605592275
+                ],
+                [
+                  933.3159010184714,
+                  539.476972620978
+                ],
+                [
+                  931.921648848111,
+                  539.7855105366665
+                ],
+                [
+                  931.5598452982873,
+                  539.8734082245679
+                ],
+                [
+                  930.258825278448,
+                  540.168380631737
+                ],
+                [
+                  929.8838687274991,
+                  540.2816854985866
+                ],
+                [
+                  928.509159197787,
+                  540.5529621989643
+                ],
+                [
+                  928.1984325341729,
+                  540.6561909656244
+                ],
+                [
+                  926.8026828379103,
+                  540.9542872658216
+                ],
+                [
+                  926.4382234313374,
+                  541.028724679888
+                ],
+                [
+                  925.1102825526524,
+                  541.3848641288621
+                ],
+                [
+                  921.0,
+                  542.5
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ],
+          "report_sha256": "d8ca05ca1460bc8bbc8e2a0b31c0081959c1fdbe4665ed87cd16707e8e76736f"
+        },
+        "search": {
+          "added": [
+            {
+              "source_id": "node-25",
+              "target_id": "node-10",
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "source_id": "node-8",
+              "target_id": "node-25",
+              "path_sha256": "39af3f05665fc1042a49c915fe857771324a18b06a9516e523abe6fdaa497459",
+              "status": "correct_new",
+              "reference_edge": "edge5",
+              "note": "Spatial review of the original PNG: the new source lies on the lower-left border of the Wallet Management ellipse (prediction node-8, Web Materials). The purple dashed shaft continues through the manages real estate annotation and ends at the unchanged original arrowhead on Consensus Mechanism Development (prediction node-25, OpenShift Builds Export). Reference edge5 is N0->N1; the prior false source node-2 lies on the annotation rather than a node. The full shaft is missing from the original prediction. This is an actual added reattachment, not a suppressed wrong edge."
+            }
+          ],
+          "counts": {
+            "correct_new": 2,
+            "wrong": 0,
+            "duplicate": 0,
+            "unadjudicated": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-25",
+                "target_id": "node-10"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.5156,
+                "clear_fraction": 0.125,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 3,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 3,
+                    "supported": 4,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 5,
+                    "clear": 3,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 4,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 8
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            },
+            {
+              "action": "reattach",
+              "before": {
+                "source_id": "node-2",
+                "target_id": "node-25"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0938,
+                "clear_fraction": 0.0938,
+                "observable_fraction": 0.2969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 2
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 3,
+                    "clear": 1,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 6
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "alternatives": [
+                {
+                  "source_id": "node-8",
+                  "target_id": "node-25",
+                  "boundary": {
+                    "status": "supported",
+                    "supported_fraction": 0.7656,
+                    "clear_fraction": 0.0,
+                    "observable_fraction": 0.7656,
+                    "arcs": [
+                      {
+                        "index": 0,
+                        "supported": 7,
+                        "clear": 0,
+                        "observable": 7
+                      },
+                      {
+                        "index": 1,
+                        "supported": 0,
+                        "clear": 0,
+                        "observable": 0
+                      },
+                      {
+                        "index": 2,
+                        "supported": 4,
+                        "clear": 0,
+                        "observable": 4
+                      },
+                      {
+                        "index": 3,
+                        "supported": 7,
+                        "clear": 0,
+                        "observable": 7
+                      },
+                      {
+                        "index": 4,
+                        "supported": 7,
+                        "clear": 0,
+                        "observable": 7
+                      },
+                      {
+                        "index": 5,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 6,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 7,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      }
+                    ],
+                    "search_radius_native": 14
+                  },
+                  "original_route_coverage": 1.0,
+                  "source_port_supported": true,
+                  "tip_distance_px": 0.0,
+                  "observed_pass_through_dashes": 4,
+                  "observed_centers_analysis": [
+                    [
+                      1950.6858603471508,
+                      1059.5629904097646
+                    ],
+                    [
+                      1947.2297825684923,
+                      1060.349072679718
+                    ],
+                    [
+                      1943.806631681844,
+                      1061.151026392962
+                    ],
+                    [
+                      1940.3536982730532,
+                      1061.9472140762464
+                    ]
+                  ],
+                  "terminal_evidence": {
+                    "status": "pass_through",
+                    "reasons": [],
+                    "upstream_dashes": 4,
+                    "interior_dashes": 4,
+                    "downstream_dashes": 4,
+                    "incoming_head": {
+                      "status": "absent",
+                      "score": 0.514,
+                      "visible_fraction": 1.0,
+                      "masked_completion_upper_bound": 0.514,
+                      "search_window_in_image": true,
+                      "search_complete": true,
+                      "tip_analysis": [
+                        1948.7785923753668,
+                        1060.4846041055719
+                      ]
+                    },
+                    "entry_analysis": [
+                      1952.2668202525679,
+                      1059.1688309420156
+                    ],
+                    "exit_analysis": [
+                      1939.6281672611958,
+                      1062.1029196111595
+                    ],
+                    "dash_pitch_px": 3.5119,
+                    "largest_dash_spacing_px": 3.58
+                  },
+                  "rejection_reasons": [],
+                  "accepted": true
+                }
+              ],
+              "candidate_points_svg": [
+                [
+                  969.498068384023,
+                  531.0
+                ],
+                [
+                  969.0826667401354,
+                  531.3874532390017
+                ],
+                [
+                  967.6946222790893,
+                  531.5313517463354
+                ],
+                [
+                  967.4820134454563,
+                  531.6085324036791
+                ],
+                [
+                  966.0843548212514,
+                  531.8914675963209
+                ],
+                [
+                  965.7393207259744,
+                  532.00403301931
+                ],
+                [
+                  964.437772789829,
+                  532.2833570100155
+                ],
+                [
+                  964.0279796521944,
+                  532.3921178651395
+                ],
+                [
+                  962.6614737308076,
+                  532.7005547194684
+                ],
+                [
+                  962.348291857535,
+                  532.7545311315009
+                ],
+                [
+                  961.0203509788499,
+                  533.110670580475
+                ],
+                [
+                  960.6349389643855,
+                  533.1612953173532
+                ],
+                [
+                  959.2470129829316,
+                  533.5058601078669
+                ],
+                [
+                  958.9527424001229,
+                  533.548085946666
+                ],
+                [
+                  957.5635746161942,
+                  533.8863264151656
+                ],
+                [
+                  957.2126346677533,
+                  533.9593559456572
+                ],
+                [
+                  955.8486450870748,
+                  534.2776457187639
+                ],
+                [
+                  955.4671598653076,
+                  534.3478154173606
+                ],
+                [
+                  954.1690408515383,
+                  534.6826098025808
+                ],
+                [
+                  953.8193469323404,
+                  534.7557424549834
+                ],
+                [
+                  952.4242863443998,
+                  535.0587736740488
+                ],
+                [
+                  952.1073773067802,
+                  535.1177834951054
+                ],
+                [
+                  950.7791764023542,
+                  535.4657942175045
+                ],
+                [
+                  950.3414382421666,
+                  535.5131827418886
+                ],
+                [
+                  949.0138892260642,
+                  535.8783128592845
+                ],
+                [
+                  948.6939799786161,
+                  535.9219286939059
+                ],
+                [
+                  947.3033384541862,
+                  536.2522608915741
+                ],
+                [
+                  946.9359011604483,
+                  536.3402693729215
+                ],
+                [
+                  945.5655108087058,
+                  536.6322379584567
+                ],
+                [
+                  945.1862866166925,
+                  536.7088857985922
+                ],
+                [
+                  943.8881676029232,
+                  537.0436801838124
+                ],
+                [
+                  943.5381471122636,
+                  537.1087617430499
+                ],
+                [
+                  942.1459347933804,
+                  537.4300945619354
+                ],
+                [
+                  941.8436382522094,
+                  537.492823678834
+                ],
+                [
+                  940.478163021205,
+                  537.8053652725806
+                ],
+                [
+                  940.1342503824366,
+                  537.8895548433165
+                ],
+                [
+                  938.7734771475322,
+                  538.2196826933402
+                ],
+                [
+                  938.4363713798117,
+                  538.2995770237234
+                ],
+                [
+                  937.0398674351369,
+                  538.5919749726673
+                ],
+                [
+                  936.7083880240828,
+                  538.6569247274429
+                ],
+                [
+                  935.3804471453977,
+                  539.013064176417
+                ],
+                [
+                  935.0288905038423,
+                  539.0729453058751
+                ],
+                [
+                  933.6385736109904,
+                  539.4050605592275
+                ],
+                [
+                  933.3159010184714,
+                  539.476972620978
+                ],
+                [
+                  931.921648848111,
+                  539.7855105366665
+                ],
+                [
+                  931.5598452982873,
+                  539.8734082245679
+                ],
+                [
+                  930.258825278448,
+                  540.168380631737
+                ],
+                [
+                  929.8838687274991,
+                  540.2816854985866
+                ],
+                [
+                  928.509159197787,
+                  540.5529621989643
+                ],
+                [
+                  928.1984325341729,
+                  540.6561909656244
+                ],
+                [
+                  926.8026828379103,
+                  540.9542872658216
+                ],
+                [
+                  926.4382234313374,
+                  541.028724679888
+                ],
+                [
+                  925.1102825526524,
+                  541.3848641288621
+                ],
+                [
+                  921.0,
+                  542.5
+                ]
+              ],
+              "released_node": "node-2",
+              "region_analysis": [
+                [
+                  1806,
+                  966
+                ],
+                [
+                  2040,
+                  1150
+                ]
+              ],
+              "search_attempted": true,
+              "searched_routes": 9,
+              "unoriented_routes": 6,
+              "unrelated_routes": 2,
+              "after": {
+                "source_id": "node-8",
+                "target_id": "node-25"
+              },
+              "replacement_points_svg": [
+                [
+                  985.0716658147203,
+                  527.366446207783
+                ],
+                [
+                  984.3649846851888,
+                  527.7224948890669
+                ],
+                [
+                  983.111554904254,
+                  527.9746733660652
+                ],
+                [
+                  982.813102253814,
+                  528.0762929646216
+                ],
+                [
+                  981.4400614670918,
+                  528.3559215079154
+                ],
+                [
+                  981.1109728886722,
+                  528.4432269133991
+                ],
+                [
+                  979.7469833079938,
+                  528.7615166865058
+                ],
+                [
+                  979.3654980862265,
+                  528.8316863851024
+                ],
+                [
+                  978.0673790724571,
+                  529.1664807703227
+                ],
+                [
+                  977.7176851532593,
+                  529.2396134227254
+                ],
+                [
+                  976.3226245653186,
+                  529.5426446417907
+                ],
+                [
+                  976.0070238985136,
+                  529.60723906224
+                ],
+                [
+                  974.6788364486372,
+                  529.9557513475246
+                ],
+                [
+                  974.2975906721099,
+                  530.0181152659305
+                ],
+                [
+                  972.9321918963824,
+                  530.3309574137874
+                ],
+                [
+                  972.5996367929531,
+                  530.4161368780304
+                ],
+                [
+                  971.2069948888909,
+                  530.7348895149315
+                ],
+                [
+                  970.8276231045993,
+                  530.8339450427704
+                ],
+                [
+                  969.5260751684539,
+                  531.113269033476
+                ],
+                [
+                  969.1510727860061,
+                  531.2305975223564
+                ],
+                [
+                  967.7781100625316,
+                  531.5106048236846
+                ],
+                [
+                  967.4820134454563,
+                  531.6085324036791
+                ],
+                [
+                  966.0843548212514,
+                  531.8914675963209
+                ],
+                [
+                  965.7393207259744,
+                  532.00403301931
+                ],
+                [
+                  964.437772789829,
+                  532.2833570100155
+                ],
+                [
+                  964.0279796521944,
+                  532.3921178651395
+                ],
+                [
+                  962.6614737308076,
+                  532.7005547194684
+                ],
+                [
+                  962.348291857535,
+                  532.7545311315009
+                ],
+                [
+                  961.0203509788499,
+                  533.110670580475
+                ],
+                [
+                  960.6349389643855,
+                  533.1612953173532
+                ],
+                [
+                  959.2470129829316,
+                  533.5058601078669
+                ],
+                [
+                  958.9527424001229,
+                  533.548085946666
+                ],
+                [
+                  957.5635746161942,
+                  533.8863264151656
+                ],
+                [
+                  957.2126346677533,
+                  533.9593559456572
+                ],
+                [
+                  955.8486450870748,
+                  534.2776457187639
+                ],
+                [
+                  955.4671598653076,
+                  534.3478154173606
+                ],
+                [
+                  954.1690408515383,
+                  534.6826098025808
+                ],
+                [
+                  953.8193469323404,
+                  534.7557424549834
+                ],
+                [
+                  952.4242863443998,
+                  535.0587736740488
+                ],
+                [
+                  952.1073773067802,
+                  535.1177834951054
+                ],
+                [
+                  950.7791764023542,
+                  535.4657942175045
+                ],
+                [
+                  950.3414382421666,
+                  535.5131827418886
+                ],
+                [
+                  949.0138892260642,
+                  535.8783128592845
+                ],
+                [
+                  948.6939799786161,
+                  535.9219286939059
+                ],
+                [
+                  947.3033384541862,
+                  536.2522608915741
+                ],
+                [
+                  946.9359011604483,
+                  536.3402693729215
+                ],
+                [
+                  945.5655108087058,
+                  536.6322379584567
+                ],
+                [
+                  945.1862866166925,
+                  536.7088857985922
+                ],
+                [
+                  943.8881676029232,
+                  537.0436801838124
+                ],
+                [
+                  943.5381471122636,
+                  537.1087617430499
+                ],
+                [
+                  942.1459347933804,
+                  537.4300945619354
+                ],
+                [
+                  941.8436382522094,
+                  537.492823678834
+                ],
+                [
+                  940.478163021205,
+                  537.8053652725806
+                ],
+                [
+                  940.1342503824366,
+                  537.8895548433165
+                ],
+                [
+                  938.7734771475322,
+                  538.2196826933402
+                ],
+                [
+                  938.4363713798117,
+                  538.2995770237234
+                ],
+                [
+                  937.0398674351369,
+                  538.5919749726673
+                ],
+                [
+                  936.7083880240828,
+                  538.6569247274429
+                ],
+                [
+                  935.3804471453977,
+                  539.013064176417
+                ],
+                [
+                  935.0288905038423,
+                  539.0729453058751
+                ],
+                [
+                  933.6385736109904,
+                  539.4050605592275
+                ],
+                [
+                  933.3159010184714,
+                  539.476972620978
+                ],
+                [
+                  931.921648848111,
+                  539.7855105366665
+                ],
+                [
+                  931.5598452982873,
+                  539.8734082245679
+                ],
+                [
+                  930.258825278448,
+                  540.168380631737
+                ],
+                [
+                  929.8838687274991,
+                  540.2816854985866
+                ],
+                [
+                  928.509159197787,
+                  540.5529621989643
+                ],
+                [
+                  928.1984325341729,
+                  540.6561909656244
+                ],
+                [
+                  926.8026828379103,
+                  540.9542872658216
+                ],
+                [
+                  926.4382234313374,
+                  541.028724679888
+                ],
+                [
+                  925.1102825526524,
+                  541.3848641288621
+                ],
+                [
+                  921.0,
+                  542.5
+                ]
+              ],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_gained": 1,
+        "correct_lost": 0,
+        "correct_reattach_total": 1,
+        "new_correct_reattach": 1,
+        "recovered_from_prior_pending": 1,
+        "new_wrong": 0
+      },
+      "requires_adjudication": false
+    },
+    {
+      "source": "graphviz_89",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+      "variants": {
+        "pr7": {
+          "added": [
+            {
+              "source_id": "node-12",
+              "target_id": "node-8",
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-12",
+                "target_id": "node-8"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9531,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9531,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 6,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.8281,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.8281,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 1
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 0,
+                    "observable": 4
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ],
+          "report_sha256": "7ddfbceea355ffba0ae7ffce0e4904e870696b9aa8544a5cf2dbeda49cc8a087"
+        },
+        "search": {
+          "added": [
+            {
+              "source_id": "node-12",
+              "target_id": "node-8",
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unadjudicated": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-12",
+                "target_id": "node-8"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9531,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9531,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 6,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.8281,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.8281,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 1
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 0,
+                    "observable": 4
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_gained": 0,
+        "correct_lost": 0,
+        "correct_reattach_total": 0,
+        "new_correct_reattach": 0,
+        "recovered_from_prior_pending": 0,
+        "new_wrong": 0
+      },
+      "requires_adjudication": false
+    },
+    {
+      "source": "graphviz_337",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+      "variants": {
+        "pr7": {
+          "added": [
+            {
+              "source_id": "node-28",
+              "target_id": "node-26",
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-28",
+                "target_id": "node-26"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ],
+          "report_sha256": "1221bd1e94c3de8b438bc9e8e050cdd191456041d9791d9abd18a5fd20f4daaa"
+        },
+        "search": {
+          "added": [
+            {
+              "source_id": "node-28",
+              "target_id": "node-26",
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unadjudicated": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-28",
+                "target_id": "node-26"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_gained": 0,
+        "correct_lost": 0,
+        "correct_reattach_total": 0,
+        "new_correct_reattach": 0,
+        "recovered_from_prior_pending": 0,
+        "new_wrong": 0
+      },
+      "requires_adjudication": false
+    }
+  ],
+  "method_source_sha256": {
+    "recover_arrows": "9724aa205ba9f07bf1dbfca35913b6507d2b9253a5ac266243f57ed333e3f3ba",
+    "recovery_boundary": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "recovery_endpoints": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_recheck": "aa0ff42d1383fbc48e80eb3cc35b031eee5f2f2083a4beee91ab2c9a3ad26a62",
+    "recovery_terminal": "13ab366135eff272cfee610fa2bd9a98d47b264d377236ca456df36be344f2eb",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "evaluator_source_sha256": {
+    "benchmark_endpoint_search": "638e0ca7847bcaea15b7e8d2706a05fc894cf76b6b9f75de711df8feb930bce2",
+    "benchmark_endpoints": "886fe7b2df2d51f9f841d5a338f4194116a975f44ca5df52887115a3a5022b2b",
+    "benchmark_ownership": "759e6f75402814560236b5756cc6f97e652b3d85701c9a9e51b4c3ac7146edf7",
+    "benchmark_recovery": "e4b6e105bce0f319a844bc642acb18fd5252ec86a4af458c2bc25ac9268ea6c3",
+    "benchmark_native": "4d261df973adef9b7e5df0a30fa29b12386342cd618656fba5c61215db7596d7",
+    "screen_crossings": "0a915178dbab8032cef3fdb69bdf5c79bd0b3fc1d60434e3ebd45f14c9175750",
+    "diagnose_recovery": "735957a5d8b02736f97ac274b0a737bc58b4d23e1e0abb6adb06e2d77f8617b5"
+  }
+}
