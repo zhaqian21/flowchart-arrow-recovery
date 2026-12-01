@@ -1,0 +1,1287 @@
+{
+  "manifest_sha256": "9455d41b2ee1c6eaa743f04602b491105c61670124abf30d51176d5a9e01ac27",
+  "method_source_sha256": {
+    "recover_arrows": "7f9d2123736e7d704096675c362381851d4b8777d1213bb4ce662897ad513c78",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_trace": "bfb2de9b63dd97b2df62211397dcfa81d8784e9ca1e2308e68e60d2d03ac6eb2",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f"
+  },
+  "summary": {
+    "baseline": {
+      "diagrams": 12,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 1,
+      "duplicate": 0
+    },
+    "nodes": {
+      "diagrams": 12,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 1,
+      "duplicate": 0
+    },
+    "ports": {
+      "diagrams": 12,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 1,
+      "duplicate": 0
+    },
+    "both": {
+      "diagrams": 12,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 1,
+      "duplicate": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_239.dot",
+      "target": [
+        "Translation and Localization",
+        "University Partnerships"
+      ],
+      "input_sha256": "319353fead679832659b31e70aff484e2ca181084c7e97533aa03a95e8c46c44",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "University Partnerships",
+              "Peer Grading Implementation"
+            ]
+          ],
+          "categories": [
+            "wrong"
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "prediction_sha256": "bbfc13952d50e5da9f7bc6f3800e4c5d0a1d7ae6f0c52ce404ee4b903ba96b0e",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "140149487a21ff2d4ab9189459296cd4bfaebf65da440536fbdff7e7f07d2647",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "University Partnerships",
+              "Peer Grading Implementation"
+            ]
+          ],
+          "categories": [
+            "wrong"
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "prediction_sha256": "bbfc13952d50e5da9f7bc6f3800e4c5d0a1d7ae6f0c52ce404ee4b903ba96b0e",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "140149487a21ff2d4ab9189459296cd4bfaebf65da440536fbdff7e7f07d2647",
+          "rejected_nodes": 0
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "University Partnerships",
+              "Peer Grading Implementation"
+            ]
+          ],
+          "categories": [
+            "wrong"
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "prediction_sha256": "bbfc13952d50e5da9f7bc6f3800e4c5d0a1d7ae6f0c52ce404ee4b903ba96b0e",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "140149487a21ff2d4ab9189459296cd4bfaebf65da440536fbdff7e7f07d2647",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "University Partnerships",
+              "Peer Grading Implementation"
+            ]
+          ],
+          "categories": [
+            "wrong"
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "prediction_sha256": "bbfc13952d50e5da9f7bc6f3800e4c5d0a1d7ae6f0c52ce404ee4b903ba96b0e",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "140149487a21ff2d4ab9189459296cd4bfaebf65da440536fbdff7e7f07d2647",
+          "rejected_nodes": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_246.dot",
+      "target": [
+        "Online Tutoring Sessions",
+        "Personalized Learning Paths"
+      ],
+      "input_sha256": "bc242d75a790074b4945e716efce82583244470486bb272c55a4f9dde97991b0",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "374ffd224944fb4c906f0d837fee6784821bd124c538324cafc354cfdd71b75c",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "6800d979c3e2738b0ae46ab0dafdd60c20860c53c598f3ab01954faa29d2c6b4",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "374ffd224944fb4c906f0d837fee6784821bd124c538324cafc354cfdd71b75c",
+          "rejected_nodes": 3,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "6800d979c3e2738b0ae46ab0dafdd60c20860c53c598f3ab01954faa29d2c6b4",
+          "rejected_nodes": 3
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "374ffd224944fb4c906f0d837fee6784821bd124c538324cafc354cfdd71b75c",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "6800d979c3e2738b0ae46ab0dafdd60c20860c53c598f3ab01954faa29d2c6b4",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "374ffd224944fb4c906f0d837fee6784821bd124c538324cafc354cfdd71b75c",
+          "rejected_nodes": 3,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "6800d979c3e2738b0ae46ab0dafdd60c20860c53c598f3ab01954faa29d2c6b4",
+          "rejected_nodes": 3
+        }
+      }
+    },
+    {
+      "source": "graphviz_152.dot",
+      "target": [
+        "Passenger Boarding",
+        "Airspace Management"
+      ],
+      "input_sha256": "6525507ed28feab9579f3a639c52fd7073b432ae83fe723e28062795c9d5f5be",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "0999f1a18c03fceb986a133bf066d647711a6ffdc69569da3639f8a869ad7897",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c9019efb6fcdd000e6868ed8a60ab53b9a16aa2d20367e1657304b86de063826",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "0999f1a18c03fceb986a133bf066d647711a6ffdc69569da3639f8a869ad7897",
+          "rejected_nodes": 8,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c9019efb6fcdd000e6868ed8a60ab53b9a16aa2d20367e1657304b86de063826",
+          "rejected_nodes": 8
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "0999f1a18c03fceb986a133bf066d647711a6ffdc69569da3639f8a869ad7897",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c9019efb6fcdd000e6868ed8a60ab53b9a16aa2d20367e1657304b86de063826",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "0999f1a18c03fceb986a133bf066d647711a6ffdc69569da3639f8a869ad7897",
+          "rejected_nodes": 8,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c9019efb6fcdd000e6868ed8a60ab53b9a16aa2d20367e1657304b86de063826",
+          "rejected_nodes": 8
+        }
+      }
+    },
+    {
+      "source": "graphviz_176.dot",
+      "target": [
+        "Post_production Audio",
+        "Production Scheduling"
+      ],
+      "input_sha256": "b668bbc04e58c7712dfb096fa5a4205adaf1cc2faaa2d0238693c26938463055",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f6f770009124cf957941d7d7c56d044c97f54284649a6f57e27409cdf8185f46",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bc6e3f74147de3b1bfff950666ca910e54132b160d94930c609d4495a2fa412",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f6f770009124cf957941d7d7c56d044c97f54284649a6f57e27409cdf8185f46",
+          "rejected_nodes": 2,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bc6e3f74147de3b1bfff950666ca910e54132b160d94930c609d4495a2fa412",
+          "rejected_nodes": 2
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f6f770009124cf957941d7d7c56d044c97f54284649a6f57e27409cdf8185f46",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bc6e3f74147de3b1bfff950666ca910e54132b160d94930c609d4495a2fa412",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f6f770009124cf957941d7d7c56d044c97f54284649a6f57e27409cdf8185f46",
+          "rejected_nodes": 2,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bc6e3f74147de3b1bfff950666ca910e54132b160d94930c609d4495a2fa412",
+          "rejected_nodes": 2
+        }
+      }
+    },
+    {
+      "source": "graphviz_124.dot",
+      "target": [
+        "Hazardous Waste Disposal",
+        "Construction and Demolition Waste Management"
+      ],
+      "input_sha256": "7f1f1acd473dcf51cd8487dc55f9f7fab811ff5fbf0fab6d502eede609682ec5",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Hazardous Waste Disposal",
+              "Construction and Demolition Waste Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccce1103bbac7e0e7d91b19a4144af421d3612dbe69246f21c5b6b1a79de367f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "b17d1bcc4d4422d54cc1907399eeffad0b44d5331e85de8e4c05f6e05e58f0aa",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Hazardous Waste Disposal",
+              "Construction and Demolition Waste Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccce1103bbac7e0e7d91b19a4144af421d3612dbe69246f21c5b6b1a79de367f",
+          "rejected_nodes": 1,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "b17d1bcc4d4422d54cc1907399eeffad0b44d5331e85de8e4c05f6e05e58f0aa",
+          "rejected_nodes": 1
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Hazardous Waste Disposal",
+              "Construction and Demolition Waste Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccce1103bbac7e0e7d91b19a4144af421d3612dbe69246f21c5b6b1a79de367f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "b17d1bcc4d4422d54cc1907399eeffad0b44d5331e85de8e4c05f6e05e58f0aa",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Hazardous Waste Disposal",
+              "Construction and Demolition Waste Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccce1103bbac7e0e7d91b19a4144af421d3612dbe69246f21c5b6b1a79de367f",
+          "rejected_nodes": 1,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "b17d1bcc4d4422d54cc1907399eeffad0b44d5331e85de8e4c05f6e05e58f0aa",
+          "rejected_nodes": 1
+        }
+      }
+    },
+    {
+      "source": "graphviz_323.dot",
+      "target": [
+        "Metabolomics",
+        "Genomic Data Sharing"
+      ],
+      "input_sha256": "f47055453935a5a7af734f88567b1dff8c5ef76b91f986355db80102fdb9dda3",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bf5aa99fc66e1db98f9c73953fb4baa889b82d744e2bd579274bfae33eb7996",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8e5e0396f12cee62d8add99130c0ac5e5c97b071109d24e54b8588e82f23e948",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bf5aa99fc66e1db98f9c73953fb4baa889b82d744e2bd579274bfae33eb7996",
+          "rejected_nodes": 10,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8e5e0396f12cee62d8add99130c0ac5e5c97b071109d24e54b8588e82f23e948",
+          "rejected_nodes": 10
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bf5aa99fc66e1db98f9c73953fb4baa889b82d744e2bd579274bfae33eb7996",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8e5e0396f12cee62d8add99130c0ac5e5c97b071109d24e54b8588e82f23e948",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "4bf5aa99fc66e1db98f9c73953fb4baa889b82d744e2bd579274bfae33eb7996",
+          "rejected_nodes": 10,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8e5e0396f12cee62d8add99130c0ac5e5c97b071109d24e54b8588e82f23e948",
+          "rejected_nodes": 10
+        }
+      }
+    },
+    {
+      "source": "graphviz_155.dot",
+      "target": [
+        "Cycle Route Planning",
+        "Lane Guidance"
+      ],
+      "input_sha256": "1c134f8fabf0b7172c3ee426f61444ee4c0cebec61bae1c9750aa814b3d1776a",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c440fed239a1e1f42f3fefcdf820384fee309ef8a9ac9cd195a511f8940332b0",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "173272257e03a6b848b65990d3729a615fad7acee71f7f584aa5ee0538e9568e",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c440fed239a1e1f42f3fefcdf820384fee309ef8a9ac9cd195a511f8940332b0",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "173272257e03a6b848b65990d3729a615fad7acee71f7f584aa5ee0538e9568e",
+          "rejected_nodes": 0
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c440fed239a1e1f42f3fefcdf820384fee309ef8a9ac9cd195a511f8940332b0",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "173272257e03a6b848b65990d3729a615fad7acee71f7f584aa5ee0538e9568e",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c440fed239a1e1f42f3fefcdf820384fee309ef8a9ac9cd195a511f8940332b0",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "173272257e03a6b848b65990d3729a615fad7acee71f7f584aa5ee0538e9568e",
+          "rejected_nodes": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_70.dot",
+      "target": [
+        "Public Safety Monitoring",
+        "Smart Water Meters"
+      ],
+      "input_sha256": "d26d23fc1fb2cf57b3c74b3021743a4d162b0cc0aa1e0ac0c0522edbb2d60aca",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ce9aff8a10fdde421e8f126197291e28fbaf8905f246b2437bb17d6326289e83",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "e24d244fbb390255f91c450ede6b9bc936a39d7e653fcc3b243894da4f8c7392",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ce9aff8a10fdde421e8f126197291e28fbaf8905f246b2437bb17d6326289e83",
+          "rejected_nodes": 1,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "e24d244fbb390255f91c450ede6b9bc936a39d7e653fcc3b243894da4f8c7392",
+          "rejected_nodes": 1
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ce9aff8a10fdde421e8f126197291e28fbaf8905f246b2437bb17d6326289e83",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "e24d244fbb390255f91c450ede6b9bc936a39d7e653fcc3b243894da4f8c7392",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ce9aff8a10fdde421e8f126197291e28fbaf8905f246b2437bb17d6326289e83",
+          "rejected_nodes": 1,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "e24d244fbb390255f91c450ede6b9bc936a39d7e653fcc3b243894da4f8c7392",
+          "rejected_nodes": 1
+        }
+      }
+    },
+    {
+      "source": "graphviz_300.dot",
+      "target": [
+        "Code of Conduct Implementation",
+        "Data Ethics"
+      ],
+      "input_sha256": "b52dc4fbe0f00e6c6159dd5ba4b61a6b5d8329b1f6fad23c084553906325a2f8",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c66d04b7820807a8701a5361c24e416d11718b4473a52b8578c984649dbcc285",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c4deab6f8a82d3618c6133bb5bc9b4dae065c7dac2215cf6543be5a9fc44be0c",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c66d04b7820807a8701a5361c24e416d11718b4473a52b8578c984649dbcc285",
+          "rejected_nodes": 5,
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c4deab6f8a82d3618c6133bb5bc9b4dae065c7dac2215cf6543be5a9fc44be0c",
+          "rejected_nodes": 5
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c66d04b7820807a8701a5361c24e416d11718b4473a52b8578c984649dbcc285",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c4deab6f8a82d3618c6133bb5bc9b4dae065c7dac2215cf6543be5a9fc44be0c",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c66d04b7820807a8701a5361c24e416d11718b4473a52b8578c984649dbcc285",
+          "rejected_nodes": 5,
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c4deab6f8a82d3618c6133bb5bc9b4dae065c7dac2215cf6543be5a9fc44be0c",
+          "rejected_nodes": 5
+        }
+      }
+    },
+    {
+      "source": "graphviz_305.dot",
+      "target": [
+        "Airport Security",
+        "Homeland Security Planning"
+      ],
+      "input_sha256": "49887268f06cf357da35cc6ca44afd3d5b31d5628d414aac97eebd7dd871e92e",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "bc28531da3558bfbff6a1894583bfbd5ee49e0aaa6d6932630c4eb737ef6a5a5",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccbe196b8334044b5475a231820acfff7f4a44404f5a0cf187bce19b96075637",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "bc28531da3558bfbff6a1894583bfbd5ee49e0aaa6d6932630c4eb737ef6a5a5",
+          "rejected_nodes": 4,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccbe196b8334044b5475a231820acfff7f4a44404f5a0cf187bce19b96075637",
+          "rejected_nodes": 4
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "bc28531da3558bfbff6a1894583bfbd5ee49e0aaa6d6932630c4eb737ef6a5a5",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccbe196b8334044b5475a231820acfff7f4a44404f5a0cf187bce19b96075637",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "bc28531da3558bfbff6a1894583bfbd5ee49e0aaa6d6932630c4eb737ef6a5a5",
+          "rejected_nodes": 4,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ccbe196b8334044b5475a231820acfff7f4a44404f5a0cf187bce19b96075637",
+          "rejected_nodes": 4
+        }
+      }
+    },
+    {
+      "source": "graphviz_67.dot",
+      "target": [
+        "Power Outage Notification",
+        "Security Alert"
+      ],
+      "input_sha256": "dca5e5b0fba2b6c329c78aa0491dbcaa4209201b6a35fdbf6a88f6ae53650fc6",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "be526f5ad68428410dfea77eb263760327dc0245e81e90aae060e0d5e8cc30b8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7455660ccac26a3f21c5720c8ce6d0825cda71f4a4833baf06bff4e075f65842",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "be526f5ad68428410dfea77eb263760327dc0245e81e90aae060e0d5e8cc30b8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7455660ccac26a3f21c5720c8ce6d0825cda71f4a4833baf06bff4e075f65842",
+          "rejected_nodes": 0
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "be526f5ad68428410dfea77eb263760327dc0245e81e90aae060e0d5e8cc30b8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7455660ccac26a3f21c5720c8ce6d0825cda71f4a4833baf06bff4e075f65842",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "be526f5ad68428410dfea77eb263760327dc0245e81e90aae060e0d5e8cc30b8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7455660ccac26a3f21c5720c8ce6d0825cda71f4a4833baf06bff4e075f65842",
+          "rejected_nodes": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_128.dot",
+      "target": [
+        "Agricultural Water Use Efficiency",
+        "Environmental Flow Assessment"
+      ],
+      "input_sha256": "6a4c555c5d2b41fec8a6757cccaa39e4e171477ed682161a35d14527798507cb",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Agricultural Water Use Efficiency",
+              "Environmental Flow Assessment"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "d24e992767074f64437310cc2589671c3b96732b9151ea1464f71b32c7b4fddf",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c20d4cbb8e896ee560c6a15f0e284d1080d061d8bf76b68eec9f054cc7991f01",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Agricultural Water Use Efficiency",
+              "Environmental Flow Assessment"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "d24e992767074f64437310cc2589671c3b96732b9151ea1464f71b32c7b4fddf",
+          "rejected_nodes": 5,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c20d4cbb8e896ee560c6a15f0e284d1080d061d8bf76b68eec9f054cc7991f01",
+          "rejected_nodes": 5
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Agricultural Water Use Efficiency",
+              "Environmental Flow Assessment"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "d24e992767074f64437310cc2589671c3b96732b9151ea1464f71b32c7b4fddf",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c20d4cbb8e896ee560c6a15f0e284d1080d061d8bf76b68eec9f054cc7991f01",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Agricultural Water Use Efficiency",
+              "Environmental Flow Assessment"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "d24e992767074f64437310cc2589671c3b96732b9151ea1464f71b32c7b4fddf",
+          "rejected_nodes": 5,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "c20d4cbb8e896ee560c6a15f0e284d1080d061d8bf76b68eec9f054cc7991f01",
+          "rejected_nodes": 5
+        }
+      }
+    }
+  ]
+}

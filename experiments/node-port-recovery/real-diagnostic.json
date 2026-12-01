@@ -1,0 +1,737 @@
+{
+  "method_commit": "988319cc10ab27702b2aeb6653b470109aa48fa3",
+  "method_source_sha256": {
+    "recover_arrows": "7f9d2123736e7d704096675c362381851d4b8777d1213bb4ce662897ad513c78",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_trace": "bfb2de9b63dd97b2df62211397dcfa81d8784e9ca1e2308e68e60d2d03ac6eb2",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f"
+  },
+  "scope": "Known diagnostic cases, evaluated after method freeze. No new model inference. Every surviving added path and both input hashes exactly match a prior spatially reviewed addition; its adjudication is reused.",
+  "prior_review": "../native-resolution/real-diagnostic.json",
+  "prior_review_sha256": "3e9f18e341f99ed3513b8e27ab49742164335b3cf090bf7dd6abe0b55dcc47d9",
+  "summary": {
+    "baseline": {
+      "correct_new": 3,
+      "wrong": 1,
+      "duplicate": 1,
+      "unresolved": 0,
+      "correct_edges_lost": 0
+    },
+    "nodes": {
+      "correct_new": 1,
+      "wrong": 0,
+      "duplicate": 1,
+      "unresolved": 0,
+      "correct_edges_lost": 2
+    },
+    "ports": {
+      "correct_new": 3,
+      "wrong": 1,
+      "duplicate": 1,
+      "unresolved": 0,
+      "correct_edges_lost": 0
+    },
+    "both": {
+      "correct_new": 1,
+      "wrong": 0,
+      "duplicate": 1,
+      "unresolved": 0,
+      "correct_edges_lost": 2
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "predicted_pair": [
+                "Maven build flow",
+                "OpenShift Builds Export"
+              ],
+              "path_sha256": "5fdaa9311416fe0a7e3a0f7c8b99244dc4861ee344d1d91d69d8fbbf09d69255",
+              "status": "wrong",
+              "reference_edge": null,
+              "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+            },
+            {
+              "predicted_pair": [
+                "Zoozeit Synthesis zoo.html Static Subdomains Check",
+                "Zoozeit Builds Zoozeit Zookit"
+              ],
+              "path_sha256": "3ae548de2c3bfc0ee10633ba5b2ca6b3292063104c54904206f2616b196a9ce8",
+              "status": "duplicate",
+              "reference_edge": "edge18",
+              "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 1,
+            "duplicate": 1,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "eff25187de9261d9489c19bdc1a8137e039c624fbb11de618118d86376021e87"
+        },
+        "nodes": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Zoozeit Synthesis zoo.html Static Subdomains Check",
+                "Zoozeit Builds Zoozeit Zookit"
+              ],
+              "path_sha256": "3ae548de2c3bfc0ee10633ba5b2ca6b3292063104c54904206f2616b196a9ce8",
+              "status": "duplicate",
+              "reference_edge": "edge18",
+              "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+            }
+          ],
+          "counts": {
+            "correct_new": 0,
+            "wrong": 0,
+            "duplicate": 1,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "Support build ZOOzeit Zoozeit Builds Roll",
+              "bbox": [
+                1220.0,
+                960.0,
+                1316.0,
+                970.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Build Tools Templates",
+              "bbox": [
+                1359.7037353515625,
+                1040.0,
+                1474.2962646484375,
+                1060.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Toll Pool Tools build",
+              "bbox": [
+                1519.5,
+                1060.0,
+                1660.5,
+                1070.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Backend Builds Tools",
+              "bbox": [
+                1072.0,
+                1031.0,
+                1194.0,
+                1047.5
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Web Materials",
+              "bbox": [
+                1956.0,
+                1039.02490234375,
+                2046.0,
+                1056.97509765625
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Web Jobs - Pipeline",
+              "bbox": [
+                1412.0,
+                946.0,
+                1452.0,
+                952.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Newalin Builds",
+              "bbox": [
+                1820.0,
+                1014.0,
+                1860.0,
+                1020.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Maven build flow",
+              "bbox": [
+                1894.0,
+                1054.0,
+                1952.0,
+                1062.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "1d453f2b23b90a87d0fa11e33ecf30fda4a4f6bc8d2e4cfb09025078bc24cf07"
+        },
+        "ports": {
+          "added": [
+            {
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "predicted_pair": [
+                "Maven build flow",
+                "OpenShift Builds Export"
+              ],
+              "path_sha256": "5fdaa9311416fe0a7e3a0f7c8b99244dc4861ee344d1d91d69d8fbbf09d69255",
+              "status": "wrong",
+              "reference_edge": null,
+              "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+            },
+            {
+              "predicted_pair": [
+                "Zoozeit Synthesis zoo.html Static Subdomains Check",
+                "Zoozeit Builds Zoozeit Zookit"
+              ],
+              "path_sha256": "3ae548de2c3bfc0ee10633ba5b2ca6b3292063104c54904206f2616b196a9ce8",
+              "status": "duplicate",
+              "reference_edge": "edge18",
+              "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 1,
+            "duplicate": 1,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "0604f997a5d2be70549388b5d72f7ca3a57ef36a3bfca4b1579e9366c3292dd2"
+        },
+        "both": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Zoozeit Synthesis zoo.html Static Subdomains Check",
+                "Zoozeit Builds Zoozeit Zookit"
+              ],
+              "path_sha256": "3ae548de2c3bfc0ee10633ba5b2ca6b3292063104c54904206f2616b196a9ce8",
+              "status": "duplicate",
+              "reference_edge": "edge18",
+              "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+            }
+          ],
+          "counts": {
+            "correct_new": 0,
+            "wrong": 0,
+            "duplicate": 1,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "Support build ZOOzeit Zoozeit Builds Roll",
+              "bbox": [
+                1220.0,
+                960.0,
+                1316.0,
+                970.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Build Tools Templates",
+              "bbox": [
+                1359.7037353515625,
+                1040.0,
+                1474.2962646484375,
+                1060.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Toll Pool Tools build",
+              "bbox": [
+                1519.5,
+                1060.0,
+                1660.5,
+                1070.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Backend Builds Tools",
+              "bbox": [
+                1072.0,
+                1031.0,
+                1194.0,
+                1047.5
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Web Materials",
+              "bbox": [
+                1956.0,
+                1039.02490234375,
+                2046.0,
+                1056.97509765625
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Web Jobs - Pipeline",
+              "bbox": [
+                1412.0,
+                946.0,
+                1452.0,
+                952.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Newalin Builds",
+              "bbox": [
+                1820.0,
+                1014.0,
+                1860.0,
+                1020.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Maven build flow",
+              "bbox": [
+                1894.0,
+                1054.0,
+                1952.0,
+                1062.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "262d21d2d8d025310d116f6fb326e2df31e2b73bb133bba0419f9e827d929e1b"
+        }
+      }
+    },
+    {
+      "source": "graphviz_89",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "0f8bb17336a1333059f9e31c177ca210dc5823972158114f9b2f7d4f6ed3aff4"
+        },
+        "nodes": {
+          "added": [],
+          "counts": {
+            "correct_new": 0,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "distributes",
+              "bbox": [
+                1398.0,
+                918.0,
+                1446.0,
+                930.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "prevents",
+              "bbox": [
+                510.0,
+                998.0,
+                554.0,
+                1010.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "field mapping",
+              "bbox": [
+                1092.0,
+                1080.0,
+                1174.0,
+                1092.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Current Order Listing",
+              "bbox": [
+                776.0,
+                1046.0,
+                982.0,
+                1072.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Custody Operations",
+              "bbox": [
+                776.0,
+                1100.0,
+                982.0,
+                1128.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Resource Management",
+              "bbox": [
+                1600.0,
+                954.0,
+                1720.0,
+                980.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Food Safety Keepake",
+              "bbox": [
+                1954.0,
+                930.0,
+                2034.0,
+                942.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "9c8390726b8476a3c3443c9525705b679749777890c18fbf7c68f21f07a59be8"
+        },
+        "ports": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "0aa82bc222ecb9a0a62d12ce8bd16ef0af45df89579db3346bab929398e0a0f6"
+        },
+        "both": {
+          "added": [],
+          "counts": {
+            "correct_new": 0,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "distributes",
+              "bbox": [
+                1398.0,
+                918.0,
+                1446.0,
+                930.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "prevents",
+              "bbox": [
+                510.0,
+                998.0,
+                554.0,
+                1010.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "field mapping",
+              "bbox": [
+                1092.0,
+                1080.0,
+                1174.0,
+                1092.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Current Order Listing",
+              "bbox": [
+                776.0,
+                1046.0,
+                982.0,
+                1072.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Custody Operations",
+              "bbox": [
+                776.0,
+                1100.0,
+                982.0,
+                1128.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Resource Management",
+              "bbox": [
+                1600.0,
+                954.0,
+                1720.0,
+                980.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            },
+            {
+              "label": "Food Safety Keepake",
+              "bbox": [
+                1954.0,
+                930.0,
+                2034.0,
+                942.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "199d1b185f7bf887ce6d3818730a3f577e723c60a8e43b7452c94aab3adb4cbb"
+        }
+      }
+    },
+    {
+      "source": "graphviz_337",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "bd029a157cd0854f89067d76ba967e852f4b6a96033f02cd90c89485904f6e4c"
+        },
+        "nodes": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "Food Safety Quality Control",
+              "bbox": [
+                240.0,
+                1896.0,
+                498.0,
+                1948.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "9641ef31daec3573fd7a2ea488281d113537b75a45c56e37ea6bf6c2e20f7fac"
+        },
+        "ports": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [],
+          "report_sha256": "91802d741ae5ef6d22d687346ff0fdaef2e2a0603405ebec512b39478648e78d"
+        },
+        "both": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "rejected_nodes": [
+            {
+              "label": "Food Safety Quality Control",
+              "bbox": [
+                240.0,
+                1896.0,
+                498.0,
+                1948.0
+              ],
+              "contour_overlap": 0.0,
+              "accepted": false
+            }
+          ],
+          "report_sha256": "796deb2c5d6988188d10fb96a9e5f622ceaa1c69637ff2a17dec4b2e23755923"
+        }
+      }
+    }
+  ],
+  "failure_diagnosis": [
+    {
+      "source": "graphviz_193",
+      "issue": "duplicate remains",
+      "node_pair_matched": true,
+      "median_path_distances_px": [
+        3.9804,
+        4.4181
+      ],
+      "tolerance_px": 9.6954,
+      "distinct_existing_samples": 16,
+      "nearby_ink_support": 0.5625,
+      "parallel_protection_threshold": 0.5,
+      "explanation": "Directed ports and route proximity pass. Local ink near 9 of 16 distinct samples triggers the parallel-edge exemption; this support test does not establish an independent coherent shaft."
+    },
+    {
+      "source": "graphviz_193",
+      "issue": "correct edge6 lost",
+      "rejected_predicted_node": "Toll Pool Tools build",
+      "reference_node": "Energy Trading on Blockchain",
+      "explanation": "No eligible enclosing raster contour passed the node check. The previously correct addition is blocked."
+    },
+    {
+      "source": "graphviz_89",
+      "issue": "correct edge24 lost",
+      "rejected_predicted_node": "Custody Operations",
+      "reference_node": "Catering Operations",
+      "explanation": "No eligible enclosing raster contour passed the node check. The previously correct addition is blocked."
+    }
+  ]
+}
