@@ -89,6 +89,53 @@ class TraceTest(unittest.TestCase):
         self.assertTrue(routes)
         self.assertFalse(any(r.bridges for r in routes))
 
+    def _periodic_interruption(self, right_y):
+        # Cross strokes merge into consecutive marks. The repeated spaces
+        # survive even though none of these components looks like a dash.
+        draw = ImageDraw.Draw(self.source)
+        for i in range(26):
+            x = 90 + 12 * i
+            y = round(np.interp(i, [7, 17], [160, right_y]))
+            draw.line((x, y, x+7, y), fill=255, width=3)
+            if 8 <= i <= 16:
+                draw.line((x+3, y-5, x+3, y+5), fill=255, width=3)
+        source = np.asarray(self.source, dtype=bool)
+        blank = np.zeros_like(source)
+        return source, blank, blank
+
+    def test_periodic_marks_can_extend_short_fragments(self):
+        args = self._periodic_interruption(right_y=160)
+        baseline = propose_routes(*args, method="v1")
+        self.assertEqual(len(baseline), 2)
+        stages, geometry = {}, {}
+        routes = propose_routes(*args, method="v2", stages=stages, geometry=geometry)
+        self.assertEqual(len(routes), 1)
+        self.assertGreater(np.ptp(routes[0].points[:, 0]), 295)
+        self.assertEqual(stages["periodic_bridges"], 1)
+        self.assertEqual(len(geometry["dashes_xy"]), stages["extracted_dashes"])
+        self.assertEqual(stages["extracted_dashes"] + sum(stages["rejected_components"].values()),
+                         stages["components"])
+        i, = geometry["proposed_order"]
+        self.assertEqual(geometry["chain_results"][i], "proposed")
+
+    def test_periodic_marks_cannot_move_to_a_parallel_lane(self):
+        # Two parallel chains terminate on different rows. There is a row of
+        # plausible intervening marks, but connecting them would swap lanes.
+        args = self._periodic_interruption(right_y=167)
+        stages = {}
+        routes = propose_routes(*args, method="v2", stages=stages)
+        self.assertEqual(stages["periodic_bridges"], 0)
+        self.assertEqual(len(routes), 2)
+
+    def test_continuous_ink_cannot_substitute_for_observed_dash_cycles(self):
+        source, blank, mask = self._periodic_interruption(right_y=160)
+        source = source.copy()
+        source[159:162, 186:290] = True
+        stages = {}
+        routes = propose_routes(source, blank, mask, stages=stages)
+        self.assertEqual(stages["periodic_bridges"], 0)
+        self.assertEqual(len(routes), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

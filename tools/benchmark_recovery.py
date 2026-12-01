@@ -36,12 +36,13 @@ def topology(root):
     return nx.weisfeiler_lehman_graph_hash(graph, iterations=5)
 
 
-def select_cases(screening, count):
+def select_cases(screening, count, *, excluded_families=(), order_key=order):
     rows = json.loads((screening/"crossings.json").read_text(encoding="utf-8"))["samples"]
     layouts = {r["source"]: screening/r["layout_svg"] for r in rows if r.get("layout_svg")}
     seen = {topology(ET.parse(layouts[p]).getroot()) for p in PILOT}
+    seen.update(excluded_families)
     choices = []
-    for row in sorted(rows, key=lambda r: order(r["source"])):
+    for row in sorted(rows, key=lambda r: order_key(r["source"])):
         source = row["source"]
         if source not in layouts or source in PILOT:
             continue
@@ -54,7 +55,7 @@ def select_cases(screening, count):
         if family in seen:
             continue
         seen.add(family)
-        edge, peer = min(pairs, key=lambda pair: order(source+"/"+pair[0]["id"]+"/"+pair[1]["id"]))
+        edge, peer = min(pairs, key=lambda pair: order_key(source+"/"+pair[0]["id"]+"/"+pair[1]["id"]))
         choices.append(dict(source=source, layout=row["layout_svg"], layout_sha256=hashlib.sha256(svg.read_bytes()).hexdigest(),
                             family=family, removed=edge["id"], peer=peer["id"],
                             target=[edge["tail_label"], edge["head_label"]]))
@@ -113,7 +114,7 @@ def run_case(case, screening):
         for label, markup in [("deleted", defect), ("intact", orig),
                               ("layout_drift", ET.tostring(jitter, encoding="unicode"))]:
             svg.write_text(markup, encoding="utf-8")
-            _, report = recover(png, svg)
+            _, report = recover(png, svg, method="v1")
             added = [[a["source"],a["target"]] for a in report["added"]]
             hit = label == "deleted" and case["target"] in added
             distances = []

@@ -1,0 +1,105 @@
+{
+  "purpose": "Development only. One crossing dashed target per topology.",
+  "dataset_revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c",
+  "seed": "flowgen-dash-development-v2/",
+  "holdout_sha256": "1c9367f89f304aa223591b13509c9ca1f5a5b28b2cea05d7a8a38e9c05f86ab7",
+  "real_manifest_sha256": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28",
+  "samples": [
+    {
+      "source": "graphviz_14.dot",
+      "layout": "layout/graphviz_14.svg",
+      "layout_sha256": "aa550ec0061af27cc59da637255caad00e66a8792b70a14617e824fd59523dbd",
+      "family": "d79cf9175bd57c1137b462a68b9f04c9",
+      "removed": "edge17",
+      "peer": "edge16",
+      "target": [
+        "Product Recommendation",
+        "Loyalty Points"
+      ]
+    },
+    {
+      "source": "graphviz_119.dot",
+      "layout": "layout/graphviz_119.svg",
+      "layout_sha256": "f2974973acb549f995ad939dc0fce9d06986b9520831ed036223591a4a6e7479",
+      "family": "aa3584cf3b8701a3b48c99098b9b4554",
+      "removed": "edge14",
+      "peer": "edge4",
+      "target": [
+        "Renewable Energy Potential Assessment",
+        "Climate Change Vulnerability Assessment"
+      ]
+    },
+    {
+      "source": "graphviz_307.dot",
+      "layout": "layout/graphviz_307.svg",
+      "layout_sha256": "5f28778f68fa552e6964146c2a5a8f69c195ba9eea5116085a044a70d206cc90",
+      "family": "3852d54dce04975e3959d4103ff52715",
+      "removed": "edge18",
+      "peer": "edge15",
+      "target": [
+        "Cyber Surveillance",
+        "GPS Tracking"
+      ]
+    },
+    {
+      "source": "graphviz_103.dot",
+      "layout": "layout/graphviz_103.svg",
+      "layout_sha256": "3018b19a28199caa54e7da9a6abbaf3f12b53b0db8e58f875a2e95bc0c6f7aec",
+      "family": "e1ae0249a3af07831e7f915899c89610",
+      "removed": "edge11",
+      "peer": "edge21",
+      "target": [
+        "Issue Escalation",
+        "Customer Journey Mapping"
+      ]
+    },
+    {
+      "source": "graphviz_20.dot",
+      "layout": "layout/graphviz_20.svg",
+      "layout_sha256": "4900cb10fdde7db25f931bca88269241aaf1112a811815893483f6765a32b930",
+      "family": "805d21a8c91a04bd2f6f0655544f6143",
+      "removed": "edge5",
+      "peer": "edge17",
+      "target": [
+        "Distributed Generation Management",
+        "Grid Balancing"
+      ]
+    },
+    {
+      "source": "graphviz_162.dot",
+      "layout": "layout/graphviz_162.svg",
+      "layout_sha256": "bb3fe4786158ad62ae8d5d622d180086d1db4ad71a953a625ff7d2f5af565441",
+      "family": "4a13f45182c19c5c2833568b47e0716e",
+      "removed": "edge20",
+      "peer": "edge22",
+      "target": [
+        "Nanoscale Imaging",
+        "Regulatory Framework for Nanotech"
+      ]
+    },
+    {
+      "source": "graphviz_75.dot",
+      "layout": "layout/graphviz_75.svg",
+      "layout_sha256": "009fbf6f716334aca4b8b42234551207942ad936e7838c2958d706dd700456a9",
+      "family": "f52ab23fcd95caac4cbab42d5b43adb9",
+      "removed": "edge20",
+      "peer": "edge12",
+      "target": [
+        "Monoclonal Antibody Production",
+        "Data Management and Analysis"
+      ]
+    },
+    {
+      "source": "graphviz_230.dot",
+      "layout": "layout/graphviz_230.svg",
+      "layout_sha256": "f4fb3c26868acdd2db4e9ccfa4c760089a72b1c54ff6c7ad6d66ae5c7d9964cf",
+      "family": "441a4dd353c3cd0cca043b1101d927f4",
+      "removed": "edge25",
+      "peer": "edge23",
+      "target": [
+        "Featured Snippets Optimization",
+        "Indexing Content"
+      ]
+    }
+  ]
+}

@@ -95,12 +95,14 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
     return path
 
 
-def recover(png, svg):
+def recover(png, svg, *, method="v2", trace_geometry=False):
     original = svg.read_bytes()
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
+    stages = {}
+    geometry = {"route_decisions": []} if trace_geometry else None
     routes = propose_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
-                            rgb=inputs.original_rgb)
+                            rgb=inputs.original_rgb, method=method, stages=stages, geometry=geometry)
     used_ids = {e.attrib["id"] for e in root.iter() if "id" in e.attrib}
     additions = []
     shafts = list(inputs.predicted_shafts)
@@ -108,10 +110,16 @@ def recover(png, svg):
     for route in routes:
         arrow = orient_route(route, inputs)
         if arrow is None:
+            if geometry is not None:
+                geometry["route_decisions"].append("orientation")
             continue
         if already_drawn(arrow, route, inputs, shafts):
             duplicates += 1
+            if geometry is not None:
+                geometry["route_decisions"].append("duplicate")
             continue
+        if geometry is not None:
+            geometry["route_decisions"].append("added")
         shafts.append(arrow.points)
         points = [inputs.to_svg(p) for p in arrow.points]
         rgb = route.color if route.color is not None else (0, 0, 0)
@@ -122,8 +130,15 @@ def recover(png, svg):
                               dashes=route.dash_count, unexplained_fraction=route.novel_fraction,
                               arrow_score=float(arrow.arrow_score), evidence=arrow.evidence))
     result = ET.tostring(root, encoding="utf-8") if additions else original
-    return result, dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
-                        candidate_count=len(routes), skipped_duplicates=duplicates, added=additions)
+    stages.update(rejected_orientation=len(routes)-duplicates-len(additions),
+                  rejected_duplicate=duplicates, added=len(additions))
+    report = dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
+                  method=method, stages=stages, candidate_count=len(routes),
+                  skipped_duplicates=duplicates, added=additions)
+    if geometry is not None:
+        report["trace_frame"] = dict(scale=inputs.scale, origin=inputs.origin, shift=inputs.registration_shift_px)
+        report["trace_geometry"] = geometry
+    return result, report
 
 
 def atomic_write(path, data):
@@ -144,10 +159,14 @@ def main():
     p.add_argument("prediction", type=Path)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--report", type=Path, required=True)
+    p.add_argument("--method", choices=["v1", "v2"], default="v2",
+                   help="choose the frozen baseline (v1) or enable periodic gap matching (v2)")
+    p.add_argument("--trace-geometry", action="store_true",
+                   help="include dash centers, chain membership and per-candidate decisions in the report")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
-    result, report = recover(args.png, args.prediction)
+    result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")

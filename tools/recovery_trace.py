@@ -34,8 +34,11 @@ class Dash:
     color: np.ndarray | None
 
 
-def _extract_dashes(ink, node_mask, rgb):
-    labels, _ = ndimage.label(ink & ~node_mask, np.ones((3, 3), dtype=bool))
+def _extract_dashes(ink, node_mask, rgb, stages):
+    labels, count = ndimage.label(ink & ~node_mask, np.ones((3, 3), dtype=bool))
+    stages["components"] = count
+    rejected = dict(size=0, area=0, principal_axis=0, length_to_width=0)
+    stages["rejected_components"] = rejected
     dashes = []
     for label, bounds in enumerate(ndimage.find_objects(labels), 1):
         if bounds is None:
@@ -44,9 +47,11 @@ def _extract_dashes(ink, node_mask, rgb):
         # A repeated dash is short relative to a diagram, but its width is a
         # property of the pen, independent of the surrounding canvas size.
         if not 3 <= max(height, width) <= max(ink.shape) / 16:
+            rejected["size"] += 1
             continue
         yy, xx = np.nonzero(labels[bounds] == label)
         if len(xx) < 4:
+            rejected["area"] += 1
             continue
         xx += bounds[1].start
         yy += bounds[0].start
@@ -55,12 +60,14 @@ def _extract_dashes(ink, node_mask, rgb):
         offsets = pixels - center
         values, axes = np.linalg.eigh(offsets.T @ offsets)
         if values[1] < 3.5 * values[0]:
+            rejected["principal_axis"] += 1
             continue
         tangent = axes[:, 1]
         projection = offsets @ tangent
         length = np.ptp(projection) + 1
         width = len(xx) / length
         if length < 2.3 * width:
+            rejected["length_to_width"] += 1
             continue
         color = np.median(rgb[yy, xx], axis=0) if rgb is not None else None
         dashes.append(Dash(center, tangent, length, width, color))
@@ -133,21 +140,50 @@ class ChainEnd:
     period: float
 
 
-def _continuation(a, b, ends, dashes, ink, node_mask, rgb):
+def _dash_cycles(curve, supported, period):
+    """Require repeated interior marks *and* gaps at the endpoint pitch.
+
+    A continuous stroke crossing both fragments can support a narrow corridor
+    without belonging to this dashed arrow. Count full interior cycles sampled
+    along arc length, with the observed dash centers anchoring the phase.
+    """
+    length = np.r_[0., np.cumsum(np.linalg.norm(np.diff(curve, axis=0), axis=1))]
+    intervals = int(round(length[-1] / period))
+    if intervals < 3:
+        return False
+    pitch = length[-1] / intervals
+    if abs(pitch - period) > 0.15 * period:
+        return False
+    # Compare equal windows around the predicted mark center and gap center.
+    offsets = np.linspace(-.12, .12, 5)
+    marks = np.arange(1, intervals)[:, None]
+
+    def occupancy(phase):
+        return np.interp((phase + offsets) * pitch, length, supported).mean(axis=1)
+
+    center = occupancy(marks)
+    gap = np.minimum(occupancy(marks - .5), occupancy(marks + .5))
+    distinct = (center >= .6) & (center - gap >= .4)
+    return np.count_nonzero(distinct) >= max(2, int(np.ceil(len(marks) / 2)))
+
+
+def _continuation(a, b, ends, dashes, ink, node_mask, rgb, periodic):
     """Sample a tangent-guided corridor between two plausible chain ends."""
     u, v = ends[a], ends[b]
     d1, d2 = dashes[u.dash], dashes[v.dash]
     shift = d2.center - d1.center
     gap = np.linalg.norm(shift)
     period = min(u.period, v.period)
-    if u.chain == v.chain or gap < period or gap > min(12 * period, .5 * (u.span * v.span)**.5):
+    if u.chain == v.chain or gap < period or gap > 12 * period:
+        return None
+    if not periodic and gap > .5 * (u.span * v.span)**.5:
         return None
     if max(u.period, v.period) > 1.6 * period:
         return None
     if d1.color is not None and np.abs(d1.color - d2.color).max() > 55:
         return None
     axis = shift / gap
-    if min(u.direction @ axis, -v.direction @ axis) < .91:
+    if min(u.direction @ axis, -v.direction @ axis) < (.80 if periodic else .91):
         return None
     width = (d1.width + d2.width) / 2
     # A monotone turn can have variable curvature: the chord lies between
@@ -159,7 +195,8 @@ def _continuation(a, b, ends, dashes, ink, node_mask, rgb):
     normal = np.array([-mean_direction[1], mean_direction[0]])
     chord_normal = np.array([-axis[1], axis[0]])
     turns_continuously = (u.direction @ chord_normal) * (-v.direction @ chord_normal) < 0
-    if not turns_continuously and abs(normal @ shift) > 2 * width + .02 * gap:
+    lateral_limit = width if periodic else 2 * width + .02 * gap
+    if not turns_continuously and abs(normal @ shift) > lateral_limit:
         return None
 
     t = np.linspace(0, 1, int(np.ceil(gap)) + 1)[:, None]
@@ -191,10 +228,12 @@ def _continuation(a, b, ends, dashes, ink, node_mask, rgb):
     foreground = np.flatnonzero(np.r_[True, supported, True])
     if np.diff(foreground).max() - 1 > 1.7 * period:
         return None
+    if periodic and not _dash_cycles(curve, supported, (u.period + v.period) / 2):
+        return None
     return curve, gap / period + 4 * (1 - supported.mean())
 
 
-def _bridge_chains(links, dashes, ink, node_mask, rgb):
+def _bridge_chains(links, dashes, ink, node_mask, rgb, *, periodic=False):
     ends = []
     for i, chain in enumerate(_chains(links)):
         if len(chain) < 4:
@@ -214,7 +253,7 @@ def _bridge_chains(links, dashes, ink, node_mask, rgb):
         for j in tree.query_ball_point(dashes[end.dash].center, 12 * end.period):
             if j <= i:
                 continue
-            continuation = _continuation(i, j, ends, dashes, ink, node_mask, rgb)
+            continuation = _continuation(i, j, ends, dashes, ink, node_mask, rgb, periodic)
             if continuation is None:
                 continue
             curve, cost = continuation
@@ -238,7 +277,8 @@ def _bridge_chains(links, dashes, ink, node_mask, rgb):
     return bridges
 
 
-def propose_routes(ink, predicted_ink, node_mask, *, rgb=None):
+def propose_routes(ink, predicted_ink, node_mask, *, rgb=None, method="v2",
+                   stages=None, geometry=None):
     """Return undirected raster routes, ordered by unexplained traced length.
 
     All masks have the same shape, with True for ink or a masked node region.
@@ -248,15 +288,45 @@ def propose_routes(ink, predicted_ink, node_mask, *, rgb=None):
     """
     if ink.shape != predicted_ink.shape or ink.shape != node_mask.shape or ink.ndim != 2:
         raise ValueError("ink, predicted_ink and node_mask need the same 2-D shape")
-    dashes = _extract_dashes(ink.astype(bool), node_mask.astype(bool), rgb)
+    if method not in {"v1", "v2"}:
+        raise ValueError("method must be v1 or v2")
+    if stages is None:
+        stages = {}
+    stages.update(components=0, extracted_dashes=0, chains_before=0, chains_after=0,
+                  unchained_dashes_before=0, baseline_bridges=0, periodic_bridges=0,
+                  rejected_short=0, rejected_explained=0, proposed=0)
+    if geometry is not None:
+        geometry.update(dashes_xy=[], chains_before=[], chains_after=[], chain_results=[],
+                        proposed_order=[])
+    dashes = _extract_dashes(ink.astype(bool), node_mask.astype(bool), rgb, stages)
+    stages["extracted_dashes"] = len(dashes)
     if not dashes:
         return []
     distance = ndimage.distance_transform_edt(~predicted_ink.astype(bool))
     routes = []
     links = _link_dashes(dashes)
+    before = list(_chains(links))
+    stages["chains_before"] = len(before)
+    stages["unchained_dashes_before"] = len(dashes) - sum(map(len, before))
     bridges = _bridge_chains(links, dashes, ink, node_mask, rgb)
-    for chain in _chains(links):
+    stages["baseline_bridges"] = len(bridges) // 2
+    if method == "v2":
+        # Search remaining fragment ends after the original reciprocal matches.
+        # A less restrictive span/curvature requires independent dash-phase
+        # evidence throughout the missing interval.
+        extra = _bridge_chains(links, dashes, ink, node_mask, rgb, periodic=True)
+        bridges.update(extra)
+        stages["periodic_bridges"] = len(extra) // 2
+    after = list(_chains(links))
+    stages["chains_after"] = len(after)
+    if geometry is not None:
+        geometry.update(dashes_xy=[d.center.tolist() for d in dashes],
+                        chains_before=before, chains_after=after)
+    for i, chain in enumerate(after):
         if len(chain) < 8:
+            stages["rejected_short"] += 1
+            if geometry is not None:
+                geometry["chain_results"].append("short")
             continue
         ds = [dashes[i] for i in chain]
         centers = np.array([d.center for d in ds])
@@ -266,6 +336,9 @@ def propose_routes(ink, predicted_ink, node_mask, *, rgb=None):
         # Permit modest displacement of an already reconstructed shaft.
         novelty = float(np.mean(distance[iy, ix] > max(length, 3 * width)))
         if novelty < 0.55:
+            stages["rejected_explained"] += 1
+            if geometry is not None:
+                geometry["chain_results"].append("explained")
             continue
         points = []
         count = 0
@@ -285,7 +358,14 @@ def propose_routes(ink, predicted_ink, node_mask, *, rgb=None):
         color = np.median([d.color for d in ds], axis=0) if rgb is not None else None
         pitches = [np.linalg.norm(centers[k+1] - centers[k]) for k in range(len(ds)-1)
                    if (chain[k], chain[k+1]) not in bridges]
-        routes.append(Route(np.array(points), len(ds), length, width, novelty,
-                            color, count, float(np.median(pitches))))
-    return sorted(routes, key=lambda r: r.dash_count * r.dash_length * r.novel_fraction,
-                  reverse=True)
+        route = Route(np.array(points), len(ds), length, width, novelty,
+                      color, count, float(np.median(pitches)))
+        routes.append((i, route))
+        if geometry is not None:
+            geometry["chain_results"].append("proposed")
+    stages["proposed"] = len(routes)
+    routes.sort(key=lambda entry: entry[1].dash_count * entry[1].dash_length * entry[1].novel_fraction,
+                reverse=True)
+    if geometry is not None:
+        geometry["proposed_order"] = [index for index, _ in routes]
+    return [route for _, route in routes]
