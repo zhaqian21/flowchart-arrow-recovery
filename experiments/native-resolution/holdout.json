@@ -1,0 +1,156 @@
+{
+  "dataset_revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c",
+  "seed": "flowgen-native-resolution-v1/",
+  "scope": "Frozen synthetic holdout for native-resolution dash extraction. Excludes all previously developed, observed or evaluated graph families. One deleted crossing dashed edge and paired intact control per source layout.",
+  "excluded_manifest_sha256": {
+    "experiments/dashed-recovery/holdout.json": "1c9367f89f304aa223591b13509c9ca1f5a5b28b2cea05d7a8a38e9c05f86ab7",
+    "experiments/dashed-recovery-v2/development-manifest.json": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+    "experiments/dashed-recovery-v2/real-manifest.json": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28"
+  },
+  "samples": [
+    {
+      "source": "graphviz_88.dot",
+      "layout": "layout/graphviz_88.svg",
+      "layout_sha256": "3aaa4c6cb3f7847842192dde17c4261499c0d4fd1aee1e35fd16505e56f21f64",
+      "family": "5af222eb36cdd005738d59f15aad353b",
+      "removed": "edge19",
+      "peer": "edge7",
+      "target": [
+        "Customer Order Taking",
+        "Catering Operations"
+      ]
+    },
+    {
+      "source": "graphviz_129.dot",
+      "layout": "layout/graphviz_129.svg",
+      "layout_sha256": "cdd0f4184906c60f36ca3e6b5c49a6b7b701a2c91fc5ffc09ce8a64eb9cd34cc",
+      "family": "9caae5d6da32878c5cc6e2ae96ba5f31",
+      "removed": "edge14",
+      "peer": "edge4",
+      "target": [
+        "Dam Management",
+        "Water Scarcity Mitigation"
+      ]
+    },
+    {
+      "source": "graphviz_175.dot",
+      "layout": "layout/graphviz_175.svg",
+      "layout_sha256": "5babe5cc4ff9d71698bd52699222024048531f09a3727bbe479fc1c376aed3d0",
+      "family": "acea043b085e9626f9db8980efac6316",
+      "removed": "edge20",
+      "peer": "edge21",
+      "target": [
+        "Film Scoring",
+        "Legal Compliance"
+      ]
+    },
+    {
+      "source": "graphviz_303.dot",
+      "layout": "layout/graphviz_303.svg",
+      "layout_sha256": "546a9fe88675b833f0a63f2f604a030caf8ececf2f33015d5c32b4dc33e61281",
+      "family": "32a86bc7ee70b466b655d74a293da51d",
+      "removed": "edge20",
+      "peer": "edge21",
+      "target": [
+        "Forensic Interviewing",
+        "Forensic Anthropology"
+      ]
+    },
+    {
+      "source": "graphviz_159.dot",
+      "layout": "layout/graphviz_159.svg",
+      "layout_sha256": "31722047c42fed93c9ef31364508b4f8c94636345a052a9fd845a03503d309ab",
+      "family": "9be5c747c1f238e3e35e5847a988825a",
+      "removed": "edge17",
+      "peer": "edge11",
+      "target": [
+        "Custom Part Production",
+        "Printing Parameter Optimization"
+      ]
+    },
+    {
+      "source": "graphviz_81.dot",
+      "layout": "layout/graphviz_81.svg",
+      "layout_sha256": "6a3af17743e1355aef4e60249dcfb55c0d32f6f51aeaec944b366952ffe80803",
+      "family": "2d649dafdc2a9ab4f6e38a1e02eaeaea",
+      "removed": "edge16",
+      "peer": "edge14",
+      "target": [
+        "Medical Robotics",
+        "Autonomous Navigation"
+      ]
+    },
+    {
+      "source": "graphviz_11.dot",
+      "layout": "layout/graphviz_11.svg",
+      "layout_sha256": "75d75d8405ed9ce128274e75d2de83fb6fab246ab50e9525c0e4596189900ef6",
+      "family": "968bdfa6f6f2ba7afb34e1d77dfc67c0",
+      "removed": "edge21",
+      "peer": "edge11",
+      "target": [
+        "Counseling Session",
+        "Research Grant Application"
+      ]
+    },
+    {
+      "source": "graphviz_156.dot",
+      "layout": "layout/graphviz_156.svg",
+      "layout_sha256": "3e02813f89bd8d6840a31cff389c92d1ca40d9452328515a3be2edd98224be7e",
+      "family": "5e96edd52852d2a507250028baafe42d",
+      "removed": "edge22",
+      "peer": "edge23",
+      "target": [
+        "Voice Guidance Customization",
+        "Marine Charting"
+      ]
+    },
+    {
+      "source": "graphviz_247.dot",
+      "layout": "layout/graphviz_247.svg",
+      "layout_sha256": "5fc62b2b4c0a982a5f84db95518edfd8f57c9e5e8da6dec77b9505c5797e3da5",
+      "family": "3d158dac3dad41db4556862582888317",
+      "removed": "edge17",
+      "peer": "edge9",
+      "target": [
+        "Child & Adolescent Therapy",
+        "Digital Mental Health Tools"
+      ]
+    },
+    {
+      "source": "graphviz_188.dot",
+      "layout": "layout/graphviz_188.svg",
+      "layout_sha256": "ab19c26c514646180f543f19ab6f79e10fa11bdeb67b72ea4be2aa28a71c1931",
+      "family": "9744bf862cec46787e070507dfd59273",
+      "removed": "edge17",
+      "peer": "edge16",
+      "target": [
+        "Social Media Marketing",
+        "Direct Mail Marketing"
+      ]
+    },
+    {
+      "source": "graphviz_144.dot",
+      "layout": "layout/graphviz_144.svg",
+      "layout_sha256": "0b49f9ffc581710385ddcf61f22728fa66296877ebc2f2265796e683a7797e28",
+      "family": "698fe2c810dca9e5bd119673bb805b3a",
+      "removed": "edge23",
+      "peer": "edge21",
+      "target": [
+        "Rehabilitation Support",
+        "Financial Management Assistance"
+      ]
+    },
+    {
+      "source": "graphviz_353.dot",
+      "layout": "layout/graphviz_353.svg",
+      "layout_sha256": "09cd9c1f91aaa3a59a98f3d7e55bd5997b4e82129412c3c54a818cb9ced7ab91",
+      "family": "b9854032234eb4c891758434b846f024",
+      "removed": "edge20",
+      "peer": "edge5",
+      "target": [
+        "Looting Prevention",
+        "Crowdsourcing for Heritage Data"
+      ]
+    }
+  ]
+}
