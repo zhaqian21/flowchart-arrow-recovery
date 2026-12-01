@@ -1,0 +1,1161 @@
+{
+  "manifest_sha256": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28",
+  "total": {
+    "diagrams": 12,
+    "prepared": 9,
+    "target_edges": 26,
+    "target_pairs": 14,
+    "archive_status_counts": {
+      "available": 9,
+      "generation_error": 3
+    },
+    "original_edge_status_on_valid_svgs": {
+      "wrong_direction": 2,
+      "wrong_nodes": 3,
+      "missing_shaft": 4,
+      "present": 10,
+      "partial_shaft": 1
+    },
+    "evaluable_target_edges": 20,
+    "evaluable_target_pairs": 11,
+    "missing_shaft_rate_on_valid_svgs": 0.2,
+    "original_whole_shaft_missing": 4,
+    "original_edges_reviewed": 20,
+    "original_whole_shaft_missing_rate": null,
+    "methods": {
+      "original": {
+        "edges_present": 10,
+        "edges_absent": 10,
+        "edges_unresolved": 6,
+        "pairs_complete": 3,
+        "pairs_incomplete": 8,
+        "pairs_unresolved": 3,
+        "additions": {
+          "correct_new": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "unresolved": 0
+        },
+        "confirmed_missing_shafts_recovered": 0,
+        "confirmed_missing_shafts_unresolved": 0,
+        "false_additions_confirmed": 0,
+        "additions_audited_on_valid_svgs": true,
+        "additions_fully_audited": false
+      },
+      "v1": {
+        "edges_present": 10,
+        "edges_absent": 10,
+        "edges_unresolved": 6,
+        "pairs_complete": 3,
+        "pairs_incomplete": 8,
+        "pairs_unresolved": 3,
+        "additions": {
+          "correct_new": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "unresolved": 0
+        },
+        "confirmed_missing_shafts_recovered": 0,
+        "confirmed_missing_shafts_unresolved": 0,
+        "false_additions_confirmed": 0,
+        "additions_audited_on_valid_svgs": true,
+        "additions_fully_audited": false
+      },
+      "v2": {
+        "edges_present": 10,
+        "edges_absent": 10,
+        "edges_unresolved": 6,
+        "pairs_complete": 3,
+        "pairs_incomplete": 8,
+        "pairs_unresolved": 3,
+        "additions": {
+          "correct_new": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "unresolved": 0
+        },
+        "confirmed_missing_shafts_recovered": 0,
+        "confirmed_missing_shafts_unresolved": 0,
+        "false_additions_confirmed": 0,
+        "additions_audited_on_valid_svgs": true,
+        "additions_fully_audited": false
+      }
+    }
+  },
+  "strata": {
+    "with_dashed_target": {
+      "diagrams": 8,
+      "prepared": 7,
+      "target_edges": 18,
+      "target_pairs": 10,
+      "archive_status_counts": {
+        "available": 7,
+        "generation_error": 1
+      },
+      "original_edge_status_on_valid_svgs": {
+        "wrong_direction": 2,
+        "wrong_nodes": 3,
+        "missing_shaft": 4,
+        "present": 7
+      },
+      "evaluable_target_edges": 16,
+      "evaluable_target_pairs": 9,
+      "missing_shaft_rate_on_valid_svgs": 0.25,
+      "original_whole_shaft_missing": 4,
+      "original_edges_reviewed": 16,
+      "original_whole_shaft_missing_rate": null,
+      "methods": {
+        "original": {
+          "edges_present": 7,
+          "edges_absent": 9,
+          "edges_unresolved": 2,
+          "pairs_complete": 2,
+          "pairs_incomplete": 7,
+          "pairs_unresolved": 1,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        },
+        "v1": {
+          "edges_present": 7,
+          "edges_absent": 9,
+          "edges_unresolved": 2,
+          "pairs_complete": 2,
+          "pairs_incomplete": 7,
+          "pairs_unresolved": 1,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        },
+        "v2": {
+          "edges_present": 7,
+          "edges_absent": 9,
+          "edges_unresolved": 2,
+          "pairs_complete": 2,
+          "pairs_incomplete": 7,
+          "pairs_unresolved": 1,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        }
+      }
+    },
+    "solid_targets_only": {
+      "diagrams": 4,
+      "prepared": 2,
+      "target_edges": 8,
+      "target_pairs": 4,
+      "archive_status_counts": {
+        "available": 2,
+        "generation_error": 2
+      },
+      "original_edge_status_on_valid_svgs": {
+        "present": 3,
+        "partial_shaft": 1
+      },
+      "evaluable_target_edges": 4,
+      "evaluable_target_pairs": 2,
+      "missing_shaft_rate_on_valid_svgs": 0.0,
+      "original_whole_shaft_missing": 0,
+      "original_edges_reviewed": 4,
+      "original_whole_shaft_missing_rate": null,
+      "methods": {
+        "original": {
+          "edges_present": 3,
+          "edges_absent": 1,
+          "edges_unresolved": 4,
+          "pairs_complete": 1,
+          "pairs_incomplete": 1,
+          "pairs_unresolved": 2,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        },
+        "v1": {
+          "edges_present": 3,
+          "edges_absent": 1,
+          "edges_unresolved": 4,
+          "pairs_complete": 1,
+          "pairs_incomplete": 1,
+          "pairs_unresolved": 2,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        },
+        "v2": {
+          "edges_present": 3,
+          "edges_absent": 1,
+          "edges_unresolved": 4,
+          "pairs_complete": 1,
+          "pairs_incomplete": 1,
+          "pairs_unresolved": 2,
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          },
+          "confirmed_missing_shafts_recovered": 0,
+          "confirmed_missing_shafts_unresolved": 0,
+          "false_additions_confirmed": 0,
+          "additions_audited_on_valid_svgs": true,
+          "additions_fully_audited": false
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_111.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "f8ed7503f22ad945187bc8a80cc3781fdd046752116e69784f537978c0ce146b",
+      "prediction_sha256": "55cf8640071aebfc60df82a8cdf2d8f5033abdb0e40a3ed308c92bf2ee01e79a",
+      "repaired_sha256": {
+        "v1": "55cf8640071aebfc60df82a8cdf2d8f5033abdb0e40a3ed308c92bf2ee01e79a",
+        "v2": "55cf8640071aebfc60df82a8cdf2d8f5033abdb0e40a3ed308c92bf2ee01e79a"
+      },
+      "original_audit": {
+        "edge16": {
+          "labels": [
+            "Mine Planning",
+            "Mineral Processing"
+          ],
+          "status": "wrong_direction",
+          "note": "Reference PNG: the blue arrow starts at lower-right Mine Planning and points to upper-left Mineral Processing. Model SVG: shaft 28 starts at (705,500) on Minimal Processing and ends at (760,518) on Data Processing (the Mine Planning location) with marker-end. Shaft 29 is a separate lower return into the Waste Rock node."
+        },
+        "edge18": {
+          "labels": [
+            "Waste Rock Management",
+            "Water Management"
+          ],
+          "status": "wrong_direction",
+          "note": "Reference PNG: the black arc starts at left-hand Waste Rock Management and points right to Water Management. Model SVG: shaft 45 starts at (970,516) beside Work Management and places marker-end at (710,512) on Work Reconfiguration (Waste Rock location). The route is visible, but the arrow points left."
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge16",
+          "edge18"
+        ]
+      ],
+      "original_decisions": {
+        "edge16": "wrong_direction",
+        "edge18": "wrong_direction"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge16": false,
+            "edge18": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge16": false,
+            "edge18": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge16": false,
+            "edge18": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_193.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+      "repaired_sha256": {
+        "v1": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+        "v2": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622"
+      },
+      "original_audit": {
+        "edge19": {
+          "labels": [
+            "Interoperability Solutions",
+            "Distributed Ledger Technology"
+          ],
+          "status": "wrong_nodes",
+          "note": "The source ellipse and the target inside the right cluster can be located despite substituted text. In the original, catalog shaft 31 runs from (653,530) into the intermediate node at (768,530) with its own arrowhead; shaft 32 starts there and ends at (893,522). Comparing with the source raster, the reference black arc passes below this intermediate node and reaches the cluster directly. These two arrows do not form the directed target edge."
+        },
+        "edge6": {
+          "labels": [
+            "Consensus Mechanism Development",
+            "Energy Trading on Blockchain"
+          ],
+          "status": "missing_shaft",
+          "note": "The source maps to the bottom-right ellipse labeled OpenShift Builds Export. In the reference a cyan dashed arrow leaves its upper-left boundary for the green node above-left. Inspection of the original rendering and all open paths in that region shows no shaft or tip from this lower ellipse. Shaft 33 belongs to the two nodes above it."
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge19",
+          "edge6"
+        ]
+      ],
+      "original_decisions": {
+        "edge19": "wrong_nodes",
+        "edge6": "missing_shaft"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge19": false,
+            "edge6": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge19": false,
+            "edge6": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge19": false,
+            "edge6": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_89.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+      "repaired_sha256": {
+        "v1": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+        "v2": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378"
+      },
+      "original_audit": {
+        "edge13": {
+          "labels": [
+            "Customer Order Taking",
+            "Ingredient Traceability"
+          ],
+          "status": "present",
+          "note": "The upper left diamond and lower right ellipse occupy the source and destination positions despite OCR label errors (Current Order Listing / Influential Traceability). A black diagonal from (465,530) has a visible filled arrowhead at (533,550) on the upper border of the lower right ellipse.",
+          "shaft": 2
+        },
+        "edge24": {
+          "labels": [
+            "Catering Operations",
+            "Waste Reduction"
+          ],
+          "status": "missing_shaft",
+          "note": "The lower left Catering/Custody diamond and upper right Waste Reduction ellipse are spatially distinct. The expected rising diagonal is entirely blank in the rendered crossing crop. The horizontal paths at y=557 connect the two lower shapes and cannot trace back from Waste Reduction."
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge13",
+          "edge24"
+        ]
+      ],
+      "original_decisions": {
+        "edge13": "present",
+        "edge24": "missing_shaft"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge13": true,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge13": true,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge13": true,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_5.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "f6af0f5b1d7668232563118dec8063f70fad9397b2da89b412f8abbb093b5f0d",
+      "prediction_sha256": "5148b8f97a215622c3d357b423270b08010f613cbb4668b560bbabf2819626c6",
+      "repaired_sha256": {
+        "v1": "5148b8f97a215622c3d357b423270b08010f613cbb4668b560bbabf2819626c6",
+        "v2": "5148b8f97a215622c3d357b423270b08010f613cbb4668b560bbabf2819626c6"
+      },
+      "original_audit": {
+        "edge18": {
+          "labels": [
+            "Referral",
+            "Case Review"
+          ],
+          "status": "wrong_nodes",
+          "note": "Reference PNG: light blue line from Referral goes around the right side then crosses left into Case Review. Model shaft 24 follows the inner right-side arc, but links the square junction at (844,852) to Referral at (670,479) with the arrow at Referral; the diagonal to Case Review is missing. Shaft 38 leaves Case Review in the other direction."
+        },
+        "edge7": {
+          "labels": [
+            "Wound Care",
+            "Anesthesia Administration"
+          ],
+          "status": "wrong_nodes",
+          "note": "Model shaft 23 ends at (708,790), the lower edge of Anesthesia Administration, but starts at (755,905) on Home Care Visit and runs behind Wound Care. The model draws Home Care Visit to Wound Care separately (shaft 22). The visible short dash segment above the Wound Care box shares the longer shaft; no directed shaft starts at Wound Care."
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge18",
+          "edge7"
+        ]
+      ],
+      "original_decisions": {
+        "edge18": "wrong_nodes",
+        "edge7": "wrong_nodes"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge18": false,
+            "edge7": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge18": false,
+            "edge7": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge18": false,
+            "edge7": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_163.dot",
+      "stratum": "solid_targets_only",
+      "archive_status": "available",
+      "png_sha256": "4c6aec0cb5c88aebe1e1adf1dea3e8dbbd9778a650c604b9a130bcf268460a14",
+      "prediction_sha256": "69b4784e2ac959968a8fcef36cdb630408a568e4a81d39ce4ccbe49081c61217",
+      "repaired_sha256": {
+        "v1": "69b4784e2ac959968a8fcef36cdb630408a568e4a81d39ce4ccbe49081c61217",
+        "v2": "69b4784e2ac959968a8fcef36cdb630408a568e4a81d39ce4ccbe49081c61217"
+      },
+      "original_audit": {
+        "edge18": {
+          "labels": [
+            "Quantum Hardware Control",
+            "Optimization Problems with Quantum Annealing"
+          ],
+          "status": "present",
+          "note": "Purple shaft leaves the left port of Quantum Hardware Control near (176,243), loops down the far left and turns right into the upper-left corner of the blue Optimization Problems box at (179,786). The blue end marker is visible at that port despite the color change.",
+          "shaft": 15
+        },
+        "edge20": {
+          "labels": [
+            "Photonic Qubits",
+            "Financial Modeling with Quantum Computing"
+          ],
+          "status": "present",
+          "note": "The blue shaft departs the underside of the Photonic Qubits ellipse near (201,682), follows the rightmost of three left-hand vertical lanes and ends in a visible arrowhead at (244,920) on the Financial Modeling top edge. It crosses shaft 15 as that shaft curves right.",
+          "shaft": 12
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge18",
+          "edge20"
+        ]
+      ],
+      "original_decisions": {
+        "edge18": "present",
+        "edge20": "present"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge18": true,
+            "edge20": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge18": true,
+            "edge20": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge18": true,
+            "edge20": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_218.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "d09d58caa823eb5080e7a68b6fdfa6aace49bae9d850396d778e3cf823ddb28c",
+      "prediction_sha256": "5d58c62a220be3498ddbf19bc8f14d55eeb77b37991e7b4222170da9791dd785",
+      "repaired_sha256": {
+        "v1": "5d58c62a220be3498ddbf19bc8f14d55eeb77b37991e7b4222170da9791dd785",
+        "v2": "5d58c62a220be3498ddbf19bc8f14d55eeb77b37991e7b4222170da9791dd785"
+      },
+      "original_audit": {
+        "edge18": {
+          "labels": [
+            "Frontend Development",
+            "Data Structures Implementation"
+          ],
+          "status": "present",
+          "note": "A dark diagonal starts on the lower border of Frontend Developer at (289,492) and points down and right, with a filled triangular head on the upper edge of the Data Structures Implementation ellipse, (364,519).",
+          "shaft": 2
+        },
+        "edge19": {
+          "labels": [
+            "System Design",
+            "Technical Debt Management"
+          ],
+          "status": "present",
+          "note": "Of the two left-bending dark curves, shaft 4 starts within 2 units of the System Design left side at (464,541), rises to its visible northeast-pointing head at (464,503), just below the unique Technical [Debt] Management cylinder. The extrapolated direction reaches that node across a small gap. It stops below the long dashed crossing partner. Shaft 3 instead starts at a separate loose junction at (466,530).",
+          "shaft": 4
+        },
+        "edge30": {
+          "labels": [
+            "Mobile Application Development",
+            "Version Control"
+          ],
+          "status": "present",
+          "note": "The long purple dashed arc starts above the Mobile Application Development ellipse at (180,520), crosses the top section from x=289 to 720 at y=500 and ends with a visible purple arrow on the left of the Version Control position (OCR: Vision Connector), at (827,508).",
+          "shaft": 9
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 3,
+      "target_pairs": 2,
+      "pairs": [
+        [
+          "edge19",
+          "edge30"
+        ],
+        [
+          "edge18",
+          "edge30"
+        ]
+      ],
+      "original_decisions": {
+        "edge18": "present",
+        "edge19": "present",
+        "edge30": "present"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge18": true,
+            "edge19": true,
+            "edge30": true
+          },
+          "crossing_pairs": [
+            false,
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge18": true,
+            "edge19": true,
+            "edge30": true
+          },
+          "crossing_pairs": [
+            false,
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge18": true,
+            "edge19": true,
+            "edge30": true
+          },
+          "crossing_pairs": [
+            false,
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_99.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "generation_error",
+      "missing_files": [
+        "graphviz_99.svg"
+      ],
+      "target_edges": 2,
+      "target_pairs": 1,
+      "output_tokens": 3261,
+      "service_error": "转换失败，请换一张图片重试。"
+    },
+    {
+      "source": "graphviz_337.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+      "repaired_sha256": {
+        "v1": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+        "v2": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e"
+      },
+      "original_audit": {
+        "edge12": {
+          "labels": [
+            "Customer Feedback Analysis",
+            "Service Quality Management"
+          ],
+          "status": "present",
+          "note": "Model red shaft 36 leaves the upper-right boundary of Customer Feedback Analysis at (541,558) and points right at (757,523) toward the Service Quality Management label in its reference node location. The label persists despite the missing destination outline; the colored arrowhead is visible.",
+          "shaft": 36
+        },
+        "edge23": {
+          "labels": [
+            "Audit Planning",
+            "Customer Feedback Analysis"
+          ],
+          "status": "missing_shaft",
+          "note": "The diagonal dashed black reference shaft from the top of Audit Planning to the underside of Customer Feedback Analysis is absent in the rendered model and path list. Shaft 5 comes from the different Quality Management Systems box; shaft 6 leaves Audit Planning on a steeper, curved route to Measurement System Analysis. Neither follows the target shaft."
+        },
+        "edge24": {
+          "labels": [
+            "Corrective and Preventive Actions",
+            "Lean Principles in Quality"
+          ],
+          "status": "missing_shaft",
+          "note": "The long black dashed reference line descends from Corrective and Preventive Actions, crosses the red diagonal, then curves into Lean Principles in Quality. The corresponding corridor has no black trace in the rendered model. No candidate leaves the bottom of the first node or arrives at the upper border of the last; shaft 53 only spans y=619–647."
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 3,
+      "target_pairs": 2,
+      "pairs": [
+        [
+          "edge12",
+          "edge24"
+        ],
+        [
+          "edge23",
+          "edge24"
+        ]
+      ],
+      "original_decisions": {
+        "edge12": "present",
+        "edge23": "missing_shaft",
+        "edge24": "missing_shaft"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge12": true,
+            "edge23": false,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false,
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge12": true,
+            "edge23": false,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false,
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge12": true,
+            "edge23": false,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false,
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_173.dot",
+      "stratum": "with_dashed_target",
+      "archive_status": "available",
+      "png_sha256": "60f7894bc6fe7fdfc3670aefcd9cc384f138059b86ce7e46a5e20b542042abdb",
+      "prediction_sha256": "8ffbb4e5f2271fae473465ed127ca953e0fffa9adff706e5fc2a7d602254974f",
+      "repaired_sha256": {
+        "v1": "8ffbb4e5f2271fae473465ed127ca953e0fffa9adff706e5fc2a7d602254974f",
+        "v2": "8ffbb4e5f2271fae473465ed127ca953e0fffa9adff706e5fc2a7d602254974f"
+      },
+      "original_audit": {
+        "edge15": {
+          "labels": [
+            "Music Theory Analysis",
+            "Sampling"
+          ],
+          "status": "present",
+          "note": "Dashed diagonal runs from the lower-left side of Music Theory Analysis at (560,513) down-left to (431,585) with a cyan arrowhead at the Sampling position. The predicted Sampling node lacks its rectangular border; its rendered text at (402,600) and the enclosing cluster locate the target independently.",
+          "shaft": 5
+        },
+        "edge18": {
+          "labels": [
+            "Vocal Performance",
+            "Record Label Operations"
+          ],
+          "status": "present",
+          "note": "Dashed shaft 28 leaves Vocal Performance at (441,441), crosses shaft 5 and descends to the Record Label Operations top edge near (535,657) with a visible tip. The prediction also draws a near-parallel line 4 starting farther left; shaft 28 follows the reference alignment.",
+          "shaft": 28
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge15",
+          "edge18"
+        ]
+      ],
+      "original_decisions": {
+        "edge15": "present",
+        "edge18": "present"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge15": true,
+            "edge18": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge15": true,
+            "edge18": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge15": true,
+            "edge18": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_110.dot",
+      "stratum": "solid_targets_only",
+      "archive_status": "available",
+      "png_sha256": "a6cf689b144b393941e931d7e7c90043cf68d0af26df908ad21c2e3a540f1493",
+      "prediction_sha256": "c9944d75b9c6e69860c98d0df234a60118863bdd801954f00a92b8b3e2f461d4",
+      "repaired_sha256": {
+        "v1": "c9944d75b9c6e69860c98d0df234a60118863bdd801954f00a92b8b3e2f461d4",
+        "v2": "c9944d75b9c6e69860c98d0df234a60118863bdd801954f00a92b8b3e2f461d4"
+      },
+      "original_audit": {
+        "edge16": {
+          "labels": [
+            "Refining",
+            "Safety Management"
+          ],
+          "status": "partial_shaft",
+          "note": "Only the purple receiving-end curve persists (catalog 2): from a free point at (110,518) leftward to the gray pointed head at (54,530) in the Safety Management slot (label/shape omitted). In the reference this is the final curved part of Refining's unique purple edge to this destination. The long horizontal connection from Refining (472,520) across the yellow edge is absent; the fragment starts in open space below Core Logging."
+        },
+        "edge6": {
+          "labels": [
+            "Ventilation System",
+            "Asset Management"
+          ],
+          "status": "present",
+          "note": "Yellow curve from the lower-right Ventilation System port at (264,505) to the upper-left Asset Management boundary at (359,531); its yellow triangular head is visible against the white background.",
+          "shaft": 5
+        }
+      },
+      "additions_audit": {
+        "v1": [],
+        "v2": []
+      },
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge16",
+          "edge6"
+        ]
+      ],
+      "original_decisions": {
+        "edge16": "partial_shaft",
+        "edge6": "present"
+      },
+      "methods": {
+        "original": {
+          "target_edges": {
+            "edge16": false,
+            "edge6": true
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v1": {
+          "target_edges": {
+            "edge16": false,
+            "edge6": true
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "v2": {
+          "target_edges": {
+            "edge16": false,
+            "edge6": true
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      }
+    },
+    {
+      "source": "graphviz_344.dot",
+      "stratum": "solid_targets_only",
+      "archive_status": "generation_error",
+      "missing_files": [
+        "graphviz_344.svg"
+      ],
+      "target_edges": 2,
+      "target_pairs": 1,
+      "output_tokens": 18041,
+      "service_error": "转换失败，请换一张图片重试。"
+    },
+    {
+      "source": "graphviz_72.dot",
+      "stratum": "solid_targets_only",
+      "archive_status": "generation_error",
+      "missing_files": [
+        "graphviz_72.svg"
+      ],
+      "target_edges": 2,
+      "target_pairs": 1,
+      "output_tokens": 30000,
+      "service_error": "已达到生成上限，模型返回的 SVG 仍不完整。"
+    }
+  ]
+}

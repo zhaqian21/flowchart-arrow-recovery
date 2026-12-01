@@ -142,6 +142,15 @@ def audit_sample(args, case, row, prepare, method_hashes):
         if not path.is_file():
             pending["missing_files"].append(path.name)
     if pending["missing_files"]:
+        if args.jobs and image.is_file() and not prediction.is_file():
+            ledger = args.jobs / (stem + ".json")
+            if ledger.is_file():
+                job = read_json(ledger)
+                if job["source"] != case["source"] or job["input_sha256"] != digest(image):
+                    raise ValueError(f"{stem}: job ledger does not match the evaluation input")
+                if job["state"] in {"error", "cancelled"}:
+                    return dict(pending, archive_status="generation_" + job["state"],
+                                output_tokens=job.get("output_tokens"), service_error=job.get("error"))
         return pending
     identity = dict(source=case["source"], png_sha256=digest(image), prediction_sha256=digest(prediction),
                     layout_sha256=case["layout_sha256"], manifest_sha256=digest(args.manifest),
@@ -173,7 +182,13 @@ def audit_sample(args, case, row, prepare, method_hashes):
     review = read_json(review_file)
     if review["evidence_sha256"] != evidence_hash:
         raise ValueError(stem + ": review refers to different evidence")
-    return dict(archive_status="available", **score_review(evidence, review))
+    reviewed_edges = {}
+    for key, annotation in review["original"].items():
+        reviewed_edges[key] = {field: annotation[field] for field in ("labels", "status", "note", "shaft", "shaft_d")
+                               if annotation.get(field) is not None}
+    return dict(archive_status="available", png_sha256=identity["png_sha256"],
+                prediction_sha256=identity["prediction_sha256"], repaired_sha256=evidence["repaired_sha256"],
+                original_audit=reviewed_edges, additions_audit=review["additions"], **score_review(evidence, review))
 
 
 def score_review(evidence, review):
@@ -241,9 +256,17 @@ def summarize(samples):
     total_edges = sum(s["target_edges"] for s in samples)
     total_pairs = sum(s["target_pairs"] for s in samples)
     available = [s for s in samples if s["archive_status"] == "available"]
-    missing_shaft = sum(list(s["original_decisions"].values()).count("missing_shaft") for s in available)
+    original_status = Counter(v for s in available for v in s["original_decisions"].values())
+    missing_shaft = original_status["missing_shaft"]
     known_edges = sum(sum(v != "unresolved" for v in s["original_decisions"].values()) for s in available)
+    available_edges = sum(s["target_edges"] for s in available)
+    available_pairs = sum(s["target_pairs"] for s in available)
     result = dict(diagrams=len(samples), prepared=len(available), target_edges=total_edges, target_pairs=total_pairs,
+                  archive_status_counts=dict(Counter(s["archive_status"] for s in samples)),
+                  original_edge_status_on_valid_svgs=dict(original_status),
+                  evaluable_target_edges=available_edges, evaluable_target_pairs=available_pairs,
+                  missing_shaft_rate_on_valid_svgs=(missing_shaft / available_edges
+                      if known_edges == available_edges and available_edges else None),
                   original_whole_shaft_missing=missing_shaft, original_edges_reviewed=known_edges,
                   original_whole_shaft_missing_rate=missing_shaft / total_edges if known_edges == total_edges and total_edges else None,
                   methods={})
@@ -261,6 +284,7 @@ def summarize(samples):
             confirmed_missing_shafts_recovered=missing_outcomes.count(True),
             confirmed_missing_shafts_unresolved=missing_outcomes.count(None),
             false_additions_confirmed=counts["wrong"] + counts["duplicate"],
+            additions_audited_on_valid_svgs=bool(available) and not counts["unresolved"],
             additions_fully_audited=len(available) == len(samples) and not counts["unresolved"])
     return result
 
@@ -270,6 +294,7 @@ def main():
     p.add_argument("action", choices=("prepare", "score"))
     for key in ("manifest", "screening", "images", "predictions", "audit"):
         p.add_argument("--" + key, required=True, type=Path)
+    p.add_argument("--jobs", type=Path, help="Optional Studio job ledgers to distinguish generation errors from missing files")
     p.add_argument("--out", type=Path, help="Required for score")
     args = p.parse_args()
     if args.action == "score" and args.out is None:

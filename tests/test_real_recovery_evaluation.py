@@ -38,6 +38,17 @@ class RealAuditTest(unittest.TestCase):
         self.assertEqual(score["methods"]["v1"]["crossing_pairs"], [False])
         self.assertEqual(score["methods"]["v2"]["crossing_pairs"], [True])
 
+    def test_failed_generation_does_not_inflate_missing_shaft_frequency(self):
+        self.review["original"]["a"].update(status="present", shaft=1, note="A to B")
+        self.review["original"]["b"].update(status="missing_shaft", note="No C to D shaft")
+        valid = dict(archive_status="available", **score_review(self.evidence, self.review))
+        failed = dict(archive_status="generation_error", target_edges=2, target_pairs=1)
+        summary = summarize([valid, failed])
+        self.assertEqual(summary["archive_status_counts"]["generation_error"], 1)
+        self.assertEqual(summary["evaluable_target_edges"], 2)
+        self.assertEqual(summary["missing_shaft_rate_on_valid_svgs"], .5)
+        self.assertIsNone(summary["original_whole_shaft_missing_rate"])
+
     def test_repeated_new_edge_requires_duplicate_adjudication(self):
         self.review["original"]["b"].update(status="missing_shaft", note="No matching original shaft")
         arrow = self.evidence["added"]["v2"][0]
