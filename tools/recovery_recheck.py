@@ -10,11 +10,13 @@ from recovery_endpoints import node_identity, orient_route, _closest_boundary, _
 from recovery_inputs import _ink
 from recovery_trace import Dash, _extract_dashes, propose_routes
 from recovery_ownership import project, StrokeOwnership
+from recovery_terminal import terminal_evidence
 
 
 class EndpointRecheck:
-    def __init__(self, png, inputs, dashes, method="v2"):
+    def __init__(self, png, inputs, dashes, method="v2", *, search_unknown=False):
         self.inputs, self.dashes, self.method = inputs, dashes, method
+        self.search_unknown = search_unknown
         self.boundary = BoundaryEvidence(png, inputs)
         self.nodes = {node_identity(n, i): n for i, n in enumerate(inputs.nodes)}
         self.trials = {}
@@ -80,15 +82,26 @@ class EndpointRecheck:
         if all(e['status'] == 'supported' for e in evidence):
             return (*original, decision)
         decision.update(action="deferred", candidate_points_svg=[self.inputs.to_svg(p) for p in arrow.points])
-        # Missing evidence never licenses changing a node identity.
-        if evidence[0]['status'] == 'contradicted' and evidence[1]['status'] == 'supported':
+        # Uncertainty permits a read-only search, not an endpoint change. The
+        # terminal explanation remains a competitor until local evidence can
+        # distinguish it from a single arrow passing through an annotation.
+        search_unknown = getattr(self, 'search_unknown', False)
+        source_search = evidence[0]['status'] == 'contradicted' or (
+            search_unknown and evidence[0]['status'] == 'unknown')
+        if source_search and evidence[1]['status'] == 'supported':
             trial, pool, alternatives, region = self.released_trial(ids[0], route)
             decision.update(region)
+            decision.update(search_attempted=True, searched_routes=len(alternatives),
+                            unoriented_routes=0, unrelated_routes=0)
             old_points = np.asarray(route.points)
             accepted = []
             for candidate in alternatives:
                 new = orient_route(candidate, trial)
-                if new is None or new.target_id != ids[1] or new.source_id == ids[0]:
+                if new is None:
+                    decision['unoriented_routes'] += 1
+                    continue
+                if new.target_id != ids[1] or new.source_id == ids[0]:
+                    decision['unrelated_routes'] += 1
                     continue
                 boundary = self.boundary.check(self.nodes[new.source_id])
                 outline, _ = _outline_samples(self.nodes[new.source_id].contour)
@@ -102,13 +115,22 @@ class EndpointRecheck:
                 observed = [pool[i].center for i in candidate.dash_ids
                             if cv2.pointPolygonTest(self.nodes[ids[0]].contour,
                                                     tuple(map(float, pool[i].center)), False) >= 0]
-                valid = (boundary['status'] == 'supported' and source_port and coverage >= .8 and len(observed) >= 2
-                         and tip_distance <= max(2*self.inputs.scale, 3*route.stroke_width))
+                requirements = dict(source_boundary=boundary['status'] == 'supported',
+                    source_port=bool(source_port), original_route=coverage >= .8,
+                    interior_strokes=len(observed) >= 2,
+                    same_arrowhead=tip_distance <= max(2*self.inputs.scale, 3*route.stroke_width))
+                comparison = None
+                if search_unknown:
+                    comparison = terminal_evidence(self.boundary, self.nodes[ids[0]], new, candidate, pool)
+                    requirements['pass_through_over_terminal'] = comparison['status'] == 'pass_through'
+                valid = all(requirements.values())
                 decision['alternatives'].append(dict(source_id=new.source_id, target_id=new.target_id,
                     boundary=boundary, original_route_coverage=round(coverage, 4),
                     source_port_supported=bool(source_port),
                     tip_distance_px=round(tip_distance, 4), observed_pass_through_dashes=len(observed),
-                    observed_centers_analysis=[p.tolist() for p in observed], accepted=valid))
+                    observed_centers_analysis=[p.tolist() for p in observed],
+                    terminal_evidence=comparison,
+                    rejection_reasons=[key for key, value in requirements.items() if not value], accepted=valid))
                 if valid:
                     accepted.append((new, candidate))
             # A unique replacement must be supported; competing explanations abstain.

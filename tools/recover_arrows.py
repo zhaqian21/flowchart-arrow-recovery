@@ -105,13 +105,16 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
 
 
 def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024,
-            node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False):
+            node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False,
+            endpoint_search=False):
     if extraction not in {"resized", "native"}:
         raise ValueError("extraction must be resized or native")
     if stroke_dedup and (extraction != "native" or port_dedup or node_check):
         raise ValueError("stroke_dedup requires native extraction and unchanged node/port guards")
     if endpoint_recheck and not stroke_dedup:
         raise ValueError("endpoint_recheck requires stroke_dedup with native extraction")
+    if endpoint_search and not endpoint_recheck:
+        raise ValueError("endpoint_search requires endpoint_recheck")
     original = svg.read_bytes()
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
@@ -119,7 +122,7 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     stages = {}
     dashes = extract_native(png, inputs, stages, tile_size) if extraction == "native" else None
     ownership = StrokeOwnership(dashes, inputs) if stroke_dedup else None
-    recheck = EndpointRecheck(png, inputs, dashes, method) if endpoint_recheck else None
+    recheck = EndpointRecheck(png, inputs, dashes, method, search_unknown=endpoint_search) if endpoint_recheck else None
     endpoint_decisions, deferred_endpoints = [], 0
     stroke_decisions, deferred = [], 0
     geometry = {"route_decisions": []} if trace_geometry else None
@@ -222,7 +225,8 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
                   skipped_duplicates=duplicates, added=additions)
     report.update(node_check=node_check, port_dedup=port_dedup, node_evidence=node_evidence)
     report.update(stroke_dedup=stroke_dedup, stroke_decisions=stroke_decisions)
-    report.update(endpoint_recheck=endpoint_recheck, endpoint_decisions=endpoint_decisions)
+    report.update(endpoint_recheck=endpoint_recheck, endpoint_search=endpoint_search,
+                  endpoint_decisions=endpoint_decisions)
     if geometry is not None:
         report["trace_frame"] = dict(scale=inputs.scale, origin=inputs.origin, shift=inputs.registration_shift_px)
         report["trace_geometry"] = geometry
@@ -258,13 +262,15 @@ def main():
     p.add_argument("--port-dedup", action="store_true", help="deduplicate via tangent-based node port matching")
     p.add_argument("--stroke-dedup", action="store_true", help="associate competing arrows with native raster dash chains")
     p.add_argument("--endpoint-recheck", action="store_true", help="compare terminal and pass-through node hypotheses")
+    p.add_argument("--endpoint-search", action="store_true",
+                   help="search unknown source endpoints and compare incoming terminal evidence")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
     result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry,
                              extraction=args.extraction, tile_size=args.tile_size,
                              node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup,
-                             endpoint_recheck=args.endpoint_recheck)
+                             endpoint_recheck=args.endpoint_recheck, endpoint_search=args.endpoint_search)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
