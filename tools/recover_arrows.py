@@ -12,10 +12,11 @@ import numpy as np
 
 from recovery_inputs import load_inputs
 from recovery_trace import propose_routes
-from recovery_endpoints import orient_route, _node_attachment, _outward
+from recovery_endpoints import orient_route, _node_attachment, _outward, node_identity
 from recovery_native import extract_native
 from recovery_guards import verify_nodes, duplicate_by_ports
 from recovery_ownership import StrokeOwnership
+from recovery_recheck import EndpointRecheck
 
 
 SVG = "http://www.w3.org/2000/svg"
@@ -43,7 +44,10 @@ def already_drawn(arrow, route, inputs, shafts, *, port_dedup=False):
     if port_dedup and duplicate_by_ports(arrow, route, inputs, shafts, arclength_samples):
         return True
     samples = arclength_samples(arrow.points)
-    nodes = {n.label: n for n in inputs.nodes}
+    keyed = getattr(arrow, 'source_id', None) is not None and getattr(arrow, 'target_id', None) is not None
+    nodes = {node_identity(n, i) if keyed else n.label: n for i, n in enumerate(inputs.nodes)}
+    source_key = arrow.source_id if keyed else arrow.source
+    target_key = arrow.target_id if keyed else arrow.target
     # A single dash is shorter than its period. Use the observed period of
     # the actual dash train as the unit of positional uncertainty.
     tolerance = max(2 * route.pitch, 4 * route.stroke_width)
@@ -54,7 +58,7 @@ def already_drawn(arrow, route, inputs, shafts, *, port_dedup=False):
         # in the same direction. Otherwise two crossing arrows can look close.
         if any(cv2.pointPolygonTest(nodes[label].contour.astype("float32"),
                                     tuple(map(float, xy)), True) < -tolerance
-               for xy, label in ((shaft[0], arrow.source), (shaft[-1], arrow.target))):
+               for xy, label in ((shaft[0], source_key), (shaft[-1], target_key))):
             continue
         other = arclength_samples(shaft)
         distances = np.linalg.norm(samples[:, None] - other[None, :], axis=2)
@@ -101,11 +105,13 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
 
 
 def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024,
-            node_check=False, port_dedup=False, stroke_dedup=False):
+            node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False):
     if extraction not in {"resized", "native"}:
         raise ValueError("extraction must be resized or native")
     if stroke_dedup and (extraction != "native" or port_dedup or node_check):
         raise ValueError("stroke_dedup requires native extraction and unchanged node/port guards")
+    if endpoint_recheck and not stroke_dedup:
+        raise ValueError("endpoint_recheck requires stroke_dedup with native extraction")
     original = svg.read_bytes()
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
@@ -113,6 +119,8 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     stages = {}
     dashes = extract_native(png, inputs, stages, tile_size) if extraction == "native" else None
     ownership = StrokeOwnership(dashes, inputs) if stroke_dedup else None
+    recheck = EndpointRecheck(png, inputs, dashes, method) if endpoint_recheck else None
+    endpoint_decisions, deferred_endpoints = [], 0
     stroke_decisions, deferred = [], 0
     geometry = {"route_decisions": []} if trace_geometry else None
     routes = propose_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
@@ -140,19 +148,53 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
             if geometry is not None:
                 geometry["route_decisions"].append("orientation")
             continue
-        decision = ownership.decide(arrow, route, shafts) if ownership else dict(status="unrelated")
+        active_inputs, active_ownership = inputs, ownership
+        endpoint_decision = None
+        if recheck:
+            # Preserve established duplicate decisions before spending evidence
+            # on an arrow that would never be added by the baseline.
+            pre = ownership.decide(arrow, route, shafts)
+            if pre['status'] == 'duplicate' or (pre['status'] == 'unrelated' and
+                                                already_drawn(arrow, route, inputs, shafts)):
+                duplicates += 1
+                stroke_decisions.append(dict(source=arrow.source, target=arrow.target, **pre))
+                if geometry is not None:
+                    geometry['route_decisions'].append('duplicate')
+                continue
+            if pre['status'] == 'uncertain':
+                deferred += 1
+                pre['candidate_points_svg'] = [inputs.to_svg(p) for p in arrow.points]
+                stroke_decisions.append(dict(source=arrow.source, target=arrow.target, **pre))
+                if geometry is not None:
+                    geometry['route_decisions'].append('deferred_duplicate')
+                continue
+            arrow, route, active_inputs, trial_ownership, endpoint_decision = recheck.review(arrow, route)
+            endpoint_decisions.append(endpoint_decision)
+            if endpoint_decision['action'] == 'deferred':
+                endpoint_decision['final_outcome'] = 'deferred_endpoint'
+                deferred_endpoints += 1
+                if geometry is not None:
+                    geometry['route_decisions'].append('deferred_endpoint')
+                continue
+            if trial_ownership is not None:
+                active_ownership = trial_ownership
+        decision = active_ownership.decide(arrow, route, shafts) if active_ownership else dict(status="unrelated")
         if ownership:
             if decision['status'] == 'uncertain':
                 decision['candidate_points_svg'] = [inputs.to_svg(p) for p in arrow.points]
             stroke_decisions.append(dict(source=arrow.source, target=arrow.target, dashes=route.dash_count, **decision))
         if decision['status'] == 'uncertain':
+            if endpoint_decision is not None:
+                endpoint_decision['final_outcome'] = 'deferred_duplicate'
             deferred += 1
             if geometry is not None:
                 geometry['route_decisions'].append('deferred_duplicate')
             continue
         duplicate = decision['status'] == 'duplicate' or (decision['status'] == 'unrelated' and
-                        already_drawn(arrow, route, inputs, shafts, port_dedup=port_dedup))
+                        already_drawn(arrow, route, active_inputs, shafts, port_dedup=port_dedup))
         if duplicate:
+            if endpoint_decision is not None:
+                endpoint_decision['final_outcome'] = 'duplicate'
             duplicates += 1
             if geometry is not None:
                 geometry["route_decisions"].append("duplicate")
@@ -160,22 +202,27 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
         if geometry is not None:
             geometry["route_decisions"].append("added")
         shafts.append(arrow.points)
+        if endpoint_decision is not None:
+            endpoint_decision['final_outcome'] = 'added'
         points = [inputs.to_svg(p) for p in arrow.points]
         rgb = route.color if route.color is not None else (0, 0, 0)
         color = "#" + "".join(f"{round(float(channel)):02x}" for channel in rgb)
         path = add_arrow(root, used_ids, points, color, route.stroke_width/inputs.scale,
                          route.dash_length/inputs.scale, route.pitch/inputs.scale, arrow.source, arrow.target)
-        additions.append(dict(source=arrow.source, target=arrow.target, d=path,
+        additions.append(dict(source=arrow.source, target=arrow.target, source_id=arrow.source_id,
+                              target_id=arrow.target_id, d=path,
                               dashes=route.dash_count, unexplained_fraction=route.novel_fraction,
                               arrow_score=float(arrow.arrow_score), evidence=arrow.evidence))
     result = ET.tostring(root, encoding="utf-8") if additions else original
-    stages.update(rejected_orientation=len(routes)-duplicates-deferred-len(additions),
-                  rejected_duplicate=duplicates, deferred_duplicates=deferred, added=len(additions))
+    stages.update(rejected_orientation=len(routes)-duplicates-deferred-deferred_endpoints-len(additions),
+                  rejected_duplicate=duplicates, deferred_duplicates=deferred,
+                  deferred_endpoints=deferred_endpoints, added=len(additions))
     report = dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
                   method=method, extraction=extraction, stages=stages, candidate_count=len(routes),
                   skipped_duplicates=duplicates, added=additions)
     report.update(node_check=node_check, port_dedup=port_dedup, node_evidence=node_evidence)
     report.update(stroke_dedup=stroke_dedup, stroke_decisions=stroke_decisions)
+    report.update(endpoint_recheck=endpoint_recheck, endpoint_decisions=endpoint_decisions)
     if geometry is not None:
         report["trace_frame"] = dict(scale=inputs.scale, origin=inputs.origin, shift=inputs.registration_shift_px)
         report["trace_geometry"] = geometry
@@ -210,12 +257,14 @@ def main():
     p.add_argument("--node-check", action="store_true", help="require original PNG contour support for candidate nodes")
     p.add_argument("--port-dedup", action="store_true", help="deduplicate via tangent-based node port matching")
     p.add_argument("--stroke-dedup", action="store_true", help="associate competing arrows with native raster dash chains")
+    p.add_argument("--endpoint-recheck", action="store_true", help="compare terminal and pass-through node hypotheses")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
     result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry,
                              extraction=args.extraction, tile_size=args.tile_size,
-                             node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup)
+                             node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup,
+                             endpoint_recheck=args.endpoint_recheck)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
