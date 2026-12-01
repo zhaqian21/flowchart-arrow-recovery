@@ -16,6 +16,8 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 使用 `--method v1` 复现上述基线。默认 `v2` 会对剩余片段额外检查一次，要求原图中可见的墨迹和空隙符合虚线周期。加 `--trace-geometry` 可将笔画中心、串联片段和过滤原因写入报告。两种方法在独立开发图和真实模型输出上的对比见[虚线续接实验](experiments/dashed-recovery-v2/README.md)。
 
+超宽 PNG 可用 `--extraction native` 从原分辨率分块提取笔画，再映射回同一 SVG 坐标系。新盲测的人工删边恢复由 3/12 提高到 4/12；在三张已知真实预测上补回 3 条漏边，同时出现 1 条错连和 1 条重复补线。[原分辨率实验与逐图结果](experiments/native-resolution/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：

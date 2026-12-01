@@ -1,0 +1,1679 @@
+{
+  "manifest_sha256": "1fa752bb46573b798f1d6b4983f4d6f0f0a4360b55625b5b939ea2978a8b35db",
+  "method_source_sha256": {
+    "recover_arrows": "3c8edeb2e63f3e331ac03fc5d242928262284fdf974caf6f0572e638babc73a7",
+    "recovery_inputs": "0a219b84c50d6eecb16da92afe8d6ab41f3d58f029d22103a87680c27043440e",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_trace": "bfb2de9b63dd97b2df62211397dcfa81d8784e9ca1e2308e68e60d2d03ac6eb2",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513"
+  },
+  "summary": {
+    "resized": {
+      "diagrams": 12,
+      "reaches_both_nodes": 4,
+      "correct_edges": 3,
+      "correct_crossings": 3,
+      "false_added_deleted": 0,
+      "false_added_intact": 0
+    },
+    "native": {
+      "diagrams": 12,
+      "reaches_both_nodes": 4,
+      "correct_edges": 4,
+      "correct_crossings": 4,
+      "false_added_deleted": 0,
+      "false_added_intact": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_88.dot",
+      "target": [
+        "Customer Order Taking",
+        "Catering Operations"
+      ],
+      "layout_sha256": "3aaa4c6cb3f7847842192dde17c4261499c0d4fd1aee1e35fd16505e56f21f64",
+      "input_sha256": "506b433885feb8fbb649b374960433dbc8c307f4ea6f394aa7613f6f696a45d4",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "a8c32a0b610da2e39667dcf3f8570509c49c917ab66a879bec953fc34e388903",
+          "added": [
+            [
+              "Customer Order Taking",
+              "Catering Operations"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.969,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 54,
+            "chains_after": 52,
+            "unchained_dashes_before": 178,
+            "baseline_bridges": 1,
+            "periodic_bridges": 1,
+            "rejected_short": 38,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "components": 1293,
+            "rejected_components": {
+              "size": 493,
+              "area": 80,
+              "principal_axis": 13,
+              "length_to_width": 18
+            },
+            "extracted_dashes": 689,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 45,
+            "raw_chains": [
+              {
+                "dashes": 45,
+                "span_fraction": 0.955
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 45,
+                "span_fraction": 0.955,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "345b29ae7885ffb015f8d6af674a0610902826aadc0604113ec18c71e6d06e51",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.687
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "a8c32a0b610da2e39667dcf3f8570509c49c917ab66a879bec953fc34e388903",
+          "added": [
+            [
+              "Customer Order Taking",
+              "Catering Operations"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.188,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 2158,
+            "rejected_components": {
+              "size": 796,
+              "area": 107,
+              "principal_axis": 34,
+              "length_to_width": 0,
+              "tile_boundary": 49
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 456,
+            "native_image_size": [
+              1579,
+              2479
+            ],
+            "native_to_analysis_scale": [
+              0.8258391386953768,
+              0.8261395724082291
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 71,
+            "chains_after": 70,
+            "unchained_dashes_before": 88,
+            "baseline_bridges": 0,
+            "periodic_bridges": 1,
+            "rejected_short": 56,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "extracted_dashes": 716,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 46,
+            "raw_chains": [
+              {
+                "dashes": 46,
+                "span_fraction": 0.976
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 46,
+                "span_fraction": 0.976,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "345b29ae7885ffb015f8d6af674a0610902826aadc0604113ec18c71e6d06e51",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.375
+        }
+      }
+    },
+    {
+      "source": "graphviz_129.dot",
+      "target": [
+        "Dam Management",
+        "Water Scarcity Mitigation"
+      ],
+      "layout_sha256": "cdd0f4184906c60f36ca3e6b5c49a6b7b701a2c91fc5ffc09ce8a64eb9cd34cc",
+      "input_sha256": "69928485e9232ba3a660f5eab386453b249d78374daa33a1d7077a4c86bc2b18",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "905c151b1b35c7d408df9e04f9582e3bf0b58c133368dcaf6916e85e97ce15fe",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.297,
+          "reaches_both_nodes": true,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 34,
+            "chains_after": 31,
+            "unchained_dashes_before": 47,
+            "baseline_bridges": 2,
+            "periodic_bridges": 1,
+            "rejected_short": 22,
+            "rejected_explained": 8,
+            "proposed": 1,
+            "components": 661,
+            "rejected_components": {
+              "size": 147,
+              "area": 21,
+              "principal_axis": 37,
+              "length_to_width": 138
+            },
+            "extracted_dashes": 318,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 28,
+            "raw_chains": [
+              {
+                "dashes": 24,
+                "span_fraction": 0.925
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 24,
+                "span_fraction": 0.925,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "6f3fd9f70f11b45da633d8c38d5ca1fa8ab143f3612ced8ac4d0f0e0abc448b3",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.125
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "905c151b1b35c7d408df9e04f9582e3bf0b58c133368dcaf6916e85e97ce15fe",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.672,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 1500,
+            "rejected_components": {
+              "size": 267,
+              "area": 39,
+              "principal_axis": 11,
+              "length_to_width": 0,
+              "tile_boundary": 41
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 444,
+            "native_image_size": [
+              5538,
+              682
+            ],
+            "native_to_analysis_scale": [
+              0.36980859516070785,
+              0.36950146627565983
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 47,
+            "chains_after": 45,
+            "unchained_dashes_before": 49,
+            "baseline_bridges": 1,
+            "periodic_bridges": 1,
+            "rejected_short": 32,
+            "rejected_explained": 12,
+            "proposed": 1,
+            "extracted_dashes": 698,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 147,
+            "raw_chains": [
+              {
+                "dashes": 61,
+                "span_fraction": 0.405
+              },
+              {
+                "dashes": 84,
+                "span_fraction": 0.54
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 145,
+                "span_fraction": 0.97,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "6f3fd9f70f11b45da633d8c38d5ca1fa8ab143f3612ced8ac4d0f0e0abc448b3",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.766
+        }
+      }
+    },
+    {
+      "source": "graphviz_175.dot",
+      "target": [
+        "Film Scoring",
+        "Legal Compliance"
+      ],
+      "layout_sha256": "5babe5cc4ff9d71698bd52699222024048531f09a3727bbe479fc1c376aed3d0",
+      "input_sha256": "40c9d04ded47609eb0c5e3bcb82cc3095625e2fbeca8beb884b208504b83e18b",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "e74c022f16ff490ec30367ac757f7dc75e03ee1b96290f2086fc7c159f3fbb1f",
+          "added": [
+            [
+              "Film Scoring",
+              "Legal Compliance"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.484,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 34,
+            "chains_after": 34,
+            "unchained_dashes_before": 61,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 6,
+            "proposed": 1,
+            "components": 883,
+            "rejected_components": {
+              "size": 370,
+              "area": 54,
+              "principal_axis": 3,
+              "length_to_width": 3
+            },
+            "extracted_dashes": 453,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 123,
+            "raw_chains": [
+              {
+                "dashes": 122,
+                "span_fraction": 0.982
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 122,
+                "span_fraction": 0.982,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "a89b482b6cf0b39a6caa4bfe6cdfaa1c2e4e964c7dcd652a5f8a05310eb4094f",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.781
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "e74c022f16ff490ec30367ac757f7dc75e03ee1b96290f2086fc7c159f3fbb1f",
+          "added": [
+            [
+              "Film Scoring",
+              "Legal Compliance"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.422,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1387,
+            "rejected_components": {
+              "size": 434,
+              "area": 65,
+              "principal_axis": 12,
+              "length_to_width": 2,
+              "tile_boundary": 50
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 314,
+            "native_image_size": [
+              1352,
+              2412
+            ],
+            "native_to_analysis_scale": [
+              0.849112426035503,
+              0.8490878938640133
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 53,
+            "chains_after": 53,
+            "unchained_dashes_before": 64,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 46,
+            "rejected_explained": 6,
+            "proposed": 1,
+            "extracted_dashes": 510,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 123,
+            "raw_chains": [
+              {
+                "dashes": 122,
+                "span_fraction": 0.982
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 122,
+                "span_fraction": 0.982,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "a89b482b6cf0b39a6caa4bfe6cdfaa1c2e4e964c7dcd652a5f8a05310eb4094f",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.219
+        }
+      }
+    },
+    {
+      "source": "graphviz_303.dot",
+      "target": [
+        "Forensic Interviewing",
+        "Forensic Anthropology"
+      ],
+      "layout_sha256": "546a9fe88675b833f0a63f2f604a030caf8ececf2f33015d5c32b4dc33e61281",
+      "input_sha256": "57c9fdce4ac17d42e3f1e4b661fb42d91010ca128805aaa6da3a51434bdd37e4",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "b41f95bacbb63425b56d891d56409d40638b68057c85c7c2080c91bc1b157ba3",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.094,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 51,
+            "chains_after": 51,
+            "unchained_dashes_before": 109,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 39,
+            "rejected_explained": 11,
+            "proposed": 1,
+            "components": 1487,
+            "rejected_components": {
+              "size": 797,
+              "area": 90,
+              "principal_axis": 10,
+              "length_to_width": 2
+            },
+            "extracted_dashes": 588,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 18,
+            "raw_chains": [
+              {
+                "dashes": 16,
+                "span_fraction": 0.727
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 16,
+                "span_fraction": 0.727,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "6cd72e8384e69b265b884dd6487765fad0bce01b93ea1dbc1a844ddf2a93a3fe",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.594
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "b41f95bacbb63425b56d891d56409d40638b68057c85c7c2080c91bc1b157ba3",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.219,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 1738,
+            "rejected_components": {
+              "size": 677,
+              "area": 125,
+              "principal_axis": 12,
+              "length_to_width": 0,
+              "tile_boundary": 27
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 281,
+            "native_image_size": [
+              1463,
+              2213
+            ],
+            "native_to_analysis_scale": [
+              0.9254955570745045,
+              0.9254405784003615
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 74,
+            "chains_after": 74,
+            "unchained_dashes_before": 94,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 63,
+            "rejected_explained": 10,
+            "proposed": 1,
+            "extracted_dashes": 616,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 17,
+            "raw_chains": [
+              {
+                "dashes": 16,
+                "span_fraction": 0.727
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 16,
+                "span_fraction": 0.727,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "6cd72e8384e69b265b884dd6487765fad0bce01b93ea1dbc1a844ddf2a93a3fe",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.078
+        }
+      }
+    },
+    {
+      "source": "graphviz_159.dot",
+      "target": [
+        "Custom Part Production",
+        "Printing Parameter Optimization"
+      ],
+      "layout_sha256": "31722047c42fed93c9ef31364508b4f8c94636345a052a9fd845a03503d309ab",
+      "input_sha256": "866f27394dc5ba4815a777d1bfab1e85cb9515521caec91be427f38e1dcc5e22",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "4ba398243ffd4c16355b576da758134d81cc74fd0c68fea3258185917c1a6295",
+          "added": [
+            [
+              "Custom Part Production",
+              "Printing Parameter Optimization"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.547,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 43,
+            "chains_after": 39,
+            "unchained_dashes_before": 55,
+            "baseline_bridges": 4,
+            "periodic_bridges": 0,
+            "rejected_short": 24,
+            "rejected_explained": 14,
+            "proposed": 1,
+            "components": 1077,
+            "rejected_components": {
+              "size": 318,
+              "area": 49,
+              "principal_axis": 4,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 706,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 71,
+            "raw_chains": [
+              {
+                "dashes": 69,
+                "span_fraction": 0.962
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 69,
+                "span_fraction": 0.962,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "e6547db17114b05b10da200e48f1ce7cd8e95f6b8a0ef7835a06ac9d0abff4b6",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.469
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "4ba398243ffd4c16355b576da758134d81cc74fd0c68fea3258185917c1a6295",
+          "added": [
+            [
+              "Custom Part Production",
+              "Printing Parameter Optimization"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.375,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1676,
+            "rejected_components": {
+              "size": 424,
+              "area": 69,
+              "principal_axis": 8,
+              "length_to_width": 6,
+              "tile_boundary": 38
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 337,
+            "native_image_size": [
+              2870,
+              1474
+            ],
+            "native_to_analysis_scale": [
+              0.713588850174216,
+              0.7137042062415196
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 70,
+            "chains_after": 69,
+            "unchained_dashes_before": 70,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 54,
+            "rejected_explained": 14,
+            "proposed": 1,
+            "extracted_dashes": 794,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 71,
+            "raw_chains": [
+              {
+                "dashes": 69,
+                "span_fraction": 0.962
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 69,
+                "span_fraction": 0.962,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "e6547db17114b05b10da200e48f1ce7cd8e95f6b8a0ef7835a06ac9d0abff4b6",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.234
+        }
+      }
+    },
+    {
+      "source": "graphviz_81.dot",
+      "target": [
+        "Medical Robotics",
+        "Autonomous Navigation"
+      ],
+      "layout_sha256": "6a3af17743e1355aef4e60249dcfb55c0d32f6f51aeaec944b366952ffe80803",
+      "input_sha256": "b1087ad058538e0ba037e29f2e2c7995e21d89fab097d273b6550de0e1a32138",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "941a9cf46e1af0c134ba43ab07162908a5c1d4d69eb81211a0155e6443f11321",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.219,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 49,
+            "chains_after": 42,
+            "unchained_dashes_before": 32,
+            "baseline_bridges": 6,
+            "periodic_bridges": 1,
+            "rejected_short": 32,
+            "rejected_explained": 9,
+            "proposed": 1,
+            "components": 856,
+            "rejected_components": {
+              "size": 216,
+              "area": 23,
+              "principal_axis": 21,
+              "length_to_width": 173
+            },
+            "extracted_dashes": 423,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 67,
+            "raw_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.195
+              },
+              {
+                "dashes": 47,
+                "span_fraction": 0.515
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 64,
+                "span_fraction": 0.725,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "c645a816216861d445d93fe0040ab91ee91bc33f0d5336027dc4366b70426a50",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.156
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "941a9cf46e1af0c134ba43ab07162908a5c1d4d69eb81211a0155e6443f11321",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.984,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 1904,
+            "rejected_components": {
+              "size": 389,
+              "area": 40,
+              "principal_axis": 14,
+              "length_to_width": 4,
+              "tile_boundary": 50
+            },
+            "native_tile_count": 6,
+            "native_overlap_dashes_discarded": 582,
+            "native_image_size": [
+              5198,
+              930
+            ],
+            "native_to_analysis_scale": [
+              0.39399769141977686,
+              0.3935483870967742
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 52,
+            "chains_after": 46,
+            "unchained_dashes_before": 68,
+            "baseline_bridges": 5,
+            "periodic_bridges": 1,
+            "rejected_short": 28,
+            "rejected_explained": 16,
+            "proposed": 2,
+            "extracted_dashes": 825,
+            "rejected_orientation": 2,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 165,
+            "raw_chains": [
+              {
+                "dashes": 41,
+                "span_fraction": 0.25
+              },
+              {
+                "dashes": 122,
+                "span_fraction": 0.708
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 41,
+                "span_fraction": 0.25,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 122,
+                "span_fraction": 0.708,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "c645a816216861d445d93fe0040ab91ee91bc33f0d5336027dc4366b70426a50",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.922
+        }
+      }
+    },
+    {
+      "source": "graphviz_11.dot",
+      "target": [
+        "Counseling Session",
+        "Research Grant Application"
+      ],
+      "layout_sha256": "75d75d8405ed9ce128274e75d2de83fb6fab246ab50e9525c0e4596189900ef6",
+      "input_sha256": "94f0ce66d10f1159ada2b57af071fcafe1a0262df4c0abdb76fd6d0838e4cbf4",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "56d3eca0ea08db60aa34e7e874ce1e1c25c3ee2639be4c90fcf9e4622f40151b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.046,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 23,
+            "chains_after": 23,
+            "unchained_dashes_before": 45,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 19,
+            "rejected_explained": 4,
+            "proposed": 0,
+            "components": 511,
+            "rejected_components": {
+              "size": 78,
+              "area": 34,
+              "principal_axis": 239,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 160,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 13,
+            "raw_chains": [
+              {
+                "dashes": 11,
+                "span_fraction": 0.565
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 11,
+                "span_fraction": 0.565,
+                "disposition": "explained"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "14472418ebe6ae18b22c062f1265cdde69bb5796920ce8b44bce5a94f99c238d",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.094
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "56d3eca0ea08db60aa34e7e874ce1e1c25c3ee2639be4c90fcf9e4622f40151b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.047,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 2667,
+            "rejected_components": {
+              "size": 210,
+              "area": 17,
+              "principal_axis": 44,
+              "length_to_width": 2,
+              "tile_boundary": 47
+            },
+            "native_tile_count": 8,
+            "native_overlap_dashes_discarded": 1104,
+            "native_image_size": [
+              7310,
+              580
+            ],
+            "native_to_analysis_scale": [
+              0.2801641586867305,
+              0.2793103448275862
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 50,
+            "chains_after": 48,
+            "unchained_dashes_before": 52,
+            "baseline_bridges": 2,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 19,
+            "proposed": 2,
+            "extracted_dashes": 1243,
+            "rejected_orientation": 2,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 172,
+            "raw_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.009
+              },
+              {
+                "dashes": 146,
+                "span_fraction": 0.638
+              },
+              {
+                "dashes": 20,
+                "span_fraction": 0.084
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.009,
+                "disposition": "short"
+              },
+              {
+                "dashes": 146,
+                "span_fraction": 0.638,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 20,
+                "span_fraction": 0.084,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "14472418ebe6ae18b22c062f1265cdde69bb5796920ce8b44bce5a94f99c238d",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.593
+        }
+      }
+    },
+    {
+      "source": "graphviz_156.dot",
+      "target": [
+        "Voice Guidance Customization",
+        "Marine Charting"
+      ],
+      "layout_sha256": "3e02813f89bd8d6840a31cff389c92d1ca40d9452328515a3be2edd98224be7e",
+      "input_sha256": "efe0bdff310bca966c809e4cd550edaf2254603fdc1ea4260746337064f7f9e1",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "f15a7d15a244de1fa29f8f8834ea24cb8555e0174eda0aee1a3d429aee519844",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.266,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 17,
+            "chains_after": 17,
+            "unchained_dashes_before": 23,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 13,
+            "rejected_explained": 4,
+            "proposed": 0,
+            "components": 546,
+            "rejected_components": {
+              "size": 237,
+              "area": 21,
+              "principal_axis": 0,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 288,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 10,
+            "raw_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.204
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.204,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "80fe80bf043db7baddbda985bd30988164365841995e8214edf859f39bcf4e0b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.11
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "f15a7d15a244de1fa29f8f8834ea24cb8555e0174eda0aee1a3d429aee519844",
+          "added": [
+            [
+              "Voice Guidance Customization",
+              "Marine Charting"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.765,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 3353,
+            "rejected_components": {
+              "size": 98,
+              "area": 18,
+              "principal_axis": 61,
+              "length_to_width": 0,
+              "tile_boundary": 74
+            },
+            "native_tile_count": 9,
+            "native_overlap_dashes_discarded": 1590,
+            "native_image_size": [
+              8602,
+              686
+            ],
+            "native_to_analysis_scale": [
+              0.23808416647291328,
+              0.23760932944606414
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 38,
+            "chains_after": 35,
+            "unchained_dashes_before": 74,
+            "baseline_bridges": 3,
+            "periodic_bridges": 0,
+            "rejected_short": 16,
+            "rejected_explained": 18,
+            "proposed": 1,
+            "extracted_dashes": 1512,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 87,
+            "raw_chains": [
+              {
+                "dashes": 86,
+                "span_fraction": 0.961
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 86,
+                "span_fraction": 0.961,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "80fe80bf043db7baddbda985bd30988164365841995e8214edf859f39bcf4e0b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.422
+        }
+      }
+    },
+    {
+      "source": "graphviz_247.dot",
+      "target": [
+        "Child & Adolescent Therapy",
+        "Digital Mental Health Tools"
+      ],
+      "layout_sha256": "5fc62b2b4c0a982a5f84db95518edfd8f57c9e5e8da6dec77b9505c5797e3da5",
+      "input_sha256": "6aa87581a1c3be4abb12488f701e4b2bd3d586ef921b0976a523b20729b3d438",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "c2084ff034383d4b4f006e16c01c4221fce2d2e3c892b8f236c36b4af6f88142",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.156,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 30,
+            "chains_after": 29,
+            "unchained_dashes_before": 46,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 24,
+            "rejected_explained": 5,
+            "proposed": 0,
+            "components": 1031,
+            "rejected_components": {
+              "size": 113,
+              "area": 403,
+              "principal_axis": 291,
+              "length_to_width": 1
+            },
+            "extracted_dashes": 223,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 2,
+            "raw_chains": [],
+            "final_chains": []
+          }
+        },
+        "intact": {
+          "prediction_sha256": "78a9c46d959a04b71656391363613add40ba0aaa4370816dc17d2f7358267851",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.234
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "c2084ff034383d4b4f006e16c01c4221fce2d2e3c892b8f236c36b4af6f88142",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.984,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 2907,
+            "rejected_components": {
+              "size": 177,
+              "area": 51,
+              "principal_axis": 40,
+              "length_to_width": 8,
+              "tile_boundary": 49
+            },
+            "native_tile_count": 7,
+            "native_overlap_dashes_discarded": 1180,
+            "native_image_size": [
+              6849,
+              572
+            ],
+            "native_to_analysis_scale": [
+              0.29902175500073,
+              0.29895104895104896
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 43,
+            "chains_after": 41,
+            "unchained_dashes_before": 55,
+            "baseline_bridges": 1,
+            "periodic_bridges": 1,
+            "rejected_short": 23,
+            "rejected_explained": 17,
+            "proposed": 1,
+            "extracted_dashes": 1402,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 188,
+            "raw_chains": [
+              {
+                "dashes": 188,
+                "span_fraction": 0.964
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 188,
+                "span_fraction": 0.964,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "78a9c46d959a04b71656391363613add40ba0aaa4370816dc17d2f7358267851",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.938
+        }
+      }
+    },
+    {
+      "source": "graphviz_188.dot",
+      "target": [
+        "Social Media Marketing",
+        "Direct Mail Marketing"
+      ],
+      "layout_sha256": "ab19c26c514646180f543f19ab6f79e10fa11bdeb67b72ea4be2aa28a71c1931",
+      "input_sha256": "1244439fb2846259a3bf708bea9695466d5821f2f449e98b2b1092822300a630",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "c7eeb058be7bb48df3fd310e955c0adc949c60722be9aef9c30e0be8dddb903b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.172,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 36,
+            "chains_after": 30,
+            "unchained_dashes_before": 36,
+            "baseline_bridges": 6,
+            "periodic_bridges": 0,
+            "rejected_short": 20,
+            "rejected_explained": 10,
+            "proposed": 0,
+            "components": 865,
+            "rejected_components": {
+              "size": 173,
+              "area": 29,
+              "principal_axis": 23,
+              "length_to_width": 138
+            },
+            "extracted_dashes": 502,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 9,
+            "raw_chains": [
+              {
+                "dashes": 3,
+                "span_fraction": 0.072
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.072
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 3,
+                "span_fraction": 0.072,
+                "disposition": "short"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.072,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9d8aeccd5e90a1daf8f578d3d56873c3b98c1f9f8c44a0effe627458e32364d7",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.109
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "c7eeb058be7bb48df3fd310e955c0adc949c60722be9aef9c30e0be8dddb903b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.875,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 1757,
+            "rejected_components": {
+              "size": 309,
+              "area": 42,
+              "principal_axis": 15,
+              "length_to_width": 0,
+              "tile_boundary": 41
+            },
+            "native_tile_count": 5,
+            "native_overlap_dashes_discarded": 508,
+            "native_image_size": [
+              5007,
+              860
+            ],
+            "native_to_analysis_scale": [
+              0.4090273616936289,
+              0.40930232558139534
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 50,
+            "chains_after": 48,
+            "unchained_dashes_before": 63,
+            "baseline_bridges": 2,
+            "periodic_bridges": 0,
+            "rejected_short": 36,
+            "rejected_explained": 11,
+            "proposed": 1,
+            "extracted_dashes": 842,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 20,
+            "raw_chains": [
+              {
+                "dashes": 20,
+                "span_fraction": 0.795
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 20,
+                "span_fraction": 0.795,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9d8aeccd5e90a1daf8f578d3d56873c3b98c1f9f8c44a0effe627458e32364d7",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.766
+        }
+      }
+    },
+    {
+      "source": "graphviz_144.dot",
+      "target": [
+        "Rehabilitation Support",
+        "Financial Management Assistance"
+      ],
+      "layout_sha256": "0b49f9ffc581710385ddcf61f22728fa66296877ebc2f2265796e683a7797e28",
+      "input_sha256": "58d09a485203aacd821368e8cea82dfde4d0ff5cc406f9dd8fd391410d90ca37",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "337afad91860c06f0639dfea80ef3a26beca180e87dd4dbc77d201e878a50c4b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.125,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 20,
+            "chains_after": 18,
+            "unchained_dashes_before": 31,
+            "baseline_bridges": 2,
+            "periodic_bridges": 0,
+            "rejected_short": 15,
+            "rejected_explained": 3,
+            "proposed": 0,
+            "components": 483,
+            "rejected_components": {
+              "size": 310,
+              "area": 32,
+              "principal_axis": 8,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 133,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 14,
+            "raw_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.183
+              },
+              {
+                "dashes": 6,
+                "span_fraction": 0.159
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.183,
+                "disposition": "short"
+              },
+              {
+                "dashes": 6,
+                "span_fraction": 0.159,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "0ca3e98ebc46e81b92becf1b9bc3f681a34d2df98af7a18c8f2f97179b191c11",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.016
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "337afad91860c06f0639dfea80ef3a26beca180e87dd4dbc77d201e878a50c4b",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.593,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 2758,
+            "rejected_components": {
+              "size": 155,
+              "area": 37,
+              "principal_axis": 97,
+              "length_to_width": 9,
+              "tile_boundary": 40
+            },
+            "native_tile_count": 9,
+            "native_overlap_dashes_discarded": 1267,
+            "native_image_size": [
+              8895,
+              594
+            ],
+            "native_to_analysis_scale": [
+              0.2302417088251827,
+              0.23063973063973064
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 73,
+            "chains_after": 71,
+            "unchained_dashes_before": 105,
+            "baseline_bridges": 1,
+            "periodic_bridges": 1,
+            "rejected_short": 49,
+            "rejected_explained": 19,
+            "proposed": 3,
+            "extracted_dashes": 1153,
+            "rejected_orientation": 3,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 260,
+            "raw_chains": [
+              {
+                "dashes": 70,
+                "span_fraction": 0.244
+              },
+              {
+                "dashes": 12,
+                "span_fraction": 0.04
+              },
+              {
+                "dashes": 170,
+                "span_fraction": 0.606
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 70,
+                "span_fraction": 0.244,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 12,
+                "span_fraction": 0.04,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 170,
+                "span_fraction": 0.606,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "0ca3e98ebc46e81b92becf1b9bc3f681a34d2df98af7a18c8f2f97179b191c11",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.203
+        }
+      }
+    },
+    {
+      "source": "graphviz_353.dot",
+      "target": [
+        "Looting Prevention",
+        "Crowdsourcing for Heritage Data"
+      ],
+      "layout_sha256": "09cd9c1f91aaa3a59a98f3d7e55bd5997b4e82129412c3c54a818cb9ced7ab91",
+      "input_sha256": "3a10086d11b741ae7afb1d89f418c4c0044c41d5f4d3badca1f6303a0e6ce6fb",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "c4d0b473644e94c9bd06ba41bebc0e4b11d8f0d90da1732f322c2f8b672efe16",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.11,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 26,
+            "chains_after": 22,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 3,
+            "periodic_bridges": 1,
+            "rejected_short": 16,
+            "rejected_explained": 6,
+            "proposed": 0,
+            "components": 524,
+            "rejected_components": {
+              "size": 210,
+              "area": 13,
+              "principal_axis": 5,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 296,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 0,
+            "raw_chains": [],
+            "final_chains": []
+          }
+        },
+        "intact": {
+          "prediction_sha256": "c994c8af5e128caa5eac45aef7567ece3e62fbed2e8a63bf5f477e5593a3c98e",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.109
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "c4d0b473644e94c9bd06ba41bebc0e4b11d8f0d90da1732f322c2f8b672efe16",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.578,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 3458,
+            "rejected_components": {
+              "size": 273,
+              "area": 37,
+              "principal_axis": 22,
+              "length_to_width": 9,
+              "tile_boundary": 59
+            },
+            "native_tile_count": 9,
+            "native_overlap_dashes_discarded": 1563,
+            "native_image_size": [
+              8510,
+              781
+            ],
+            "native_to_analysis_scale": [
+              0.24065804935370153,
+              0.2407170294494238
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 65,
+            "chains_after": 60,
+            "unchained_dashes_before": 73,
+            "baseline_bridges": 5,
+            "periodic_bridges": 0,
+            "rejected_short": 36,
+            "rejected_explained": 22,
+            "proposed": 2,
+            "extracted_dashes": 1495,
+            "rejected_orientation": 2,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 243,
+            "raw_chains": [
+              {
+                "dashes": 49,
+                "span_fraction": 0.191
+              },
+              {
+                "dashes": 115,
+                "span_fraction": 0.454
+              },
+              {
+                "dashes": 53,
+                "span_fraction": 0.206
+              },
+              {
+                "dashes": 13,
+                "span_fraction": 0.05
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 217,
+                "span_fraction": 0.884,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 13,
+                "span_fraction": 0.05,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "c994c8af5e128caa5eac45aef7567ece3e62fbed2e8a63bf5f477e5593a3c98e",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.61
+        }
+      }
+    }
+  ]
+}

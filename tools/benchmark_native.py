@@ -117,6 +117,8 @@ def main():
     evaluate.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if args.action == "select":
+        if args.count < 1:
+            parser.error("--count must be positive")
         if args.manifest.exists():
             parser.error("Choose a new manifest path to lock a new experiment")
         write(args.manifest, select(args.screening, args.exclude, args.count))
