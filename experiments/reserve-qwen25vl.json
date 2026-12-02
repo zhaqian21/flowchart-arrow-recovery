@@ -1,0 +1,618 @@
+{
+  "summary": {
+    "baseline": {
+      "total": 0,
+      "TP": 0,
+      "dashed_TP": 0,
+      "solid_TP": 0,
+      "REV": 0,
+      "FP": 0,
+      "precision": 0.0,
+      "ok": 12,
+      "valid_svgs": 12,
+      "total_docs": 60
+    },
+    "hybrid": {
+      "total": 0,
+      "TP": 0,
+      "dashed_TP": 0,
+      "solid_TP": 0,
+      "REV": 0,
+      "FP": 0,
+      "precision": 0.0,
+      "ok": 12,
+      "valid_svgs": 12,
+      "total_docs": 60
+    },
+    "ours_full": {
+      "total": 0,
+      "TP": 0,
+      "dashed_TP": 0,
+      "solid_TP": 0,
+      "REV": 0,
+      "FP": 0,
+      "precision": 0.0,
+      "ok": 12,
+      "valid_svgs": 12,
+      "total_docs": 60
+    }
+  },
+  "results": [
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_44.dot",
+      "group": "graphviz",
+      "sha": "7feaae48013729f116d39163a49a15ce9fa94e1787183bc11c0df0484ee24737",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        800.0,
+        600.0
+      ],
+      "elapsed": 1.084,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_161.dot",
+      "group": "graphviz",
+      "sha": "9f0a55070957cfe2c1e44974e76949c17c94133c6fe42a0e96eef69d905215e6",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 1.224,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_253.dot",
+      "group": "graphviz",
+      "sha": "f6724d228948bdaed65c3f1d15c4c105cfc62115ec4e5b5e0d453448f76cf44c",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 1.206,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_59.mmd",
+      "group": "mermaid",
+      "sha": "d4d4872b7f6669caf93db694b3586b59ee295f309c5e7f969df0f07cf48b81b9",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        2500.0
+      ],
+      "elapsed": 8.014,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_339.mmd",
+      "group": "mermaid",
+      "sha": "4af585b4a54e37763578f80349527f0c9e9ddabe116fab49cc431e9af8badf20",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        800.0,
+        1600.0
+      ],
+      "elapsed": 2.842,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+      "group": "plantuml",
+      "sha": "a666ca68a854fab41a86ef446e615428b3d7b131f4c1ad649166756fd352e73f",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 2.827,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_90.puml",
+      "group": "plantuml",
+      "sha": "efd0c7aa3885e9ab2a94879f68a6514ab0012de87b35c4c00076a3d643d5cfac",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 2.45,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_114.puml",
+      "group": "plantuml",
+      "sha": "f43afe3e9699ae2523bf091d3d3c6cc4c755a69960abdef2aeafcc7c82259487",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -10.0,
+        -10.0,
+        1600.0,
+        520.0
+      ],
+      "elapsed": 2.313,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "group": "plantuml",
+      "sha": "5fa1ff1ee489eeece4b55ac7b80f45fc9891e273d6133156fff4de4745af3364",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 2.414,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_183.puml",
+      "group": "plantuml",
+      "sha": "d3d94bbd7026b770782279751e451a2259aaceadcc20b4045db688f68ed838de",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        800.0
+      ],
+      "elapsed": 3.076,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00147",
+      "group": "flowvqa",
+      "sha": "ee113259498e2b90a62adf0db0afcf7166f7c651a7783e3b22ce43ca46c599db",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1448.0,
+        2560.0
+      ],
+      "elapsed": 7.494,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:code00132",
+      "group": "flowvqa",
+      "sha": "031442a070ec86f7948a619fc64c3bbc40e3908eceaa10ef443d8f3a4e634487",
+      "config": "baseline",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 2.194,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_44.dot",
+      "group": "graphviz",
+      "sha": "7feaae48013729f116d39163a49a15ce9fa94e1787183bc11c0df0484ee24737",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        800.0,
+        600.0
+      ],
+      "elapsed": 1.127,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_161.dot",
+      "group": "graphviz",
+      "sha": "9f0a55070957cfe2c1e44974e76949c17c94133c6fe42a0e96eef69d905215e6",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 1.074,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_253.dot",
+      "group": "graphviz",
+      "sha": "f6724d228948bdaed65c3f1d15c4c105cfc62115ec4e5b5e0d453448f76cf44c",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 1.266,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_59.mmd",
+      "group": "mermaid",
+      "sha": "d4d4872b7f6669caf93db694b3586b59ee295f309c5e7f969df0f07cf48b81b9",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        2500.0
+      ],
+      "elapsed": 8.134,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_339.mmd",
+      "group": "mermaid",
+      "sha": "4af585b4a54e37763578f80349527f0c9e9ddabe116fab49cc431e9af8badf20",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        800.0,
+        1600.0
+      ],
+      "elapsed": 2.692,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+      "group": "plantuml",
+      "sha": "a666ca68a854fab41a86ef446e615428b3d7b131f4c1ad649166756fd352e73f",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 2.673,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_90.puml",
+      "group": "plantuml",
+      "sha": "efd0c7aa3885e9ab2a94879f68a6514ab0012de87b35c4c00076a3d643d5cfac",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 2.371,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_114.puml",
+      "group": "plantuml",
+      "sha": "f43afe3e9699ae2523bf091d3d3c6cc4c755a69960abdef2aeafcc7c82259487",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -10.0,
+        -10.0,
+        1600.0,
+        520.0
+      ],
+      "elapsed": 2.315,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "group": "plantuml",
+      "sha": "5fa1ff1ee489eeece4b55ac7b80f45fc9891e273d6133156fff4de4745af3364",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 2.516,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_183.puml",
+      "group": "plantuml",
+      "sha": "d3d94bbd7026b770782279751e451a2259aaceadcc20b4045db688f68ed838de",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        800.0
+      ],
+      "elapsed": 3.177,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00147",
+      "group": "flowvqa",
+      "sha": "ee113259498e2b90a62adf0db0afcf7166f7c651a7783e3b22ce43ca46c599db",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1448.0,
+        2560.0
+      ],
+      "elapsed": 7.806,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:code00132",
+      "group": "flowvqa",
+      "sha": "031442a070ec86f7948a619fc64c3bbc40e3908eceaa10ef443d8f3a4e634487",
+      "config": "hybrid",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 2.291,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_44.dot",
+      "group": "graphviz",
+      "sha": "7feaae48013729f116d39163a49a15ce9fa94e1787183bc11c0df0484ee24737",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        800.0,
+        600.0
+      ],
+      "elapsed": 2.808,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_161.dot",
+      "group": "graphviz",
+      "sha": "9f0a55070957cfe2c1e44974e76949c17c94133c6fe42a0e96eef69d905215e6",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 2.089,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_253.dot",
+      "group": "graphviz",
+      "sha": "f6724d228948bdaed65c3f1d15c4c105cfc62115ec4e5b5e0d453448f76cf44c",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -150.0,
+        -150.0,
+        1000.0,
+        400.0
+      ],
+      "elapsed": 2.311,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_59.mmd",
+      "group": "mermaid",
+      "sha": "d4d4872b7f6669caf93db694b3586b59ee295f309c5e7f969df0f07cf48b81b9",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        2500.0
+      ],
+      "elapsed": 15.154,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_339.mmd",
+      "group": "mermaid",
+      "sha": "4af585b4a54e37763578f80349527f0c9e9ddabe116fab49cc431e9af8badf20",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        800.0,
+        1600.0
+      ],
+      "elapsed": 4.937,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+      "group": "plantuml",
+      "sha": "a666ca68a854fab41a86ef446e615428b3d7b131f4c1ad649166756fd352e73f",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 4.681,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_90.puml",
+      "group": "plantuml",
+      "sha": "efd0c7aa3885e9ab2a94879f68a6514ab0012de87b35c4c00076a3d643d5cfac",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 3.947,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_114.puml",
+      "group": "plantuml",
+      "sha": "f43afe3e9699ae2523bf091d3d3c6cc4c755a69960abdef2aeafcc7c82259487",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -10.0,
+        -10.0,
+        1600.0,
+        520.0
+      ],
+      "elapsed": 3.676,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "group": "plantuml",
+      "sha": "5fa1ff1ee489eeece4b55ac7b80f45fc9891e273d6133156fff4de4745af3364",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        -4.0,
+        -4.0,
+        1008.0,
+        1008.0
+      ],
+      "elapsed": 4.181,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_183.puml",
+      "group": "plantuml",
+      "sha": "d3d94bbd7026b770782279751e451a2259aaceadcc20b4045db688f68ed838de",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1500.0,
+        800.0
+      ],
+      "elapsed": 4.83,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00147",
+      "group": "flowvqa",
+      "sha": "ee113259498e2b90a62adf0db0afcf7166f7c651a7783e3b22ce43ca46c599db",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1448.0,
+        2560.0
+      ],
+      "elapsed": 15.151,
+      "added_count": 0,
+      "added": []
+    },
+    {
+      "sample_id": "flowvqa:test:code00132",
+      "group": "flowvqa",
+      "sha": "031442a070ec86f7948a619fc64c3bbc40e3908eceaa10ef443d8f3a4e634487",
+      "config": "ours_full",
+      "status": "ok",
+      "viewport": [
+        0.0,
+        0.0,
+        1000.0,
+        1000.0
+      ],
+      "elapsed": 3.997,
+      "added_count": 0,
+      "added": []
+    }
+  ]
+}
