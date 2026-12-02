@@ -46,3 +46,5 @@ python tools/screen_crossings.py path/to/graph_hard --out screening --review-svg
 - `layout/` 保存命中样本的干净 SVG。`review/` 保存同一布局的编号交点图，编号与该图的 JSON 一致。两类 SVG 都由 `--review-svg` 开启。
 
 交点坐标属于重渲染 SVG 的 graph 分组。发布版 PNG 可能使用不同字体或 Graphviz 版本；用它做评测时，应在原图中沿候选的两条边核实是否相交，另记原图像素坐标。如果选用本地重渲染版做实验，从 `layout/` 的干净 SVG 导出 PNG，向被测模型仅提供 PNG。
+
+独立验证的首批与备用批各分配 60 张。117 张产出可配对的 SVG，新旧输出逐字节相同；冻结的两条源端点错连均未实际接回。[配对结果、归档与复算](experiments/paired-validation/README.md)

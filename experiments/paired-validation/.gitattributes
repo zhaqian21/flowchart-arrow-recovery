@@ -1,0 +1,6 @@
+# The recorded hashes identify the original artifact bytes on every platform.
+*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.svg -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.gz binary
+*.png binary

@@ -1,0 +1,1674 @@
+{
+ "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_219.puml",
+ "batch": "reserve",
+ "image_sha256": "6b1c4c80039a58533f9fbf9cff18abb2b47cec8809c022225f74e4f5a2d929b6",
+ "size": [
+  3721,
+  543
+ ],
+ "coordinates": "original PNG pixels, origin upper left",
+ "nodes": [
+  {
+   "id": "nest0_0",
+   "text": "Compiler Design",
+   "source_layout_bbox": [
+    2123.7,
+    43.0,
+    2271.6,
+    92.4
+   ],
+   "native_bbox": [
+    2124.0,
+    44.0,
+    2269.0,
+    90.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "nest0_1",
+   "text": "User Experience Design",
+   "source_layout_bbox": [
+    2456.7,
+    43.3,
+    2656.6,
+    91.3
+   ],
+   "native_bbox": [
+    2456.0,
+    44.0,
+    2654.0,
+    89.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N0",
+   "text": "Embedded Systems Development",
+   "source_layout_bbox": [
+    7.0,
+    356.0,
+    284.9,
+    402.3
+   ],
+   "native_bbox": [
+    8.0,
+    356.0,
+    283.0,
+    401.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N1",
+   "text": "Deployment",
+   "source_layout_bbox": [
+    495.0,
+    301.0,
+    610.6,
+    355.3
+   ],
+   "native_bbox": [
+    495.0,
+    322.0,
+    609.0,
+    354.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N2",
+   "text": "Algorithm Design",
+   "source_layout_bbox": [
+    796.0,
+    310.5,
+    948.2,
+    345.7
+   ],
+   "native_bbox": [
+    796.0,
+    311.0,
+    946.0,
+    344.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N3",
+   "text": "Maintenance",
+   "source_layout_bbox": [
+    1009.0,
+    300.0,
+    1129.2,
+    354.3
+   ],
+   "native_bbox": [
+    1009.0,
+    321.0,
+    1127.0,
+    353.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N4",
+   "text": "Architecture Planning",
+   "source_layout_bbox": [
+    1314.0,
+    306.5,
+    1495.1,
+    345.8
+   ],
+   "native_bbox": [
+    1314.0,
+    307.0,
+    1493.0,
+    344.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N5",
+   "text": "Unit Testing",
+   "source_layout_bbox": [
+    1812.0,
+    308.0,
+    1916.5,
+    344.3
+   ],
+   "native_bbox": [
+    1812.0,
+    308.0,
+    1915.0,
+    343.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N6",
+   "text": "Refactoring",
+   "source_layout_bbox": [
+    2145.5,
+    303.5,
+    2246.5,
+    348.8
+   ],
+   "native_bbox": [
+    2145.0,
+    317.0,
+    2244.0,
+    347.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N7",
+   "text": "System Design",
+   "source_layout_bbox": [
+    2483.0,
+    230.5,
+    2621.9,
+    263.1
+   ],
+   "native_bbox": [
+    2483.0,
+    231.0,
+    2620.0,
+    262.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N8",
+   "text": "Game Development",
+   "source_layout_bbox": [
+    2804.0,
+    228.0,
+    2972.3,
+    266.5
+   ],
+   "native_bbox": [
+    2805.0,
+    228.0,
+    2970.0,
+    265.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N9",
+   "text": "User Interface Design",
+   "source_layout_bbox": [
+    3218.0,
+    438.0,
+    3409.8,
+    484.3
+   ],
+   "native_bbox": [
+    3218.0,
+    438.0,
+    3408.0,
+    483.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N10",
+   "text": "Code Review",
+   "source_layout_bbox": [
+    3595.0,
+    475.0,
+    3715.9,
+    529.3
+   ],
+   "native_bbox": [
+    3595.0,
+    496.0,
+    3714.0,
+    528.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "S0",
+   "text": " ",
+   "source_layout_bbox": [
+    2544.5,
+    488.0,
+    2560.5,
+    504.0
+   ],
+   "native_bbox": [
+    2544.0,
+    489.0,
+    2558.0,
+    503.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "M0",
+   "text": " ",
+   "source_layout_bbox": [
+    2188,
+    220,
+    2204,
+    236
+   ],
+   "native_bbox": [
+    2188.0,
+    221.0,
+    2202.0,
+    235.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "M1",
+   "text": " ",
+   "source_layout_bbox": [
+    2188,
+    400,
+    2204,
+    416
+   ],
+   "native_bbox": [
+    2188.0,
+    401.0,
+    2202.0,
+    415.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    87,
+    34
+   ],
+   "native_ink_supported_fraction": 0.584,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.647,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tip_to_native_ink_px": 7.0,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.878,
+   "arrow_tip_px": [
+    494,
+    335
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      283.5,
+      360.8
+     ],
+     [
+      391.0,
+      347.7
+     ],
+     [
+      453.8,
+      347.7
+     ],
+     [
+      458.4,
+      349.4
+     ],
+     [
+      464.7,
+      355.1
+     ],
+     [
+      470.8,
+      355.6
+     ],
+     [
+      476.7,
+      354.2
+     ],
+     [
+      484.7,
+      345.6
+     ],
+     [
+      493.5,
+      343.9
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "dashed": true,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 0.875,
+   "native_ink_supported_by_section": [
+    0.933,
+    0.8,
+    0.867,
+    0.867,
+    0.867,
+    0.933,
+    0.8,
+    0.933
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.921,
+   "arrow_tip_px": [
+    795,
+    327
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      609.5,
+      328.2
+     ],
+     [
+      795.9,
+      328.4
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 0.649,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.917,
+    0.0
+   ],
+   "tip_to_native_ink_px": 7.59,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.834,
+   "arrow_tip_px": [
+    1008,
+    326
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      946.1,
+      326.8
+     ],
+     [
+      980.8,
+      327.6
+     ],
+     [
+      998.5,
+      333.7
+     ],
+     [
+      1009.9,
+      335.2
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "dashed": true,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 0.866,
+   "native_ink_supported_by_section": [
+    0.933,
+    0.8,
+    0.867,
+    0.867,
+    0.867,
+    0.933,
+    0.8,
+    0.857
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.951,
+   "arrow_tip_px": [
+    1313,
+    326
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1127.2,
+      326.3
+     ],
+     [
+      1313.7,
+      326.4
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 0.736,
+   "native_ink_supported_by_section": [
+    0.808,
+    0.692,
+    0.692,
+    0.731,
+    0.731,
+    0.769,
+    0.692,
+    0.769
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.903,
+   "arrow_tip_px": [
+    1811,
+    326
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1493.1,
+      326.3
+     ],
+     [
+      1811.7,
+      326.0
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "dashed": false,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.8,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.994,
+   "arrow_tip_px": [
+    2144,
+    326
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1915.9,
+      325.8
+     ],
+     [
+      2113.9,
+      326.0
+     ],
+     [
+      2134.5,
+      329.1
+     ],
+     [
+      2144.8,
+      329.2
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.784,
+   "arrow_tip_px": [
+    2500,
+    259
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2244.5,
+      314.5
+     ],
+     [
+      2500.8,
+      257.8
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.925,
+   "arrow_tip_px": [
+    2803,
+    247
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2620.3,
+      247.0
+     ],
+     [
+      2804.8,
+      247.0
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N8->N9",
+   "source": "N8",
+   "target": "N9",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.2,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.928,
+   "arrow_tip_px": [
+    3265,
+    437
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2922.2,
+      263.4
+     ],
+     [
+      3266.8,
+      437.7
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N9->N10",
+   "source": "N9",
+   "target": "N10",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    87,
+    34
+   ],
+   "native_ink_supported_fraction": 0.388,
+   "native_ink_supported_by_section": [
+    0.688,
+    0.6,
+    0.6,
+    0.8,
+    0.4,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tip_to_native_ink_px": 19.18,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.853,
+   "arrow_tip_px": [
+    3594,
+    495
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3408.2,
+      471.6
+     ],
+     [
+      3507.3,
+      484.6
+     ],
+     [
+      3546.0,
+      496.9
+     ],
+     [
+      3553.0,
+      506.6
+     ],
+     [
+      3555.8,
+      508.1
+     ],
+     [
+      3573.9,
+      511.6
+     ],
+     [
+      3582.2,
+      507.2
+     ],
+     [
+      3588.9,
+      512.9
+     ],
+     [
+      3594.8,
+      513.6
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": false,
+   "determinability": "requires_native_review"
+  },
+  {
+   "id": "nest0_0->nest0_1",
+   "source": "nest0_0",
+   "target": "nest0_1",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    87,
+    34
+   ],
+   "native_ink_supported_fraction": 0.742,
+   "native_ink_supported_by_section": [
+    0.867,
+    0.667,
+    0.8,
+    0.733,
+    0.6,
+    0.867,
+    0.6,
+    0.8
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.972,
+   "arrow_tip_px": [
+    2453,
+    65
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2266.8,
+      65.0
+     ],
+     [
+      2412.5,
+      65.4
+     ],
+     [
+      2427.6,
+      64.6
+     ],
+     [
+      2453.2,
+      65.5
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N8->nest0_0",
+   "source": "N8",
+   "target": "nest0_0",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.964,
+   "native_ink_supported_by_section": [
+    0.982,
+    1.0,
+    0.982,
+    0.782,
+    1.0,
+    1.0,
+    0.964,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.986,
+   "arrow_tip_px": [
+    2220,
+    88
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2854.2,
+      229.9
+     ],
+     [
+      2795.7,
+      202.0
+     ],
+     [
+      2721.6,
+      172.2
+     ],
+     [
+      2664.3,
+      156.0
+     ],
+     [
+      2623.3,
+      147.4
+     ],
+     [
+      2564.2,
+      140.6
+     ],
+     [
+      2326.7,
+      141.4
+     ],
+     [
+      2305.5,
+      138.7
+     ],
+     [
+      2286.4,
+      132.8
+     ],
+     [
+      2268.3,
+      124.3
+     ],
+     [
+      2239.9,
+      105.0
+     ],
+     [
+      2218.8,
+      87.4
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "nest0_1->N8",
+   "source": "nest0_1",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 0.995,
+   "native_ink_supported_by_section": [
+    0.958,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.873,
+   "arrow_tip_px": [
+    2875,
+    227
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2648.3,
+      72.3
+     ],
+     [
+      2688.1,
+      80.8
+     ],
+     [
+      2724.5,
+      92.4
+     ],
+     [
+      2756.8,
+      106.4
+     ],
+     [
+      2787.2,
+      124.1
+     ],
+     [
+      2812.4,
+      146.1
+     ],
+     [
+      2833.2,
+      168.0
+     ],
+     [
+      2859.9,
+      202.0
+     ],
+     [
+      2875.6,
+      227.2
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N6->S0",
+   "source": "N6",
+   "target": "S0",
+   "dashed": true,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 0.759,
+   "native_ink_supported_by_section": [
+    0.741,
+    0.704,
+    0.778,
+    0.741,
+    0.852,
+    0.741,
+    0.778,
+    0.741
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.965,
+   "arrow_tip_px": [
+    2542,
+    492
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2243.9,
+      346.3
+     ],
+     [
+      2329.7,
+      384.0
+     ],
+     [
+      2388.0,
+      412.7
+     ],
+     [
+      2399.3,
+      417.1
+     ],
+     [
+      2407.9,
+      423.3
+     ],
+     [
+      2419.7,
+      426.7
+     ],
+     [
+      2428.5,
+      432.7
+     ],
+     [
+      2532.9,
+      484.7
+     ],
+     [
+      2543.2,
+      491.6
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "S0->N10",
+   "source": "S0",
+   "target": "N10",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 0.701,
+   "native_ink_supported_by_section": [
+    0.698,
+    0.709,
+    0.674,
+    0.767,
+    0.779,
+    0.791,
+    0.802,
+    0.384
+   ],
+   "tip_to_native_ink_px": 4.2,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.961,
+   "arrow_tip_px": [
+    3594,
+    526
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2559.5,
+      497.1
+     ],
+     [
+      2626.4,
+      510.3
+     ],
+     [
+      2715.7,
+      524.2
+     ],
+     [
+      2790.4,
+      532.5
+     ],
+     [
+      2854.9,
+      536.5
+     ],
+     [
+      3510.8,
+      537.1
+     ],
+     [
+      3550.3,
+      540.7
+     ],
+     [
+      3571.0,
+      538.6
+     ],
+     [
+      3591.7,
+      533.0
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "S0->N9",
+   "source": "S0",
+   "target": "N9",
+   "dashed": true,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 0.776,
+   "native_ink_supported_by_section": [
+    0.745,
+    0.782,
+    0.778,
+    0.759,
+    0.778,
+    0.778,
+    0.778,
+    0.815
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.954,
+   "arrow_tip_px": [
+    3217,
+    465
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2559.6,
+      495.2
+     ],
+     [
+      2868.2,
+      481.3
+     ],
+     [
+      2883.2,
+      479.8
+     ],
+     [
+      2910.3,
+      479.4
+     ],
+     [
+      2925.3,
+      477.8
+     ],
+     [
+      2953.8,
+      477.4
+     ],
+     [
+      2968.8,
+      475.7
+     ],
+     [
+      2982.4,
+      476.1
+     ],
+     [
+      3035.0,
+      472.8
+     ],
+     [
+      3048.6,
+      473.1
+     ],
+     [
+      3124.1,
+      468.8
+     ],
+     [
+      3136.2,
+      469.2
+     ],
+     [
+      3217.6,
+      464.5
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N5->M0",
+   "source": "N5",
+   "target": "M0",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    87,
+    34
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.835,
+   "arrow_tip_px": [
+    2187,
+    232
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1915.7,
+      312.9
+     ],
+     [
+      2090.0,
+      271.5
+     ],
+     [
+      2121.8,
+      259.9
+     ],
+     [
+      2186.0,
+      232.1
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N4->M0",
+   "source": "N4",
+   "target": "M0",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    213,
+    79
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.869,
+   "arrow_tip_px": [
+    2186,
+    228
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1421.4,
+      306.2
+     ],
+     [
+      1429.8,
+      295.6
+     ],
+     [
+      1442.4,
+      282.9
+     ],
+     [
+      1481.5,
+      253.0
+     ],
+     [
+      1515.8,
+      235.1
+     ],
+     [
+      1530.1,
+      230.5
+     ],
+     [
+      1543.4,
+      228.3
+     ],
+     [
+      2186.3,
+      227.5
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "M0->N7",
+   "source": "M0",
+   "target": "N7",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    87,
+    34
+   ],
+   "native_ink_supported_fraction": 0.601,
+   "native_ink_supported_by_section": [
+    0.696,
+    0.304,
+    0.609,
+    0.609,
+    0.696,
+    0.609,
+    0.609,
+    0.682
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.877,
+   "arrow_tip_px": [
+    2483,
+    243
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2203.6,
+      227.9
+     ],
+     [
+      2484.4,
+      243.9
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N0->M1",
+   "source": "N0",
+   "target": "M1",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.938,
+   "native_ink_supported_by_section": [
+    0.528,
+    0.981,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.902,
+   "arrow_tip_px": [
+    2186,
+    408
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      283.2,
+      392.5
+     ],
+     [
+      401.7,
+      402.9
+     ],
+     [
+      464.4,
+      407.2
+     ],
+     [
+      499.7,
+      408.0
+     ],
+     [
+      502.7,
+      408.9
+     ],
+     [
+      508.8,
+      414.8
+     ],
+     [
+      511.8,
+      416.1
+     ],
+     [
+      524.9,
+      408.5
+     ],
+     [
+      544.1,
+      407.9
+     ],
+     [
+      1589.8,
+      408.4
+     ],
+     [
+      1870.8,
+      407.5
+     ],
+     [
+      1887.2,
+      408.5
+     ],
+     [
+      2186.3,
+      407.5
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N5->M1",
+   "source": "N5",
+   "target": "M1",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.898,
+   "arrow_tip_px": [
+    2186,
+    406
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1915.8,
+      337.6
+     ],
+     [
+      2122.4,
+      389.4
+     ],
+     [
+      2186.6,
+      406.6
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "M1->N8",
+   "source": "M1",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    194,
+    178,
+    240
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.942,
+   "arrow_tip_px": [
+    2868,
+    266
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2203.4,
+      409.1
+     ],
+     [
+      2255.4,
+      419.0
+     ],
+     [
+      2283.7,
+      422.7
+     ],
+     [
+      2321.2,
+      425.4
+     ],
+     [
+      2345.3,
+      424.5
+     ],
+     [
+      2378.3,
+      425.5
+     ],
+     [
+      2557.1,
+      425.1
+     ],
+     [
+      2582.5,
+      423.3
+     ],
+     [
+      2609.1,
+      418.8
+     ],
+     [
+      2639.7,
+      410.7
+     ],
+     [
+      2672.2,
+      398.8
+     ],
+     [
+      2705.1,
+      383.7
+     ],
+     [
+      2738.1,
+      365.5
+     ],
+     [
+      2772.5,
+      343.5
+     ],
+     [
+      2806.7,
+      318.6
+     ],
+     [
+      2838.1,
+      292.7
+     ],
+     [
+      2867.6,
+      265.0
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  }
+ ],
+ "crossings": [
+  {
+   "id": "X1",
+   "edges": [
+    "N6->S0",
+    "M1->N8"
+   ],
+   "xy_px": [
+    2415.2,
+    425.4
+   ],
+   "angle_deg": 15.1,
+   "status": "visible_transverse",
+   "determinate": true
+  }
+ ],
+ "group": "plantuml",
+ "review_method": "Source-aided registration to the original PNG, measured node shapes, native ink and arrowhead evidence. Single AI-assisted pass.",
+ "group_index": 10,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

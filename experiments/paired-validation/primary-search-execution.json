@@ -1,0 +1,1364 @@
+{
+ "batch": "primary",
+ "flags": {
+  "method": "v2",
+  "extraction": "native",
+  "node_check": false,
+  "port_dedup": false,
+  "stroke_dedup": true,
+  "endpoint_recheck": true,
+  "endpoint_search": true
+ },
+ "gate_sha256": "7ac2db4f87e9042278cd0b7dce96dd4106f5f89056d3b98e699d3c7d25928fcd",
+ "started_utc": "2026-12-02T06:02:35.110312+00:00",
+ "completed_utc": "2026-12-02T06:03:46.402419+00:00",
+ "runner_sha256_lf": "0cb95e5f56213cfcc47dd74493a1a3b36d37c80592643a2bd3b6ae92f414e0da",
+ "counts": {
+  "ran": 57,
+  "search_error": 1,
+  "generation_invalid_svg": 2
+ },
+ "samples": [
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_69.dot",
+   "job_id": "fcbf4389a3c12d498192382580020a0adc0299a819ec9257e0abb2506329d97c",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.287,
+   "old_svg_sha256": "d2873dd7e10ff069e2675896b7f4ad20b752c2496d52dc24de9ff01dec828b05",
+   "new_svg_sha256": "d2873dd7e10ff069e2675896b7f4ad20b752c2496d52dc24de9ff01dec828b05",
+   "report_sha256": "ac079843ffb106a48ff07dc4ff7ed25470fca68b35c397c2425babb4ccfbf5d2",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_166.dot",
+   "job_id": "4e9dcc8d1f8838ec1c66062a2cc90227e0c7c1c2862ab5134ba369d6b1810691",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.654,
+   "old_svg_sha256": "b988592f0115bf99139645da75f76de5f97cbbc7f85e07e44389b3c08b352aaa",
+   "new_svg_sha256": "b988592f0115bf99139645da75f76de5f97cbbc7f85e07e44389b3c08b352aaa",
+   "report_sha256": "71dcdefdd9d772026fc86294596f8b6e90d1c32f3750b3dd4fe11a3d03ccb0d2",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_261.dot",
+   "job_id": "e8a17629f6cd60ceea4ea802f21c166f63a50520d946e8a6eba6ca67a020e84d",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.353,
+   "old_svg_sha256": "09188d7e3a3671ac9e30637f5b5d0c5310d3f9708b1a752784edc3acaeac5d83",
+   "new_svg_sha256": "09188d7e3a3671ac9e30637f5b5d0c5310d3f9708b1a752784edc3acaeac5d83",
+   "report_sha256": "21c9b641914cafcb432dead37bde4c2631da6ab54d6be625d2e651898eed47cd",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_257.dot",
+   "job_id": "a99ec469d8de97e01a22068ebf37dccc6a6109b797a66d96564e85075d846f01",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.229,
+   "old_svg_sha256": "bd00f204414314f71708c8e224f22f19bb02e272cca34fc0eb22bfb6b5b4dd1c",
+   "new_svg_sha256": "bd00f204414314f71708c8e224f22f19bb02e272cca34fc0eb22bfb6b5b4dd1c",
+   "report_sha256": "339c5ae2bd00759a7520fdd8f7d2be4b42a3514634ebfc19e2c4625f821a3038",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_349.dot",
+   "job_id": "03dc6a1bb5a38aa152baabecead218afc784b81ffdc99084af81485a88ff47e9",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.947,
+   "old_svg_sha256": "0ca4eef64b475d354b77fcce4fff36c0320da0060050401542572fc1b681e21d",
+   "new_svg_sha256": "0ca4eef64b475d354b77fcce4fff36c0320da0060050401542572fc1b681e21d",
+   "report_sha256": "e54d50c544af810e09c5a516310527ff5f7ce560ecc91276e7c866f4fc75ade6",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_336.dot",
+   "job_id": "61b3b1eea5ebad94281abeb9b66f3dbe56345ac1d19c62ef814049e8d31cea85",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.787,
+   "old_svg_sha256": "52ad2ad3e627d7145247ad8ebfd2fdef723f0c57cc5405b3e7ceca18caab1e34",
+   "new_svg_sha256": "52ad2ad3e627d7145247ad8ebfd2fdef723f0c57cc5405b3e7ceca18caab1e34",
+   "report_sha256": "6f44782978013d460c327fc3801b8f2e6acb257519b76298bceaa44476b3e36c",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_224.dot",
+   "job_id": "636b50078977136d2877a248f23a7897f97aae15d97bb9d0ebfe1851fa063d0b",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.844,
+   "old_svg_sha256": "dbdfd165ef34174cb858e98caa1e328fedd4cd9581215f2898cae2618a12ff21",
+   "new_svg_sha256": "dbdfd165ef34174cb858e98caa1e328fedd4cd9581215f2898cae2618a12ff21",
+   "report_sha256": "f727aaa755482c37eef9a1ff7d76869b432dd4eabb344fcdbddd19aa6f2a2526",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_299.dot",
+   "job_id": "70d790462bc04d2a7d7ef407ac898f0bc6155557c767ed3c3007065ee38d2280",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.488,
+   "old_svg_sha256": "b4d084e305018a1047fb5f13f0ef6cbbd4a9406749cfa4770f4fcd32c9f8e7f3",
+   "new_svg_sha256": "b4d084e305018a1047fb5f13f0ef6cbbd4a9406749cfa4770f4fcd32c9f8e7f3",
+   "report_sha256": "1139728f782d0f81f4f72fb8eb2667a35e67132068524aaa778e9068a024e173",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_351.dot",
+   "job_id": "cc8823f5cbd270460079b9b1d53868689ddb5ccbf9f889a9b208e44060672c7a",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.397,
+   "old_svg_sha256": "c6368b4a98dd2fe85d5b9670c0a8d5cef618cf848f06228eb5a56b67b0738443",
+   "new_svg_sha256": "c6368b4a98dd2fe85d5b9670c0a8d5cef618cf848f06228eb5a56b67b0738443",
+   "report_sha256": "9588661eec65cf42275c5aa36e41211fd038e47f48311e4a97f19d244b70e978",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_191.dot",
+   "job_id": "8ffa8410f9603f9d4a8afe26dae1e89cb4aeb0cfab1986e778d4ff6ff4002b56",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.376,
+   "old_svg_sha256": "13a8239457221a3b531f98e4a62fc7292b0fe9e9694f7fdf01dd59fe36e6b615",
+   "new_svg_sha256": "13a8239457221a3b531f98e4a62fc7292b0fe9e9694f7fdf01dd59fe36e6b615",
+   "report_sha256": "8aa2f2bc0bce867e65db29faab51d1f4d9d68accfb0cd0836670bdbf8805dea5",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_270.dot",
+   "job_id": "2780eebdd033205d7bf145f7e37030cd0b80496d9c7b4354692e8d20138c8b88",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.3,
+   "old_svg_sha256": "1bd47d42f561d1791091b1e96ab11565b87881912feec765826f96d44dfd2c90",
+   "new_svg_sha256": "1bd47d42f561d1791091b1e96ab11565b87881912feec765826f96d44dfd2c90",
+   "report_sha256": "fa6c69be3916226b190d0dc5ee79f7005231c732437d6a3e0834293af424b814",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_206.dot",
+   "job_id": "7788c1257c27bb300da1880d261478ac373bea8e90ae15465d18c8a7a11f24cf",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.31,
+   "old_svg_sha256": "53ae6172c938bc49b779ff7d5d6468534ca2c523baa8ef97971f59b95291d896",
+   "new_svg_sha256": "53ae6172c938bc49b779ff7d5d6468534ca2c523baa8ef97971f59b95291d896",
+   "report_sha256": "d90239a36a88ec632d6686503687a962936bc944129c65379d3b2bd955fe3d8f",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_82.dot",
+   "job_id": "af70aeabf11b02d9350369eda89187dab95aa9c88d8ba70f8c5edaae124f0667",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.339,
+   "old_svg_sha256": "cf91bd9d0bd0c8e15cfe4e09e266280c7ec1d16c2cf1377932cf6794d71e81ac",
+   "new_svg_sha256": "cf91bd9d0bd0c8e15cfe4e09e266280c7ec1d16c2cf1377932cf6794d71e81ac",
+   "report_sha256": "df0356e919809c39b8b60692b720159c1ff19d9dac0ae875e868d0370ccbca8f",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_91.dot",
+   "job_id": "0ee26231804f99e14d47028613f3f5905dec480eb3933bc3d7acd6da365f8acf",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.677,
+   "old_svg_sha256": "c0f928ae949f6f5214bbb438f15494f4077f7389d855a6c56256364639021f6a",
+   "new_svg_sha256": "c0f928ae949f6f5214bbb438f15494f4077f7389d855a6c56256364639021f6a",
+   "report_sha256": "0eed92d3b405b81b52d9b7b372bfade4fda440ba52502de8e8a2918f3082b3b3",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_165.dot",
+   "job_id": "08f276b70d7ee5493a556669c766718ea5b98aaeb56f7a3e0d7fd3c3bbe6c9d8",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.087,
+   "old_svg_sha256": "92b11503e1449fdf68384c50c9628237a8245148da2ffb51590b08d6ab48905c",
+   "new_svg_sha256": "92b11503e1449fdf68384c50c9628237a8245148da2ffb51590b08d6ab48905c",
+   "report_sha256": "1180700aab725d9fdc78e9c2b03be84a245274b76bb4cc56878d57b2ef14f183",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_235.dot",
+   "job_id": "918e0ad1caf3f1419dbae6ca2e9f976462fd7fb1dcfc3ef58742efdfedd87aca",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.091,
+   "old_svg_sha256": "22f82262e8caceff781980a792f7b0eddc28d93340965df2c395d1081cfe6cb3",
+   "new_svg_sha256": "22f82262e8caceff781980a792f7b0eddc28d93340965df2c395d1081cfe6cb3",
+   "report_sha256": "026bd95b703c1345839f98ce9100894cd82b2b3695d8aafa6e0e070afd856759",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_102.dot",
+   "job_id": "9a166539e3df1862531e1960f886ddaf9263d465c09e7372982471ec5dafd342",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.41,
+   "old_svg_sha256": "e35ef74fc3b65a9141c537fff9cea403ac11ece3ad550cfc56d5b6a9e1b5e405",
+   "new_svg_sha256": "e35ef74fc3b65a9141c537fff9cea403ac11ece3ad550cfc56d5b6a9e1b5e405",
+   "report_sha256": "11365069b80b129f3223cd87df07800a1093e4a9b459afb9eca18cf22e2444df",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_149.dot",
+   "job_id": "bf68397358c3a94cf20a5dca61b18b4902043382b343bdbbffc348a8e5498a1b",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.382,
+   "old_svg_sha256": "e8994f9840b67b627e3214f83fac58e213cf905c1955873bdbdd7f524a94ee7d",
+   "new_svg_sha256": "e8994f9840b67b627e3214f83fac58e213cf905c1955873bdbdd7f524a94ee7d",
+   "report_sha256": "af90aebd9f075d393d15a12718919aee8c8b9cdd1b522b52714cf04ee9de1572",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_49.dot",
+   "job_id": "73d84b18167d7096cf00010f12f9735b8868a9108e89429639c16aac2e1019aa",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.019,
+   "old_svg_sha256": "d3511114c00ae4dea9687b8e2dff2cb09f83fae9f43dd3eae8cdfb48ddea48af",
+   "new_svg_sha256": "d3511114c00ae4dea9687b8e2dff2cb09f83fae9f43dd3eae8cdfb48ddea48af",
+   "report_sha256": "91d4e5072761efc7deea2b619dd35551b9182cc5952b79cd2fd22d568f3472ab",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_204.dot",
+   "job_id": "e60d08db187401489954a96a182e05ec66ac8f46f6457626a191df65809dc908",
+   "group": "graphviz",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.588,
+   "old_svg_sha256": "48ed7d3793b15c59bab28a8bbdc29a32122333eed65ae20cd79f9dde0eb7b0c4",
+   "new_svg_sha256": "48ed7d3793b15c59bab28a8bbdc29a32122333eed65ae20cd79f9dde0eb7b0c4",
+   "report_sha256": "1780b5586717d5020755afb67853e61747b8f6fa83b8c54200e7bee3f26079c8",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_164.mmd",
+   "job_id": "023a3e8b7e8427527a1994d657fcc8c1b923ba4e36987d6f15567c5ca529278d",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.556,
+   "old_svg_sha256": "559d1f83291010e8b50e6fab4766370245266a4034425c75732d118c15747210",
+   "new_svg_sha256": "559d1f83291010e8b50e6fab4766370245266a4034425c75732d118c15747210",
+   "report_sha256": "586d43d18e3c2c873e2ff4a3e01ba76de222bcc61a0693339c84f89cba255222",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_3.mmd",
+   "job_id": "d9a6a9d90f755c497fa818615306315599ace35c8609b6c350b5dce15f337ef5",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.42,
+   "old_svg_sha256": "2a515ef22aa408488d7312397e23dd52671011209574a7afe21308082c8cf7fb",
+   "new_svg_sha256": "2a515ef22aa408488d7312397e23dd52671011209574a7afe21308082c8cf7fb",
+   "report_sha256": "134960069fb6e32806bac2c6b7a8c14a9b9c043a294ebb25ae3868bf328b584f",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_80.mmd",
+   "job_id": "978f9eaa5d649a68963ea94aefbf4e495881527f59118e43ec0694142d7701d1",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.182,
+   "old_svg_sha256": "7c12c977ffc25ed4b3796966c2d26b8f9f37e307814899c9ec17c369c70dda42",
+   "new_svg_sha256": "7c12c977ffc25ed4b3796966c2d26b8f9f37e307814899c9ec17c369c70dda42",
+   "report_sha256": "484c216e4351d1fe836e2b43416698885125934c327251dbf15907df9dc3c20b",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_15.mmd",
+   "job_id": "993e7d47dffae3b8ce9ae099beec8016f4cc74ced0656c3ac46941c5f99de701",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.119,
+   "old_svg_sha256": "a7857f7efddc2bd75bada575151316d73616eb00e6b7fff95670d6f4276a1bda",
+   "new_svg_sha256": "a7857f7efddc2bd75bada575151316d73616eb00e6b7fff95670d6f4276a1bda",
+   "report_sha256": "011266d38f1dee67572a755035c0ebfdb73f8acd02324d03f0ebd0958e9cd9fb",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_190.mmd",
+   "job_id": "4617e2408a45ff0279b4e0dab06d7964f0d19927a03ff64614bab0cc14e2fc83",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.847,
+   "old_svg_sha256": "84d0d0f2f29fc7ca4933fc1df7125f60f64c95e8cffe182db7255484f6e4f4d7",
+   "new_svg_sha256": "84d0d0f2f29fc7ca4933fc1df7125f60f64c95e8cffe182db7255484f6e4f4d7",
+   "report_sha256": "f0f74c95b01de9a026f03faf08919669829afdf877833b57be79bf63741d0dc4",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_22.mmd",
+   "job_id": "1525d9432cd49cd63f7e7a90d2176a0804fb3d2badd016085e4aecf5ff7e4e33",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.502,
+   "old_svg_sha256": "36c51bf2346d017fefb258e20118bccac4893aa70ce098174b3f90c04a54ff60",
+   "new_svg_sha256": "36c51bf2346d017fefb258e20118bccac4893aa70ce098174b3f90c04a54ff60",
+   "report_sha256": "cf1dd4a6f1f6833df020c7693f78264eaecd469bd7761aaf246f872e019049be",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_316.mmd",
+   "job_id": "7188879e155a31564680b87e2a02e7239b0d2564c3783a58c466fe85015ec2b1",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.4,
+   "old_svg_sha256": "b709385c7453945cdebafeec231bb97baab4362cd1b9f93185aebe2c9d690923",
+   "new_svg_sha256": "b709385c7453945cdebafeec231bb97baab4362cd1b9f93185aebe2c9d690923",
+   "report_sha256": "6dc584a0db092a44734fe6fb183e3e1ca3a48d2277b9a806497737f12c14ea91",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_151.mmd",
+   "job_id": "749889635b9cd6fe9ed550da5f04ee73c64c735c532d5d531e29279aae2915c2",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.204,
+   "old_svg_sha256": "2f66da4ec368ef17643531ed86a51e15c158d356a39018b26e2228d658d77bd1",
+   "new_svg_sha256": "2f66da4ec368ef17643531ed86a51e15c158d356a39018b26e2228d658d77bd1",
+   "report_sha256": "33314441335b150ef4cfca1efd336abea8e23feb62ee84df4aa9054f16e97319",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_87.mmd",
+   "job_id": "53372a2e24104e99ffc4d0506e1edaa3e78cce4ab9a97490aefb50c75b1e0c47",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.275,
+   "old_svg_sha256": "3ab479f56b9eb7eec8486f4e90caca97eb04e7eac03a636b5e5eec874d9b7342",
+   "new_svg_sha256": "3ab479f56b9eb7eec8486f4e90caca97eb04e7eac03a636b5e5eec874d9b7342",
+   "report_sha256": "7938e11a426a782dbc6c610e88bf0900776d2b3c9559d230b9dc47508e332fdf",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_168.mmd",
+   "job_id": "72e17f6a307b171682e079c77f003138490929ea9e43a983df6dfd5a8f2608d4",
+   "group": "mermaid",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "baseline_error",
+   "state": "search_error",
+   "error": "ValueError",
+   "detail": "",
+   "seconds": 2.396
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_118.puml",
+   "job_id": "52e17571a6b15003f130bae3fc36a4b822a371f671278cddada1fd8f0eb2e15c",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.086,
+   "old_svg_sha256": "a4d7ce11475466ad121c8bb7880c53da19c2ea7e0625198d57dbd9ed2b9c80f8",
+   "new_svg_sha256": "a4d7ce11475466ad121c8bb7880c53da19c2ea7e0625198d57dbd9ed2b9c80f8",
+   "report_sha256": "82f34be10a0846f492365f9f3453c106ae71bb2f4fd0d535cba6588b540e59d1",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_335.puml",
+   "job_id": "123624e54576d1990d216a48aaa0add70f2186114689a04fac10e1fbe9b17361",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "invalid_svg",
+   "old_state": "generation_invalid_svg",
+   "state": "generation_invalid_svg"
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_153.puml",
+   "job_id": "a822b9fe3cba395f3509ab84af6f555203f17fa5d2a2cca09903a8a08f11c3fb",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.11,
+   "old_svg_sha256": "ed7c2ea627c5f40ae0a276402d7f46e1177bb3a0fa64269aac3afcfd7e952114",
+   "new_svg_sha256": "ed7c2ea627c5f40ae0a276402d7f46e1177bb3a0fa64269aac3afcfd7e952114",
+   "report_sha256": "eeca598ca8bad3f5a8d4f3581cadc4e1cac116d9d3ce639963cdcf1c5a7e2839",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_283.puml",
+   "job_id": "da6c060197877c11febe35678d5ff0ace691174696dd3d0600b767a3371de798",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.74,
+   "old_svg_sha256": "581976cec53d02f6b8ac6f0c053776843a2ab6f5b846299d1eec448d94677e01",
+   "new_svg_sha256": "581976cec53d02f6b8ac6f0c053776843a2ab6f5b846299d1eec448d94677e01",
+   "report_sha256": "4b68b881940604983814d7cb0b23145f7fb351b45f9d76bd2a04998b9539c681",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_150.puml",
+   "job_id": "b6477507cb03b42fbc3dd03958fb7c598b8c72f0131d34ca8f625274cfb16281",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "invalid_svg",
+   "old_state": "generation_invalid_svg",
+   "state": "generation_invalid_svg"
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_37.puml",
+   "job_id": "1600171d0c7e4b2f50443c0294b88abf58570da95ad297bed0a3c3917ad631f1",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.441,
+   "old_svg_sha256": "f0d59670485e035c6791720add5772a227f012094b1ac93e54b2eb1b9a05bc7b",
+   "new_svg_sha256": "f0d59670485e035c6791720add5772a227f012094b1ac93e54b2eb1b9a05bc7b",
+   "report_sha256": "e6e39ee6b6d7b382ec2e4234f4043810b1f43d0ada463793f2f308a2c444e97f",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_249.puml",
+   "job_id": "f7d9f6352e310c5b57bdb7f5f3b765634ca831e35dcd8debb8abc3bc2830c025",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.241,
+   "old_svg_sha256": "cb57afb3111438fd08adf7a609b563a86b4984799f251adc71250bbe97faec2c",
+   "new_svg_sha256": "cb57afb3111438fd08adf7a609b563a86b4984799f251adc71250bbe97faec2c",
+   "report_sha256": "259ddb3c94b85a16c4dd70716591c2f33fd33f31f507171a9d25ebd828601c7e",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_228.puml",
+   "job_id": "b7f1c2b0951db5397b6a63a139f89e5a57cbb790f7886f2d0fd383436e708e23",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.154,
+   "old_svg_sha256": "77631d4df41d35190e1435d384e6ce59cbd2078f59e1623158f05d4a81175996",
+   "new_svg_sha256": "77631d4df41d35190e1435d384e6ce59cbd2078f59e1623158f05d4a81175996",
+   "report_sha256": "119840e051f762adaca912bfe1f3eb0dd423cd568b101e297389ec594a3eedba",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_79.puml",
+   "job_id": "ad5b7f3c03abd384753b9ae2b32adba51ce21aacde8ecf4b5215fb2e534b18e4",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.448,
+   "old_svg_sha256": "3074732f932c655cb7468d4de22db6e45dfeb407af3d6c3961eb80391646e689",
+   "new_svg_sha256": "3074732f932c655cb7468d4de22db6e45dfeb407af3d6c3961eb80391646e689",
+   "report_sha256": "32db856b2564587525d7859b7d7e650655174870624a91aa558427b8acdf7796",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_78.puml",
+   "job_id": "dc8715afb81a0a8551b5ebd310ddcfd7cfc47f8f8260e05eb0a4cd82bc359433",
+   "group": "plantuml",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.738,
+   "old_svg_sha256": "7c6c1b49358af2893e45864a323de966edf3c7564ac7f056cce528b3b4842afa",
+   "new_svg_sha256": "7c6c1b49358af2893e45864a323de966edf3c7564ac7f056cce528b3b4842afa",
+   "report_sha256": "9b08d7597d8ac75f16c3f2bd56ae4dce48a2761de81e5d9e116ef760eff65d73",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00666",
+   "job_id": "cbd098970fe3e2ae374a78db5aa8a9adaffa2af6a1b84602e15ca2fd1d2e218a",
+   "group": "flowvqa",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.28,
+   "old_svg_sha256": "552aae9d2491ff6b17377220e12c2379c38f2c83e3d5e8877d2145485194f50a",
+   "new_svg_sha256": "552aae9d2491ff6b17377220e12c2379c38f2c83e3d5e8877d2145485194f50a",
+   "report_sha256": "08bb75e475f427e318c878f134c9d59c8cca5a51abb5785288f5ed8331e8fab0",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00544",
+   "job_id": "0f1c4e3ba788843cbf72099d6720995037a1c393127964f3e0ae4cf14ca694d0",
+   "group": "flowvqa",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.945,
+   "old_svg_sha256": "8121762413da2f43c0e5ed6b94af4118fdc4e824b9949004ba15e6b5ed8e68fc",
+   "new_svg_sha256": "8121762413da2f43c0e5ed6b94af4118fdc4e824b9949004ba15e6b5ed8e68fc",
+   "report_sha256": "cb0b5deb741756ecf27d422c10085a8b3b99b4743fb3afc9f175fa5f135bc3de",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00122",
+   "job_id": "8b429623039e6da0f946a13b9cf89a042cf50bcf8ce28c43e4375453b6538182",
+   "group": "flowvqa",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.884,
+   "old_svg_sha256": "7270d0094b802484a55a462f0e51bdc99d56acadc65dfa1b913bc45d8626f35e",
+   "new_svg_sha256": "7270d0094b802484a55a462f0e51bdc99d56acadc65dfa1b913bc45d8626f35e",
+   "report_sha256": "bf780748fb811f2a9e920aa1283244669ede366cf8ce1925c6f075dd2d032685",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00531",
+   "job_id": "275898d79cfcd2281230dad3dd6653d0735b4bedb41c928f6847a4602b347aab",
+   "group": "flowvqa",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 5.877,
+   "old_svg_sha256": "eba9b9c468493e4cd5d9e4cc6fedd891bb579ed7581d0df6fdca1a3d6b02664f",
+   "new_svg_sha256": "eba9b9c468493e4cd5d9e4cc6fedd891bb579ed7581d0df6fdca1a3d6b02664f",
+   "report_sha256": "a976743ca2bd106c5a999cdaad00b68678412f5219ed650714b9c80c634b51b4",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00974",
+   "job_id": "9ae7733f70cf375b9a6d4737e9c3de5dee344786eb27c2a9b7e8cfe5756d3dc2",
+   "group": "flowvqa",
+   "role": "dashed_source_candidate",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.344,
+   "old_svg_sha256": "96d926ad4190c3129735c1a88e22c1078b9ca2db13cadf4370b7fc743c7bff31",
+   "new_svg_sha256": "96d926ad4190c3129735c1a88e22c1078b9ca2db13cadf4370b7fc743c7bff31",
+   "report_sha256": "0b278d70dce74fd0b91caefd953dd2dbafb15c3f9e6888398e38819fc19cbaf9",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00442",
+   "job_id": "619a3659261caba36149a93ca6b7eec3357b516296b82e10fb20c7fa1d6177b5",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.411,
+   "old_svg_sha256": "5e97a0a1450edca0b421b7b564dd0af0eb90d74f8b6ce3deac8ad02e25477f6c",
+   "new_svg_sha256": "5e97a0a1450edca0b421b7b564dd0af0eb90d74f8b6ce3deac8ad02e25477f6c",
+   "report_sha256": "3f85807aea618108dd1b4051356c8966aca37e0b4b79953e27285b7a403e636b",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00028",
+   "job_id": "cbc1d2e29bb47ec2a8f031e0597077858d0d9f4e994b0052077ef66ca5988570",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 9.74,
+   "old_svg_sha256": "9f93db79e16d36bccf0af9582d0e43dd2f4739a71e2cc4e1bf4d959766c88528",
+   "new_svg_sha256": "9f93db79e16d36bccf0af9582d0e43dd2f4739a71e2cc4e1bf4d959766c88528",
+   "report_sha256": "f07c97e86480d916bd39a983c8cee48755030219534aa1eb2b6e9bb91292aff9",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00412",
+   "job_id": "408677eff39e9d849c1ff913901f488d252ce98c798efc007886b9425a28d583",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 7.441,
+   "old_svg_sha256": "908b5f8675ae1a7f4b17afa62d32ad7a3d19420955953be3447a8c74a52cf212",
+   "new_svg_sha256": "908b5f8675ae1a7f4b17afa62d32ad7a3d19420955953be3447a8c74a52cf212",
+   "report_sha256": "332a4d6ec123addd7843b58b830d9e202cf74c123a5c96570b26439ef2007739",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00599",
+   "job_id": "1b3f0e101a39bf93c9c5ebe960720cd3887fc3821e85f6632737ddbae319c4a2",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.166,
+   "old_svg_sha256": "c3882ead8f2f23cc81d2213139bed6777663347f1ab449f1e9a3197944c2dab5",
+   "new_svg_sha256": "c3882ead8f2f23cc81d2213139bed6777663347f1ab449f1e9a3197944c2dab5",
+   "report_sha256": "889d2118f338344ccd5701068bb0512b6003372f5d47f9b83c6593c3b9332e17",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00053",
+   "job_id": "61a539f34667b74a2b4facc5c64c1c0b4ddf906f385d77217a5d3e132327309c",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 6.541,
+   "old_svg_sha256": "13d7937fa600f616df38d01f71dd1ef854547476c57ecdd4ad630944f0dfa5af",
+   "new_svg_sha256": "13d7937fa600f616df38d01f71dd1ef854547476c57ecdd4ad630944f0dfa5af",
+   "report_sha256": "6205a122204040c236c3fa03b64445886981c6d2e709d1d31546dea23c6fe1fa",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00102",
+   "job_id": "cdab52eaefcc6006ff6188a2f877615532288531ce2c04ccdcddcc77e17a240d",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.949,
+   "old_svg_sha256": "e0876087d47a8c8805110438a29f3d995d8a2b18302eaeea1039b24ad799f4dc",
+   "new_svg_sha256": "e0876087d47a8c8805110438a29f3d995d8a2b18302eaeea1039b24ad799f4dc",
+   "report_sha256": "5593ac2fdc47f031e394a734090e4565c9960343a3b1ad54efe2cd028760c849",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00244",
+   "job_id": "17831889f98f127b0532c3cc89cff81de9b4007be8e7623f592f2814078447c5",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.603,
+   "old_svg_sha256": "1bb04f057a9b68a06cab3300f48d068bf62cf82d4ffdc7f65bab554bb0303391",
+   "new_svg_sha256": "1bb04f057a9b68a06cab3300f48d068bf62cf82d4ffdc7f65bab554bb0303391",
+   "report_sha256": "3214a82d35bca301ed1a016b2ef55b9adb2d2bfeb66ad2fd106af755ee5113e6",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:code00002",
+   "job_id": "ee04c350c221c124026dce10557982234c65f9a0e8ebeafa095630c78721204c",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.693,
+   "old_svg_sha256": "800ebbc635e489359ce6ae811c7c102f2b8929add71eb5e21ebb48734647d2fa",
+   "new_svg_sha256": "800ebbc635e489359ce6ae811c7c102f2b8929add71eb5e21ebb48734647d2fa",
+   "report_sha256": "5e4c42a8dd7d5cc9778c0198299ed081654ae7e135707321f90149b17ec5fe10",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki01201",
+   "job_id": "7786a0a02d8da92a4fd43145322dc78e84557eda0e1a8ca651ccc7a34169ccf5",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 5.632,
+   "old_svg_sha256": "11ec74107e6412e832e3a41967f66f766798c13b8ce63f1225288c6e5d193834",
+   "new_svg_sha256": "11ec74107e6412e832e3a41967f66f766798c13b8ce63f1225288c6e5d193834",
+   "report_sha256": "85fe9c2d1b5152b50e4ad39cf5b3c19272dd74f944ac6eb6f20e01505cf335eb",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:code00316",
+   "job_id": "04db9b789aa97a1aebd3b2cd4f7f6106be812f96bcd1766edb81728f04267f96",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 4.677,
+   "old_svg_sha256": "e0f5c13ddb755377093b1e859e2994a3a9bd0c57bd8a7fc324a8b86bf7355708",
+   "new_svg_sha256": "e0f5c13ddb755377093b1e859e2994a3a9bd0c57bd8a7fc324a8b86bf7355708",
+   "report_sha256": "bba66eb47429b40b2c5435030b93f92fa2b3e85bc8124eaa2fae038652f4a48f",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00189",
+   "job_id": "b5e2252d3c011a134bea4683523c9031c1446cabf220118404903a55045d57e7",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.732,
+   "old_svg_sha256": "b1c941a4cb37b1aaa5eb452eaba5279115a482c49c49c4d6b86e4319940770d7",
+   "new_svg_sha256": "b1c941a4cb37b1aaa5eb452eaba5279115a482c49c49c4d6b86e4319940770d7",
+   "report_sha256": "d6abe1243b60efe54c1608194190e8eee286cb5f75e0982a9d1da760305c86ad",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00678",
+   "job_id": "211a1a44639ba3384447755b6690631497d939b7c991fdfed6526beba47ef676",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.081,
+   "old_svg_sha256": "b9c10c43e2bf046fc7a8c42773af6fb5ec8201d3c6dfb0e6d4f7cf966aff9ad5",
+   "new_svg_sha256": "b9c10c43e2bf046fc7a8c42773af6fb5ec8201d3c6dfb0e6d4f7cf966aff9ad5",
+   "report_sha256": "b149121366759c467a9d024889f28a05925330f28f5762bc3987ff9c043d7ed9",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:code00126",
+   "job_id": "eee08ab532e186bde758b3d6a6bb061d2a5f6c33336a56cf8852e18bbc5a28dc",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 2.594,
+   "old_svg_sha256": "75d6526371e5fbd57c65e4eebaba61d4164ccdda3c055dd44422a6395e855e12",
+   "new_svg_sha256": "75d6526371e5fbd57c65e4eebaba61d4164ccdda3c055dd44422a6395e855e12",
+   "report_sha256": "f88238cb530cfa4660d585bc8f908b94a654f89b7ba3d166ec7b04be22094101",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:instruct00864",
+   "job_id": "9181cb1ddd7d4edc51002d6c4bbff60abcb97c1948c4fd0509cdabf5828eb77c",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 3.949,
+   "old_svg_sha256": "bcf1af78a8854fd0745f784ab803477cbc47c4cdffd4e49952b0ac316cb4ed38",
+   "new_svg_sha256": "bcf1af78a8854fd0745f784ab803477cbc47c4cdffd4e49952b0ac316cb4ed38",
+   "report_sha256": "7e155f6a2b86f668ef7ca1be84cb0a3a05066e2b996780ceab8a01bd2b8ccc21",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  },
+  {
+   "sample_id": "flowvqa:test:wiki00834",
+   "job_id": "79ce5fc2667dcc14d77b41fe6261869827557116a8cfbe1865a3a824153c6764",
+   "group": "flowvqa",
+   "role": "solid_control",
+   "generation": "success",
+   "old_state": "ran",
+   "state": "ran",
+   "seconds": 6.051,
+   "old_svg_sha256": "c59b74af276241b633fc7183da07824d0a5e8b057968f5f7e86ffa868edb0db8",
+   "new_svg_sha256": "c59b74af276241b633fc7183da07824d0a5e8b057968f5f7e86ffa868edb0db8",
+   "report_sha256": "4d0381180012a0d72ebadedd7227efada11b67e123072b865856a1964443877a",
+   "added": [],
+   "removed": [],
+   "old_pending": [
+    0,
+    0
+   ],
+   "new_pending": [
+    0,
+    0
+   ]
+  }
+ ]
+}

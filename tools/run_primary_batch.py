@@ -1,4 +1,4 @@
-"""Stage the annotated primary inputs, then run their write-once GPU jobs in sequence."""
+"""Stage the annotated primary or activated reserve inputs, then run their write-once GPU jobs in sequence."""
 import argparse
 from collections import Counter
 import hashlib
@@ -32,21 +32,22 @@ def inside(directory, name):
     return path
 
 
-def inputs(folder, receipt_path, preflight_path):
+def inputs(folder, receipt_path, preflight_path, batch='primary'):
+    require(batch in ('primary', 'reserve'), 'Unknown batch')
     require(text_hash(folder/'freeze-lock.json') == LOCK, 'Unknown freeze lock')
     locked = read(folder/'freeze-lock.json')['artifacts_sha256_lf']
     for name in ('test-manifest.json', 'generation-config.json'):
         require(text_hash(folder/name) == locked['experiments/independent-validation/'+name],
                 'Frozen artifact changed: '+name)
-    primary = [r for r in read(folder/'test-manifest.json')['samples'] if r['batch'] == 'primary']
-    require(Counter(r['group'] for r in primary) == QUOTAS, 'Unexpected primary quotas')
+    selected = [r for r in read(folder/'test-manifest.json')['samples'] if r['batch'] == batch]
+    require(Counter(r['group'] for r in selected) == QUOTAS, 'Unexpected batch quotas')
     receipt = read(receipt_path)
-    require(receipt['batch'] == 'primary' and receipt['manifest_sha256_lf'] == text_hash(folder/'test-manifest.json'),
+    require(receipt['batch'] == batch and receipt['manifest_sha256_lf'] == text_hash(folder/'test-manifest.json'),
             'Reference receipt is for a different batch')
     evidence = {r['id']:r for r in receipt['samples']}
-    require(len(evidence) == len(receipt['samples']) == len(primary) and
-            set(evidence) == {r['id'] for r in primary}, 'Primary annotations missing, duplicated, or outside batch')
-    for row in primary:
+    require(len(evidence) == len(receipt['samples']) == len(selected) and
+            set(evidence) == {r['id'] for r in selected}, 'Reference annotations missing, duplicated, or outside batch')
+    for row in selected:
         entry = evidence[row['id']]
         require(entry['status'] == 'complete' and entry['image_sha256'] == row['image_sha256'],
                 'Reference annotation pending or wrong image: '+row['id'])
@@ -60,14 +61,14 @@ def inputs(folder, receipt_path, preflight_path):
             {x:('success' if x=='normalized' else x) for x in
              ('success','normalized','invalid_svg','incomplete_svg','truncated','cancelled','error','interrupted')},
             'Development preflight incomplete')
-    return primary, evidence
+    return selected, evidence
 
 
-def stage(cache, receipt, destination):
+def stage(cache, receipt, destination, batch='primary'):
     root = Path(__file__).resolve().parents[1]
     folder = root/'experiments/independent-validation'
     preflight = root/'experiments/independent-execution/archive-preflight.json'
-    rows, evidence = inputs(folder, receipt, preflight)
+    rows, evidence = inputs(folder, receipt, preflight, batch)
     if destination.exists():
         raise FileExistsError(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -75,7 +76,10 @@ def stage(cache, receipt, destination):
         bundle = Path(tmp)/'bundle'
         annotations = bundle/'annotations'
         annotations.mkdir(parents=True)
-        shutil.copyfile(receipt, annotations/'primary-receipt.json')
+        shutil.copyfile(receipt, annotations/(batch+'-receipt.json'))
+        if batch == 'reserve':
+            shutil.copyfile(root/'experiments/primary-results/primary-baseline/reserve-decision.json', bundle/'reserve-decision.json')
+            shutil.copyfile(root/'experiments/independent-execution/primary-batch-registration.json', bundle/'primary-registration.json')
         for entry in evidence.values():
             original = inside(receipt.parent, entry['annotation_path'])
             target = inside(annotations, entry['annotation_path'])
@@ -90,13 +94,20 @@ def stage(cache, receipt, destination):
         (bundle/'images').mkdir()
         for row in rows:
             shutil.copyfile(inside(cache,row['image_cache_path']), bundle/'images'/(row['image_sha256']+'.png'))
-        check_bundle(bundle)
+        check_bundle(bundle, batch)
         bundle.rename(destination)
     return len(rows)
 
 
-def check_bundle(bundle):
-    rows, _ = inputs(bundle, bundle/'annotations/primary-receipt.json', bundle/'archive-preflight.json')
+def check_bundle(bundle, batch='primary'):
+    if batch == 'reserve':
+        gate = bundle/'reserve-decision.json'
+        registration = bundle/'primary-registration.json'
+        require(text_hash(gate) == '0e007d44f5393ece7c796d67dfb746d1824e92496f309bc85109d4286cffd021'
+                and read(gate)['activate_reserve'], 'Expected the recorded reserve activation')
+        require(text_hash(registration) == '1ec897768ccfd07a4ab4854224333a16d11f652083d4ca244dfe0330ae855426',
+                'Primary runtime registration changed')
+    rows, _ = inputs(bundle, bundle/'annotations'/(batch+'-receipt.json'), bundle/'archive-preflight.json', batch)
     expected = {row['image_sha256']+'.png' for row in rows}
     require({p.name for p in (bundle/'images').iterdir()} == expected, 'Image payload differs from primary batch')
     for name in expected:
@@ -122,17 +133,23 @@ def cached(folder, row, runtime, tokenizer):
     return record
 
 
-def run(bundle, studio):
-    rows = check_bundle(bundle)
+def run(bundle, studio, batch='primary'):
+    rows = check_bundle(bundle, batch)
     engine, runtime = prepare(studio, bundle/'generation-config.json')
     require('4090' in runtime['gpu'], 'Expected the deployment RTX 4090')
-    jobs = studio.resolve().parent/'outputs/independent-validation'/LOCK
+    namespace = 'independent-validation'
+    if batch == 'reserve':
+        require(runtime == read(bundle/'primary-registration.json')['runtime'], 'Reserve runtime differs from primary')
+        namespace = 'independent-validation-reserve'
+    jobs = studio.resolve().parent/'outputs'/namespace/LOCK
     jobs.mkdir(parents=True, exist_ok=True)
     with job_lock(jobs):
         registration = dict(freeze_lock_sha256_lf=LOCK, runtime=runtime,
-                            annotation_receipt_sha256=file_hash(bundle/'annotations/primary-receipt.json'),
+                            annotation_receipt_sha256=file_hash(bundle/'annotations'/(batch+'-receipt.json')),
                             runner_sha256_lf=text_hash(Path(__file__)),
                             archive_preflight_sha256_lf=text_hash(bundle/'archive-preflight.json'))
+        if batch == 'reserve':
+            registration.update(batch=batch, gate_sha256_lf=text_hash(bundle/'reserve-decision.json'))
         path = jobs/'batch.json'
         if path.exists():
             require(read(path) == registration, 'Registered batch runtime, inputs or annotations changed')
@@ -170,13 +187,15 @@ def main():
         action.add_argument('--bundle', type=Path, default=Path(__file__).resolve().parent)
         if name == 'run':
             action.add_argument('--studio-dir', type=Path, required=True)
+    for action in sub.choices.values():
+        action.add_argument('--batch', choices=('primary', 'reserve'), default='primary')
     args = parser.parse_args()
     if args.command == 'stage':
-        print(json.dumps(dict(staged=stage(args.cache,args.receipt,args.bundle), bundle=str(args.bundle))))
+        print(json.dumps(dict(staged=stage(args.cache,args.receipt,args.bundle,args.batch), bundle=str(args.bundle))))
     elif args.command == 'check':
-        print(json.dumps(dict(verified=len(check_bundle(args.bundle)))))
+        print(json.dumps(dict(verified=len(check_bundle(args.bundle,args.batch)))))
     else:
-        run(args.bundle,args.studio_dir)
+        run(args.bundle,args.studio_dir,args.batch)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_191.dot",
+    "reference_edge": "N2->nest0_0",
+    "true_source_svg": "node-2",
+    "true_target_svg": "node-3",
+    "old_source": "node-5",
+    "source_evidence": "supported",
+    "target_evidence": "supported",
+    "search_attempted": false,
+    "alternatives": 0,
+    "correct_candidate": false,
+    "action": "keep",
+    "final_outcome": "added"
+  },
+  {
+    "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_283.puml",
+    "reference_edge": "M1->N5",
+    "true_source_svg": "circle[cx=498,cy=364,r=3]",
+    "true_target_svg": "node-20",
+    "old_source": "node-12",
+    "source_evidence": "supported",
+    "target_evidence": "supported",
+    "search_attempted": false,
+    "alternatives": 0,
+    "correct_candidate": false,
+    "action": "keep",
+    "final_outcome": "added"
+  }
+]

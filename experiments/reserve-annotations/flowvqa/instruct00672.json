@@ -1,0 +1,2009 @@
+{
+ "sample_id": "flowvqa:test:instruct00672",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "27fff495b174daf52e4f8066942a77898edf307394c39a1fd2a2cb694fe2a3ec",
+ "image_size_px": [
+  1568,
+  7092
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start",
+   "bbox_xyxy_px": [
+    779,
+    19,
+    932,
+    107
+   ],
+   "ocr": "Start",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Set up loom, hook, elastics, clip",
+   "bbox_xyxy_px": [
+    538,
+    233,
+    1173,
+    322
+   ],
+   "ocr": "Set up loom ， h00k ， elastics ， clip",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Place initial band from center peg to left and right pegs",
+   "bbox_xyxy_px": [
+    318,
+    448,
+    1394,
+    536
+   ],
+   "ocr": "Place initial band from center peg t0 left and right pegs",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "D",
+   "label": "Place same colour band on outside left peg",
+   "bbox_xyxy_px": [
+    437,
+    662,
+    1274,
+    751
+   ],
+   "ocr": "Place same colour band on outside left peg",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "E",
+   "label": "Repeat for outside right peg",
+   "bbox_xyxy_px": [
+    576,
+    877,
+    1135,
+    965
+   ],
+   "ocr": "Repeat f0 r outside right peg",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "F",
+   "label": "Place bands on both outside rows of pegs",
+   "bbox_xyxy_px": [
+    455,
+    1091,
+    1256,
+    1180
+   ],
+   "ocr": "PIace bands on b0th outside rows 0f pegs",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.97
+  },
+  {
+   "id": "G",
+   "label": "Push bands down as you go",
+   "bbox_xyxy_px": [
+    587,
+    1306,
+    1124,
+    1394
+   ],
+   "ocr": "Push bands down as YO u go",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H",
+   "label": "Input second colour of elastics",
+   "bbox_xyxy_px": [
+    554,
+    1520,
+    1157,
+    1609
+   ],
+   "ocr": "lnput second colour Of elastics",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.963
+  },
+  {
+   "id": "I",
+   "label": "Stretch band from second middle peg to second right peg",
+   "bbox_xyxy_px": [
+    306,
+    1734,
+    1406,
+    1823
+   ],
+   "ocr": "Stretch band from second middle peg t0 second right peg",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "J",
+   "label": "Continue pattern up the loom",
+   "bbox_xyxy_px": [
+    561,
+    1949,
+    1151,
+    2038
+   ],
+   "ocr": "Continue pattern up the loom",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "K",
+   "label": "Switch colours for starbursts?",
+   "bbox_xyxy_px": [
+    522,
+    2163,
+    1189,
+    2831
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "L",
+   "label": "Switch to different colour for next starburst",
+   "bbox_xyxy_px": [
+    19,
+    3004,
+    873,
+    3092
+   ],
+   "ocr": "Switch to different colour fo r next starburst",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "M",
+   "label": "Continue with same colour",
+   "bbox_xyxy_px": [
+    999,
+    3004,
+    1532,
+    3092
+   ],
+   "ocr": "Continue With same colour",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "N",
+   "label": "Add figure eight capping bands",
+   "bbox_xyxy_px": [
+    550,
+    3218,
+    1161,
+    3307
+   ],
+   "ocr": "Add figure eight capping bands",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "O",
+   "label": "Place capping band on the opposite side",
+   "bbox_xyxy_px": [
+    464,
+    3432,
+    1247,
+    3521
+   ],
+   "ocr": "Place capping band on the opposite side",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "P",
+   "label": "Add capping band on the end with outside colour",
+   "bbox_xyxy_px": [
+    382,
+    3647,
+    1329,
+    3736
+   ],
+   "ocr": "Ad d capping band on the end with outside colour",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "Q",
+   "label": "Turn loom around to start hooking",
+   "bbox_xyxy_px": [
+    522,
+    3861,
+    1189,
+    3950
+   ],
+   "ocr": "Turn [ 00m around tO start hooking",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.982
+  },
+  {
+   "id": "R",
+   "label": "Begin hooking under starburst capping bands",
+   "bbox_xyxy_px": [
+    423,
+    4076,
+    1288,
+    4164
+   ],
+   "ocr": "Begi n hooking under starburst capping bands",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "S",
+   "label": "Hook the outside colour bands forward",
+   "bbox_xyxy_px": [
+    478,
+    4290,
+    1234,
+    4379
+   ],
+   "ocr": "Hook the outside colour bands forward",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "T",
+   "label": "Stick hook through last peg",
+   "bbox_xyxy_px": [
+    585,
+    4505,
+    1126,
+    4593
+   ],
+   "ocr": "Stick hook through last peg",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "U",
+   "label": "Input band of same colour as outside",
+   "bbox_xyxy_px": [
+    495,
+    4719,
+    1216,
+    4808
+   ],
+   "ocr": "lnput band Of same colour as outside",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.967
+  },
+  {
+   "id": "V",
+   "label": "Need an adult's help?",
+   "bbox_xyxy_px": [
+    597,
+    4933,
+    1114,
+    5450
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "W",
+   "label": "Request assistance from an adult",
+   "bbox_xyxy_px": [
+    750,
+    5623,
+    1399,
+    5711
+   ],
+   "ocr": "Request assistance from an adult",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "X",
+   "label": "Carefully remove the bracelet from the loom",
+   "bbox_xyxy_px": [
+    419,
+    5837,
+    1292,
+    5926
+   ],
+   "ocr": "Carefully re m ove the bracelet from the [ 00m",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.986
+  },
+  {
+   "id": "Y",
+   "label": "Create extension on loom with outside colour bands",
+   "bbox_xyxy_px": [
+    356,
+    6052,
+    1356,
+    6140
+   ],
+   "ocr": "Create extension on [ 00m with outside colour bands",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.988
+  },
+  {
+   "id": "Z",
+   "label": "Place elastic band from hook onto last two pegs",
+   "bbox_xyxy_px": [
+    393,
+    6266,
+    1319,
+    6355
+   ],
+   "ocr": "PIace elastic band from h00k ont0 last two pegs",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.974
+  },
+  {
+   "id": "AA",
+   "label": "Finish the bracelet following instructions",
+   "bbox_xyxy_px": [
+    458,
+    6481,
+    1254,
+    6569
+   ],
+   "ocr": "Finish the bracelet following instructions",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "AB",
+   "label": "Completed starburst bracelet",
+   "bbox_xyxy_px": [
+    534,
+    6695,
+    1177,
+    6784
+   ],
+   "ocr": "Completed starburst bracelet",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "AC",
+   "label": "End",
+   "bbox_xyxy_px": [
+    791,
+    6910,
+    921,
+    6998
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    855,
+    231
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.6,
+     106.1
+    ],
+    [
+     855.6,
+     218.5
+    ]
+   ],
+   "registered_tip": [
+    855.6,
+    218.5
+   ],
+   "tip_offset_px": 12.5,
+   "visible_route_segments_px": [
+    [
+     [
+      855.6,
+      106.1
+     ],
+     [
+      855.6,
+      218.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    446
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     320.6
+    ],
+    [
+     855.9,
+     432.8
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    432.8
+   ],
+   "tip_offset_px": 13.2,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      320.6
+     ],
+     [
+      855.9,
+      432.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    660
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.9,
+     535.2
+    ],
+    [
+     855.6,
+     647.4
+    ]
+   ],
+   "registered_tip": [
+    855.6,
+    647.4
+   ],
+   "tip_offset_px": 12.6,
+   "visible_route_segments_px": [
+    [
+     [
+      855.9,
+      535.2
+     ],
+     [
+      855.6,
+      647.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    875
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     749.7
+    ],
+    [
+     855.5,
+     862.1
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    862.1
+   ],
+   "tip_offset_px": 12.9,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      749.7
+     ],
+     [
+      855.5,
+      861.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e05",
+   "source": "E",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    1089
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     964.4
+    ],
+    [
+     855.5,
+     1076.9
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    1076.9
+   ],
+   "tip_offset_px": 12.1,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      964.4
+     ],
+     [
+      855.5,
+      1076.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "G",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    1304
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     1179.1
+    ],
+    [
+     855.5,
+     1291.6
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    1291.6
+   ],
+   "tip_offset_px": 12.4,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      1179.1
+     ],
+     [
+      855.5,
+      1291.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e07",
+   "source": "G",
+   "target": "H",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    1518
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     1393.8
+    ],
+    [
+     855.5,
+     1506.4
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    1506.4
+   ],
+   "tip_offset_px": 11.6,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      1393.8
+     ],
+     [
+      855.5,
+      1505.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e08",
+   "source": "H",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    1733
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     1608.4
+    ],
+    [
+     855.9,
+     1720.8
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    1720.8
+   ],
+   "tip_offset_px": 12.2,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      1608.4
+     ],
+     [
+      855.9,
+      1720.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e09",
+   "source": "I",
+   "target": "J",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    1947
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.9,
+     1822.7
+    ],
+    [
+     855.9,
+     1935.8
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    1935.8
+   ],
+   "tip_offset_px": 11.2,
+   "visible_route_segments_px": [
+    [
+     [
+      855.9,
+      1822.7
+     ],
+     [
+      855.9,
+      1935.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e10",
+   "source": "J",
+   "target": "K",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    857,
+    2162
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     856.0,
+     2037.9
+    ],
+    [
+     856.8,
+     2153.4
+    ]
+   ],
+   "registered_tip": [
+    856.8,
+    2153.4
+   ],
+   "tip_offset_px": 8.6,
+   "visible_route_segments_px": [
+    [
+     [
+      856.0,
+      2037.9
+     ],
+     [
+      856.8,
+      2153.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e11",
+   "source": "K",
+   "target": "L",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    446,
+    3002
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     692.4,
+     2663.1
+    ],
+    [
+     562.9,
+     2794.3
+    ],
+    [
+     518.8,
+     2842.8
+    ],
+    [
+     487.0,
+     2881.7
+    ],
+    [
+     465.2,
+     2913.9
+    ],
+    [
+     451.6,
+     2942.1
+    ],
+    [
+     446.0,
+     2965.0
+    ],
+    [
+     445.7,
+     2988.9
+    ]
+   ],
+   "registered_tip": [
+    445.7,
+    2988.9
+   ],
+   "tip_offset_px": 13.1,
+   "visible_route_segments_px": [
+    [
+     [
+      692.5,
+      2663.2
+     ],
+     [
+      564.6,
+      2795.4
+     ],
+     [
+      520.3,
+      2844.2
+     ],
+     [
+      488.7,
+      2882.8
+     ],
+     [
+      479.3,
+      2895.6
+     ],
+     [
+      474.0,
+      2906.6
+     ],
+     [
+      465.0,
+      2914.9
+     ],
+     [
+      461.8,
+      2924.5
+     ],
+     [
+      453.4,
+      2931.5
+     ],
+     [
+      446.0,
+      2965.1
+     ],
+     [
+      445.7,
+      2988.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.99,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e12",
+   "source": "K",
+   "target": "M",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1266,
+    3003
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1021.3,
+     2663.1
+    ],
+    [
+     1120.6,
+     2767.1
+    ],
+    [
+     1231.7,
+     2896.4
+    ],
+    [
+     1248.4,
+     2921.0
+    ],
+    [
+     1259.9,
+     2944.5
+    ],
+    [
+     1265.4,
+     2966.5
+    ],
+    [
+     1265.8,
+     2989.7
+    ]
+   ],
+   "registered_tip": [
+    1265.8,
+    2989.7
+   ],
+   "tip_offset_px": 13.3,
+   "visible_route_segments_px": [
+    [
+     [
+      1021.3,
+      2663.1
+     ],
+     [
+      1120.7,
+      2767.3
+     ],
+     [
+      1231.5,
+      2896.2
+     ],
+     [
+      1244.4,
+      2914.1
+     ],
+     [
+      1248.5,
+      2923.2
+     ],
+     [
+      1259.1,
+      2929.1
+     ],
+     [
+      1258.2,
+      2940.7
+     ],
+     [
+      1265.2,
+      2965.7
+     ],
+     [
+      1265.8,
+      2989.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.981,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e13",
+   "source": "L",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    674,
+    3217
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     445.7,
+     3091.6
+    ],
+    [
+     445.9,
+     3110.4
+    ],
+    [
+     450.5,
+     3124.6
+    ],
+    [
+     462.3,
+     3139.0
+    ],
+    [
+     481.1,
+     3151.8
+    ],
+    [
+     508.9,
+     3164.4
+    ],
+    [
+     552.6,
+     3179.8
+    ],
+    [
+     676.1,
+     3214.1
+    ]
+   ],
+   "registered_tip": [
+    676.1,
+    3214.1
+   ],
+   "tip_offset_px": 3.6,
+   "visible_route_segments_px": [
+    [
+     [
+      445.7,
+      3091.6
+     ],
+     [
+      445.9,
+      3109.6
+     ],
+     [
+      450.7,
+      3124.8
+     ],
+     [
+      462.1,
+      3138.7
+     ],
+     [
+      481.9,
+      3152.2
+     ],
+     [
+      509.3,
+      3164.5
+     ],
+     [
+      552.7,
+      3179.8
+     ],
+     [
+      676.0,
+      3214.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e14",
+   "source": "M",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1037,
+    3217
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1265.7,
+     3092.0
+    ],
+    [
+     1265.4,
+     3111.1
+    ],
+    [
+     1260.8,
+     3125.6
+    ],
+    [
+     1248.8,
+     3140.3
+    ],
+    [
+     1230.0,
+     3153.3
+    ],
+    [
+     1202.0,
+     3166.0
+    ],
+    [
+     1161.9,
+     3179.9
+    ],
+    [
+     1035.1,
+     3215.0
+    ]
+   ],
+   "registered_tip": [
+    1035.1,
+    3215.0
+   ],
+   "tip_offset_px": 2.8,
+   "visible_route_segments_px": [
+    [
+     [
+      1265.7,
+      3092.0
+     ],
+     [
+      1265.4,
+      3110.0
+     ],
+     [
+      1260.9,
+      3125.3
+     ],
+     [
+      1248.2,
+      3140.7
+     ],
+     [
+      1230.1,
+      3153.2
+     ],
+     [
+      1201.0,
+      3166.4
+     ],
+     [
+      1161.3,
+      3180.1
+     ],
+     [
+      1036.0,
+      3214.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e15",
+   "source": "N",
+   "target": "O",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    3431
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     3306.5
+    ],
+    [
+     855.5,
+     3418.9
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    3418.9
+   ],
+   "tip_offset_px": 12.1,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      3306.5
+     ],
+     [
+      855.5,
+      3418.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e16",
+   "source": "O",
+   "target": "P",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    3645
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     3520.7
+    ],
+    [
+     855.5,
+     3633.7
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    3633.7
+   ],
+   "tip_offset_px": 11.3,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      3520.7
+     ],
+     [
+      855.5,
+      3632.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e17",
+   "source": "P",
+   "target": "Q",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    3860
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     3735.6
+    ],
+    [
+     855.5,
+     3848.1
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    3848.1
+   ],
+   "tip_offset_px": 11.9,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      3735.6
+     ],
+     [
+      855.5,
+      3847.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e18",
+   "source": "Q",
+   "target": "R",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    4074
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     3949.8
+    ],
+    [
+     855.5,
+     4062.7
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    4062.7
+   ],
+   "tip_offset_px": 11.3,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      3949.8
+     ],
+     [
+      855.5,
+      4061.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e19",
+   "source": "R",
+   "target": "S",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    855,
+    4288
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     4164.4
+    ],
+    [
+     855.9,
+     4277.3
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    4277.3
+   ],
+   "tip_offset_px": 10.7,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      4164.4
+     ],
+     [
+      855.9,
+      4276.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e20",
+   "source": "S",
+   "target": "T",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    4503
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.9,
+     4379.0
+    ],
+    [
+     855.6,
+     4492.0
+    ]
+   ],
+   "registered_tip": [
+    855.6,
+    4492.0
+   ],
+   "tip_offset_px": 11.0,
+   "visible_route_segments_px": [
+    [
+     [
+      855.9,
+      4379.0
+     ],
+     [
+      855.6,
+      4492.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e21",
+   "source": "T",
+   "target": "U",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    4717
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     4593.7
+    ],
+    [
+     855.5,
+     4706.9
+    ]
+   ],
+   "registered_tip": [
+    855.5,
+    4706.9
+   ],
+   "tip_offset_px": 10.1,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      4593.7
+     ],
+     [
+      855.5,
+      4706.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e22",
+   "source": "U",
+   "target": "V",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    857,
+    4933
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     4808.6
+    ],
+    [
+     856.5,
+     4926.4
+    ]
+   ],
+   "registered_tip": [
+    856.5,
+    4926.4
+   ],
+   "tip_offset_px": 6.6,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      4808.6
+     ],
+     [
+      856.5,
+      4926.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e23",
+   "source": "V",
+   "target": "W",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1074,
+    5621
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     956.8,
+     5352.0
+    ],
+    [
+     1018.5,
+     5450.5
+    ],
+    [
+     1055.1,
+     5518.9
+    ],
+    [
+     1065.1,
+     5543.6
+    ],
+    [
+     1071.3,
+     5565.3
+    ],
+    [
+     1074.2,
+     5583.7
+    ],
+    [
+     1074.6,
+     5610.0
+    ]
+   ],
+   "registered_tip": [
+    1074.6,
+    5610.0
+   ],
+   "tip_offset_px": 11.0,
+   "visible_route_segments_px": [
+    [
+     [
+      956.8,
+      5352.0
+     ],
+     [
+      1018.4,
+      5450.3
+     ],
+     [
+      1050.4,
+      5510.3
+     ],
+     [
+      1051.2,
+      5522.8
+     ],
+     [
+      1053.7,
+      5528.3
+     ],
+     [
+      1057.9,
+      5535.3
+     ],
+     [
+      1067.6,
+      5544.5
+     ],
+     [
+      1069.7,
+      5550.1
+     ],
+     [
+      1074.2,
+      5584.1
+     ],
+     [
+      1074.6,
+      5610.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.979,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e24",
+   "source": "V",
+   "target": "X",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    750,
+    5836
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     756.8,
+     5352.5
+    ],
+    [
+     693.3,
+     5452.1
+    ],
+    [
+     673.3,
+     5488.8
+    ],
+    [
+     658.9,
+     5520.0
+    ],
+    [
+     648.7,
+     5548.9
+    ],
+    [
+     641.6,
+     5578.8
+    ],
+    [
+     637.6,
+     5609.4
+    ],
+    [
+     636.0,
+     5648.1
+    ],
+    [
+     636.4,
+     5694.6
+    ],
+    [
+     638.7,
+     5721.5
+    ],
+    [
+     643.9,
+     5744.0
+    ],
+    [
+     653.8,
+     5764.8
+    ],
+    [
+     668.7,
+     5782.5
+    ],
+    [
+     689.9,
+     5799.2
+    ],
+    [
+     716.4,
+     5814.9
+    ],
+    [
+     754.5,
+     5833.3
+    ]
+   ],
+   "registered_tip": [
+    754.5,
+    5833.3
+   ],
+   "tip_offset_px": 5.2,
+   "visible_route_segments_px": [
+    [
+     [
+      756.8,
+      5352.5
+     ],
+     [
+      693.4,
+      5452.0
+     ],
+     [
+      673.3,
+      5488.9
+     ],
+     [
+      659.0,
+      5519.7
+     ],
+     [
+      649.0,
+      5548.0
+     ],
+     [
+      641.6,
+      5579.1
+     ],
+     [
+      637.7,
+      5608.9
+     ],
+     [
+      636.0,
+      5648.8
+     ],
+     [
+      636.4,
+      5694.8
+     ],
+     [
+      638.6,
+      5720.8
+     ],
+     [
+      644.0,
+      5744.1
+     ],
+     [
+      653.4,
+      5764.0
+     ],
+     [
+      668.7,
+      5782.5
+     ],
+     [
+      690.8,
+      5799.7
+     ],
+     [
+      716.6,
+      5815.0
+     ],
+     [
+      754.4,
+      5833.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.989,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e25",
+   "source": "W",
+   "target": "X",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    961,
+    5836
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1074.6,
+     5711.8
+    ],
+    [
+     1074.4,
+     5731.7
+    ],
+    [
+     1071.8,
+     5747.3
+    ],
+    [
+     1065.6,
+     5761.8
+    ],
+    [
+     1053.7,
+     5777.2
+    ],
+    [
+     1038.7,
+     5789.6
+    ],
+    [
+     1019.0,
+     5802.3
+    ],
+    [
+     956.5,
+     5833.6
+    ]
+   ],
+   "registered_tip": [
+    956.5,
+    5833.6
+   ],
+   "tip_offset_px": 5.1,
+   "visible_route_segments_px": [
+    [
+     [
+      1074.6,
+      5711.8
+     ],
+     [
+      1074.4,
+      5731.8
+     ],
+     [
+      1071.7,
+      5747.6
+     ],
+     [
+      1065.3,
+      5762.2
+     ],
+     [
+      1054.3,
+      5776.4
+     ],
+     [
+      1018.9,
+      5802.4
+     ],
+     [
+      956.5,
+      5833.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e26",
+   "source": "X",
+   "target": "Y",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    6050
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.5,
+     5926.2
+    ],
+    [
+     855.9,
+     6039.2
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    6039.2
+   ],
+   "tip_offset_px": 10.8,
+   "visible_route_segments_px": [
+    [
+     [
+      855.5,
+      5926.2
+     ],
+     [
+      855.9,
+      6039.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e27",
+   "source": "Y",
+   "target": "Z",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    6264
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     856.0,
+     6140.8
+    ],
+    [
+     855.9,
+     6253.8
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    6253.8
+   ],
+   "tip_offset_px": 10.2,
+   "visible_route_segments_px": [
+    [
+     [
+      856.0,
+      6140.8
+     ],
+     [
+      855.9,
+      6253.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e28",
+   "source": "Z",
+   "target": "AA",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    6479
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     856.0,
+     6355.4
+    ],
+    [
+     855.9,
+     6468.5
+    ]
+   ],
+   "registered_tip": [
+    855.9,
+    6468.5
+   ],
+   "tip_offset_px": 10.5,
+   "visible_route_segments_px": [
+    [
+     [
+      856.0,
+      6355.4
+     ],
+     [
+      855.9,
+      6468.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e29",
+   "source": "AA",
+   "target": "AB",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    857,
+    6693
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     855.9,
+     6570.0
+    ],
+    [
+     856.6,
+     6684.4
+    ]
+   ],
+   "registered_tip": [
+    856.6,
+    6684.4
+   ],
+   "tip_offset_px": 8.6,
+   "visible_route_segments_px": [
+    [
+     [
+      855.9,
+      6570.0
+     ],
+     [
+      856.6,
+      6684.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e30",
+   "source": "AB",
+   "target": "AC",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    856,
+    6908
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     856.9,
+     6785.8
+    ],
+    [
+     855.7,
+     6897.5
+    ]
+   ],
+   "registered_tip": [
+    855.7,
+    6897.5
+   ],
+   "tip_offset_px": 10.5,
+   "visible_route_segments_px": [
+    [
+     [
+      856.9,
+      6785.8
+     ],
+     [
+      855.7,
+      6897.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 17,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

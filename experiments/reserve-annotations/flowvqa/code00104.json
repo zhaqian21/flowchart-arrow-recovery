@@ -1,0 +1,1061 @@
+{
+ "sample_id": "flowvqa:test:code00104",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "e8f6c66f8984e5f5b2cf76d13f1d5683d67a96151a6565550207f7ca92768544",
+ "image_size_px": [
+  1568,
+  2800
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start",
+   "bbox_xyxy_px": [
+    999,
+    21,
+    1170,
+    121
+   ],
+   "ocr": "Start",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Define function iuniq with argument ible",
+   "bbox_xyxy_px": [
+    639,
+    262,
+    1530,
+    362
+   ],
+   "ocr": "Defi ne function iuniq with argument ible",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Initialize empty set items",
+   "bbox_xyxy_px": [
+    797,
+    503,
+    1372,
+    603
+   ],
+   "ocr": "lnitialize empty set items",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.957
+  },
+  {
+   "id": "D",
+   "label": "Loop over each item in ible",
+   "bbox_xyxy_px": [
+    729,
+    744,
+    1440,
+    1455
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "E",
+   "label": "Is item not in items?",
+   "bbox_xyxy_px": [
+    46,
+    1649,
+    609,
+    2213
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "F",
+   "label": "Add item to set items",
+   "bbox_xyxy_px": [
+    21,
+    2407,
+    516,
+    2507
+   ],
+   "ocr": "Ad d item tO set items",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "G",
+   "label": "Yield the item",
+   "bbox_xyxy_px": [
+    689,
+    2648,
+    1028,
+    2748
+   ],
+   "ocr": "Yield the item",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H",
+   "label": "Continue to next iteration",
+   "bbox_xyxy_px": [
+    709,
+    2407,
+    1297,
+    2507
+   ],
+   "ocr": "Continue tO n ext iteration",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "I",
+   "label": "End",
+   "bbox_xyxy_px": [
+    925,
+    1881,
+    1071,
+    1981
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1084,
+    260
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1084.6,
+     120.1
+    ],
+    [
+     1084.6,
+     246.9
+    ]
+   ],
+   "registered_tip": [
+    1084.6,
+    246.9
+   ],
+   "tip_offset_px": 13.1,
+   "visible_route_segments_px": [
+    [
+     [
+      1084.6,
+      120.1
+     ],
+     [
+      1084.6,
+      246.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1084,
+    501
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1084.5,
+     361.4
+    ],
+    [
+     1084.5,
+     488.0
+    ]
+   ],
+   "registered_tip": [
+    1084.5,
+    488.0
+   ],
+   "tip_offset_px": 13.0,
+   "visible_route_segments_px": [
+    [
+     [
+      1084.5,
+      361.4
+     ],
+     [
+      1084.5,
+      487.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1085,
+    743
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1084.5,
+     602.9
+    ],
+    [
+     1085.8,
+     733.4
+    ]
+   ],
+   "registered_tip": [
+    1085.8,
+    733.4
+   ],
+   "tip_offset_px": 9.6,
+   "visible_route_segments_px": [
+    [
+     [
+      1084.5,
+      602.9
+     ],
+     [
+      1085.8,
+      732.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    328,
+    1649
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     863.8,
+     1232.8
+    ],
+    [
+     581.1,
+     1398.9
+    ],
+    [
+     486.3,
+     1459.0
+    ],
+    [
+     418.9,
+     1505.9
+    ],
+    [
+     372.1,
+     1544.3
+    ],
+    [
+     342.8,
+     1576.1
+    ],
+    [
+     333.6,
+     1590.8
+    ],
+    [
+     328.8,
+     1602.9
+    ],
+    [
+     327.3,
+     1633.2
+    ]
+   ],
+   "registered_tip": [
+    327.3,
+    1633.2
+   ],
+   "tip_offset_px": 15.8,
+   "visible_route_segments_px": [
+    [
+     [
+      863.8,
+      1232.8
+     ],
+     [
+      631.0,
+      1369.6
+     ],
+     [
+      484.4,
+      1463.0
+     ],
+     [
+      426.8,
+      1502.9
+     ],
+     [
+      401.8,
+      1522.5
+     ],
+     [
+      397.8,
+      1527.0
+     ],
+     [
+      394.9,
+      1536.2
+     ],
+     [
+      382.3,
+      1539.7
+     ],
+     [
+      379.3,
+      1553.0
+     ],
+     [
+      377.9,
+      1554.0
+     ],
+     [
+      360.6,
+      1551.7
+     ],
+     [
+      354.7,
+      1562.6
+     ],
+     [
+      344.0,
+      1566.3
+     ],
+     [
+      343.9,
+      1579.1
+     ],
+     [
+      334.2,
+      1591.8
+     ],
+     [
+      329.0,
+      1602.6
+     ],
+     [
+      327.3,
+      1632.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.968,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e05",
+   "source": "E",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    268,
+    2405
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     290.1,
+     2174.2
+    ],
+    [
+     271.7,
+     2297.7
+    ],
+    [
+     268.6,
+     2340.6
+    ],
+    [
+     268.2,
+     2392.3
+    ]
+   ],
+   "registered_tip": [
+    268.2,
+    2392.3
+   ],
+   "tip_offset_px": 12.7,
+   "visible_route_segments_px": [
+    [
+     [
+      290.1,
+      2174.2
+     ],
+     [
+      273.8,
+      2283.0
+     ],
+     [
+      272.0,
+      2286.8
+     ],
+     [
+      263.4,
+      2293.6
+     ],
+     [
+      262.9,
+      2295.7
+     ],
+     [
+      269.0,
+      2304.7
+     ],
+     [
+      264.6,
+      2316.4
+     ],
+     [
+      269.2,
+      2328.7
+     ],
+     [
+      268.2,
+      2392.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.937,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "G",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    687,
+    2663
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     268.3,
+     2507.4
+    ],
+    [
+     270.0,
+     2534.1
+    ],
+    [
+     278.8,
+     2549.3
+    ],
+    [
+     288.4,
+     2558.3
+    ],
+    [
+     302.8,
+     2568.2
+    ],
+    [
+     338.3,
+     2584.7
+    ],
+    [
+     396.2,
+     2603.2
+    ],
+    [
+     480.5,
+     2624.0
+    ],
+    [
+     560.4,
+     2640.4
+    ],
+    [
+     674.0,
+     2659.9
+    ]
+   ],
+   "registered_tip": [
+    674.0,
+    2659.9
+   ],
+   "tip_offset_px": 13.4,
+   "visible_route_segments_px": [
+    [
+     [
+      268.3,
+      2507.4
+     ],
+     [
+      270.0,
+      2533.3
+     ],
+     [
+      279.0,
+      2548.8
+     ],
+     [
+      301.2,
+      2565.4
+     ],
+     [
+      338.9,
+      2582.8
+     ],
+     [
+      396.0,
+      2600.8
+     ],
+     [
+      475.4,
+      2620.7
+     ],
+     [
+      588.7,
+      2645.2
+     ],
+     [
+      673.5,
+      2659.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e07",
+   "source": "G",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1231,
+    1313
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1027.7,
+     2661.9
+    ],
+    [
+     1142.2,
+     2638.1
+    ],
+    [
+     1205.4,
+     2622.9
+    ],
+    [
+     1267.7,
+     2604.1
+    ],
+    [
+     1316.4,
+     2585.0
+    ],
+    [
+     1350.8,
+     2566.1
+    ],
+    [
+     1374.0,
+     2546.2
+    ],
+    [
+     1388.5,
+     2524.5
+    ],
+    [
+     1396.9,
+     2495.1
+    ],
+    [
+     1398.8,
+     2455.8
+    ],
+    [
+     1398.6,
+     1850.2
+    ],
+    [
+     1395.4,
+     1746.7
+    ],
+    [
+     1387.5,
+     1661.4
+    ],
+    [
+     1380.7,
+     1619.1
+    ],
+    [
+     1371.0,
+     1577.3
+    ],
+    [
+     1358.1,
+     1535.9
+    ],
+    [
+     1342.1,
+     1495.3
+    ],
+    [
+     1323.4,
+     1455.5
+    ],
+    [
+     1302.3,
+     1417.1
+    ],
+    [
+     1239.9,
+     1322.9
+    ]
+   ],
+   "registered_tip": [
+    1239.9,
+    1322.9
+   ],
+   "tip_offset_px": 13.3,
+   "visible_route_segments_px": [
+    [
+     [
+      1027.7,
+      2661.9
+     ],
+     [
+      1125.4,
+      2640.5
+     ],
+     [
+      1204.9,
+      2620.9
+     ],
+     [
+      1266.1,
+      2602.5
+     ],
+     [
+      1316.1,
+      2582.9
+     ],
+     [
+      1346.2,
+      2567.2
+     ],
+     [
+      1372.3,
+      2546.1
+     ],
+     [
+      1387.8,
+      2523.4
+     ],
+     [
+      1396.9,
+      2494.9
+     ],
+     [
+      1398.8,
+      2455.0
+     ],
+     [
+      1398.1,
+      1835.0
+     ],
+     [
+      1395.4,
+      1747.0
+     ],
+     [
+      1387.5,
+      1661.4
+     ],
+     [
+      1380.8,
+      1619.9
+     ],
+     [
+      1370.9,
+      1577.1
+     ],
+     [
+      1357.8,
+      1535.1
+     ],
+     [
+      1342.4,
+      1496.0
+     ],
+     [
+      1323.7,
+      1456.1
+     ],
+     [
+      1302.6,
+      1417.6
+     ],
+     [
+      1239.9,
+      1322.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e08",
+   "source": "E",
+   "target": "H",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    873,
+    2406
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     461.1,
+     2079.3
+    ],
+    [
+     583.7,
+     2212.2
+    ],
+    [
+     621.4,
+     2248.5
+    ],
+    [
+     657.0,
+     2278.2
+    ],
+    [
+     704.9,
+     2312.1
+    ],
+    [
+     760.3,
+     2345.3
+    ],
+    [
+     810.9,
+     2371.6
+    ],
+    [
+     878.6,
+     2402.2
+    ]
+   ],
+   "registered_tip": [
+    878.6,
+    2402.2
+   ],
+   "tip_offset_px": 6.8,
+   "visible_route_segments_px": [
+    [
+     [
+      461.1,
+      2079.3
+     ],
+     [
+      584.6,
+      2213.0
+     ],
+     [
+      622.1,
+      2249.0
+     ],
+     [
+      663.9,
+      2283.1
+     ],
+     [
+      667.9,
+      2298.3
+     ],
+     [
+      670.5,
+      2301.5
+     ],
+     [
+      686.1,
+      2303.8
+     ],
+     [
+      699.7,
+      2308.8
+     ],
+     [
+      761.4,
+      2345.9
+     ],
+     [
+      811.1,
+      2371.7
+     ],
+     [
+      878.5,
+      2402.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.989,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e09",
+   "source": "H",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1141,
+    1401
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1059.0,
+     2408.0
+    ],
+    [
+     1088.4,
+     2382.4
+    ],
+    [
+     1106.2,
+     2363.6
+    ],
+    [
+     1121.4,
+     2342.7
+    ],
+    [
+     1135.7,
+     2316.2
+    ],
+    [
+     1146.6,
+     2288.2
+    ],
+    [
+     1154.5,
+     2259.2
+    ],
+    [
+     1161.3,
+     2221.3
+    ],
+    [
+     1166.1,
+     2178.7
+    ],
+    [
+     1170.3,
+     2105.6
+    ],
+    [
+     1172.1,
+     2014.1
+    ],
+    [
+     1169.8,
+     1651.8
+    ],
+    [
+     1166.9,
+     1578.8
+    ],
+    [
+     1162.2,
+     1518.7
+    ],
+    [
+     1155.8,
+     1467.4
+    ],
+    [
+     1146.0,
+     1412.3
+    ]
+   ],
+   "registered_tip": [
+    1146.0,
+    1412.3
+   ],
+   "tip_offset_px": 12.4,
+   "visible_route_segments_px": [
+    [
+     [
+      1058.6,
+      2407.5
+     ],
+     [
+      1087.7,
+      2383.0
+     ],
+     [
+      1105.6,
+      2364.2
+     ],
+     [
+      1121.0,
+      2343.3
+     ],
+     [
+      1135.3,
+      2316.9
+     ],
+     [
+      1146.3,
+      2289.0
+     ],
+     [
+      1154.3,
+      2260.1
+     ],
+     [
+      1161.4,
+      2220.7
+     ],
+     [
+      1166.1,
+      2179.0
+     ],
+     [
+      1170.3,
+      2105.1
+     ],
+     [
+      1172.1,
+      2013.1
+     ],
+     [
+      1169.8,
+      1651.2
+     ],
+     [
+      1166.9,
+      1579.2
+     ],
+     [
+      1162.3,
+      1519.4
+     ],
+     [
+      1155.8,
+      1467.8
+     ],
+     [
+      1146.1,
+      1412.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e10",
+   "source": "D",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    998,
+    1879
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1029.6,
+     1396.8
+    ],
+    [
+     1013.2,
+     1484.9
+    ],
+    [
+     1003.7,
+     1574.2
+    ],
+    [
+     999.0,
+     1694.7
+    ],
+    [
+     997.9,
+     1865.4
+    ]
+   ],
+   "registered_tip": [
+    997.9,
+    1865.4
+   ],
+   "tip_offset_px": 13.6,
+   "visible_route_segments_px": [
+    [
+     [
+      1028.8,
+      1396.6
+     ],
+     [
+      1013.2,
+      1485.3
+     ],
+     [
+      1003.7,
+      1574.8
+     ],
+     [
+      999.0,
+      1694.7
+     ],
+     [
+      997.9,
+      1864.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 4,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}
