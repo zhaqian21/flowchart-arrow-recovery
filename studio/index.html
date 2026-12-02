@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>矢量转换台 · Unlimited-SVG</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #192322;
+      --muted: #526360;
+      --paper: #f5f4ef;
+      --sheet: #fffef9;
+      --line: #c4cbc3;
+      --dark: #20302d;
+      --blue: #204dda;
+      --blue-dark: #1038b3;
+      --wash: #eaf0ff;
+      --lime: #b1da68;
+      --amber: #f3c96b;
+      --error: #a42324;
+      --dots: #ccd2cc;
+      --tech: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+      --sans: "Barlow", "DengXian", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box }
+    [hidden] { display: none !important }
+    body {
+      margin: 0; min-width: 300px; color: var(--ink); font: 16px/1.55 var(--sans);
+      background-color: var(--paper);
+      background-image: repeating-linear-gradient(0deg, transparent 0 4px, #253d2b03 4px 5px);
+    }
+    button, a { font: inherit; -webkit-tap-highlight-color: transparent }
+    button { cursor: pointer }
+    button:disabled { cursor: default }
+    button:focus-visible, a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
+    .icons { position: absolute; width: 0; height: 0; overflow: hidden }
+    .icon { flex: none; width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round }
+    .mast { background: var(--dark); color: var(--sheet) }
+    .wrap { width: min(1320px, calc(100% - clamp(36px, 11vw, 172px))); margin-inline: auto }
+    .mast .wrap { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 12px }
+    .wordmark, .device, .file-action, .panel-title, .primary, .download, .status-heading { display: inline-flex; align-items: center }
+    .wordmark { gap: 11px; font: 700 clamp(20px, 2.4vw, 26px)/1 var(--tech); letter-spacing: -1.8px }
+    .brand-mark { width: 31px; height: 31px; color: var(--lime) }
+    .device { gap: 9px; color: #e1e8dd; font: 12px/1.35 var(--tech); text-align: right }
+    .lamp { display: inline-block; width: 8px; height: 8px; flex: none; background: var(--amber); border-radius: 50% }
+    .device[data-ready="yes"] .lamp { background: var(--lime) }
+    main { padding: clamp(30px, 5.1vh, 56px) 0 36px }
+    .intro { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 24px }
+    h1, h2, p { margin: 0 }
+    h1 { font: 750 clamp(34px, 4vw, 56px)/1.08 var(--sans); letter-spacing: -.06em }
+    .intro p { color: var(--muted); margin: 12px 0 0; font-size: 15px }
+    .file-action { color: var(--ink); background: transparent; border: 1px solid var(--line); gap: 8px; padding: 7px 11px; font-size: 13px; font-weight: 650; white-space: nowrap }
+    .file-action:hover:enabled { border-color: var(--ink); background: var(--sheet) }
+    .file-action:disabled { opacity: .45 }
+    .file-action .icon { width: 16px; height: 16px }
+    .workbench { border: 1px solid var(--ink); background: var(--sheet) }
+    .panels { display: grid; grid-template-areas: "source output"; grid-template-columns: 1fr 1fr }
+    .panel { min-width: 0; display: flex; flex-direction: column }
+    .source-panel { grid-area: source }
+    .output-panel { grid-area: output; border-left: 1px solid var(--ink) }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px clamp(12px, 1.5vw, 22px); min-height: 52px; border-bottom: 1px solid var(--line) }
+    .panel-title { min-width: 0; gap: 9px }
+    .panel-title .icon { color: var(--muted) }
+    h2 { font-size: 16px; line-height: 1.25; font-weight: 750 }
+    .panel-head .file-action { padding: 4px 8px; font-size: 12px }
+    .panel-head .file-action .icon { width: 14px; height: 14px }
+    .format { font: 11px/1.2 var(--tech); letter-spacing: .09em; color: var(--muted) }
+    .board { position: relative; display: grid; place-items: center; isolation: isolate; height: clamp(275px, 42vh, 500px); overflow: hidden; text-align: center }
+    .source-board { background: #e8ebe3; transition: background-color .15s }
+    .output-board { background-color: #fafbf6; background-image: radial-gradient(var(--dots) .85px, transparent .9px); background-size: 15px 15px }
+    .board::before, .board::after { content: ""; position: absolute; pointer-events: none; z-index: 1 }
+    .board::before {
+      inset: 12px auto auto 12px; width: calc(100% - 24px); height: 8px;
+      background: linear-gradient(var(--muted),var(--muted)) left top/8px 1px no-repeat,
+                  linear-gradient(var(--muted),var(--muted)) right top/8px 1px no-repeat;
+      border-left: 1px solid var(--muted); border-right: 1px solid var(--muted); opacity: .55;
+    }
+    .board::after {
+      inset: auto auto 12px 12px; width: calc(100% - 24px); height: 8px;
+      background: linear-gradient(var(--muted),var(--muted)) left bottom/8px 1px no-repeat,
+                  linear-gradient(var(--muted),var(--muted)) right bottom/8px 1px no-repeat;
+      border-left: 1px solid var(--muted); border-right: 1px solid var(--muted); opacity: .55;
+    }
+    .board img { width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: contain; padding: 24px }
+    .source-board[data-drag="yes"] { outline: 3px solid var(--blue); outline-offset: -4px; background-color: var(--wash) }
+    .source-board[data-drag="yes"] img { opacity: .45 }
+    .drop-target { position: absolute; inset: 0; z-index: 2; background: transparent; border: 0 }
+    .drop-target:focus-visible { outline-offset: -5px }
+    .empty { display: grid; justify-items: center; gap: 6px; padding: 22px; pointer-events: none; color: var(--muted) }
+    .empty strong { color: var(--ink); font-size: 16px; font-weight: 650 }
+    .empty small { font-size: 12px }
+    .empty .icon { width: 35px; height: 35px; color: var(--blue); margin-bottom: 8px; stroke-width: 1.25 }
+    .curve { width: 96px; height: 67px; margin-bottom: 4px; color: var(--blue) }
+    .processing .curve path { stroke-dasharray: 10 5; animation: trace 1.5s linear infinite }
+    @keyframes trace { to { stroke-dashoffset: -45 } }
+    .caption { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; min-height: 38px; padding: 9px clamp(12px, 1.5vw, 22px); border-top: 1px solid var(--line); color: var(--muted); font: 12px/1.5 var(--sans) }
+    .caption span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+    .caption span:last-child { font-family: var(--tech); white-space: nowrap }
+    .command { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--ink); padding: 17px clamp(12px, 1.6vw, 24px) }
+    .status { min-width: 0 }
+    .status-heading { gap: 8px; font-size: 14px; font-weight: 700 }
+    .status-mark { width: 9px; height: 9px; border: 1.5px solid var(--muted); border-radius: 50% }
+    .status[data-tone="running"] .status-mark { border: 2px solid var(--line); border-top-color: var(--blue); width: 12px; height: 12px; animation: spin .9s linear infinite }
+    .status[data-tone="done"] .status-mark { background: var(--blue); border-color: var(--blue) }
+    .status[data-tone="error"] .status-mark { background: var(--error); border-color: var(--error) }
+    .status-detail { font-size: 12px; color: var(--muted); overflow-wrap: anywhere }
+    .status[data-tone="error"] .status-detail { color: var(--error) }
+    .actions { display: flex; align-items: center; gap: 10px; flex: none }
+    .usage { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px clamp(15px, 2.8vw, 40px); border-top: 1px solid var(--line); padding: 10px clamp(12px, 1.6vw, 24px); background: #f4f6ef; margin: 0 }
+    .usage div { display: flex; align-items: baseline; gap: 7px }
+    .usage dt { color: var(--muted); font-size: 12px }
+    .usage dd { margin: 0; font: 600 13px/1.3 var(--tech); font-variant-numeric: tabular-nums }
+    .usage div:first-child dd { color: var(--blue); font-size: 20px; letter-spacing: -.04em }
+    .stop { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 9px 19px; background: var(--sheet); border: 1px solid var(--error); color: var(--error); font-size: 15px; font-weight: 700 }
+    .stop:hover:enabled { background: #fbebea }
+    .stop:disabled { border-color: var(--line); color: var(--muted) }
+    .stop-symbol { width: 9px; height: 9px; background: currentColor }
+    .primary, .download { justify-content: center; gap: 8px; min-height: 44px; padding: 9px 19px; font-size: 15px; font-weight: 700; text-decoration: none }
+    .primary { background: var(--blue); color: white; border: 1px solid var(--blue) }
+    .primary:hover:enabled { background: var(--blue-dark) }
+    .primary:disabled { opacity: .46 }
+    .download { background: transparent; border: 1px solid var(--ink); color: var(--ink) }
+    .download:hover { background: var(--paper) }
+    .foot { display: flex; justify-content: space-between; margin-top: 12px; gap: 12px; font-size: 12px; color: var(--muted) }
+    .foot code { font: 11px var(--tech); letter-spacing: .03em }
+    .foot .size { white-space: nowrap }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @media(max-width: 780px) {
+      .wrap { width: calc(100% - 36px) }
+      .board { height: clamp(230px, 36vh, 360px) }
+    }
+    @media(max-width: 620px) {
+      .mast .wrap { height: 56px }
+      .wordmark { font-size: 20px; gap: 7px }
+      .brand-mark { width: 26px; height: 26px }
+      .device { font-size: 10px; max-width: 42%; gap: 5px }
+      main { padding-top: 25px }
+      .intro { align-items: start; margin-bottom: 16px }
+      .intro p { max-width: 21em; margin-top: 9px; font-size: 13px }
+      .intro .file-action { padding: 6px 8px; margin-top: 4px; gap: 4px }
+      .panels { grid-template-columns: minmax(0,1fr); grid-template-areas: "source" "output" }
+      .output-panel { border-left: 0; border-top: 1px solid var(--ink) }
+      .board { height: clamp(194px, 54vw, 300px) }
+      .panel-head { min-height: 43px; padding-block: 8px }
+      .caption { min-height: 29px; padding-block: 5px }
+      .command { align-items: stretch; flex-direction: column; gap: 10px; padding-block: 12px }
+      .actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr }
+      .primary, .download { min-height: 42px; font-size: 14px; padding-inline: 8px }
+      .foot { font-size: 11px }
+      .foot code { font-size: 10px }
+    }
+    @media(prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important } }
+  </style>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="8" cy="9" r="1.6"/><path d="m4 18 5-5 3 3 4-5 5 6"/></symbol>
+    <symbol id="i-path" viewBox="0 0 24 24"><path d="M4 18C11 18 11 6 20 6"/><path d="M5 5h6M13 19h6" stroke-dasharray="2 2"/><rect x="2" y="16" width="4" height="4"/><rect x="18" y="4" width="4" height="4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-example" viewBox="0 0 24 24"><path d="M7 3h13v14M3 7h13v14H3z"/><path d="m4 18 4-5 3 3 3-3"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24"><path d="M3 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+  </svg>
+  <header class="mast"><div class="wrap">
+    <div class="wordmark">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7v9a6 6 0 0 0 12 0v-1a5 5 0 0 1 10 0v9" stroke="currentColor" stroke-width="3.5" fill="none"/><path d="M2 4h6v6H2zm22 17h6v6h-6z" fill="currentColor"/></svg>
+      <span>Unlimited-SVG</span>
+    </div>
+    <div class="device" id="device"><span class="lamp"></span><span id="gpu">正在连接服务</span></div>
+  </div></header>
+  <main class="wrap">
+    <div class="intro"><div><h1>矢量转换台</h1><p>将位图转换为可缩放的 SVG，对照原图查看生成结果。</p></div>
+      <button class="file-action" type="button" id="example"><svg class="icon" aria-hidden="true"><use href="#i-example"/></svg>载入示例</button>
+    </div>
+    <div class="workbench">
+      <div class="panels">
+        <section class="panel source-panel" aria-labelledby="source-title">
+          <div class="panel-head"><div class="panel-title"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg><h2 id="source-title">原图</h2></div>
+            <button class="file-action" type="button" id="choose"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg><span id="choose-label">选择图片</span></button>
+          </div>
+          <div class="board source-board" id="source-board">
+            <div class="empty" id="source-empty"><svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg><strong>拖入一张图片</strong><small>也可以点击此处选择文件</small></div>
+            <img id="source-img" alt="所选原图" hidden>
+            <button id="drop-target" class="drop-target" type="button" aria-label="选择或更换原图"></button>
+          </div>
+          <div class="caption"><span id="source-name">尚未选择图片</span><span id="source-spec"></span></div>
+        </section>
+        <section class="panel output-panel" aria-labelledby="output-title">
+          <div class="panel-head"><div class="panel-title"><svg class="icon" aria-hidden="true"><use href="#i-path"/></svg><h2 id="output-title">矢量结果</h2></div><span class="format">SVG</span></div>
+          <div class="board output-board">
+            <div class="empty" id="output-empty">
+              <svg class="curve" viewBox="0 0 112 74" fill="none" aria-hidden="true">
+                <g stroke="currentColor" stroke-opacity=".46" stroke-dasharray="2 3"><line x1="11" y1="53" x2="40" y2="53"/><line x1="71" y1="19" x2="100" y2="19"/></g>
+                <path d="M11 53C48 53 62 19 100 19" stroke="currentColor" stroke-width="2.1"/>
+                <g fill="var(--sheet)" stroke="currentColor" stroke-width="1.6"><rect x="7.5" y="49.5" width="7" height="7"/><rect x="96.5" y="15.5" width="7" height="7"/><circle cx="40" cy="53" r="2.5"/><circle cx="71" cy="19" r="2.5"/></g>
+              </svg>
+              <strong id="output-message">等待转换</strong><small id="output-tip">生成的 SVG 将在这里显示</small>
+            </div>
+            <img id="live-img" alt="生成中的 SVG 矢量图" hidden>
+            <img id="result-img" alt="生成的 SVG 矢量图" hidden>
+          </div>
+          <div class="caption"><span id="output-name">尚无输出</span><span id="output-time"></span></div>
+        </section>
+      </div>
+      <dl class="usage" id="usage" aria-label="任务 token 用量" hidden>
+        <div><dt>已生成 token</dt><dd id="output-tokens">—</dd></div>
+        <div><dt>输入 token</dt><dd id="input-tokens">—</dd></div>
+        <div><dt>合计 token</dt><dd id="total-tokens">—</dd></div>
+        <div id="limit-metric"><dt>生成上限</dt><dd id="token-limit">—</dd></div>
+      </dl>
+      <div class="command">
+        <div id="status" class="status" role="status" aria-live="polite" aria-atomic="true">
+          <div class="status-heading"><span class="status-mark"></span><span id="status-title">请选择原图</span></div>
+          <div class="status-detail" id="status-detail"></div>
+        </div>
+        <div class="actions">
+          <a class="download" id="download" href="#" download="result.svg" hidden><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>下载 SVG</a>
+          <button class="stop" type="button" id="cancel" hidden><span class="stop-symbol" aria-hidden="true"></span><span id="cancel-label">终止任务</span></button>
+          <button class="primary" type="button" id="run" disabled><span id="run-label">开始转换</span><svg class="icon" aria-hidden="true"><use href="#i-run"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="foot"><span>输入格式&nbsp; <code>PNG / JPEG / WebP / BMP</code></span><span class="size">最大 16 MiB</span></p>
+    <input type="file" id="picker" accept=".png,.jpg,.jpeg,.webp,.bmp,image/png,image/jpeg,image/webp,image/bmp" hidden>
+  </main>
+  <script src="svg-preview.js"></script>
+  <script>
+    'use strict';
+    const el = id => document.getElementById(id);
+    const sessionKey = 'unlimited-svg.studio.job.v1';
+    let input = null;
+    let currentJob = null;
+    let previewUrl = '';
+    let revision = 0;
+    let busy = false;
+    let loading = false;
+    let sourceIsExample = false;
+    let jobState = null;
+    let cancelPending = false;
+    let cancelError = '';
+    let pollEpoch = 0;
+    let pollTimer;
+    let cachePromise;
+    let livePreview = null;
+    let liveImageUrl = '';
+    const tokenFormat = new Intl.NumberFormat('zh-CN');
+
+    function status(title, detail = '', tone = '') {
+      if (el('status-title').textContent !== title) el('status-title').textContent = title;
+      if (el('status-detail').textContent !== detail) el('status-detail').textContent = detail;
+      el('status').dataset.tone = tone;
+    }
+    function isGenerating() { return jobState === 'running' || jobState === 'cancelling'; }
+    function controls() {
+      el('choose').disabled = busy;
+      el('drop-target').disabled = busy;
+      el('example').disabled = busy;
+      el('run').disabled = busy || loading || !input;
+      el('run').hidden = isGenerating();
+      el('cancel').hidden = !isGenerating();
+      el('cancel').disabled = cancelPending || jobState !== 'running';
+      el('cancel-label').textContent = jobState === 'cancelling' ? '正在终止…' : cancelPending ? '正在请求…' : '终止任务';
+      el('choose-label').textContent = input ? '更换图片' : '选择图片';
+      el('run-label').textContent = busy ? '处理中…' : '开始转换';
+    }
+    function updateUsage(result) {
+      function count(value, fallback = '未记录') {
+        return Number.isSafeInteger(value) && value >= 0 ? tokenFormat.format(value) : fallback;
+      }
+      el('usage').hidden = false;
+      el('output-tokens').textContent = count(result.output_tokens);
+      el('input-tokens').textContent = count(result.input_tokens,
+        isGenerating() && result.input_tokens === null ? '待统计' : '未记录');
+      const fullCount = Number.isSafeInteger(result.output_tokens) && Number.isSafeInteger(result.input_tokens);
+      el('total-tokens').textContent = fullCount ? count(result.output_tokens + result.input_tokens)
+        : isGenerating() && result.input_tokens === null && Number.isSafeInteger(result.output_tokens) ? '待统计' : '未记录';
+      el('limit-metric').hidden = !Number.isSafeInteger(result.max_new_tokens);
+      el('token-limit').textContent = count(result.max_new_tokens);
+    }
+    function outputMessage(title, tip, processing = false) {
+      el('result-img').onload = el('result-img').onerror = null;
+      el('result-img').hidden = true;
+      el('result-img').removeAttribute('src');
+      el('download').hidden = true;
+      el('output-empty').hidden = false;
+      el('output-empty').classList.toggle('processing', processing);
+      el('output-message').textContent = title;
+      el('output-tip').textContent = tip;
+      el('output-name').textContent = processing ? '正在生成' : '尚无输出';
+      el('output-time').textContent = '';
+    }
+    function storageGet() {
+      try { return JSON.parse(sessionStorage.getItem(sessionKey)); } catch { return null; }
+    }
+    function storageSet(record) {
+      try {
+        if (record) sessionStorage.setItem(sessionKey, JSON.stringify(record));
+        else sessionStorage.removeItem(sessionKey);
+      } catch { /* The active job can still be used in this page. */ }
+    }
+    function cache() {
+      if (!cachePromise) cachePromise = new Promise((resolve, reject) => {
+        const request = indexedDB.open('unlimited-svg.studio.sources', 1);
+        request.onupgradeneeded = () => request.result.createObjectStore('sources');
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      return cachePromise;
+    }
+    async function sourceRecord(action, id, file) {
+      try {
+        const db = await cache();
+        return await new Promise((resolve, reject) => {
+          const tx = db.transaction('sources', action === 'get' ? 'readonly' : 'readwrite');
+          const store = tx.objectStore('sources');
+          const request = action === 'put' ? store.put(file, id) : action === 'get' ? store.get(id) : store.delete(id);
+          tx.oncomplete = () => resolve(request.result);
+          tx.onabort = () => reject(tx.error);
+          tx.onerror = () => reject(tx.error);
+        });
+      } catch { return null; }
+    }
+    function forgetJob() {
+      stopLivePreview();
+      ++pollEpoch;
+      clearTimeout(pollTimer);
+      if (currentJob) void sourceRecord('delete', currentJob.id);
+      currentJob = null;
+      jobState = null;
+      cancelPending = false;
+      cancelError = '';
+      el('usage').hidden = true;
+      storageSet(null);
+      const location = new URL(window.location.href);
+      if (location.searchParams.has('job') || location.searchParams.has('example')) {
+        location.searchParams.delete('job');
+        location.searchParams.delete('example');
+        history.replaceState(null, '', location);
+      }
+    }
+    function validId(id) { return typeof id === 'string' && /^[A-Za-z0-9_-]{1,200}$/.test(id) }
+    function urlFor(id) { return 'api/jobs/' + encodeURIComponent(id) }
+    function updateJobUrl(record) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('job', record.id);
+      if (record.example) url.searchParams.set('example', '1');
+      else url.searchParams.delete('example');
+      history.replaceState(null, '', url);
+    }
+    function seconds(value) {
+      const n = Math.max(0, Math.floor(Number(value) || 0));
+      return n >= 60 ? Math.floor(n / 60) + ' 分 ' + n % 60 + ' 秒' : n + ' 秒';
+    }
+    async function jsonResponse(response) {
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(body.error || ('服务返回 HTTP ' + response.status));
+      return body;
+    }
+    function showSource(file, url, width, height) {
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      previewUrl = url;
+      input = file;
+      el('source-img').src = url;
+      el('source-img').hidden = false;
+      el('source-empty').hidden = true;
+      el('source-name').textContent = file.name || '原图';
+      el('source-spec').textContent = width + ' × ' + height;
+    }
+    async function decode(file) {
+      if (!file || !file.size) throw new Error('请选择一张有内容的图片。');
+      if (file.size > 16 * 1024 * 1024) throw new Error('文件超过 16 MiB，请选择较小的图片。');
+      const header = new Uint8Array(await file.slice(0, 12).arrayBuffer());
+      const match = (offset, bytes) => bytes.every((v, i) => header[offset + i] === v);
+      const supported = match(0, [137,80,78,71,13,10,26,10]) || match(0, [255,216,255]) ||
+        match(0, [66,77]) || (match(0, [82,73,70,70]) && match(8, [87,69,66,80]));
+      if (!supported) throw new Error('请选择 PNG、JPEG、WebP 或 BMP 图片。');
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.src = url;
+      try {
+        await img.decode();
+        return {url, width: img.naturalWidth, height: img.naturalHeight};
+      } catch {
+        URL.revokeObjectURL(url);
+        throw new Error('无法读取图片，请重新导出后再试。');
+      }
+    }
+    async function loadSource(fileOrPromise, token, example = false) {
+      loading = true;
+      controls();
+      try {
+        const file = await fileOrPromise;
+        const meta = await decode(file);
+        if (token !== revision) { URL.revokeObjectURL(meta.url); return; }
+        forgetJob();
+        sourceIsExample = example;
+        showSource(file, meta.url, meta.width, meta.height);
+        outputMessage('等待转换', '生成的 SVG 将在这里显示');
+        status('原图已就绪', '可以开始转换，也可以更换图片。');
+      } catch (error) {
+        if (token === revision) status('图片未载入', error.message, 'error');
+      } finally {
+        if (token === revision) { loading = false; controls(); }
+      }
+    }
+    function select(file) {
+      if (!busy && file) void loadSource(file, ++revision);
+    }
+    async function fetchExample() {
+      const response = await fetch('example.png');
+      if (!response.ok) throw new Error('示例暂时无法载入，请选择自己的图片。');
+      return new File([await response.blob()], 'example.png', {type: 'image/png'});
+    }
+    function loadExample() { if (!busy) void loadSource(fetchExample(), ++revision, true); }
+    el('choose').onclick = el('drop-target').onclick = () => el('picker').click();
+    el('picker').onchange = event => { select(event.target.files[0]); event.target.value = ''; };
+    el('example').onclick = loadExample;
+    const board = el('source-board');
+    let dragDepth = 0;
+    board.ondragenter = event => { event.preventDefault(); dragDepth++; if (!busy) board.dataset.drag = 'yes'; };
+    board.ondragover = event => { event.preventDefault(); event.dataTransfer.dropEffect = busy ? 'none' : 'copy'; };
+    board.ondragleave = () => { if (--dragDepth <= 0) { dragDepth = 0; board.dataset.drag = ''; } };
+    board.ondrop = event => {
+      event.preventDefault();
+      dragDepth = 0;
+      board.dataset.drag = '';
+      select(event.dataTransfer.files[0]);
+    };
+    function clearLiveImage() {
+      if (!liveImageUrl) return;
+      const img = el('live-img');
+      img.hidden = true;
+      img.removeAttribute('src');
+      URL.revokeObjectURL(liveImageUrl);
+      liveImageUrl = '';
+    }
+    function stopLivePreview(keepImage = false) {
+      const session = livePreview;
+      livePreview = null;
+      if (session) {
+        session.controller.abort();
+        clearTimeout(session.retryTimer);
+        clearTimeout(session.drawTimer);
+        if (session.pendingImage) session.pendingImage.removeAttribute('src');
+      }
+      if (!keepImage) clearLiveImage();
+    }
+    function schedulePreview(session) {
+      session.dirty = true;
+      if (session.drawTimer || session.drawing) return;
+      const delay = Math.max(0, session.lastDraw + 100 - performance.now());
+      session.drawTimer = setTimeout(() => drawPreview(session), delay);
+    }
+    async function drawPreview(session) {
+      if (livePreview !== session) return;
+      session.drawTimer = 0;
+      session.dirty = false;
+      session.drawing = true;
+      session.lastDraw = performance.now();
+      const parser = session.parser;
+      let frameUrl;
+      try {
+        const root = parser.snapshot(session.text);
+        if (!root) return;
+        attachPen(root);
+        const svg = new XMLSerializer().serializeToString(root);
+        frameUrl = URL.createObjectURL(new Blob([svg], {type: 'image/svg+xml'}));
+        const img = new Image();
+        session.pendingImage = img;
+        img.id = 'live-img';
+        img.alt = '生成中的 SVG 矢量图';
+        img.src = frameUrl;
+        await img.decode();
+        if (livePreview !== session || session.parser !== parser) return;
+        el('live-img').replaceWith(img);
+        el('output-empty').hidden = true;
+        el('output-name').textContent = '实时绘制预览';
+        if (liveImageUrl) URL.revokeObjectURL(liveImageUrl);
+        liveImageUrl = frameUrl;
+        frameUrl = null;
+      } catch {
+        // Keep the last decoded frame while the model completes the next shape.
+      } finally {
+        if (frameUrl) URL.revokeObjectURL(frameUrl);
+        session.pendingImage = null;
+        session.drawing = false;
+        if (session.dirty && livePreview === session) schedulePreview(session);
+      }
+    }
+    function receivePreviewLine(session, line) {
+      if (!line.trim()) return;
+      const record = JSON.parse(line);
+      if (typeof record.reset === 'string' && record.reset !== session.text) {
+        if (!record.reset.startsWith(session.text)) {
+          session.parser = new StreamingSVG();
+          clearLiveImage();
+          outputMessage('正在生成矢量图', '等待下一笔', true);
+        }
+        session.text = record.reset;
+        schedulePreview(session);
+      }
+      if (typeof record.text === 'string' && record.text) {
+        session.text += record.text;
+        schedulePreview(session);
+      }
+      if (record.end === true) session.ended = true;
+    }
+    async function readPreview(session) {
+      const signal = session.controller.signal;
+      let reader;
+      try {
+        const response = await fetch(urlFor(session.id) + '/stream', {cache: 'no-store', signal});
+        if (!response.ok) throw new Error('预览连接中断');
+        reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+        let pending = '';
+        while (!signal.aborted && !session.ended) {
+          const {done, value} = await reader.read();
+          if (signal.aborted) break;
+          if (done) {
+            receivePreviewLine(session, pending);
+            break;
+          }
+          const lines = (pending + value).split('\n');
+          pending = lines.pop();
+          for (const line of lines) {
+            receivePreviewLine(session, line);
+            if (session.ended) break;
+          }
+        }
+      } catch {
+        // A new connection receives the current prefix. Job status uses its own poll.
+      } finally {
+        if (reader) await reader.cancel().catch(() => {});
+        if (!signal.aborted && !session.ended) {
+          session.retryTimer = setTimeout(() => readPreview(session), 1000);
+        }
+      }
+    }
+    function startLivePreview(id) {
+      if (livePreview?.id === id || typeof StreamingSVG !== 'function') return;
+      stopLivePreview();
+      livePreview = {
+        id, controller: new AbortController(), parser: new StreamingSVG(), text: '',
+        dirty: false, drawing: false, drawTimer: 0, retryTimer: 0, lastDraw: -100, ended: false
+      };
+      void readPreview(livePreview);
+    }
+    function showResult() {
+      const {id, name} = currentJob;
+      const base = urlFor(id) + '/result.svg';
+      const filename = (name || 'result').replace(/\.[^.]+$/, '') + '.svg';
+      const img = el('result-img');
+      img.onload = () => {
+        if (currentJob?.id === id) { img.hidden = false; el('output-empty').hidden = true; }
+      };
+      img.onerror = () => {
+        if (currentJob?.id === id) {
+          el('output-message').textContent = '预览未载入';
+          el('output-tip').textContent = '可下载 SVG 查看结果';
+        }
+      };
+      el('output-empty').classList.remove('processing');
+      el('output-empty').hidden = false;
+      el('output-message').textContent = '正在载入预览';
+      el('output-tip').textContent = '';
+      img.src = base;
+      el('output-name').textContent = filename;
+      el('download').href = base + '?download=1';
+      el('download').download = filename;
+      el('download').hidden = false;
+    }
+    function applyJob(result) {
+      if (!['running', 'cancelling', 'cancelled', 'done', 'error'].includes(result.state)) {
+        throw new Error('暂时无法读取任务状态。');
+      }
+      if (jobState === 'cancelling' && result.state === 'running') return;
+      const changed = jobState !== result.state;
+      jobState = result.state;
+      busy = isGenerating();
+      if (!busy) { cancelPending = false; cancelError = ''; }
+      updateUsage(result);
+      const live = jobState === 'running' && result.live_preview === true;
+      const hadLiveImage = Boolean(liveImageUrl);
+      if (!live) stopLivePreview(['cancelling', 'cancelled', 'error'].includes(jobState));
+      if (jobState === 'running') {
+        if (changed || (hadLiveImage && !live)) outputMessage('正在生成矢量图', '模型正在处理原图', true);
+        if (live) startLivePreview(currentJob.id);
+        status(cancelPending ? '正在发送终止请求' : '正在转换', cancelError, 'running');
+      } else if (jobState === 'cancelling') {
+        if (changed && !hadLiveImage) outputMessage('正在终止任务', '等待生成停止', true);
+        el('output-name').textContent = '正在终止';
+        status('正在终止任务', '', 'running');
+      } else if (jobState === 'cancelled') {
+        if (!hadLiveImage) outputMessage('任务已终止', '可以重新转换或更换原图');
+        el('output-name').textContent = hadLiveImage ? '任务已终止 · 仅显示部分预览' : '任务已终止';
+        status('任务已终止');
+      } else if (jobState === 'done') {
+        showResult();
+        status('转换完成', '', 'done');
+      } else {
+        if (hadLiveImage) el('output-name').textContent = '转换失败 · 仅显示部分预览';
+        else outputMessage('转换未完成', '查看下方任务详情后重试');
+        status('转换失败', result.error || '可使用当前原图重试。', 'error');
+      }
+      el('output-time').textContent = (busy ? '已用 ' : '用时 ') + seconds(result.elapsed);
+      controls();
+    }
+    async function poll(id, epoch = pollEpoch) {
+      const active = () => currentJob?.id === id && pollEpoch === epoch;
+      if (!active()) return;
+      try {
+        const response = await fetch(urlFor(id), {cache: 'no-store', signal: AbortSignal.timeout(10000)});
+        if (!active()) return;
+        if (response.status === 404 || response.status === 410) {
+          forgetJob();
+          busy = false;
+          controls();
+          outputMessage('任务已过期', '重新转换即可生成新结果');
+          status('任务已过期', input ? '可使用当前原图重新转换。' : '请选择原图后重新转换。', 'error');
+          return;
+        }
+        const result = await jsonResponse(response);
+        if (!active()) return;
+        applyJob(result);
+        if (!busy) return;
+      } catch {
+        if (!active()) return;
+        status('正在重新连接', cancelError || '连接恢复后会自动显示任务进度。', 'running');
+      }
+      if (active()) pollTimer = setTimeout(() => poll(id, epoch), 1000);
+    }
+    el('cancel').onclick = async () => {
+      if (jobState !== 'running' || cancelPending || !currentJob) return;
+      const record = currentJob;
+      cancelPending = true;
+      cancelError = '';
+      controls();
+      status('正在发送终止请求', '', 'running');
+      try {
+        const result = await jsonResponse(await fetch(urlFor(record.id) + '/cancel', {
+          method: 'POST', mode: 'same-origin', signal: AbortSignal.timeout(10000)
+        }));
+        if (currentJob !== record || !isGenerating()) return;
+        if (result.id !== record.id) throw new Error('任务编号不匹配。');
+        cancelPending = false;
+        // A GET may have already observed this acknowledgement and newer counters.
+        if (jobState === 'cancelling' && (result.state === 'cancelling' || result.state === 'running')) {
+          controls();
+          return;
+        }
+        applyJob(result);
+        ++pollEpoch;
+        clearTimeout(pollTimer);
+        if (busy) void poll(record.id);
+      } catch {
+        if (currentJob !== record || !isGenerating()) return;
+        cancelPending = false;
+        if (jobState === 'running') {
+          cancelError = '终止请求未确认，可再次点击「终止任务」。';
+          status('正在转换', cancelError, 'running');
+        }
+        controls();
+      }
+    };
+    el('run').onclick = async () => {
+      if (!input || busy || loading) return;
+      busy = true;
+      controls();
+      status('正在提交原图', '', 'running');
+      try {
+        const result = await jsonResponse(await fetch('api/jobs', {
+          method: 'POST', headers: {'Content-Type': 'application/octet-stream'}, body: input
+        }));
+        if (!validId(result.id)) throw new Error('服务未返回有效的任务编号，请重试。');
+        forgetJob();
+        currentJob = {id: result.id, name: input.name, example: sourceIsExample};
+        storageSet(currentJob);
+        updateJobUrl(currentJob);
+        void sourceRecord('put', result.id, input);
+        applyJob(result);
+        if (busy) void poll(result.id);
+      } catch (error) {
+        busy = false;
+        controls();
+        status('任务提交失败', error instanceof TypeError ? '无法连接转换服务，请稍后重试。' : error.message, 'error');
+      }
+    };
+    async function restore(record) {
+      busy = true;
+      currentJob = record;
+      controls();
+      outputMessage('正在恢复任务', '正在查询现有任务的状态', true);
+      status('正在恢复任务', record.name || '', 'running');
+      void poll(record.id);
+      const token = revision;
+      const file = record.example ? await fetchExample().catch(() => null) : await sourceRecord('get', record.id);
+      if (token !== revision || (currentJob && currentJob.id !== record.id)) return;
+      if (!file) { el('source-name').textContent = record.name || '原图'; return; }
+      try {
+        const meta = await decode(file);
+        if (token !== revision || (currentJob && currentJob.id !== record.id)) { URL.revokeObjectURL(meta.url); return; }
+        sourceIsExample = Boolean(record.example);
+        showSource(file, meta.url, meta.width, meta.height);
+        controls();
+      } catch { el('source-name').textContent = record.name || '原图'; }
+    }
+    async function health() {
+      try {
+        const response = await fetch('api/health', {cache: 'no-store'});
+        const info = await jsonResponse(response);
+        el('gpu').textContent = info.gpu || '服务已连接';
+        el('device').dataset.ready = 'yes';
+      } catch {
+        el('gpu').textContent = '服务未连接';
+        el('device').dataset.ready = '';
+      }
+    }
+    const saved = storageGet();
+    const params = new URLSearchParams(window.location.search);
+    const linkedId = params.get('job');
+    if (linkedId && /^[a-f0-9]{32}$/.test(linkedId)) {
+      const example = params.get('example') === '1' || Boolean(saved?.id === linkedId && saved.example);
+      const record = {id: linkedId, example, name: example ? 'example.png' : saved?.id === linkedId ? saved.name : ''};
+      storageSet(record);
+      void restore(record);
+    } else if (validId(saved?.id)) void restore(saved);
+    else loadExample();
+    void health();
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) void health(); });
+  </script>
+</body>
+</html>
