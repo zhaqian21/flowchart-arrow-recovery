@@ -1,0 +1,30 @@
+[
+  {
+    "source": "graphviz_193",
+    "path_sha256": "39af3f05665fc1042a49c915fe857771324a18b06a9516e523abe6fdaa497459",
+    "status": "correct_new",
+    "reference_edge": "edge5",
+    "note": "Spatial review of the original PNG: the new source lies on the lower-left border of the Wallet Management ellipse (prediction node-8, Web Materials). The purple dashed shaft continues through the manages real estate annotation and ends at the unchanged original arrowhead on Consensus Mechanism Development (prediction node-25, OpenShift Builds Export). Reference edge5 is N0->N1; the prior false source node-2 lies on the annotation rather than a node. The full shaft is missing from the original prediction. This is an actual added reattachment, not a suppressed wrong edge.",
+    "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+    "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+    "source_id": "node-8",
+    "target_id": "node-25",
+    "prior_source_id": "node-2",
+    "source_original_label": "Wallet Management",
+    "target_original_label": "Consensus Mechanism Development",
+    "review_crop_native": [
+      6805,
+      344,
+      8184,
+      682
+    ],
+    "original_crop": "graphviz_193-original-crop.png",
+    "overlay": "graphviz_193-reconnection-crop.png",
+    "overlay_legend": {
+      "green": "reconnected source",
+      "red": "prior false source on annotation",
+      "blue": "unchanged original arrowhead",
+      "magenta": "emitted path over the native PNG"
+    }
+  }
+]

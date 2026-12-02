@@ -24,6 +24,8 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 `--endpoint-recheck` 在笔画去重后核验原图局部边界，并在有反证时释放局部框遮罩、追踪替代端点。新样式合成留出的正确补边从 6/12 提高到 9/12；三张已知真实输出中，3 条正确补边全部保留，剩余错连进入待判定，尚未自动改接。该开关默认关闭，并区分真正改接与仅抑制错误新增。[局部端点重判的证据与评测](experiments/local-endpoints/README.md)
 
+额外开启 `--endpoint-search` 后，源框证据未知也会进入局部候选搜索。改接仍需新源端口、原箭身和原箭尖支持，并比较争议框处的实测穿越笔画与独立入边箭尖。该开关与 `--extraction native --stroke-dedup --endpoint-recheck` 一起使用，默认关闭。[待定端点搜索的 CPU 回归与实际改接统计](experiments/endpoint-search/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：
