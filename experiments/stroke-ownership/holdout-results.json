@@ -1,0 +1,542 @@
+{
+  "manifest_sha256": "ff0ce4068854c7183120fe8f63ed42c36fc414f4545efba397e29a65c4c24e4d",
+  "method_source_sha256": {
+    "recover_arrows": "78764b5898ee51f8d94004b14b223f8c1fe5094fe89fffe43d96f6769b9af6ff",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "summary": {
+    "baseline": {
+      "diagrams": 9,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0,
+      "pending": 0
+    },
+    "ownership": {
+      "diagrams": 9,
+      "correct_edges": 2,
+      "reaches_both_nodes": 3,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0,
+      "pending": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_320.dot",
+      "target": [
+        "Glacial Seismology",
+        "Seismic Hazard Assessment"
+      ],
+      "layout_sha256": "dc35833376a148000f7ac1759b38c40e381bca228d4c34d7709d4b20a92f95d9",
+      "input_sha256": "b78031da37102b2b34c1047ab81c7089f02283083b60b699c921f85b3ef8acd9",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "d7483ad32c9df41d09ae8b6b81a217d9e5bc35b05d202887205b81cd5c97f24d",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "767a626a3bd19215b5a7e527d864fc94f6d69cc2b4a05930504197ee870d6435"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "d7483ad32c9df41d09ae8b6b81a217d9e5bc35b05d202887205b81cd5c97f24d",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "767a626a3bd19215b5a7e527d864fc94f6d69cc2b4a05930504197ee870d6435"
+        }
+      }
+    },
+    {
+      "source": "graphviz_210.dot",
+      "target": [
+        "Edge_to_Cloud Integration",
+        "Cloud Architecture Design"
+      ],
+      "layout_sha256": "891b10211b147bb9cd74c475c486089a187fa9a5936cc7c31b95f79a7676012c",
+      "input_sha256": "effc3b463c6f31b63c6039e4b549939ff6a993c79325f562f44cdaf51bb72611",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7003e92037c561c7be4fab585fd141474f7f0e31aa0b1d452bacb70211d928d9",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "72f23b3f33b94c92ff2dac3bc280949865c36cc3b4cbf9589a4459fdc3f41863"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7003e92037c561c7be4fab585fd141474f7f0e31aa0b1d452bacb70211d928d9",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "72f23b3f33b94c92ff2dac3bc280949865c36cc3b4cbf9589a4459fdc3f41863"
+        }
+      }
+    },
+    {
+      "source": "graphviz_112.dot",
+      "target": [
+        "Marine Research",
+        "Ballast Water Management"
+      ],
+      "layout_sha256": "c76114de41a47e2505e3e47c4764e4dfa6321a8b154e6d233c4c8c13e5181a92",
+      "input_sha256": "2748ae33f490f87e5b1abab0601af6a1eb6c2249e83ca8c2cb7068b7aeafae05",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7454675a9fe719500e069bac714e7f1022dd1afae71b33f33b16a445058dc13e",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f323b90cf343a95b818d1eb1ab33ad57e16628859f2be72d0eec51cb6214f8b6"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7454675a9fe719500e069bac714e7f1022dd1afae71b33f33b16a445058dc13e",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f323b90cf343a95b818d1eb1ab33ad57e16628859f2be72d0eec51cb6214f8b6"
+        }
+      }
+    },
+    {
+      "source": "graphviz_62.dot",
+      "target": [
+        "Claim Adjustment",
+        "Investment Management for Reserves"
+      ],
+      "layout_sha256": "e109d2afad475ddcd7aad42355f9fa1cf58f8c20f0fa8520b755f342d5ebd482",
+      "input_sha256": "80007d5228f6e6cf5d62b18b6df9ffe3a2a8457a87fbaa4723290ab9dba91ea5",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "185dd68ec31e3eba2e7343d8e8147c3ca2a10cdef760e90481f358d4db7aa15b",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "71fd635580fdd1a3d1b9a544bd6f0b404279236ebe5ea76e644d8e4a344c9a78"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "185dd68ec31e3eba2e7343d8e8147c3ca2a10cdef760e90481f358d4db7aa15b",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "71fd635580fdd1a3d1b9a544bd6f0b404279236ebe5ea76e644d8e4a344c9a78"
+        }
+      }
+    },
+    {
+      "source": "graphviz_95.dot",
+      "target": [
+        "Trend Research",
+        "Design Sketching"
+      ],
+      "layout_sha256": "958120a89b5aae802ee511d77718d971cda5e1a8ea758240639e9a52aaba3cc0",
+      "input_sha256": "adc841834a5f59723ad01cff40111abbbba23aef93d2162b250572b7df36b1e1",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7e811b77931f5a95ec3d500dca287ec7795c89ade75f55d40a6ed755c4dfdb7a",
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f0886f3078a7d388d533f13a8811e8b42c735da2349562d6b8fccc24800b0820"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "7e811b77931f5a95ec3d500dca287ec7795c89ade75f55d40a6ed755c4dfdb7a",
+          "recovered": false,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "f0886f3078a7d388d533f13a8811e8b42c735da2349562d6b8fccc24800b0820"
+        }
+      }
+    },
+    {
+      "source": "graphviz_68.dot",
+      "target": [
+        "Automated Vacuum Cleaning",
+        "Window Sensor Monitoring"
+      ],
+      "layout_sha256": "a7138061b258909681bcd946c9de34a834c2cbaea77929508a47310b3ad59e78",
+      "input_sha256": "0750c74fa130d0bcaa4fd2850ffa91662a967ae4e6d578dbc0d835bd0636d0aa",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "a74ba7655f3d2d48ba28a9afc24fe6ba4e0ad016369aae0618ce278b7dc54ce7",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "79fa36977c4b5e41a42da89e73d87af0e3ea22a0d414624f1c52e8caf25ed3ed"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "a74ba7655f3d2d48ba28a9afc24fe6ba4e0ad016369aae0618ce278b7dc54ce7",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "79fa36977c4b5e41a42da89e73d87af0e3ea22a0d414624f1c52e8caf25ed3ed"
+        }
+      }
+    },
+    {
+      "source": "graphviz_10.dot",
+      "target": [
+        "Timetable Scheduling",
+        "Advisory Committee Meeting"
+      ],
+      "layout_sha256": "1054ff55022f96f90c8d522602a86241e3a8d5a1886af627c4223c182f7d7093",
+      "input_sha256": "893436000bdaea497d23dfe6fc5920e0a6a4af4da3b89b4f3ec2a8678bf026c1",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Timetable Scheduling",
+              "Advisory Committee Meeting"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2feb9d9ea6361930a5d93feaa3cdb4d2179aa628495417db65d3616a86213f06",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "586dad943ef4a32777cc550fe17612de301c59ba6e622114f42c1c453732a56c"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [
+            [
+              "Timetable Scheduling",
+              "Advisory Committee Meeting"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "2feb9d9ea6361930a5d93feaa3cdb4d2179aa628495417db65d3616a86213f06",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "586dad943ef4a32777cc550fe17612de301c59ba6e622114f42c1c453732a56c"
+        }
+      }
+    },
+    {
+      "source": "graphviz_221.dot",
+      "target": [
+        "Enclosure Design",
+        "Thermal Management"
+      ],
+      "layout_sha256": "8578c3f939140b1f938488944ad7a8e3d74456eaba3f122349257cf39dbbf5c1",
+      "input_sha256": "85ec60ee82a58f24b98b6336ab69f10445a32868afd1fa6e4bd538f0179c1405",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Enclosure Design",
+              "Thermal Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "53847ba1437fb83010b1e4804f64a816dc7afa509aae9d5097b4528baec34aae",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "735e4e4323584f4a5bb0f68350040c14b31d3a9572109c9a7d86eb9dffcfd044"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [
+            [
+              "Enclosure Design",
+              "Thermal Management"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "53847ba1437fb83010b1e4804f64a816dc7afa509aae9d5097b4528baec34aae",
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "735e4e4323584f4a5bb0f68350040c14b31d3a9572109c9a7d86eb9dffcfd044"
+        }
+      }
+    },
+    {
+      "source": "graphviz_139.dot",
+      "target": [
+        "Child Psychology Application",
+        "Curriculum Planning"
+      ],
+      "layout_sha256": "24bb345189d1709970024926aa1a0139bf6c7a765d30b759a1befdb1734c64bc",
+      "input_sha256": "3e1e29a47c22cb06e6b44105e808dd3d271c2845a965a68c68ef0d19729664f6",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "168a03fbcd0f705a32dcca7ed7b5d233c29fae89d37bf67ccc00f2430da59dab",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "06a504456579fc70ae372ae9b5806a4d25910c244d8b91585279edbdfb78a871"
+        }
+      },
+      "ownership": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "168a03fbcd0f705a32dcca7ed7b5d233c29fae89d37bf67ccc00f2430da59dab",
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "pending": 0,
+          "prediction_sha256": "06a504456579fc70ae372ae9b5806a4d25910c244d8b91585279edbdfb78a871"
+        }
+      }
+    }
+  ],
+  "method_commit": "8d8afeed67c872ecd749485d0a18d80d8ca08ddb"
+}

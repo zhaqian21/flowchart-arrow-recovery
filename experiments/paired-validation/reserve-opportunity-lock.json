@@ -1,0 +1,26 @@
+{
+  "stage": "reserve_old_only_locked",
+  "recorded_utc": "2026-12-02T06:02:03.172062+00:00",
+  "freeze_lock": "894c9b8fb9cf8b2d102656932a28549898441120221168521f331ed3e4e55998",
+  "old_execution_sha256": {
+    "primary": "3f2a246efdc6d4ac94ac3a8a56bba8b78bba710802260879049a725ce3e44640",
+    "reserve": "bf57539e8c4d5aee527ee7b49b882f1a8b19bb78a5386b2a62f74ac5b145b8d1"
+  },
+  "reserve_archive_sha256": "a9475326ffc15c330d0d364bfc8e669993057295636a7073afd955c237ec2723",
+  "reserve_annotation_sha256": "87f210da77b890ae4b486c654b2c8a0b8cad5c33390633922cd98a4edb5df4ae",
+  "reserve_old_states": {
+    "ran": 60
+  },
+  "old_route_outcomes": {
+    "orientation": 44,
+    "added": 5,
+    "duplicate": 2
+  },
+  "review_filename": "reserve-old-review.json",
+  "review_sha256": "8472ce8f5ea8e700a18a6857e5747d293e8da83befb27ada3da1ddf1580a8482",
+  "opportunity_count": 0,
+  "opportunities": [],
+  "new_endpoint_search_started": false,
+  "reference_frozen_commit": "93c987f",
+  "rule": "Wrong or deferred source, traceable missing directed reference edge and both true nodes present in the original prediction. Count each reference edge once."
+}

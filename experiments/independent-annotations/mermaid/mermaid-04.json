@@ -1,0 +1,659 @@
+{
+ "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_15.mmd",
+ "batch": "primary",
+ "image_sha256": "e5210af55c9acb81edb804dc76e8369c7c31810f0f81fd979b6e377b96df05bc",
+ "size": [
+  3968,
+  330
+ ],
+ "coordinates": "original PNG pixels, origin upper left",
+ "nodes": [
+  {
+   "id": "N0",
+   "text": "Warehouse Management",
+   "native_bbox": [
+    15.0,
+    132.0,
+    350.0,
+    194.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N1",
+   "text": "Affiliate Marketing",
+   "native_bbox": [
+    437.0,
+    16.0,
+    733.0,
+    311.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N2",
+   "text": "Package Return",
+   "native_bbox": [
+    925.0,
+    65.0,
+    1162.0,
+    151.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N3",
+   "text": "Delivery Tracking",
+   "native_bbox": [
+    1249.0,
+    77.0,
+    1490.0,
+    139.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N4",
+   "text": "Wishlist Management",
+   "native_bbox": [
+    1577.0,
+    65.0,
+    1877.0,
+    151.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N5",
+   "text": "Data Analytics Reporting",
+   "native_bbox": [
+    1977.0,
+    132.0,
+    2289.0,
+    194.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N6",
+   "text": "Shipment",
+   "native_bbox": [
+    2435.0,
+    120.0,
+    2594.0,
+    206.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N7",
+   "text": "Invoice Generation",
+   "native_bbox": [
+    2747.0,
+    120.0,
+    3066.0,
+    206.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N8",
+   "text": "Marketing Campaign Launch",
+   "native_bbox": [
+    3153.0,
+    100.0,
+    3531.0,
+    226.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N9",
+   "text": "Fraud Detection",
+   "native_bbox": [
+    3710.0,
+    132.0,
+    3936.0,
+    194.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.902,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    435,
+    164
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      349.9,
+      162.5
+     ],
+     [
+      433.4,
+      164.2
+     ],
+     [
+      435.0,
+      164.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 0.535,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    0.636,
+    0.0,
+    0.0,
+    0.0,
+    0.7,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.2,
+   "tip_template_correlation": 0.871,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    923,
+    108
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      711.8,
+      135.8
+     ],
+     [
+      781.0,
+      119.8
+     ],
+     [
+      827.1,
+      112.7
+     ],
+     [
+      871.3,
+      109.2
+     ],
+     [
+      923.0,
+      108.6
+     ],
+     [
+      923.0,
+      108.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 4.0,
+   "tip_template_correlation": 0.853,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1246,
+    108
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1162.4,
+      107.5
+     ],
+     [
+      1246.0,
+      108.5
+     ],
+     [
+      1246.0,
+      108.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.0,
+   "tip_template_correlation": 0.905,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    1574,
+    108
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1490.3,
+      107.5
+     ],
+     [
+      1574.0,
+      108.5
+     ],
+     [
+      1574.0,
+      108.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.941,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.7
+   ],
+   "tip_to_native_ink_px": 16.79,
+   "tip_template_correlation": 0.623,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    2006,
+    129
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1879.4,
+      107.7
+     ],
+     [
+      1905.0,
+      108.6
+     ],
+     [
+      1933.8,
+      112.2
+     ],
+     [
+      2006.0,
+      129.0
+     ],
+     [
+      2006.0,
+      129.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 0.7,
+   "native_ink_supported_by_section": [
+    0.8,
+    1.0,
+    0.2,
+    0.5,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.729,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    2434,
+    163
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2290.6,
+      163.3
+     ],
+     [
+      2433.9,
+      163.5
+     ],
+     [
+      2434.0,
+      163.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.581,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.727,
+    0.0,
+    0.0,
+    0.7,
+    1.0
+   ],
+   "tip_to_native_ink_px": 4.0,
+   "tip_template_correlation": 0.91,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    2744,
+    163
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2593.9,
+      162.5
+     ],
+     [
+      2744.0,
+      163.6
+     ],
+     [
+      2744.0,
+      163.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.0,
+   "tip_template_correlation": 0.861,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    3150,
+    163
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3066.6,
+      162.4
+     ],
+     [
+      3150.0,
+      162.9
+     ],
+     [
+      3150.0,
+      163.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N8->N9",
+   "source": "N8",
+   "target": "N9",
+   "dashed": true,
+   "color_rgb": [
+    161,
+    215,
+    205
+   ],
+   "native_ink_supported_fraction": 0.507,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.583,
+    0.0,
+    0.0,
+    0.455,
+    1.0
+   ],
+   "tip_to_native_ink_px": 4.0,
+   "tip_template_correlation": 0.926,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    3708,
+    163
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3531.4,
+      162.9
+     ],
+     [
+      3708.0,
+      163.5
+     ],
+     [
+      3708.0,
+      163.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N1->N5",
+   "source": "N1",
+   "target": "N5",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    204,
+    128
+   ],
+   "native_ink_supported_fraction": 0.961,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    0.908,
+    0.785,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 9.39,
+   "tip_template_correlation": 0.725,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    2008,
+    197
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      710.2,
+      190.8
+     ],
+     [
+      764.6,
+      202.2
+     ],
+     [
+      829.0,
+      211.2
+     ],
+     [
+      889.3,
+      215.6
+     ],
+     [
+      967.3,
+      217.5
+     ],
+     [
+      1040.3,
+      216.6
+     ],
+     [
+      1247.2,
+      217.5
+     ],
+     [
+      1374.9,
+      215.6
+     ],
+     [
+      1419.5,
+      217.5
+     ],
+     [
+      1814.8,
+      217.2
+     ],
+     [
+      1888.1,
+      215.1
+     ],
+     [
+      1928.4,
+      211.5
+     ],
+     [
+      1976.9,
+      204.6
+     ],
+     [
+      2008.1,
+      197.5
+     ],
+     [
+      2008.0,
+      197.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "review_status": "native_png_reference_reviewed_before_model_generation",
+ "review_method": "Source topology aided identity assignment. All original PNG overviews, arrow-tip crops and proposed intersection crops reviewed visually with registered node IDs. Colors, route and marker positions were measured against native pixels. Approximate path vertices include interpolation across printed dash gaps and edge labels.",
+ "reviewer": "Codex vision-assisted source/reference annotation",
+ "coordinate_accuracy": "Node boxes enclose matched fill components; compound shapes can extend beyond the measured fill. Paths describe approximate centerlines. Tip and crossing locations are pixel estimates.",
+ "review_note": "Left-to-right logistics chain with a lower bypass from Affiliate Marketing to Data Analytics Reporting. The bypass rejoins at the box boundary.",
+ "excluded_intersections": []
+}

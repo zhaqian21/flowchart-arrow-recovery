@@ -1,0 +1,195 @@
+{
+  "review_type": "Single AI-assisted inspection of native reference, original prediction, and old-only SVG geometry; pending independent review.",
+  "decisions": [
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_182.dot",
+      "decision": 0,
+      "reference_edge": "N5->N6",
+      "opportunity": false,
+      "old_geometric_source": "N5",
+      "correct_source_in_prediction": "node-2",
+      "correct_target_in_prediction": "node-9",
+      "reason": "原图从 Predictive Analytics 的右边缘斜向下，进入 Marketing Campaign Analysis 的上边缘。缓存中的长虚线越过该端口；旧版补线从对应矩形出发，指向目标椭圆。",
+      "relation_missing_from_raw": true,
+      "raw_edge_already_correct": false,
+      "verdict": "correct_source",
+      "old_action": "keep",
+      "old_outcome": "added",
+      "old_endpoints": {
+        "source_id": "node-2",
+        "target_id": "node-9"
+      },
+      "annotation_sha256": "110e9f41072e59c81a1b0ebafe528bf2f8c8331fc6c8423157c0ee3fa31dc21a",
+      "raw_svg_sha256": "b45d9c3be825fd020de256d91b63fd68330f44b2db8c15f492c15a122b2f2efa",
+      "old_svg_sha256": "98b8674a29df9ee1dfff30e0321c4f87fa5c81e2802d6d735f3026cdd567674d",
+      "source_evidence": "supported",
+      "target_evidence": "supported",
+      "path_sha256": "ab28248fdd2fa8270a9934808b7a7ffc5fb661653a7f192ec84067ef43867a3b",
+      "d": "M395.000,509.296 L398.436,509.840 L399.943,510.111 L401.501,510.387 L403.009,510.540 L404.385,510.763 L405.892,511.025 L407.335,511.239 L408.845,511.430 L410.168,511.662 L411.856,511.947 L413.085,512.121 L414.595,512.334 L416.139,512.596 L417.649,512.809 L419.050,513.001 L420.557,513.272 L424.000,514.000",
+      "arrowhead": "url(#raster-arrow-tip-6)",
+      "reference_source": "N5",
+      "reference_target": "N6",
+      "native_tip": [
+        2288.13,
+        70.63
+      ],
+      "review_view": "reserve-review-views/9c41e59384-0.png"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+      "decision": 0,
+      "reference_edge": "nest1_0->nest1_1",
+      "opportunity": false,
+      "old_geometric_source": "nest1_0",
+      "correct_source_in_prediction": "node-168",
+      "correct_target_in_prediction": "node-176",
+      "reason": "上下节点分别为 Design Validation 和 Edge Computing for Twins，预测保留了圆柱和文件夹轮廓。旧版沿原图近垂直虚线向下，原预测在两框之间缺少完整箭身。",
+      "relation_missing_from_raw": true,
+      "raw_edge_already_correct": false,
+      "verdict": "correct_source",
+      "old_action": "keep",
+      "old_outcome": "added",
+      "old_endpoints": {
+        "source_id": "node-168",
+        "target_id": "node-176"
+      },
+      "annotation_sha256": "c10b06f74bf8d889988a2d53e3875946ebfc435b02c20075bafc4cfbc537aa82",
+      "raw_svg_sha256": "d5a7231474e156035744c61a1d107af957573a2358cf0720b70f17c1a4b40595",
+      "old_svg_sha256": "ac36f9552f6cd8841c08b7adf1f63c23245ff77aa6348d1d2a0566042d4d8a1b",
+      "source_evidence": "supported",
+      "target_evidence": "supported",
+      "path_sha256": "a2f678093a320866d69f9b89c80ebf48cc7b31a3ec85c1c75874bff829af3a78",
+      "d": "M480.947,230.992 L481.086,234.122 L481.257,236.660 L481.315,238.699 L481.474,241.259 L481.528,243.256 L481.649,245.800 L481.694,247.523 L481.838,250.064 L481.977,252.155 L482.061,254.394 L482.191,256.547 L482.191,259.095 L482.325,260.929 L482.396,263.485 L482.544,265.577 L482.687,268.119 L482.732,269.842 L482.853,272.386 L482.962,274.311 L483.033,276.866 L483.237,283.121 L483.447,285.679 L483.570,287.839 L483.654,290.078 L483.784,292.230 L483.784,294.779 L483.943,296.691 L483.943,298.921 L484.070,301.338 L484.326,303.577 L484.209,305.390 L484.458,307.948 L484.580,310.072 L484.580,312.303 L484.739,314.533 L484.739,316.763 L484.830,318.805 L485.040,321.363 L485.163,323.523 L485.247,325.762 L485.376,327.914 L485.376,330.145 L485.506,332.297 L485.590,334.536 L486.000,338.000",
+      "arrowhead": "url(#raster-arrow-tip-33)",
+      "reference_source": "nest1_0",
+      "reference_target": "nest1_1",
+      "native_tip": [
+        490,
+        1061
+      ],
+      "review_view": "reserve-review-views/fbf07e8688-0.png"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_215.puml",
+      "decision": 0,
+      "reference_edge": "nest0_0->nest0_1",
+      "opportunity": false,
+      "old_geometric_source": "nest0_0",
+      "correct_source_in_prediction": "node-34",
+      "correct_target_in_prediction": "node-30",
+      "reason": "原图中 Performance Metrics Analysis 沿垂直虚线指向 Serverless Deployment 的上表面。两轮廓均在缓存中，旧版起点对应上方节点。",
+      "relation_missing_from_raw": true,
+      "raw_edge_already_correct": false,
+      "verdict": "correct_source",
+      "old_action": "keep",
+      "old_outcome": "added",
+      "old_endpoints": {
+        "source_id": "node-34",
+        "target_id": "node-30"
+      },
+      "annotation_sha256": "f694d94c7e64bfd2ee2c0ca080fd79276ce13c97cd7f5a11cfde41dc54f4b690",
+      "raw_svg_sha256": "72a4924341891d55a025a1de9768a545854a276e23e0d33b6d0de67167385dd2",
+      "old_svg_sha256": "0635c824ee68f6e1742ddefd81849deaf54e7eccb15bf152476cf4313c2a01ee",
+      "source_evidence": "supported",
+      "target_evidence": "supported",
+      "path_sha256": "09c6ce41e6799c43c4a0da927fe8e1e3583dbfa9b93fdfe0e101c70112d199d1",
+      "d": "M488.980,340.000 L488.980,340.152 L488.980,342.247 L488.980,344.691 L488.980,347.484 L488.980,349.579 L488.980,352.372 L488.980,354.467 L488.980,357.260 L488.980,359.355 L488.980,362.148 L488.980,364.242 L488.980,367.035 L488.980,369.130 L488.980,371.923 L488.980,374.018 L488.980,376.811 L488.980,378.906 L488.980,381.699 L488.980,383.794 L488.980,386.587 L488.980,388.681 L488.980,391.475 L488.980,393.569 L488.980,396.362 L488.980,398.806 L488.980,401.250 L489.000,404.000",
+      "arrowhead": "url(#raster-arrow-tip-44)",
+      "reference_source": "nest0_0",
+      "reference_target": "nest0_1",
+      "native_tip": [
+        284,
+        1159
+      ],
+      "review_view": "reserve-review-views/718c7c3d4a-0.png"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "decision": 0,
+      "reference_edge": "nest1_0->nest1_1",
+      "opportunity": false,
+      "old_geometric_source": "nest1_0",
+      "correct_source_in_prediction": "node-24",
+      "correct_target_in_prediction": "node-30",
+      "reason": "原图 Life Support Systems 指向其下方的 Space Habitat Development。预测保留了分组内的两个独立形状，旧版从顶部椭圆下缘连向下方方框，原预测只画出了下游出边。",
+      "relation_missing_from_raw": true,
+      "raw_edge_already_correct": false,
+      "verdict": "correct_source",
+      "old_action": "keep",
+      "old_outcome": "added",
+      "old_endpoints": {
+        "source_id": "node-24",
+        "target_id": "node-30"
+      },
+      "annotation_sha256": "6aa16be1a4889ed9b0acd9976dbf126626e9436f0df05f80048cfdbabe208874",
+      "raw_svg_sha256": "aa4181ad23844432f774052ef5f934ec510fe3015b942d46e50a40928c0a4ee5",
+      "old_svg_sha256": "79dcd84d769db700052b39006d76068a986cb52a455dee26d8730f8af4c64d2e",
+      "source_evidence": "supported",
+      "target_evidence": "supported",
+      "path_sha256": "72a3e3e4f6abe25ae0001a59fbc8481398241d1cd6ce553a713ab0d08d87ec98",
+      "d": "M554.795,372.000 L554.804,372.337 L554.922,374.613 L554.928,376.419 L555.001,379.033 L555.117,381.061 L555.117,383.669 L555.280,385.624 L555.280,388.231 L555.443,390.187 L555.443,392.794 L555.559,394.822 L555.631,397.436 L555.587,399.207 L555.734,401.807 L555.854,403.939 L555.935,406.544 L555.907,408.358 L555.979,410.972 L556.095,413.000 L556.095,415.607 L556.233,417.483 L556.305,420.098 L556.421,422.126 L556.421,424.733 L556.584,426.688 L556.584,429.296 L556.568,431.124 L556.749,433.719 L556.887,435.814 L556.887,438.421 L556.858,440.231 L557.009,442.849 L557.000,446.500",
+      "arrowhead": "url(#raster-arrow-tip-38)",
+      "reference_source": "nest1_0",
+      "reference_target": "nest1_1",
+      "native_tip": [
+        690,
+        1370
+      ],
+      "review_view": "reserve-review-views/5fb9f44bab-0.png"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_219.puml",
+      "decision": 0,
+      "reference_edge": "N1->N2",
+      "opportunity": false,
+      "old_geometric_source": "N1",
+      "correct_source_in_prediction": "node-8",
+      "correct_target_in_prediction": "node-13",
+      "reason": "原图从 Deployment 的右侧向右连至 Algorithm Design。缓存保留了文件夹和椭圆，二者之间没有可见的有向箭身；旧版从对应文件夹出发。",
+      "relation_missing_from_raw": true,
+      "raw_edge_already_correct": false,
+      "verdict": "correct_source",
+      "old_action": "keep",
+      "old_outcome": "added",
+      "old_endpoints": {
+        "source_id": "node-8",
+        "target_id": "node-13"
+      },
+      "annotation_sha256": "67f683a8554f5ed61c034b4838408f66051c9a228850b8027b7fbaba69b457b6",
+      "raw_svg_sha256": "9235aeb8c159bbd3614bba8e8e803af79e198157860b1f156268ba153aff457d",
+      "old_svg_sha256": "a667f0be43dffb762ab104833e3611acfb24a4b89f060b865e32e2283cb3414b",
+      "source_evidence": "supported",
+      "target_evidence": "supported",
+      "path_sha256": "08e8ef50a9937f514975d369058fddf3d7ab0ea4f5f92981e524ef300eccb37f",
+      "d": "M168.000,527.193 L168.169,527.193 L169.820,527.193 L171.472,527.193 L173.673,527.193 L175.324,527.193 L177.526,527.193 L179.177,527.193 L181.379,527.193 L183.030,527.193 L185.231,527.193 L186.882,527.193 L189.084,527.193 L190.735,527.193 L192.937,527.193 L194.588,527.193 L196.790,527.193 L198.441,527.193 L200.642,527.193 L202.293,527.193 L204.495,527.193 L206.146,527.193 L208.348,527.193 L209.999,527.193 L212.200,527.193 L213.852,527.193 L215.228,527.193 L218.500,527.500",
+      "arrowhead": "url(#raster-arrow-tip-30)",
+      "reference_source": "N1",
+      "reference_target": "N2",
+      "native_tip": [
+        795,
+        327
+      ],
+      "review_view": "reserve-review-views/20fde053f2-0.png"
+    }
+  ],
+  "duplicate_route_screen": [
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "route": 2,
+      "reference_edge": "N12->N13",
+      "raw_edge_already_correct": true,
+      "opportunity": false,
+      "reason": "原预测中有一条向右下弯的黑色虚线，从 Interplanetary Trajectory Calculation 接至 International Collaboration，候选重走此线。",
+      "review_view": "reserve-review-views/5fb9f44bab-dup-2.png"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_219.puml",
+      "route": 0,
+      "reference_edge": "nest0_0->nest0_1",
+      "raw_edge_already_correct": false,
+      "opportunity": false,
+      "reason": "原图的红色水平虚线从 Compiler Design 指向 User Experience Design。缓存保留两端框，未看到连接它们的箭身。旧版在端点核验前按重复过滤；候选的起点与原图相符。该例记作漏补，不满足错误或待定源端点的改接分母。",
+      "review_view": "reserve-review-views/20fde053f2-dup-0.png"
+    }
+  ]
+}

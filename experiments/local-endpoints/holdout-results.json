@@ -1,0 +1,6421 @@
+{
+  "scope": "New synthetic counterfactual cases; no new real-output generalization claim.",
+  "manifest_sha256": "8af47913a9f710f146f81094d6f6fd2e85dac068392326e66dca4acf3a2c22c9",
+  "method_source_sha256": {
+    "recover_arrows": "acac1df7f2d5bb260468115c8c89a968b23acae144950d53b55bc1f0bc93a4bb",
+    "recovery_boundary": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "recovery_endpoints": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_recheck": "e72f0e40895fdb2b4cb540af299cf5d2d534994de6dbadf6a6f3d327791ede79",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "generator_source_sha256": "886fe7b2df2d51f9f841d5a338f4194116a975f44ca5df52887115a3a5022b2b",
+  "summary": {
+    "baseline": {
+      "correct": 6,
+      "wrong": 10,
+      "duplicate": 0,
+      "missed": 6,
+      "pending": 0,
+      "pending_duplicates": 0
+    },
+    "recheck": {
+      "correct": 9,
+      "wrong": 0,
+      "duplicate": 0,
+      "missed": 3,
+      "pending": 7,
+      "pending_duplicates": 0
+    },
+    "paired": {
+      "correct_lost": 0,
+      "correct_reattach": 3,
+      "suppressed_wrong": 7,
+      "new_wrong": 0
+    }
+  },
+  "samples": [
+    {
+      "id": "holdout-0-annotation",
+      "kind": "annotation",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "95b7321730769147c56d598d9a45b3dff8021c46ea95a9b4934a3f10fa254b00",
+      "prediction_sha256": "49a19cc12edd0b71b3acdd5cbea2d92a17c1a88153f5c4f556e1cdc22ccccdf6",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "source",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "reattach",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "contradicted",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.75,
+                "observable_fraction": 0.8125,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 7
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 2,
+                    "observable": 2
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 7
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [
+                {
+                  "source_id": "node-2",
+                  "target_id": "node-1",
+                  "boundary": {
+                    "status": "supported",
+                    "supported_fraction": 1.0,
+                    "clear_fraction": 0.0,
+                    "observable_fraction": 1.0,
+                    "arcs": [
+                      {
+                        "index": 0,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 1,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 2,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 3,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 4,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 5,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 6,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 7,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      }
+                    ],
+                    "search_radius_native": 6
+                  },
+                  "original_route_coverage": 1.0,
+                  "source_port_supported": true,
+                  "tip_distance_px": 0.0,
+                  "observed_pass_through_dashes": 6,
+                  "observed_centers_analysis": [
+                    [
+                      299.49999999999994,
+                      488.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      510.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      532.5
+                    ],
+                    [
+                      299.49999999999994,
+                      554.5
+                    ],
+                    [
+                      299.49999999999994,
+                      576.5
+                    ],
+                    [
+                      299.49999999999994,
+                      598.5
+                    ]
+                  ],
+                  "accepted": true
+                }
+              ],
+              "candidate_points_svg": [
+                [
+                  149.76457806958166,
+                  304.98252424372185
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "released_node": "node-0",
+              "region_analysis": [
+                [
+                  0,
+                  210
+                ],
+                [
+                  560,
+                  874
+                ]
+              ],
+              "after": {
+                "source_id": "node-2",
+                "target_id": "node-1"
+              },
+              "replacement_points_svg": [
+                [
+                  149.75301823705936,
+                  152.98447663058153
+                ],
+                [
+                  149.74999999999997,
+                  153.41666666666666
+                ],
+                [
+                  149.74999999999997,
+                  159.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  163.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  170.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  174.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  181.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  185.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  192.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  196.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  203.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  207.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  214.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  218.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  225.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  229.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  236.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  240.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  247.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  251.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  258.75
+                ],
+                [
+                  149.74999999999997,
+                  262.75
+                ],
+                [
+                  149.74999999999997,
+                  269.75
+                ],
+                [
+                  149.74999999999997,
+                  273.75
+                ],
+                [
+                  149.74999999999997,
+                  280.75
+                ],
+                [
+                  149.74999999999997,
+                  284.75
+                ],
+                [
+                  149.74999999999997,
+                  291.75
+                ],
+                [
+                  149.74999999999997,
+                  295.75
+                ],
+                [
+                  149.74999999999997,
+                  302.75
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 1,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-real_collinear",
+      "kind": "real_collinear",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "d113ebe9d229235122cb2ae5560913371ac74d851a72d316037e178c37434c63",
+      "prediction_sha256": "b4831aaca423d5561cc40fdf6c7de684732125053cd49fcb4ebbbd8ae58de9fe",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-pale_frame",
+      "kind": "pale_frame",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "a2c46c4c6bbe5d983836b5ce23591f540c185ec69951d764f97107ef501f0075",
+      "prediction_sha256": "b4831aaca423d5561cc40fdf6c7de684732125053cd49fcb4ebbbd8ae58de9fe",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-broken_frame",
+      "kind": "broken_frame",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "4964eca2a632a2cd5ea8c0b16d7b6fa556a618bc25d9f8e03b4fad14abfc3dfa",
+      "prediction_sha256": "b4831aaca423d5561cc40fdf6c7de684732125053cd49fcb4ebbbd8ae58de9fe",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.1875,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 6,
+                    "clear": 2,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 6,
+                    "clear": 2,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 6,
+                    "clear": 2,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 6,
+                    "clear": 2,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-no_continuation",
+      "kind": "no_continuation",
+      "expected": [],
+      "input_sha256": "0d23f2dc1065274cac6a6579539ef10721b216687bf38a302e66e12ff1e6036f",
+      "prediction_sha256": "49a19cc12edd0b71b3acdd5cbea2d92a17c1a88153f5c4f556e1cdc22ccccdf6",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "contradicted",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.7812,
+                "observable_fraction": 0.8125,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 7
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 2,
+                    "observable": 2
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 7
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  149.75358751846903,
+                  304.98170839707467
+                ],
+                [
+                  149.74999999999997,
+                  305.41666666666663
+                ],
+                [
+                  149.74999999999997,
+                  311.75
+                ],
+                [
+                  149.74999999999997,
+                  315.75
+                ],
+                [
+                  149.74999999999997,
+                  322.75
+                ],
+                [
+                  149.74999999999997,
+                  326.75
+                ],
+                [
+                  149.74999999999997,
+                  333.75
+                ],
+                [
+                  149.74999999999997,
+                  337.75
+                ],
+                [
+                  149.74999999999997,
+                  344.75
+                ],
+                [
+                  149.74999999999997,
+                  348.75
+                ],
+                [
+                  149.74999999999997,
+                  355.75
+                ],
+                [
+                  149.74999999999997,
+                  359.75
+                ],
+                [
+                  149.74999999999997,
+                  366.75
+                ],
+                [
+                  149.74999999999997,
+                  370.75
+                ],
+                [
+                  149.74999999999997,
+                  377.75
+                ],
+                [
+                  149.74999999999997,
+                  381.75
+                ],
+                [
+                  149.74999999999997,
+                  388.75
+                ],
+                [
+                  149.74999999999997,
+                  392.75
+                ],
+                [
+                  149.74999999999997,
+                  399.75
+                ],
+                [
+                  149.74999999999997,
+                  403.75
+                ],
+                [
+                  149.74999999999997,
+                  410.75
+                ],
+                [
+                  149.74999999999997,
+                  414.75
+                ],
+                [
+                  149.74999999999997,
+                  421.75
+                ],
+                [
+                  149.74999999999997,
+                  425.75
+                ],
+                [
+                  149.74999999999997,
+                  432.75
+                ],
+                [
+                  149.74999999999997,
+                  436.75
+                ],
+                [
+                  149.74999999999997,
+                  443.75
+                ],
+                [
+                  149.74999999999997,
+                  447.75
+                ],
+                [
+                  149.74999999999997,
+                  454.75
+                ],
+                [
+                  149.74999999999997,
+                  458.75
+                ],
+                [
+                  149.74999999999997,
+                  465.75
+                ],
+                [
+                  149.74999999999997,
+                  469.75
+                ],
+                [
+                  149.74999999999997,
+                  476.75
+                ],
+                [
+                  149.74999999999997,
+                  480.75
+                ],
+                [
+                  149.74999999999997,
+                  487.75
+                ],
+                [
+                  149.74999999999997,
+                  491.75
+                ],
+                [
+                  149.74999999999997,
+                  498.75
+                ],
+                [
+                  149.74999999999997,
+                  502.75
+                ],
+                [
+                  149.74999999999997,
+                  509.75
+                ],
+                [
+                  149.74999999999997,
+                  513.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  520.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  524.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  531.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  535.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  542.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  546.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  553.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  557.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  564.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "released_node": "node-0",
+              "region_analysis": [
+                [
+                  0,
+                  210
+                ],
+                [
+                  560,
+                  874
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-parallel_distractor",
+      "kind": "parallel_distractor",
+      "expected": [],
+      "input_sha256": "d54bd8f6f11e3f097409e03d20ca498cdf351a8c2cc93010d269077ce672582d",
+      "prediction_sha256": "73a42ce1794a94ce25eac3e522b08c3049787a425f6ea09bab4d49e8c499b811",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0625,
+                "clear_fraction": 0.6875,
+                "observable_fraction": 0.8125,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 4,
+                    "observable": 7
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 2,
+                    "observable": 2
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 7,
+                    "supported": 2,
+                    "clear": 3,
+                    "observable": 7
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  149.75358751846903,
+                  304.98170839707467
+                ],
+                [
+                  149.74999999999997,
+                  305.41666666666663
+                ],
+                [
+                  149.74999999999997,
+                  311.75
+                ],
+                [
+                  149.74999999999997,
+                  315.75
+                ],
+                [
+                  149.74999999999997,
+                  322.75
+                ],
+                [
+                  149.74999999999997,
+                  326.75
+                ],
+                [
+                  149.74999999999997,
+                  333.75
+                ],
+                [
+                  149.74999999999997,
+                  337.75
+                ],
+                [
+                  149.74999999999997,
+                  344.75
+                ],
+                [
+                  149.74999999999997,
+                  348.75
+                ],
+                [
+                  149.74999999999997,
+                  355.75
+                ],
+                [
+                  149.74999999999997,
+                  359.75
+                ],
+                [
+                  149.74999999999997,
+                  366.75
+                ],
+                [
+                  149.74999999999997,
+                  370.75
+                ],
+                [
+                  149.74999999999997,
+                  377.75
+                ],
+                [
+                  149.74999999999997,
+                  381.75
+                ],
+                [
+                  149.74999999999997,
+                  388.75
+                ],
+                [
+                  149.74999999999997,
+                  392.75
+                ],
+                [
+                  149.74999999999997,
+                  399.75
+                ],
+                [
+                  149.74999999999997,
+                  403.75
+                ],
+                [
+                  149.74999999999997,
+                  410.75
+                ],
+                [
+                  149.74999999999997,
+                  414.75
+                ],
+                [
+                  149.74999999999997,
+                  421.75
+                ],
+                [
+                  149.74999999999997,
+                  425.75
+                ],
+                [
+                  149.74999999999997,
+                  432.75
+                ],
+                [
+                  149.74999999999997,
+                  436.75
+                ],
+                [
+                  149.74999999999997,
+                  443.75
+                ],
+                [
+                  149.74999999999997,
+                  447.75
+                ],
+                [
+                  149.74999999999997,
+                  454.75
+                ],
+                [
+                  149.74999999999997,
+                  458.75
+                ],
+                [
+                  149.74999999999997,
+                  465.75
+                ],
+                [
+                  149.74999999999997,
+                  469.75
+                ],
+                [
+                  149.74999999999997,
+                  476.75
+                ],
+                [
+                  149.74999999999997,
+                  480.75
+                ],
+                [
+                  149.74999999999997,
+                  487.75
+                ],
+                [
+                  149.74999999999997,
+                  491.75
+                ],
+                [
+                  149.74999999999997,
+                  498.75
+                ],
+                [
+                  149.74999999999997,
+                  502.75
+                ],
+                [
+                  149.74999999999997,
+                  509.75
+                ],
+                [
+                  149.74999999999997,
+                  513.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  520.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  524.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  531.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  535.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  542.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  546.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  553.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  557.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  564.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-crossing",
+      "kind": "crossing",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "8d4c9bc6e35a0c4ffbdb950dbbd17175ea1e6e0574c43485c248c296301eb550",
+      "prediction_sha256": "756897b6f10359df370a9597ad2ff773991d9bd84e5fcd7b0d7ec8f4cd4373f5",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "source",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "reattach",
+              "before": {
+                "source_id": "node-2",
+                "target_id": "node-3"
+              },
+              "source_evidence": {
+                "status": "contradicted",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.75,
+                "observable_fraction": 0.8125,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 7
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 2,
+                    "observable": 2
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 7
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [
+                {
+                  "source_id": "node-4",
+                  "target_id": "node-3",
+                  "boundary": {
+                    "status": "supported",
+                    "supported_fraction": 1.0,
+                    "clear_fraction": 0.0,
+                    "observable_fraction": 1.0,
+                    "arcs": [
+                      {
+                        "index": 0,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 1,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 2,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 3,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 4,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 5,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 6,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 7,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      }
+                    ],
+                    "search_radius_native": 6
+                  },
+                  "original_route_coverage": 1.0,
+                  "source_port_supported": true,
+                  "tip_distance_px": 0.0,
+                  "observed_pass_through_dashes": 6,
+                  "observed_centers_analysis": [
+                    [
+                      299.49999999999994,
+                      488.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      510.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      532.5
+                    ],
+                    [
+                      299.49999999999994,
+                      554.5
+                    ],
+                    [
+                      299.49999999999994,
+                      576.5
+                    ],
+                    [
+                      299.49999999999994,
+                      598.5
+                    ]
+                  ],
+                  "accepted": true
+                }
+              ],
+              "candidate_points_svg": [
+                [
+                  149.76457806958166,
+                  304.98252424372185
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "released_node": "node-2",
+              "region_analysis": [
+                [
+                  0,
+                  210
+                ],
+                [
+                  560,
+                  874
+                ]
+              ],
+              "after": {
+                "source_id": "node-4",
+                "target_id": "node-3"
+              },
+              "replacement_points_svg": [
+                [
+                  149.75301823705936,
+                  152.98447663058153
+                ],
+                [
+                  149.74999999999997,
+                  153.41666666666666
+                ],
+                [
+                  149.74999999999997,
+                  159.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  163.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  170.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  174.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  181.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  185.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  192.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  196.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  203.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  207.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  214.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  218.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  225.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  229.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  236.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  240.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  247.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  251.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  258.75
+                ],
+                [
+                  149.74999999999997,
+                  262.75
+                ],
+                [
+                  149.74999999999997,
+                  269.75
+                ],
+                [
+                  149.74999999999997,
+                  273.75
+                ],
+                [
+                  149.74999999999997,
+                  280.75
+                ],
+                [
+                  149.74999999999997,
+                  284.75
+                ],
+                [
+                  149.74999999999997,
+                  291.75
+                ],
+                [
+                  149.74999999999997,
+                  295.75
+                ],
+                [
+                  149.74999999999997,
+                  302.75
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 1,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-0-duplicate_labels",
+      "kind": "duplicate_labels",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "d80f0c98b2ebaae474511a41adf5f80cfa3140f5d9e36daea8c6b6163412222e",
+      "prediction_sha256": "9f16715198f18e9fc57189547211dd93d0f0e155e75d48cd74fb07892060b706",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "source",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "reattach",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "contradicted",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.7656,
+                "observable_fraction": 0.8281,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 5,
+                    "observable": 6
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 3,
+                    "observable": 3
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 6,
+                    "observable": 6
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 5,
+                    "observable": 6
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [
+                {
+                  "source_id": "node-2",
+                  "target_id": "node-1",
+                  "boundary": {
+                    "status": "supported",
+                    "supported_fraction": 1.0,
+                    "clear_fraction": 0.0,
+                    "observable_fraction": 1.0,
+                    "arcs": [
+                      {
+                        "index": 0,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 1,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 2,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 3,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 4,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 5,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 6,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      },
+                      {
+                        "index": 7,
+                        "supported": 8,
+                        "clear": 0,
+                        "observable": 8
+                      }
+                    ],
+                    "search_radius_native": 6
+                  },
+                  "original_route_coverage": 1.0,
+                  "source_port_supported": true,
+                  "tip_distance_px": 0.0,
+                  "observed_pass_through_dashes": 6,
+                  "observed_centers_analysis": [
+                    [
+                      299.49999999999994,
+                      488.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      510.49999999999994
+                    ],
+                    [
+                      299.49999999999994,
+                      532.5
+                    ],
+                    [
+                      299.49999999999994,
+                      554.5
+                    ],
+                    [
+                      299.49999999999994,
+                      576.5
+                    ],
+                    [
+                      299.49999999999994,
+                      598.5
+                    ]
+                  ],
+                  "accepted": true
+                }
+              ],
+              "candidate_points_svg": [
+                [
+                  149.76457806958166,
+                  304.98252424372185
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "released_node": "node-0",
+              "region_analysis": [
+                [
+                  0,
+                  210
+                ],
+                [
+                  560,
+                  874
+                ]
+              ],
+              "after": {
+                "source_id": "node-2",
+                "target_id": "node-1"
+              },
+              "replacement_points_svg": [
+                [
+                  149.75301823705936,
+                  152.98447663058153
+                ],
+                [
+                  149.74999999999997,
+                  153.41666666666666
+                ],
+                [
+                  149.74999999999997,
+                  159.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  163.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  170.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  174.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  181.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  185.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  192.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  196.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  203.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  207.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  214.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  218.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  225.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  229.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  236.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  240.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  247.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  251.74999999999997
+                ],
+                [
+                  149.74999999999997,
+                  258.75
+                ],
+                [
+                  149.74999999999997,
+                  262.75
+                ],
+                [
+                  149.74999999999997,
+                  269.75
+                ],
+                [
+                  149.74999999999997,
+                  273.75
+                ],
+                [
+                  149.74999999999997,
+                  280.75
+                ],
+                [
+                  149.74999999999997,
+                  284.75
+                ],
+                [
+                  149.74999999999997,
+                  291.75
+                ],
+                [
+                  149.74999999999997,
+                  295.75
+                ],
+                [
+                  149.74999999999997,
+                  302.75
+                ],
+                [
+                  149.74999999999997,
+                  306.75
+                ],
+                [
+                  149.74999999999997,
+                  313.75
+                ],
+                [
+                  149.74999999999997,
+                  317.75
+                ],
+                [
+                  149.74999999999997,
+                  324.75
+                ],
+                [
+                  149.74999999999997,
+                  328.75
+                ],
+                [
+                  149.74999999999997,
+                  335.75
+                ],
+                [
+                  149.74999999999997,
+                  339.75
+                ],
+                [
+                  149.74999999999997,
+                  346.75
+                ],
+                [
+                  149.74999999999997,
+                  350.75
+                ],
+                [
+                  149.74999999999997,
+                  357.75
+                ],
+                [
+                  149.74999999999997,
+                  361.75
+                ],
+                [
+                  149.74999999999997,
+                  368.75
+                ],
+                [
+                  149.74999999999997,
+                  372.75
+                ],
+                [
+                  149.74999999999997,
+                  379.75
+                ],
+                [
+                  149.74999999999997,
+                  383.75
+                ],
+                [
+                  149.74999999999997,
+                  390.75
+                ],
+                [
+                  149.74999999999997,
+                  394.75
+                ],
+                [
+                  149.74999999999997,
+                  401.75
+                ],
+                [
+                  149.74999999999997,
+                  405.75
+                ],
+                [
+                  149.74999999999997,
+                  412.75
+                ],
+                [
+                  149.74999999999997,
+                  416.75
+                ],
+                [
+                  149.74999999999997,
+                  423.75
+                ],
+                [
+                  149.74999999999997,
+                  427.75
+                ],
+                [
+                  149.74999999999997,
+                  434.75
+                ],
+                [
+                  149.74999999999997,
+                  438.75
+                ],
+                [
+                  149.74999999999997,
+                  445.75
+                ],
+                [
+                  149.74999999999997,
+                  449.75
+                ],
+                [
+                  149.74999999999997,
+                  456.75
+                ],
+                [
+                  149.74999999999997,
+                  460.75
+                ],
+                [
+                  149.74999999999997,
+                  467.75
+                ],
+                [
+                  149.74999999999997,
+                  471.75
+                ],
+                [
+                  149.74999999999997,
+                  478.75
+                ],
+                [
+                  149.74999999999997,
+                  482.75
+                ],
+                [
+                  149.74999999999997,
+                  489.75
+                ],
+                [
+                  149.74999999999997,
+                  493.75
+                ],
+                [
+                  149.74999999999997,
+                  500.75
+                ],
+                [
+                  149.74999999999997,
+                  504.75
+                ],
+                [
+                  149.74999999999997,
+                  511.75
+                ],
+                [
+                  149.74999999999997,
+                  515.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  522.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  526.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  533.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  537.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  544.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  548.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  555.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  559.7499999999999
+                ],
+                [
+                  149.74999999999997,
+                  566.7499999999999
+                ],
+                [
+                  150.0,
+                  582.0
+                ]
+              ],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 1,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-annotation",
+      "kind": "annotation",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "66d764f7696420ecf0262cd0237dbeac52545755e9196fa0d76456030c321220",
+      "prediction_sha256": "0854419e37d9e01711c0f3d1e273b3a66ab3e3cfeddd2e7eb43340f5595e9127",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.125,
+                "clear_fraction": 0.4688,
+                "observable_fraction": 0.6562,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 1,
+                    "clear": 3,
+                    "observable": 6
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 5,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 3,
+                    "clear": 5,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  445.26093355761145,
+                  149.84650967199326
+                ],
+                [
+                  444.75,
+                  149.75
+                ],
+                [
+                  439.75,
+                  149.75
+                ],
+                [
+                  436.75,
+                  149.75
+                ],
+                [
+                  431.75,
+                  149.75
+                ],
+                [
+                  428.75,
+                  149.75
+                ],
+                [
+                  423.75,
+                  149.75
+                ],
+                [
+                  420.75,
+                  149.75
+                ],
+                [
+                  415.75,
+                  149.75
+                ],
+                [
+                  412.75,
+                  149.75
+                ],
+                [
+                  407.75,
+                  149.75
+                ],
+                [
+                  404.75,
+                  149.75
+                ],
+                [
+                  399.75,
+                  149.75
+                ],
+                [
+                  396.75,
+                  149.75
+                ],
+                [
+                  391.75,
+                  149.75
+                ],
+                [
+                  388.75,
+                  149.75
+                ],
+                [
+                  383.75,
+                  149.75
+                ],
+                [
+                  380.75,
+                  149.75
+                ],
+                [
+                  375.75,
+                  149.75
+                ],
+                [
+                  372.75,
+                  149.75
+                ],
+                [
+                  367.75,
+                  149.75
+                ],
+                [
+                  364.75,
+                  149.75
+                ],
+                [
+                  359.75,
+                  149.75
+                ],
+                [
+                  356.75,
+                  149.75
+                ],
+                [
+                  351.75,
+                  149.75
+                ],
+                [
+                  348.75,
+                  149.75
+                ],
+                [
+                  343.75,
+                  149.75
+                ],
+                [
+                  340.75,
+                  149.75
+                ],
+                [
+                  335.75,
+                  149.75
+                ],
+                [
+                  332.75,
+                  149.75
+                ],
+                [
+                  327.75,
+                  149.75
+                ],
+                [
+                  324.75,
+                  149.75
+                ],
+                [
+                  319.75,
+                  149.75
+                ],
+                [
+                  316.75,
+                  149.75
+                ],
+                [
+                  311.75,
+                  149.75
+                ],
+                [
+                  308.75,
+                  149.75
+                ],
+                [
+                  303.75,
+                  149.75
+                ],
+                [
+                  300.75,
+                  149.75
+                ],
+                [
+                  295.75,
+                  149.75
+                ],
+                [
+                  292.75,
+                  149.75
+                ],
+                [
+                  287.75,
+                  149.75
+                ],
+                [
+                  284.75,
+                  149.75
+                ],
+                [
+                  279.75,
+                  149.75
+                ],
+                [
+                  276.75,
+                  149.75
+                ],
+                [
+                  271.75,
+                  149.75
+                ],
+                [
+                  268.75,
+                  149.75
+                ],
+                [
+                  263.75,
+                  149.75
+                ],
+                [
+                  260.75,
+                  149.75
+                ],
+                [
+                  255.75,
+                  149.75
+                ],
+                [
+                  252.75,
+                  149.75
+                ],
+                [
+                  247.75,
+                  149.75
+                ],
+                [
+                  244.75,
+                  149.75
+                ],
+                [
+                  239.75,
+                  149.75
+                ],
+                [
+                  236.75,
+                  149.75
+                ],
+                [
+                  231.75,
+                  149.75
+                ],
+                [
+                  228.75,
+                  149.75
+                ],
+                [
+                  223.75,
+                  149.75
+                ],
+                [
+                  220.75,
+                  149.75
+                ],
+                [
+                  215.75,
+                  149.75
+                ],
+                [
+                  212.75,
+                  149.75
+                ],
+                [
+                  207.75,
+                  149.75
+                ],
+                [
+                  204.75,
+                  149.75
+                ],
+                [
+                  199.75,
+                  149.75
+                ],
+                [
+                  196.75,
+                  149.75
+                ],
+                [
+                  191.75,
+                  149.75
+                ],
+                [
+                  188.75,
+                  149.75
+                ],
+                [
+                  183.75,
+                  149.75
+                ],
+                [
+                  167.5,
+                  150.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-real_collinear",
+      "kind": "real_collinear",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "a8a68dd2c7269390ff0e9007c929c72f43b43289189223fd14bc41002e0c15df",
+      "prediction_sha256": "fb33e72bcca2e3256f979157587ee915fd89cb59afd0add4c8ac01b35b6f1386",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.7969,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.7969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 4,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 5,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-pale_frame",
+      "kind": "pale_frame",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "05490b73cc8fa2d6c14f07c854455f4d7d946593c19a3dd79b3d526ce2665541",
+      "prediction_sha256": "fb33e72bcca2e3256f979157587ee915fd89cb59afd0add4c8ac01b35b6f1386",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.7969,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.7969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 4,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 5,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-broken_frame",
+      "kind": "broken_frame",
+      "expected": [
+        [
+          "middle",
+          "target"
+        ]
+      ],
+      "input_sha256": "8b323d000e0f1688c366fdc53b587f362e52f0395682658f84d2574904ea0443",
+      "prediction_sha256": "fb33e72bcca2e3256f979157587ee915fd89cb59afd0add4c8ac01b35b6f1386",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6406,
+                "clear_fraction": 0.0625,
+                "observable_fraction": 0.7969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 4,
+                    "clear": 1,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 6,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 4,
+                    "clear": 1,
+                    "observable": 5
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 5,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 6,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 0,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-no_continuation",
+      "kind": "no_continuation",
+      "expected": [],
+      "input_sha256": "db38e2dea26323e8cb1770884cae7579b3cbf3b17673d608fb2bdeb43cc77013",
+      "prediction_sha256": "0854419e37d9e01711c0f3d1e273b3a66ab3e3cfeddd2e7eb43340f5595e9127",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.625,
+                "observable_fraction": 0.6562,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 5,
+                    "observable": 6
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  445.26093355761145,
+                  149.84650967199326
+                ],
+                [
+                  444.75,
+                  149.75
+                ],
+                [
+                  439.75,
+                  149.75
+                ],
+                [
+                  436.75,
+                  149.75
+                ],
+                [
+                  431.75,
+                  149.75
+                ],
+                [
+                  428.75,
+                  149.75
+                ],
+                [
+                  423.75,
+                  149.75
+                ],
+                [
+                  420.75,
+                  149.75
+                ],
+                [
+                  415.75,
+                  149.75
+                ],
+                [
+                  412.75,
+                  149.75
+                ],
+                [
+                  407.75,
+                  149.75
+                ],
+                [
+                  404.75,
+                  149.75
+                ],
+                [
+                  399.75,
+                  149.75
+                ],
+                [
+                  396.75,
+                  149.75
+                ],
+                [
+                  391.75,
+                  149.75
+                ],
+                [
+                  388.75,
+                  149.75
+                ],
+                [
+                  383.75,
+                  149.75
+                ],
+                [
+                  380.75,
+                  149.75
+                ],
+                [
+                  375.75,
+                  149.75
+                ],
+                [
+                  372.75,
+                  149.75
+                ],
+                [
+                  367.75,
+                  149.75
+                ],
+                [
+                  364.75,
+                  149.75
+                ],
+                [
+                  359.75,
+                  149.75
+                ],
+                [
+                  356.75,
+                  149.75
+                ],
+                [
+                  351.75,
+                  149.75
+                ],
+                [
+                  348.75,
+                  149.75
+                ],
+                [
+                  343.75,
+                  149.75
+                ],
+                [
+                  340.75,
+                  149.75
+                ],
+                [
+                  335.75,
+                  149.75
+                ],
+                [
+                  332.75,
+                  149.75
+                ],
+                [
+                  327.75,
+                  149.75
+                ],
+                [
+                  324.75,
+                  149.75
+                ],
+                [
+                  319.75,
+                  149.75
+                ],
+                [
+                  316.75,
+                  149.75
+                ],
+                [
+                  311.75,
+                  149.75
+                ],
+                [
+                  308.75,
+                  149.75
+                ],
+                [
+                  303.75,
+                  149.75
+                ],
+                [
+                  300.75,
+                  149.75
+                ],
+                [
+                  295.75,
+                  149.75
+                ],
+                [
+                  292.75,
+                  149.75
+                ],
+                [
+                  287.75,
+                  149.75
+                ],
+                [
+                  284.75,
+                  149.75
+                ],
+                [
+                  279.75,
+                  149.75
+                ],
+                [
+                  276.75,
+                  149.75
+                ],
+                [
+                  271.75,
+                  149.75
+                ],
+                [
+                  268.75,
+                  149.75
+                ],
+                [
+                  263.75,
+                  149.75
+                ],
+                [
+                  260.75,
+                  149.75
+                ],
+                [
+                  255.75,
+                  149.75
+                ],
+                [
+                  252.75,
+                  149.75
+                ],
+                [
+                  247.75,
+                  149.75
+                ],
+                [
+                  244.75,
+                  149.75
+                ],
+                [
+                  239.75,
+                  149.75
+                ],
+                [
+                  236.75,
+                  149.75
+                ],
+                [
+                  231.75,
+                  149.75
+                ],
+                [
+                  228.75,
+                  149.75
+                ],
+                [
+                  223.75,
+                  149.75
+                ],
+                [
+                  220.75,
+                  149.75
+                ],
+                [
+                  215.75,
+                  149.75
+                ],
+                [
+                  212.75,
+                  149.75
+                ],
+                [
+                  207.75,
+                  149.75
+                ],
+                [
+                  204.75,
+                  149.75
+                ],
+                [
+                  199.75,
+                  149.75
+                ],
+                [
+                  196.75,
+                  149.75
+                ],
+                [
+                  191.75,
+                  149.75
+                ],
+                [
+                  188.75,
+                  149.75
+                ],
+                [
+                  183.75,
+                  149.75
+                ],
+                [
+                  167.5,
+                  150.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-parallel_distractor",
+      "kind": "parallel_distractor",
+      "expected": [],
+      "input_sha256": "081cf9cd83ffa1a43b723bea56c3068bcd00722623edfdc90609280430e70b42",
+      "prediction_sha256": "a7a14b85b05010364a8a60c5944eb6ab5f004d13909a5ffc760ace75218c80e7",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 0,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0,
+                "clear_fraction": 0.625,
+                "observable_fraction": 0.6562,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 0,
+                    "clear": 5,
+                    "observable": 6
+                  },
+                  {
+                    "index": 4,
+                    "supported": 0,
+                    "clear": 7,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  445.26093355761145,
+                  149.84650967199326
+                ],
+                [
+                  444.75,
+                  149.75
+                ],
+                [
+                  439.75,
+                  149.75
+                ],
+                [
+                  436.75,
+                  149.75
+                ],
+                [
+                  431.75,
+                  149.75
+                ],
+                [
+                  428.75,
+                  149.75
+                ],
+                [
+                  423.75,
+                  149.75
+                ],
+                [
+                  420.75,
+                  149.75
+                ],
+                [
+                  415.75,
+                  149.75
+                ],
+                [
+                  412.75,
+                  149.75
+                ],
+                [
+                  407.75,
+                  149.75
+                ],
+                [
+                  404.75,
+                  149.75
+                ],
+                [
+                  399.75,
+                  149.75
+                ],
+                [
+                  396.75,
+                  149.75
+                ],
+                [
+                  391.75,
+                  149.75
+                ],
+                [
+                  388.75,
+                  149.75
+                ],
+                [
+                  383.75,
+                  149.75
+                ],
+                [
+                  380.75,
+                  149.75
+                ],
+                [
+                  375.75,
+                  149.75
+                ],
+                [
+                  372.75,
+                  149.75
+                ],
+                [
+                  367.75,
+                  149.75
+                ],
+                [
+                  364.75,
+                  149.75
+                ],
+                [
+                  359.75,
+                  149.75
+                ],
+                [
+                  356.75,
+                  149.75
+                ],
+                [
+                  351.75,
+                  149.75
+                ],
+                [
+                  348.75,
+                  149.75
+                ],
+                [
+                  343.75,
+                  149.75
+                ],
+                [
+                  340.75,
+                  149.75
+                ],
+                [
+                  335.75,
+                  149.75
+                ],
+                [
+                  332.75,
+                  149.75
+                ],
+                [
+                  327.75,
+                  149.75
+                ],
+                [
+                  324.75,
+                  149.75
+                ],
+                [
+                  319.75,
+                  149.75
+                ],
+                [
+                  316.75,
+                  149.75
+                ],
+                [
+                  311.75,
+                  149.75
+                ],
+                [
+                  308.75,
+                  149.75
+                ],
+                [
+                  303.75,
+                  149.75
+                ],
+                [
+                  300.75,
+                  149.75
+                ],
+                [
+                  295.75,
+                  149.75
+                ],
+                [
+                  292.75,
+                  149.75
+                ],
+                [
+                  287.75,
+                  149.75
+                ],
+                [
+                  284.75,
+                  149.75
+                ],
+                [
+                  279.75,
+                  149.75
+                ],
+                [
+                  276.75,
+                  149.75
+                ],
+                [
+                  271.75,
+                  149.75
+                ],
+                [
+                  268.75,
+                  149.75
+                ],
+                [
+                  263.75,
+                  149.75
+                ],
+                [
+                  260.75,
+                  149.75
+                ],
+                [
+                  255.75,
+                  149.75
+                ],
+                [
+                  252.75,
+                  149.75
+                ],
+                [
+                  247.75,
+                  149.75
+                ],
+                [
+                  244.75,
+                  149.75
+                ],
+                [
+                  239.75,
+                  149.75
+                ],
+                [
+                  236.75,
+                  149.75
+                ],
+                [
+                  231.75,
+                  149.75
+                ],
+                [
+                  228.75,
+                  149.75
+                ],
+                [
+                  223.75,
+                  149.75
+                ],
+                [
+                  220.75,
+                  149.75
+                ],
+                [
+                  215.75,
+                  149.75
+                ],
+                [
+                  212.75,
+                  149.75
+                ],
+                [
+                  207.75,
+                  149.75
+                ],
+                [
+                  204.75,
+                  149.75
+                ],
+                [
+                  199.75,
+                  149.75
+                ],
+                [
+                  196.75,
+                  149.75
+                ],
+                [
+                  191.75,
+                  149.75
+                ],
+                [
+                  188.75,
+                  149.75
+                ],
+                [
+                  183.75,
+                  149.75
+                ],
+                [
+                  167.5,
+                  150.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-crossing",
+      "kind": "crossing",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "bb6956321f408476185b3fd1c76fa69dd592aaa49ed99441251770f318abdd6d",
+      "prediction_sha256": "cf9fc3d8ecca13a669dd8573f1ed044f37a47643ac57d01987bff843db1cb078",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-2",
+                "target_id": "node-3"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.125,
+                "clear_fraction": 0.4688,
+                "observable_fraction": 0.6562,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 1,
+                    "clear": 3,
+                    "observable": 6
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 5,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 3,
+                    "clear": 5,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9219,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9219,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 5,
+                    "clear": 0,
+                    "observable": 5
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  445.26093355761145,
+                  149.84650967199326
+                ],
+                [
+                  444.75,
+                  149.75
+                ],
+                [
+                  439.75,
+                  149.75
+                ],
+                [
+                  436.75,
+                  149.75
+                ],
+                [
+                  431.75,
+                  149.75
+                ],
+                [
+                  428.75,
+                  149.75
+                ],
+                [
+                  423.75,
+                  149.75
+                ],
+                [
+                  420.75,
+                  149.75
+                ],
+                [
+                  415.75,
+                  149.75
+                ],
+                [
+                  412.75,
+                  149.75
+                ],
+                [
+                  407.75,
+                  149.75
+                ],
+                [
+                  396.75,
+                  149.75
+                ],
+                [
+                  391.75,
+                  149.75
+                ],
+                [
+                  388.75,
+                  149.75
+                ],
+                [
+                  383.75,
+                  149.75
+                ],
+                [
+                  380.75,
+                  149.75
+                ],
+                [
+                  375.75,
+                  149.75
+                ],
+                [
+                  372.75,
+                  149.75
+                ],
+                [
+                  367.75,
+                  149.75
+                ],
+                [
+                  364.75,
+                  149.75
+                ],
+                [
+                  359.75,
+                  149.75
+                ],
+                [
+                  356.75,
+                  149.75
+                ],
+                [
+                  351.75,
+                  149.75
+                ],
+                [
+                  348.75,
+                  149.75
+                ],
+                [
+                  343.75,
+                  149.75
+                ],
+                [
+                  340.75,
+                  149.75
+                ],
+                [
+                  335.75,
+                  149.75
+                ],
+                [
+                  332.75,
+                  149.75
+                ],
+                [
+                  327.75,
+                  149.75
+                ],
+                [
+                  324.75,
+                  149.75
+                ],
+                [
+                  319.75,
+                  149.75
+                ],
+                [
+                  316.75,
+                  149.75
+                ],
+                [
+                  311.75,
+                  149.75
+                ],
+                [
+                  308.75,
+                  149.75
+                ],
+                [
+                  303.75,
+                  149.75
+                ],
+                [
+                  300.75,
+                  149.75
+                ],
+                [
+                  295.75,
+                  149.75
+                ],
+                [
+                  292.75,
+                  149.75
+                ],
+                [
+                  287.75,
+                  149.75
+                ],
+                [
+                  284.75,
+                  149.75
+                ],
+                [
+                  279.75,
+                  149.75
+                ],
+                [
+                  276.75,
+                  149.75
+                ],
+                [
+                  271.75,
+                  149.75
+                ],
+                [
+                  268.75,
+                  149.75
+                ],
+                [
+                  263.75,
+                  149.75
+                ],
+                [
+                  260.75,
+                  149.75
+                ],
+                [
+                  255.75,
+                  149.75
+                ],
+                [
+                  252.75,
+                  149.75
+                ],
+                [
+                  247.75,
+                  149.75
+                ],
+                [
+                  244.75,
+                  149.75
+                ],
+                [
+                  239.75,
+                  149.75
+                ],
+                [
+                  236.75,
+                  149.75
+                ],
+                [
+                  231.75,
+                  149.75
+                ],
+                [
+                  228.75,
+                  149.75
+                ],
+                [
+                  223.75,
+                  149.75
+                ],
+                [
+                  220.75,
+                  149.75
+                ],
+                [
+                  215.75,
+                  149.75
+                ],
+                [
+                  212.75,
+                  149.75
+                ],
+                [
+                  207.75,
+                  149.75
+                ],
+                [
+                  204.75,
+                  149.75
+                ],
+                [
+                  199.75,
+                  149.75
+                ],
+                [
+                  196.75,
+                  149.75
+                ],
+                [
+                  191.75,
+                  149.75
+                ],
+                [
+                  188.75,
+                  149.75
+                ],
+                [
+                  183.75,
+                  149.75
+                ],
+                [
+                  167.5,
+                  150.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    },
+    {
+      "id": "holdout-1-duplicate_labels",
+      "kind": "duplicate_labels",
+      "expected": [
+        [
+          "source",
+          "target"
+        ]
+      ],
+      "input_sha256": "9e767904ca6a42d0dcda249421a7a9e73975463d4993e115d24edd503ce08b3b",
+      "prediction_sha256": "058e7a98466d94cec56175bf322021b3e94621b6b120a3a2b17d246126df5523",
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "middle",
+              "target"
+            ]
+          ],
+          "correct": 0,
+          "wrong": 1,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": []
+        },
+        "recheck": {
+          "added": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "missed": 1,
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-0",
+                "target_id": "node-1"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.125,
+                "clear_fraction": 0.4375,
+                "observable_fraction": 0.625,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 1,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 5,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 8,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 3,
+                    "clear": 5,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9688,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9688,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 1,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 4
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  445.26093355761145,
+                  149.84650967199326
+                ],
+                [
+                  444.75,
+                  149.75
+                ],
+                [
+                  439.75,
+                  149.75
+                ],
+                [
+                  436.75,
+                  149.75
+                ],
+                [
+                  431.75,
+                  149.75
+                ],
+                [
+                  428.75,
+                  149.75
+                ],
+                [
+                  423.75,
+                  149.75
+                ],
+                [
+                  420.75,
+                  149.75
+                ],
+                [
+                  415.75,
+                  149.75
+                ],
+                [
+                  412.75,
+                  149.75
+                ],
+                [
+                  407.75,
+                  149.75
+                ],
+                [
+                  404.75,
+                  149.75
+                ],
+                [
+                  399.75,
+                  149.75
+                ],
+                [
+                  396.75,
+                  149.75
+                ],
+                [
+                  391.75,
+                  149.75
+                ],
+                [
+                  388.75,
+                  149.75
+                ],
+                [
+                  383.75,
+                  149.75
+                ],
+                [
+                  380.75,
+                  149.75
+                ],
+                [
+                  375.75,
+                  149.75
+                ],
+                [
+                  372.75,
+                  149.75
+                ],
+                [
+                  367.75,
+                  149.75
+                ],
+                [
+                  364.75,
+                  149.75
+                ],
+                [
+                  359.75,
+                  149.75
+                ],
+                [
+                  356.75,
+                  149.75
+                ],
+                [
+                  351.75,
+                  149.75
+                ],
+                [
+                  348.75,
+                  149.75
+                ],
+                [
+                  343.75,
+                  149.75
+                ],
+                [
+                  340.75,
+                  149.75
+                ],
+                [
+                  335.75,
+                  149.75
+                ],
+                [
+                  332.75,
+                  149.75
+                ],
+                [
+                  327.75,
+                  149.75
+                ],
+                [
+                  324.75,
+                  149.75
+                ],
+                [
+                  319.75,
+                  149.75
+                ],
+                [
+                  316.75,
+                  149.75
+                ],
+                [
+                  311.75,
+                  149.75
+                ],
+                [
+                  308.75,
+                  149.75
+                ],
+                [
+                  303.75,
+                  149.75
+                ],
+                [
+                  300.75,
+                  149.75
+                ],
+                [
+                  295.75,
+                  149.75
+                ],
+                [
+                  292.75,
+                  149.75
+                ],
+                [
+                  287.75,
+                  149.75
+                ],
+                [
+                  284.75,
+                  149.75
+                ],
+                [
+                  279.75,
+                  149.75
+                ],
+                [
+                  276.75,
+                  149.75
+                ],
+                [
+                  271.75,
+                  149.75
+                ],
+                [
+                  268.75,
+                  149.75
+                ],
+                [
+                  263.75,
+                  149.75
+                ],
+                [
+                  260.75,
+                  149.75
+                ],
+                [
+                  255.75,
+                  149.75
+                ],
+                [
+                  252.75,
+                  149.75
+                ],
+                [
+                  247.75,
+                  149.75
+                ],
+                [
+                  244.75,
+                  149.75
+                ],
+                [
+                  239.75,
+                  149.75
+                ],
+                [
+                  236.75,
+                  149.75
+                ],
+                [
+                  231.75,
+                  149.75
+                ],
+                [
+                  228.75,
+                  149.75
+                ],
+                [
+                  223.75,
+                  149.75
+                ],
+                [
+                  220.75,
+                  149.75
+                ],
+                [
+                  215.75,
+                  149.75
+                ],
+                [
+                  212.75,
+                  149.75
+                ],
+                [
+                  207.75,
+                  149.75
+                ],
+                [
+                  204.75,
+                  149.75
+                ],
+                [
+                  199.75,
+                  149.75
+                ],
+                [
+                  196.75,
+                  149.75
+                ],
+                [
+                  191.75,
+                  149.75
+                ],
+                [
+                  188.75,
+                  149.75
+                ],
+                [
+                  183.75,
+                  149.75
+                ],
+                [
+                  167.5,
+                  150.0
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ]
+        }
+      },
+      "paired": {
+        "correct_lost": 0,
+        "correct_reattach": 0,
+        "suppressed_wrong": 1,
+        "new_wrong": 0
+      }
+    }
+  ],
+  "method_commit": "bc3767bb3605fb09fa908e0eb553a2ce399cc5d6"
+}

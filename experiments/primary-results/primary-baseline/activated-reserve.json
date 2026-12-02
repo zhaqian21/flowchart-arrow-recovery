@@ -1,0 +1,545 @@
+{
+  "freeze_lock": "894c9b8fb9cf8b2d102656932a28549898441120221168521f331ed3e4e55998",
+  "samples": [
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_251.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "0a8ccc5c2a0093d78db4646096a4605618f470aa8897d8279527c3b96b35bbd8",
+      "image_path": "frozen-inputs/images/6e58787a4b38c10b148e22dbb1dadb8570ffe32ac6bbcaa2828440e6cf7ad6c3.png",
+      "document_key": "flowgen/test/index/251",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_44.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "7feaae48013729f116d39163a49a15ce9fa94e1787183bc11c0df0484ee24737",
+      "image_path": "frozen-inputs/images/6b9806577f145c7e28d72f6b30cfdcbc315dea77e51b93b9ee166f0825eee673.png",
+      "document_key": "flowgen/test/index/44",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_227.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "7ff438518a14ea53cca007d58d2e1a6f2ee78c77cf71dd02339960ab1538a01b",
+      "image_path": "frozen-inputs/images/f75fe348ccf92358ff985ee848269e07548d7225d4a9bdea57c8ae5e46628e68.png",
+      "document_key": "flowgen/test/index/227",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_45.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "745ba899df318400693469b62ceb3ac80d092aa82fd079c8cdb901ef4406617f",
+      "image_path": "frozen-inputs/images/c54b92aa87634a0ef5152977445c6ad8ebe5926ab56a4a6001b6516b79b0e89c.png",
+      "document_key": "flowgen/test/index/45",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_243.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "38b5efe3616a17c4c068798108ecd50029f231013284978c49c485ab937f3bf3",
+      "image_path": "frozen-inputs/images/64d194b6e083e7ac8978f7ad7e4b4fb3ec8f89259fdd40050e41380dfe69af01.png",
+      "document_key": "flowgen/test/index/243",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_25.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "abaf2d02e42d4176281866109f677fc987ab779492b9887f9a10f1d1ee150e68",
+      "image_path": "frozen-inputs/images/865868b53f5347bbf8177cd56e094c7cad030f7ab2a4330c4048eddabde02893.png",
+      "document_key": "flowgen/test/index/25",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_161.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "9f0a55070957cfe2c1e44974e76949c17c94133c6fe42a0e96eef69d905215e6",
+      "image_path": "frozen-inputs/images/4545cea6e605faac2ce27acc8828803b1e0f99c445c581ca4fae44381fc8627a.png",
+      "document_key": "flowgen/test/index/161",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_281.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "7c5bd26f26b42075745356d9ccec663dc1e2f6a7a94d3be339c993cae82c89bc",
+      "image_path": "frozen-inputs/images/1ccc3cd68c0a1a9effadc8901d4f4e1ead69b376b6be38ffddbc1874f96548bc.png",
+      "document_key": "flowgen/test/index/281",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_50.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "2dac893f0f57707bb6cfa2465b533cb54af67979dc4b13af109374212c124926",
+      "image_path": "frozen-inputs/images/e74f2b160a237a155e872787df84c1cafe41ae12496360224df6c47058b264ff.png",
+      "document_key": "flowgen/test/index/50",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_141.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "50971b9c7f48f7f119bc90762e468413589d01ef1d5a93dc5ed975f1aa63a137",
+      "image_path": "frozen-inputs/images/68fc9fc1609ee1c2871e55072e258ed2cd87a94dca2953d52e53c961d319b6c6.png",
+      "document_key": "flowgen/test/index/141",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_253.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "f6724d228948bdaed65c3f1d15c4c105cfc62115ec4e5b5e0d453448f76cf44c",
+      "image_path": "frozen-inputs/images/d89ee77c3233be6491a137bbd50c011593e6d3312cde526f6ce0a4a5ff8cac0a.png",
+      "document_key": "flowgen/test/index/253",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_61.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "f65470f7ed32a5ba8ceb34c12d8cde8b0f7b82f7ea309c40e34c4d7bc799be7b",
+      "image_path": "frozen-inputs/images/a908ebdcefd0acc884f8b75561940142ef9e46c521133355a5ef52a4481b44da.png",
+      "document_key": "flowgen/test/index/61",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_201.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "a9627d15da4c2899691a39cd3352c6cb20f05c3b10668d533252512d5d63d1d1",
+      "image_path": "frozen-inputs/images/1c7ff24ad8baad9581303cbdd685b4661919db41be9d5213f9ac188602b02b03.png",
+      "document_key": "flowgen/test/index/201",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_145.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "d8e59c79ff86a3e33c05bff8006f07c260566084b1d5a81e792455b1a2f58b3d",
+      "image_path": "frozen-inputs/images/84131853a000dc093e611b3ff21cb0c83040436f0fc7bf8691a49a2d7401656b.png",
+      "document_key": "flowgen/test/index/145",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_146.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "55c2f7d9a790e4f8e07af0d83d1519fd02849632d4ae4b8523b77c21079dd1c0",
+      "image_path": "frozen-inputs/images/c183b3cc70e0b3c8468e78d1e677a5bd6da237b9a1e686efa6ac5300800cf72b.png",
+      "document_key": "flowgen/test/index/146",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_211.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "71eed24cc1eb6f685b1504be2b4144c11cde7f014bc3a9d760ff29f7ba18cac3",
+      "image_path": "frozen-inputs/images/7f86396a193597f22eb32115b4903f5291ef2097e0e68224b9b6ed29a70becff.png",
+      "document_key": "flowgen/test/index/211",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_216.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "4fcdaddf5909af17f939db30332ff02997788de3ebe3e8d878ba5dda365f0e48",
+      "image_path": "frozen-inputs/images/85a15a956328ca0d0fcf88108f707dc619fca832d0e0f976f9131967d1b7a45d.png",
+      "document_key": "flowgen/test/index/216",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_57.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "f0b6f32a764e280177024316dcce5452c99d20e648e352e5217425187327bb28",
+      "image_path": "frozen-inputs/images/ed67ebf5da0b9f1ec01fe30cc01f76c6be49626aee5319560ddbbdabcfcaf2ec.png",
+      "document_key": "flowgen/test/index/57",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_182.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "d4a9358c558575b2c9f30addd2f8b80a26081efb24754d833aeaa30ffdb5a290",
+      "image_path": "frozen-inputs/images/9c41e59384aa4384c2ee98ea8bc8dbd0450baa7341ed207f0a8b39d966770f60.png",
+      "document_key": "flowgen/test/index/182",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_268.dot",
+      "group": "graphviz",
+      "role": "dashed_source_candidate",
+      "image_sha256": "c7ba6467073bd0541ad00c3e7428a808257ce1a28a49dfebb707165368a25dba",
+      "image_path": "frozen-inputs/images/8a44e7000d8ac44f8390d3580371ac5ebc35361a5e43762fb176594b25d4d398.png",
+      "document_key": "flowgen/test/index/268",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_352.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "7eeea2d87db4a8911b809f757e0a31d4ecdc3689584386ada6d20e1a62d42116",
+      "image_path": "frozen-inputs/images/6a10c741e616f5ce4a1743f2b3e5185f6fc21a0ce648e07e5b0417e840b5bede.png",
+      "document_key": "flowgen/test/index/352",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_48.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "424514b3531b90584ce60c2fa4ba0dc293b96415811afddac01db7cad3b8c9d7",
+      "image_path": "frozen-inputs/images/92479956f820cb46dc1132a6afa578812bcb0c6eaae57b12dac2c13543d8e3e7.png",
+      "document_key": "flowgen/test/index/48",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_199.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "0aa8afc896e9fd20841543772c1d5d47acf13622189f8d25b00167fdb58416fc",
+      "image_path": "frozen-inputs/images/75c88ddfa44400ee692da2348dd1b54d7c3eeb05c6ca151409247964802365a8.png",
+      "document_key": "flowgen/test/index/199",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_197.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "fca581896bc2da2c6b9bea60b6936850cf8e3039148f7395e2cc504b3d427c56",
+      "image_path": "frozen-inputs/images/a2229b6d649d4e6f83196d737daec018a35748645666936a8ebc8e589c49a2cd.png",
+      "document_key": "flowgen/test/index/197",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_313.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "380d34a1a80e680505a800308df44a0b5579a77b7689a2b36efd806eaa9f6d84",
+      "image_path": "frozen-inputs/images/c97f4be1dd8cc3d749879f5995930a4397feb5dff445c562b4eae3feec3fbccc.png",
+      "document_key": "flowgen/test/index/313",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_59.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "d4d4872b7f6669caf93db694b3586b59ee295f309c5e7f969df0f07cf48b81b9",
+      "image_path": "frozen-inputs/images/b0a1c4d10fd9e727aad2e64ed4ddc92cdcf9bcaddd8dae62e52849ead32b5fe6.png",
+      "document_key": "flowgen/test/index/59",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_286.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "d339bf06b09fbc4b052c815b0bf00cc69780aa4d57f3f19d2449f4bd5f4b5edc",
+      "image_path": "frozen-inputs/images/fa50860c22a24ec53efbbd51afcd3801f0549124705a297de75906c1dfd9c940.png",
+      "document_key": "flowgen/test/index/286",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_259.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "1a8d43428e60e758369d8d127c3bdf758ed575a985daf6fcaa13a8dcc9642c6f",
+      "image_path": "frozen-inputs/images/e1f0b358ba84a25f6e9dd186b56b14ca55a7eaabda084d936839ba11ba38b24e.png",
+      "document_key": "flowgen/test/index/259",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_256.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "9c23c545c747b807421a2151f2780ae240523e295e0ba7be75017b90831683e6",
+      "image_path": "frozen-inputs/images/04f395d6c1f37445b7f39239c2a102fac623f0ef0ba90101184e1002059fab64.png",
+      "document_key": "flowgen/test/index/256",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_339.mmd",
+      "group": "mermaid",
+      "role": "dashed_source_candidate",
+      "image_sha256": "4af585b4a54e37763578f80349527f0c9e9ddabe116fab49cc431e9af8badf20",
+      "image_path": "frozen-inputs/images/afcf756ba31e76793d7967d09060a7791b302d6bb145d1eb491aefcf1174b2f8.png",
+      "document_key": "flowgen/test/index/339",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "a666ca68a854fab41a86ef446e615428b3d7b131f4c1ad649166756fd352e73f",
+      "image_path": "frozen-inputs/images/fbf07e868802bab89e4cf1126099295c74b3a3d8b1bcd9692d96cdda3ce71cb5.png",
+      "document_key": "flowgen/test/index/333",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_215.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "9708fe4163bd39c19e26516baf7841a99005a022f19adee663a4f0983293b70e",
+      "image_path": "frozen-inputs/images/718c7c3d4a915a8f707ef94c2c28e54e93ec28d9a8ec58d2a50610c3941c4dff.png",
+      "document_key": "flowgen/test/index/215",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_90.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "efd0c7aa3885e9ab2a94879f68a6514ab0012de87b35c4c00076a3d643d5cfac",
+      "image_path": "frozen-inputs/images/2139f632c3312bca0403fd37d465a0317fbbfc6db6a97e47f5b54dc8fef4f3a0.png",
+      "document_key": "flowgen/test/index/90",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_easy/plantuml_148.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "3803a453db16943ff429ddab289f408029f21c7bd4a54e66358802b84b6f68da",
+      "image_path": "frozen-inputs/images/6d3db756b77d037db49d21d26e167fa56b8ba7d06e3cf814e37d7bd4f8a9fbcc.png",
+      "document_key": "flowgen/test/index/148",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_easy/plantuml_332.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "a996705862ac6e8f821a73179dcb9a0ef896d88508536262cddde72e7c22bb1a",
+      "image_path": "frozen-inputs/images/46eb5188d0ca10abe20f7d18eea0781cc7a7112aba20b57445393c965c478827.png",
+      "document_key": "flowgen/test/index/332",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_114.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "f43afe3e9699ae2523bf091d3d3c6cc4c755a69960abdef2aeafcc7c82259487",
+      "image_path": "frozen-inputs/images/6cdb6c2893296ddf0728cfa3fe0ee16c1c102899a4d6b7c318f91037f596e326.png",
+      "document_key": "flowgen/test/index/114",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "5fa1ff1ee489eeece4b55ac7b80f45fc9891e273d6133156fff4de4745af3364",
+      "image_path": "frozen-inputs/images/5fb9f44babef9686d7b57457f4101545d21a69af16aead062b73b6f33350904a.png",
+      "document_key": "flowgen/test/index/117",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_183.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "d3d94bbd7026b770782279751e451a2259aaceadcc20b4045db688f68ed838de",
+      "image_path": "frozen-inputs/images/e4b5a19d071fdeeaab457c84c330d2a6e1f1bf92d66acd46c672bf1279e386ee.png",
+      "document_key": "flowgen/test/index/183",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_73.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "9a0564cbd7b1c2321cb58cf9d88d001c117465f106d4a5cb2e41f9ada0004312",
+      "image_path": "frozen-inputs/images/43b1a3864a6de50d052bdd013ad19179cfdc1097bb5e779cf4b37d82b0e4ad37.png",
+      "document_key": "flowgen/test/index/73",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_219.puml",
+      "group": "plantuml",
+      "role": "dashed_source_candidate",
+      "image_sha256": "6b1c4c80039a58533f9fbf9cff18abb2b47cec8809c022225f74e4f5a2d929b6",
+      "image_path": "frozen-inputs/images/20fde053f2545b81954d108b21059f4a3ce6e50370c19726e8db036dc08b174f.png",
+      "document_key": "flowgen/test/index/219",
+      "revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00911",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "c48f72180f39a4af30cab077fffc2e678c01516788db8b9cc57bb96c9378cd62",
+      "image_path": "frozen-inputs/images/4518ac22c225ea6fc540e25d7cc2f4fd5457ea021ef091e46f03112e2671a0a7.png",
+      "document_key": "flowvqa-title:5c5443b93fe6d4917a3383a2ac0a4aea7afd137dad5bea1874f18223435dd0ed",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00493",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "bfb0bc42804cbc03dfede945c4c9e8c865c94fe3d2467180a0a14787862a94fb",
+      "image_path": "frozen-inputs/images/942a2a5679a477380a97e66e3d21f6a1c82b4a8ebfccd36f01d6216c8072d4e3.png",
+      "document_key": "flowvqa-title:0026e57300cd03c5af1aa5f57a8227959b79b47af892a71a6cff8e5f33cf2504",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00669",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "3b597f231a413fb99f9e594b1853c50e77cd56da3f1f24ac30c2573be1816a8f",
+      "image_path": "frozen-inputs/images/b3fbf508c55a6c351c97e35567eb2bcc0508229a8edb8a1f95167f1fcb1ad2c1.png",
+      "document_key": "flowvqa-title:a68e95f4f793b08553c05f5c75cbffabd8817b8943d066ff4124d723281a8888",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:code00104",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "e8f6c66f8984e5f5b2cf76d13f1d5683d67a96151a6565550207f7ca92768544",
+      "image_path": "frozen-inputs/images/a2002e1af095c0a128601cc6d27cdfdbdd663bd8f49bb5efdca3af47e7feda2e.png",
+      "document_key": "flowvqa-content:39861cb992acf636cd7b4ecbecc73f18f343efa94b758df85466b64c42d350af",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00204",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "875a7938d457d071687e9f607bc847f25687918ae9bf382571df636e446cc9e9",
+      "image_path": "frozen-inputs/images/237be3c9db8475b574a19c5b0d206ae24a373f66777cfd51fcc4b3e3b35e439a.png",
+      "document_key": "flowvqa-title:0bfef0e7bb00557af61e14c3fcce164a32aaa1e2738a1f5535c5204d08d6a30e",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00233",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "cc9935326f77e1080303069449b3221d5eb891236af29b50c054c8b118bd8321",
+      "image_path": "frozen-inputs/images/dc4bdbc0aa9f13e7f77c658b9f174a388aee9e68bd91852e4102b9398b06747a.png",
+      "document_key": "flowvqa-title:f72c41c91677119afa91f5ccd79b445ac5d7bc684d8c15b14a5227a0aa4534bf",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00147",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "ee113259498e2b90a62adf0db0afcf7166f7c651a7783e3b22ce43ca46c599db",
+      "image_path": "frozen-inputs/images/188503e0ca3b712130fffa7512b0771d52381884a4c0241b1e8c8b3e4b2a1bcf.png",
+      "document_key": "flowvqa-title:0c2fafa5813c1a3e5bdb886426b165f9214a1acf19f2adae1c71454151778142",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:code00132",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "031442a070ec86f7948a619fc64c3bbc40e3908eceaa10ef443d8f3a4e634487",
+      "image_path": "frozen-inputs/images/7d6605b4378d516386feabf960ce7557441f8b16a5a69a0e5410cf407ca2a3a9.png",
+      "document_key": "flowvqa-content:8b70d9b9fe4c2077db23422a0ee421cc049a41b8a4b7494de5555e1fe6d33314",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki01179",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "8c6c1cdbb2aeb606ca3f87c2c974ca4ee92efd7a5d1b7f050cda8e38d6afd5df",
+      "image_path": "frozen-inputs/images/00e1b7c531da376dde0f8c1b15e9ea73c32e8c7baaff9dc5ce6445f4fc6d8654.png",
+      "document_key": "flowvqa-title:5b1d9d0da72b57fd8c1b8c8eb73cc4defcde5c45a8980623aab62bd32a1bfc2a",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00640",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "90fabb29abec38c4a4ffbd009c583d9d36c3cbf5b3c45f890250d7d029121cac",
+      "image_path": "frozen-inputs/images/8f85d4a2923ba083475924a841e47ca199177fb36d3ef24f60e22bcb693f2aeb.png",
+      "document_key": "flowvqa-title:3aaf7a0f00b5839b445f4e2615e6ab2b0e5bb2bc2c1133673af58ef8d82c77ed",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:code00330",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "07b1a15338fd61314f954eeccfc9c57278b7ad8eeb11df3fcc949b7c7eea8a0b",
+      "image_path": "frozen-inputs/images/c8ce76502e06d7680e5c019eecd0211fe6a6a4344544b434ef0e779064cb0fab.png",
+      "document_key": "flowvqa-content:58256bf23e7e113935306c667a8aa453ee7c57b7bf45b191c222deefa00288ae",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki01324",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "574f27653a18e4b221d9369bd87d355281c51a51223d523402cb9d6ea053e6cf",
+      "image_path": "frozen-inputs/images/3d593ee22369462bc0df69b80b6a9dad6e328406137cafbc0478fb2681376ca7.png",
+      "document_key": "flowvqa-title:d608ab087480d2e7cdf81f0d0fc4a4fa7a25038a463351a326157f69589a2f3f",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00465",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "6b7c1627a721ec6e8d0d38af8749c8234a4812b67b3f91a8f5f4bf95f770db4c",
+      "image_path": "frozen-inputs/images/1b0a2d89023691d52a2fd29dcfbcfad183a2e8e8e0926096551f08e95b9e8410.png",
+      "document_key": "url:https://www.instructables.com/Tying-a-bow-tie-Way-%23-2-the-easy-way",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00775",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "093a3916fbc7274f6aa21789fbda6b9a1441587fea33461ef0c8f9d905330eb4",
+      "image_path": "frozen-inputs/images/fa1bbeb0242c4f7810a4e2377fdf9d561696c7f32821c361faca9e9a2ff2abd4.png",
+      "document_key": "flowvqa-title:a030de8111eccecd44dc89e889fc8ac79515519ae00c73818f36affcb450e016",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00066",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "8d785bdde50e1b4778ea02282bf913671d120b0b97ff9fada1d61c0228fc87c8",
+      "image_path": "frozen-inputs/images/437de74243d36907f73d7f50e979aac0b73203eae3e6f52fd7001f7a5e7bc71f.png",
+      "document_key": "flowvqa-title:2da80b01b5f192bf42fd29288f0c0d88e59c6e4e17200a1776a4fbd52717fa3a",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00255",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "afbbcab4864efdb70c9a84a92b7f4733b54a02c2716645a8517c65f2ee81925d",
+      "image_path": "frozen-inputs/images/b443c3102d78e3617581320278d26c3dad0ac70d27626754161e5b1960a83c0a.png",
+      "document_key": "url:https://www.instructables.com/40-USB-super-telescope-easy-to-make-sees-crater",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00672",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "27fff495b174daf52e4f8066942a77898edf307394c39a1fd2a2cb694fe2a3ec",
+      "image_path": "frozen-inputs/images/803c3d78ea795ad6efcc791bb0371529cf66846025c6c2c8ff7912b17599b98f.png",
+      "document_key": "url:https://www.instructables.com/Rainbow-Loom-Starburst",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00188",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "a2a5034ee8a0eec73878bf5fb731c73bd7866cbcb0bea0d496e95890094c1731",
+      "image_path": "frozen-inputs/images/1f512f94bbad54e428a0834b04383f2e9b2ba65a510e5f6b40a76d2ac34155e1.png",
+      "document_key": "url:https://www.instructables.com/Adaptive-Game-Controller-for-Cerebral-Palsy",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00710",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "bcf63a388e92a749afe7c2c245924ff4e1ee7a906b48d7c83deafcad0fb83926",
+      "image_path": "frozen-inputs/images/53267cd005971189663b2a5145d018c956704a7cb557e26e7df378e5378d5b5c.png",
+      "document_key": "url:https://www.instructables.com/Fishing-Pole-Storage-Great-for-Apartment-Shed-o",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    },
+    {
+      "sample_id": "flowvqa:test:code00476",
+      "group": "flowvqa",
+      "role": "solid_control",
+      "image_sha256": "f107c286284caee7e9ada5d297d5eb7abfff66e621709731435a0ceaa9689879",
+      "image_path": "frozen-inputs/images/e2b1eb8923276b816fa1f17b287d0a5ef709b8e9e34f73d0400175161cb6c841.png",
+      "document_key": "flowvqa-content:1cc3a673f365330cd8acb07982817d18eb308c4a1f8699100bd60a30119b2bd0",
+      "revision": "528cb599fd76736ee065da5b7104d70de8726865"
+    }
+  ]
+}

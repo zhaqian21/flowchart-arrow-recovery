@@ -1,0 +1,534 @@
+{
+  "sample_id": "flowvqa:test:wiki00244",
+  "image_sha256": "cb831992e09f0a7a2cde9cb49acd904447ff33732eb1e31e2f9017d367162eda",
+  "image_size_px": [
+    1568,
+    3676
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        1185,
+        7,
+        1246,
+        43
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Locate the fine print on the travel deal site.",
+      "bbox_xyxy_px": [
+        1041,
+        94,
+        1389,
+        130
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Is every box ticked by the user?",
+      "bbox_xyxy_px": [
+        1072,
+        181,
+        1358,
+        467
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Visit Trip Advisor's website.",
+      "bbox_xyxy_px": [
+        915,
+        537,
+        1133,
+        573
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Correct the selections to reflect user choices.",
+      "bbox_xyxy_px": [
+        1184,
+        537,
+        1544,
+        573
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Obtain reviews from former customers.",
+      "bbox_xyxy_px": [
+        857,
+        624,
+        1191,
+        659
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Is there a risk of not being able to take the vacation?",
+      "bbox_xyxy_px": [
+        801,
+        711,
+        1248,
+        1158
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Read and understand the insurance stipulations.",
+      "bbox_xyxy_px": [
+        437,
+        1228,
+        813,
+        1264
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Are you aware of what is covered by the insurance?",
+      "bbox_xyxy_px": [
+        408,
+        1315,
+        842,
+        1750
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Decide if adding travel insurance.",
+      "bbox_xyxy_px": [
+        288,
+        1820,
+        556,
+        1856
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Review the insurance terms until understood.",
+      "bbox_xyxy_px": [
+        608,
+        1820,
+        964,
+        1856
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Skip the option of travel insurance.",
+      "bbox_xyxy_px": [
+        797,
+        1907,
+        1077,
+        1942
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Are you booking with a credit card?",
+      "bbox_xyxy_px": [
+        780,
+        1994,
+        1095,
+        2309
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Are you using a debit card, check, or cash?",
+      "bbox_xyxy_px": [
+        665,
+        2379,
+        1035,
+        2749
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Acknowledge the lower risk due to credit card company advocacy.",
+      "bbox_xyxy_px": [
+        7,
+        2820,
+        518,
+        2855
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Recognize the higher risk of not receiving a refund in case of bankruptcy.",
+      "bbox_xyxy_px": [
+        569,
+        2820,
+        1131,
+        2855
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Re-evaluate payment method options.",
+      "bbox_xyxy_px": [
+        1183,
+        2820,
+        1484,
+        2855
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Does the travel site allow input of mileage numbers?",
+      "bbox_xyxy_px": [
+        180,
+        2907,
+        623,
+        3350
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Input your mileage numbers before booking.",
+      "bbox_xyxy_px": [
+        89,
+        3421,
+        436,
+        3456
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Contact airlines to credit mileage at the airport.",
+      "bbox_xyxy_px": [
+        487,
+        3421,
+        867,
+        3456
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Mileage credit is secured.",
+      "bbox_xyxy_px": [
+        286,
+        3507,
+        517,
+        3543
+      ]
+    },
+    {
+      "id": "V",
+      "label": "End",
+      "bbox_xyxy_px": [
+        376,
+        3594,
+        428,
+        3630
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1215,
+        93
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1216,
+        180
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1025,
+        536
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "C",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1258,
+        536
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1281,
+        403
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "D",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1025,
+        623
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1025,
+        710
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        625,
+        1227
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        626,
+        1314
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        422,
+        1819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        796,
+        1913
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "I",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        704,
+        1819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        719,
+        1658
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "G",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        979,
+        1906
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "K",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        938,
+        1993
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        262,
+        2819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        851,
+        2378
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        851,
+        2819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "O",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1276,
+        2819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "Q",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1047,
+        2201
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "N",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        322,
+        2985
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "P",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        546,
+        3050
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        263,
+        3420
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "R",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        677,
+        3420
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "S",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        339,
+        3506
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        518,
+        3507
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        402,
+        3593
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

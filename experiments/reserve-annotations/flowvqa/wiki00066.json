@@ -1,0 +1,2127 @@
+{
+ "sample_id": "flowvqa:test:wiki00066",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "8d785bdde50e1b4778ea02282bf913671d120b0b97ff9fada1d61c0228fc87c8",
+ "image_size_px": [
+  1568,
+  4894
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start",
+   "bbox_xyxy_px": [
+    583,
+    12,
+    677,
+    66
+   ],
+   "ocr": "Start",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Conduct research to find the best price",
+   "bbox_xyxy_px": [
+    392,
+    144,
+    868,
+    199
+   ],
+   "ocr": "Conduct resea rch tO find the best price",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Information on the best available price",
+   "bbox_xyxy_px": [
+    376,
+    307,
+    884,
+    361
+   ],
+   "ocr": "lnformation on the best available p ri ce",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.971
+  },
+  {
+   "id": "D",
+   "label": "Save all change from transactions",
+   "bbox_xyxy_px": [
+    425,
+    440,
+    835,
+    494
+   ],
+   "ocr": "Save all change from transactions",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "E",
+   "label": "Place change in a savings account or money box",
+   "bbox_xyxy_px": [
+    325,
+    602,
+    935,
+    657
+   ],
+   "ocr": "change i n a savings account O r money bO)(",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.914
+  },
+  {
+   "id": "F",
+   "label": "Is the teen 14 or older?",
+   "bbox_xyxy_px": [
+    458,
+    735,
+    801,
+    1078
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "G",
+   "label": "Seek employment opportunities",
+   "bbox_xyxy_px": [
+    239,
+    1185,
+    627,
+    1240
+   ],
+   "ocr": "Seek employment opportunities",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H",
+   "label": "Employment that provides income and job experience",
+   "bbox_xyxy_px": [
+    92,
+    1348,
+    773,
+    1402
+   ],
+   "ocr": "Employment that provides income and jOb experience",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "I",
+   "label": "End",
+   "bbox_xyxy_px": [
+    590,
+    1480,
+    670,
+    1535
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "J",
+   "label": "Resist buying items just because they are on sale",
+   "bbox_xyxy_px": [
+    337,
+    1613,
+    923,
+    1668
+   ],
+   "ocr": "Resist buying items just beca use they a re O n sale",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "K",
+   "label": "Is the item on sale part of the dream purchase?",
+   "bbox_xyxy_px": [
+    319,
+    1775,
+    940,
+    2396
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "L",
+   "label": "Consider purchasing if it aligns with the savings goal",
+   "bbox_xyxy_px": [
+    11,
+    2503,
+    634,
+    2558
+   ],
+   "ocr": "Consider purchasing if it aligns with the savi ngs goal",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "M",
+   "label": "Avoid purchasing and continue saving",
+   "bbox_xyxy_px": [
+    712,
+    2503,
+    1162,
+    2558
+   ],
+   "ocr": "Avoid purchasing and continue saving",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "N",
+   "label": "Is selling at school allowed?",
+   "bbox_xyxy_px": [
+    740,
+    2636,
+    1134,
+    3030
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "O",
+   "label": "Check with school administrators for permission",
+   "bbox_xyxy_px": [
+    479,
+    3137,
+    1053,
+    3192
+   ],
+   "ocr": "Check with school administrators for permission",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "P",
+   "label": "Permission to sell at school",
+   "bbox_xyxy_px": [
+    581,
+    3300,
+    952,
+    3354
+   ],
+   "ocr": "Permission tO sell at school",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "Q",
+   "label": "End",
+   "bbox_xyxy_px": [
+    897,
+    3433,
+    977,
+    3487
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "R",
+   "label": "Try to purchase the desired item on sale",
+   "bbox_xyxy_px": [
+    694,
+    3565,
+    1180,
+    3620
+   ],
+   "ocr": "Try tO purchase the desi red item O n sale",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "S",
+   "label": "Potential savings on the purchase",
+   "bbox_xyxy_px": [
+    715,
+    3728,
+    1159,
+    3783
+   ],
+   "ocr": "Potenti a I savi ngs O n the purchase",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.966
+  },
+  {
+   "id": "T",
+   "label": "Do not open the money box for 30 days",
+   "bbox_xyxy_px": [
+    700,
+    3861,
+    1174,
+    3916
+   ],
+   "ocr": "DO not open the money box f0 r 30 days",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "U",
+   "label": "Increased savings over time",
+   "bbox_xyxy_px": [
+    459,
+    4023,
+    836,
+    4078
+   ],
+   "ocr": "lncreased savi n gs over",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.864
+  },
+  {
+   "id": "V",
+   "label": "Create a special hole in the lid for depositing money",
+   "bbox_xyxy_px": [
+    913,
+    4023,
+    1540,
+    4078
+   ],
+   "ocr": "Create a special h01e in the lid for depositing money",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.977
+  },
+  {
+   "id": "W",
+   "label": "Seal the lid with heavy-duty tape",
+   "bbox_xyxy_px": [
+    1024,
+    4185,
+    1429,
+    4240
+   ],
+   "ocr": "SeaI the li d with heavy-duty tape",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.963
+  },
+  {
+   "id": "X",
+   "label": "A secured money box",
+   "bbox_xyxy_px": [
+    1075,
+    4348,
+    1378,
+    4402
+   ],
+   "ocr": "厶 secured money bOX",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.968
+  },
+  {
+   "id": "Y",
+   "label": "Write a message on the money box as a reminder",
+   "bbox_xyxy_px": [
+    933,
+    4480,
+    1520,
+    4535
+   ],
+   "ocr": "a message on money bOX as a reminder",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.879
+  },
+  {
+   "id": "Z",
+   "label": "A visual reminder on the money box",
+   "bbox_xyxy_px": [
+    991,
+    4643,
+    1462,
+    4698
+   ],
+   "ocr": "厶 visual reminder on money bOX",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.923
+  },
+  {
+   "id": "AA",
+   "label": "End",
+   "bbox_xyxy_px": [
+    1186,
+    4776,
+    1267,
+    4830
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    143
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.0,
+     65.8
+    ],
+    [
+     630.0,
+     135.4
+    ]
+   ],
+   "registered_tip": [
+    630.0,
+    135.4
+   ],
+   "tip_offset_px": 7.6,
+   "visible_route_segments_px": [
+    [
+     [
+      630.0,
+      65.8
+     ],
+     [
+      630.0,
+      135.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    306
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.0,
+     198.4
+    ],
+    [
+     630.7,
+     298.5
+    ]
+   ],
+   "registered_tip": [
+    630.7,
+    298.5
+   ],
+   "tip_offset_px": 7.5,
+   "visible_route_segments_px": [
+    [
+     [
+      630.0,
+      198.4
+     ],
+     [
+      630.4,
+      234.4
+     ],
+     [
+      635.6,
+      246.4
+     ],
+     [
+      631.5,
+      258.4
+     ],
+     [
+      630.7,
+      298.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.961,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    439
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.8,
+     361.8
+    ],
+    [
+     630.0,
+     430.8
+    ]
+   ],
+   "registered_tip": [
+    630.0,
+    430.8
+   ],
+   "tip_offset_px": 8.2,
+   "visible_route_segments_px": [
+    [
+     [
+      630.8,
+      361.8
+     ],
+     [
+      630.0,
+      430.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    631,
+    601
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.0,
+     494.1
+    ],
+    [
+     630.7,
+     594.3
+    ]
+   ],
+   "registered_tip": [
+    630.7,
+    594.3
+   ],
+   "tip_offset_px": 6.7,
+   "visible_route_segments_px": [
+    [
+     [
+      630.0,
+      494.1
+     ],
+     [
+      630.3,
+      530.1
+     ],
+     [
+      635.1,
+      542.1
+     ],
+     [
+      628.7,
+      550.1
+     ],
+     [
+      627.8,
+      554.1
+     ],
+     [
+      630.4,
+      568.1
+     ],
+     [
+      630.7,
+      594.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.882,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e05",
+   "source": "E",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    734
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.8,
+     657.6
+    ],
+    [
+     630.6,
+     727.7
+    ]
+   ],
+   "registered_tip": [
+    630.6,
+    727.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      630.8,
+      657.6
+     ],
+     [
+      630.6,
+      727.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "G",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    433,
+    1184
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     550.7,
+     996.3
+    ],
+    [
+     489.5,
+     1065.2
+    ],
+    [
+     453.2,
+     1112.5
+    ],
+    [
+     442.3,
+     1131.2
+    ],
+    [
+     435.9,
+     1146.9
+    ],
+    [
+     433.2,
+     1158.8
+    ],
+    [
+     432.8,
+     1176.0
+    ]
+   ],
+   "registered_tip": [
+    432.8,
+    1176.0
+   ],
+   "tip_offset_px": 8.0,
+   "visible_route_segments_px": [
+    [
+     [
+      550.7,
+      996.3
+     ],
+     [
+      472.6,
+      1087.4
+     ],
+     [
+      454.0,
+      1113.3
+     ],
+     [
+      449.4,
+      1122.1
+     ],
+     [
+      440.3,
+      1133.1
+     ],
+     [
+      437.7,
+      1138.6
+     ],
+     [
+      433.3,
+      1158.2
+     ],
+     [
+      432.8,
+      1176.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.991,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e07",
+   "source": "G",
+   "target": "H",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    433,
+    1347
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     432.9,
+     1239.5
+    ],
+    [
+     433.1,
+     1339.8
+    ]
+   ],
+   "registered_tip": [
+    433.1,
+    1339.8
+   ],
+   "tip_offset_px": 7.2,
+   "visible_route_segments_px": [
+    [
+     [
+      432.9,
+      1239.5
+     ],
+     [
+      433.1,
+      1339.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.961,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e08",
+   "source": "H",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    589,
+    1494
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     433.2,
+     1403.0
+    ],
+    [
+     433.3,
+     1415.0
+    ],
+    [
+     436.2,
+     1424.0
+    ],
+    [
+     443.5,
+     1433.2
+    ],
+    [
+     456.9,
+     1443.1
+    ],
+    [
+     498.2,
+     1461.8
+    ],
+    [
+     582.0,
+     1491.1
+    ]
+   ],
+   "registered_tip": [
+    582.0,
+    1491.1
+   ],
+   "tip_offset_px": 7.6,
+   "visible_route_segments_px": [
+    [
+     [
+      433.2,
+      1403.0
+     ],
+     [
+      433.3,
+      1415.0
+     ],
+     [
+      436.5,
+      1424.4
+     ],
+     [
+      444.1,
+      1433.7
+     ],
+     [
+      457.0,
+      1443.2
+     ],
+     [
+      499.0,
+      1462.1
+     ],
+     [
+      582.0,
+      1491.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e09",
+   "source": "F",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    670,
+    1494
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     710.7,
+     996.7
+    ],
+    [
+     752.9,
+     1046.3
+    ],
+    [
+     789.5,
+     1095.2
+    ],
+    [
+     810.0,
+     1127.0
+    ],
+    [
+     821.8,
+     1154.7
+    ],
+    [
+     826.4,
+     1175.0
+    ],
+    [
+     828.1,
+     1198.1
+    ],
+    [
+     828.2,
+     1390.9
+    ],
+    [
+     825.4,
+     1407.6
+    ],
+    [
+     819.8,
+     1421.0
+    ],
+    [
+     810.9,
+     1432.4
+    ],
+    [
+     797.9,
+     1443.1
+    ],
+    [
+     757.3,
+     1463.6
+    ],
+    [
+     677.9,
+     1491.2
+    ]
+   ],
+   "registered_tip": [
+    677.9,
+    1491.2
+   ],
+   "tip_offset_px": 8.4,
+   "visible_route_segments_px": [
+    [
+     [
+      710.7,
+      996.7
+     ],
+     [
+      753.4,
+      1047.0
+     ],
+     [
+      789.4,
+      1095.0
+     ],
+     [
+      810.0,
+      1127.0
+     ],
+     [
+      821.7,
+      1154.6
+     ],
+     [
+      826.5,
+      1176.0
+     ],
+     [
+      828.1,
+      1198.0
+     ],
+     [
+      828.1,
+      1272.0
+     ],
+     [
+      826.2,
+      1292.0
+     ],
+     [
+      828.1,
+      1316.0
+     ],
+     [
+      828.0,
+      1386.0
+     ],
+     [
+      824.5,
+      1407.5
+     ],
+     [
+      819.1,
+      1420.2
+     ],
+     [
+      811.4,
+      1431.7
+     ],
+     [
+      797.6,
+      1443.2
+     ],
+     [
+      756.5,
+      1463.9
+     ],
+     [
+      677.9,
+      1491.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e10",
+   "source": "I",
+   "target": "J",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    1612
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.1,
+     1534.9
+    ],
+    [
+     630.0,
+     1605.3
+    ]
+   ],
+   "registered_tip": [
+    630.0,
+    1605.3
+   ],
+   "tip_offset_px": 6.7,
+   "visible_route_segments_px": [
+    [
+     [
+      630.1,
+      1534.9
+     ],
+     [
+      630.0,
+      1604.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e11",
+   "source": "J",
+   "target": "K",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    630,
+    1775
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     630.0,
+     1668.2
+    ],
+    [
+     630.6,
+     1770.8
+    ]
+   ],
+   "registered_tip": [
+    630.6,
+    1770.8
+   ],
+   "tip_offset_px": 4.2,
+   "visible_route_segments_px": [
+    [
+     [
+      630.0,
+      1668.2
+     ],
+     [
+      629.9,
+      1704.2
+     ],
+     [
+      624.8,
+      1716.2
+     ],
+     [
+      624.3,
+      1722.2
+     ],
+     [
+      625.0,
+      1728.2
+     ],
+     [
+      630.2,
+      1740.2
+     ],
+     [
+      630.6,
+      1770.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.942,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e12",
+   "source": "K",
+   "target": "L",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    322,
+    2503
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     488.2,
+     2252.5
+    ],
+    [
+     401.5,
+     2354.6
+    ],
+    [
+     350.4,
+     2421.3
+    ],
+    [
+     336.3,
+     2443.7
+    ],
+    [
+     326.9,
+     2463.3
+    ],
+    [
+     322.9,
+     2477.3
+    ],
+    [
+     322.4,
+     2494.4
+    ]
+   ],
+   "registered_tip": [
+    322.4,
+    2494.4
+   ],
+   "tip_offset_px": 8.6,
+   "visible_route_segments_px": [
+    [
+     [
+      489.0,
+      2253.1
+     ],
+     [
+      397.4,
+      2361.6
+     ],
+     [
+      351.2,
+      2421.9
+     ],
+     [
+      327.9,
+      2459.1
+     ],
+     [
+      323.1,
+      2476.6
+     ],
+     [
+      322.4,
+      2494.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e13",
+   "source": "K",
+   "target": "M",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    937,
+    2503
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     772.4,
+     2251.7
+    ],
+    [
+     853.7,
+     2349.8
+    ],
+    [
+     911.8,
+     2428.2
+    ],
+    [
+     925.5,
+     2450.1
+    ],
+    [
+     933.4,
+     2466.8
+    ],
+    [
+     936.8,
+     2480.4
+    ],
+    [
+     937.1,
+     2494.6
+    ]
+   ],
+   "registered_tip": [
+    937.1,
+    2494.6
+   ],
+   "tip_offset_px": 8.4,
+   "visible_route_segments_px": [
+    [
+     [
+      771.6,
+      2252.3
+     ],
+     [
+      860.0,
+      2358.3
+     ],
+     [
+      911.2,
+      2427.4
+     ],
+     [
+      923.0,
+      2445.9
+     ],
+     [
+      930.6,
+      2453.4
+     ],
+     [
+      936.8,
+      2481.1
+     ],
+     [
+      937.1,
+      2494.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.993,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e14",
+   "source": "M",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    938,
+    2635
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     937.0,
+     2557.8
+    ],
+    [
+     937.9,
+     2629.1
+    ]
+   ],
+   "registered_tip": [
+    937.9,
+    2629.1
+   ],
+   "tip_offset_px": 5.9,
+   "visible_route_segments_px": [
+    [
+     [
+      937.0,
+      2557.8
+     ],
+     [
+      937.9,
+      2629.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e15",
+   "source": "N",
+   "target": "O",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    766,
+    3137
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     858.3,
+     2948.5
+    ],
+    [
+     809.9,
+     3018.4
+    ],
+    [
+     781.7,
+     3065.4
+    ],
+    [
+     768.5,
+     3098.9
+    ],
+    [
+     766.0,
+     3128.0
+    ]
+   ],
+   "registered_tip": [
+    766.0,
+    3128.0
+   ],
+   "tip_offset_px": 9.0,
+   "visible_route_segments_px": [
+    [
+     [
+      858.6,
+      2948.7
+     ],
+     [
+      831.0,
+      2988.0
+     ],
+     [
+      781.6,
+      3065.6
+     ],
+     [
+      771.6,
+      3087.4
+     ],
+     [
+      768.4,
+      3099.0
+     ],
+     [
+      766.0,
+      3128.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.981,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e16",
+   "source": "O",
+   "target": "P",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    767,
+    3299
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     766.0,
+     3191.5
+    ],
+    [
+     767.0,
+     3291.7
+    ]
+   ],
+   "registered_tip": [
+    767.0,
+    3291.7
+   ],
+   "tip_offset_px": 7.3,
+   "visible_route_segments_px": [
+    [
+     [
+      766.0,
+      3191.5
+     ],
+     [
+      766.2,
+      3233.5
+     ],
+     [
+      762.1,
+      3245.5
+     ],
+     [
+      766.9,
+      3255.5
+     ],
+     [
+      767.0,
+      3291.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.961,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e17",
+   "source": "P",
+   "target": "Q",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    896,
+    3444
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     767.2,
+     3355.0
+    ],
+    [
+     767.1,
+     3366.9
+    ],
+    [
+     769.5,
+     3376.0
+    ],
+    [
+     776.1,
+     3385.8
+    ],
+    [
+     786.9,
+     3395.0
+    ],
+    [
+     822.6,
+     3414.1
+    ],
+    [
+     889.2,
+     3441.6
+    ]
+   ],
+   "registered_tip": [
+    889.2,
+    3441.6
+   ],
+   "tip_offset_px": 7.2,
+   "visible_route_segments_px": [
+    [
+     [
+      767.2,
+      3355.0
+     ],
+     [
+      767.1,
+      3367.0
+     ],
+     [
+      769.9,
+      3376.6
+     ],
+     [
+      776.8,
+      3386.4
+     ],
+     [
+      787.5,
+      3395.3
+     ],
+     [
+      822.8,
+      3414.2
+     ],
+     [
+      889.2,
+      3441.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e18",
+   "source": "N",
+   "target": "Q",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    978,
+    3444
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1017.8,
+     2948.7
+    ],
+    [
+     1052.4,
+     3000.5
+    ],
+    [
+     1078.4,
+     3044.4
+    ],
+    [
+     1095.1,
+     3078.7
+    ],
+    [
+     1104.3,
+     3107.6
+    ],
+    [
+     1108.7,
+     3149.6
+    ],
+    [
+     1108.4,
+     3343.6
+    ],
+    [
+     1105.9,
+     3360.0
+    ],
+    [
+     1100.8,
+     3373.3
+    ],
+    [
+     1092.6,
+     3385.0
+    ],
+    [
+     1082.0,
+     3394.6
+    ],
+    [
+     1044.8,
+     3416.3
+    ],
+    [
+     984.8,
+     3441.0
+    ]
+   ],
+   "registered_tip": [
+    984.8,
+    3441.0
+   ],
+   "tip_offset_px": 7.4,
+   "visible_route_segments_px": [
+    [
+     [
+      1017.8,
+      2948.7
+     ],
+     [
+      1052.2,
+      3000.3
+     ],
+     [
+      1078.7,
+      3045.0
+     ],
+     [
+      1095.3,
+      3079.2
+     ],
+     [
+      1104.3,
+      3107.8
+     ],
+     [
+      1108.7,
+      3149.6
+     ],
+     [
+      1108.6,
+      3223.6
+     ],
+     [
+      1106.6,
+      3245.6
+     ],
+     [
+      1108.5,
+      3267.6
+     ],
+     [
+      1108.4,
+      3343.6
+     ],
+     [
+      1106.0,
+      3359.4
+     ],
+     [
+      1101.1,
+      3372.5
+     ],
+     [
+      1092.0,
+      3385.6
+     ],
+     [
+      1081.5,
+      3394.9
+     ],
+     [
+      1045.2,
+      3416.0
+     ],
+     [
+      984.8,
+      3441.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e19",
+   "source": "Q",
+   "target": "R",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    937,
+    3565
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     937.1,
+     3487.2
+    ],
+    [
+     937.1,
+     3557.2
+    ]
+   ],
+   "registered_tip": [
+    937.1,
+    3557.2
+   ],
+   "tip_offset_px": 7.8,
+   "visible_route_segments_px": [
+    [
+     [
+      937.1,
+      3487.2
+     ],
+     [
+      937.1,
+      3557.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e20",
+   "source": "R",
+   "target": "S",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    937,
+    3727
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     937.0,
+     3620.0
+    ],
+    [
+     937.7,
+     3720.7
+    ]
+   ],
+   "registered_tip": [
+    937.7,
+    3720.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      937.0,
+      3620.0
+     ],
+     [
+      937.1,
+      3656.0
+     ],
+     [
+      934.7,
+      3668.0
+     ],
+     [
+      937.4,
+      3686.0
+     ],
+     [
+      937.7,
+      3720.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e21",
+   "source": "S",
+   "target": "T",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    937,
+    3860
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     937.8,
+     3783.7
+    ],
+    [
+     937.0,
+     3852.9
+    ]
+   ],
+   "registered_tip": [
+    937.0,
+    3852.9
+   ],
+   "tip_offset_px": 7.1,
+   "visible_route_segments_px": [
+    [
+     [
+      937.8,
+      3783.7
+     ],
+     [
+      937.0,
+      3852.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e22",
+   "source": "T",
+   "target": "U",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    649,
+    4022
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     840.9,
+     3915.8
+    ],
+    [
+     739.3,
+     3945.9
+    ],
+    [
+     679.0,
+     3969.2
+    ],
+    [
+     663.0,
+     3979.3
+    ],
+    [
+     653.1,
+     3989.3
+    ],
+    [
+     648.3,
+     3999.8
+    ],
+    [
+     647.9,
+     4016.1
+    ]
+   ],
+   "registered_tip": [
+    647.9,
+    4016.1
+   ],
+   "tip_offset_px": 6.0,
+   "visible_route_segments_px": [
+    [
+     [
+      840.9,
+      3915.8
+     ],
+     [
+      754.3,
+      3940.4
+     ],
+     [
+      718.3,
+      3952.6
+     ],
+     [
+      714.7,
+      3954.5
+     ],
+     [
+      710.0,
+      3964.5
+     ],
+     [
+      706.7,
+      3967.1
+     ],
+     [
+      689.2,
+      3966.3
+     ],
+     [
+      674.0,
+      3971.4
+     ],
+     [
+      662.2,
+      3979.1
+     ],
+     [
+      652.9,
+      3989.7
+     ],
+     [
+      648.3,
+      4000.7
+     ],
+     [
+      647.9,
+      4016.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.966,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e23",
+   "source": "T",
+   "target": "V",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1227,
+    4022
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1032.8,
+     3915.9
+    ],
+    [
+     1134.7,
+     3945.8
+    ],
+    [
+     1197.1,
+     3970.0
+    ],
+    [
+     1212.9,
+     3980.1
+    ],
+    [
+     1222.3,
+     3990.3
+    ],
+    [
+     1226.5,
+     4001.0
+    ],
+    [
+     1226.7,
+     4015.0
+    ]
+   ],
+   "registered_tip": [
+    1226.7,
+    4015.0
+   ],
+   "tip_offset_px": 7.0,
+   "visible_route_segments_px": [
+    [
+     [
+      1032.8,
+      3915.9
+     ],
+     [
+      1117.5,
+      3939.8
+     ],
+     [
+      1147.9,
+      3949.9
+     ],
+     [
+      1196.1,
+      3969.4
+     ],
+     [
+      1213.0,
+      3980.2
+     ],
+     [
+      1222.4,
+      3990.5
+     ],
+     [
+      1226.5,
+      4001.8
+     ],
+     [
+      1226.7,
+      4015.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e24",
+   "source": "V",
+   "target": "W",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1226,
+    4184
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1226.6,
+     4078.0
+    ],
+    [
+     1226.6,
+     4177.2
+    ]
+   ],
+   "registered_tip": [
+    1226.6,
+    4177.2
+   ],
+   "tip_offset_px": 6.8,
+   "visible_route_segments_px": [
+    [
+     [
+      1226.6,
+      4078.0
+     ],
+     [
+      1226.5,
+      4114.0
+     ],
+     [
+      1224.7,
+      4128.0
+     ],
+     [
+      1226.6,
+      4177.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.941,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e25",
+   "source": "W",
+   "target": "X",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1227,
+    4347
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1226.6,
+     4240.1
+    ],
+    [
+     1227.2,
+     4340.7
+    ]
+   ],
+   "registered_tip": [
+    1227.2,
+    4340.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      1226.6,
+      4240.1
+     ],
+     [
+      1226.7,
+      4274.1
+     ],
+     [
+      1224.1,
+      4286.1
+     ],
+     [
+      1227.6,
+      4302.1
+     ],
+     [
+      1227.2,
+      4340.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.98,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e26",
+   "source": "X",
+   "target": "Y",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1227,
+    4480
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1227.3,
+     4403.6
+    ],
+    [
+     1226.6,
+     4472.7
+    ]
+   ],
+   "registered_tip": [
+    1226.6,
+    4472.7
+   ],
+   "tip_offset_px": 7.3,
+   "visible_route_segments_px": [
+    [
+     [
+      1227.3,
+      4403.6
+     ],
+     [
+      1226.6,
+      4472.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e27",
+   "source": "Y",
+   "target": "Z",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1227,
+    4642
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1226.5,
+     4535.5
+    ],
+    [
+     1227.2,
+     4636.3
+    ]
+   ],
+   "registered_tip": [
+    1227.2,
+    4636.3
+   ],
+   "tip_offset_px": 5.7,
+   "visible_route_segments_px": [
+    [
+     [
+      1226.5,
+      4535.5
+     ],
+     [
+      1227.2,
+      4635.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.941,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e28",
+   "source": "Z",
+   "target": "AA",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1226,
+    4775
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1227.3,
+     4699.0
+    ],
+    [
+     1226.3,
+     4768.0
+    ]
+   ],
+   "registered_tip": [
+    1226.3,
+    4768.0
+   ],
+   "tip_offset_px": 7.0,
+   "visible_route_segments_px": [
+    [
+     [
+      1227.3,
+      4699.0
+     ],
+     [
+      1226.3,
+      4768.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 15,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

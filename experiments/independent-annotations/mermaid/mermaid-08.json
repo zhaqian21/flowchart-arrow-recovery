@@ -1,0 +1,666 @@
+{
+ "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_151.mmd",
+ "batch": "primary",
+ "image_sha256": "79218e4ba6229f8ff09ed06515cdfaa47839ec30aed9dfedaeac5a8dce71d9d8",
+ "size": [
+  3968,
+  216
+ ],
+ "coordinates": "original PNG pixels, origin upper left",
+ "nodes": [
+  {
+   "id": "N0",
+   "text": "Airworthiness Certification",
+   "native_bbox": [
+    13.0,
+    99.0,
+    328.0,
+    155.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N1",
+   "text": "Sustainable Aviation Fuel Development",
+   "native_bbox": [
+    407.0,
+    69.0,
+    753.0,
+    184.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N2",
+   "text": "Weather Briefing",
+   "native_bbox": [
+    833.0,
+    43.0,
+    1090.0,
+    99.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N3",
+   "text": "Airport Security Management",
+   "native_bbox": [
+    1255.0,
+    13.0,
+    1601.0,
+    128.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N4",
+   "text": "Delay Management",
+   "native_bbox": [
+    1681.0,
+    43.0,
+    1968.0,
+    99.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N5",
+   "text": "Route Optimization",
+   "native_bbox": [
+    2092.0,
+    43.0,
+    2332.0,
+    99.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N6",
+   "text": "Ground Support",
+   "native_bbox": [
+    2527.0,
+    43.0,
+    2719.0,
+    99.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N7",
+   "text": "Gate Assignment",
+   "native_bbox": [
+    2811.0,
+    31.0,
+    3038.0,
+    110.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N8",
+   "text": "Crew Resource Management",
+   "native_bbox": [
+    3117.0,
+    69.0,
+    3463.0,
+    184.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N9",
+   "text": "Navigation System Check",
+   "native_bbox": [
+    3626.0,
+    99.0,
+    3937.0,
+    155.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "dashed": true,
+   "color_rgb": [
+    63,
+    81,
+    181
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.773,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    405,
+    127
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      328.3,
+      126.4
+     ],
+     [
+      354.3,
+      125.8
+     ],
+     [
+      405.0,
+      127.6
+     ],
+     [
+      405.0,
+      127.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 4.39,
+   "tip_template_correlation": 0.849,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    846,
+    72
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      755.2,
+      80.9
+     ],
+     [
+      776.1,
+      75.7
+     ],
+     [
+      795.1,
+      73.1
+     ],
+     [
+      818.8,
+      72.2
+     ],
+     [
+      846.0,
+      72.8
+     ],
+     [
+      846.0,
+      72.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.521,
+   "native_ink_supported_by_section": [
+    0.909,
+    1.0,
+    0.273,
+    0.0,
+    0.0,
+    0.4,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.2,
+   "tip_template_correlation": 0.86,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    1254,
+    71
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1076.3,
+      71.0
+     ],
+     [
+      1144.1,
+      70.1
+     ],
+     [
+      1254.0,
+      71.9
+     ],
+     [
+      1254.0,
+      71.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    235,
+    59
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.8,
+   "tip_template_correlation": 0.78,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1694,
+    72
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1602.3,
+      69.8
+     ],
+     [
+      1694.0,
+      72.6
+     ],
+     [
+      1694.0,
+      72.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "dashed": true,
+   "color_rgb": [
+    170,
+    190,
+    198
+   ],
+   "native_ink_supported_fraction": 0.983,
+   "native_ink_supported_by_section": [
+    0.917,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.774,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    2090,
+    71
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1954.0,
+      71.1
+     ],
+     [
+      1992.9,
+      69.9
+     ],
+     [
+      2090.0,
+      72.5
+     ],
+     [
+      2090.0,
+      71.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "dashed": true,
+   "color_rgb": [
+    170,
+    190,
+    198
+   ],
+   "native_ink_supported_fraction": 0.513,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.636,
+    0.0,
+    0.0,
+    0.0,
+    0.909,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.664,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    2515,
+    71
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2332.3,
+      70.2
+     ],
+     [
+      2386.5,
+      69.8
+     ],
+     [
+      2514.9,
+      73.2
+     ],
+     [
+      2515.0,
+      71.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "dashed": false,
+   "color_rgb": [
+    170,
+    190,
+    198
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.742,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    2809,
+    71
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2721.5,
+      70.2
+     ],
+     [
+      2808.4,
+      71.8
+     ],
+     [
+      2809.0,
+      71.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "dashed": true,
+   "color_rgb": [
+    170,
+    190,
+    198
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.2,
+   "tip_template_correlation": 0.867,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    3116,
+    81
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3038.4,
+      69.4
+     ],
+     [
+      3074.1,
+      71.9
+     ],
+     [
+      3115.8,
+      81.9
+     ],
+     [
+      3116.0,
+      81.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N8->N9",
+   "source": "N8",
+   "target": "N9",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    235,
+    59
+   ],
+   "native_ink_supported_fraction": 0.507,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.8,
+    0.0,
+    0.0,
+    0.0,
+    0.7,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.0,
+   "tip_template_correlation": 0.794,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    3623,
+    127
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3462.9,
+      125.8
+     ],
+     [
+      3517.1,
+      125.8
+     ],
+     [
+      3574.7,
+      128.2
+     ],
+     [
+      3623.0,
+      128.5
+     ],
+     [
+      3623.0,
+      127.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N8->N1",
+   "source": "N8",
+   "target": "N1",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    235,
+    59
+   ],
+   "native_ink_supported_fraction": 0.985,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    0.876,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.6,
+   "tip_template_correlation": 0.853,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    755,
+    173
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      3114.9,
+      173.4
+     ],
+     [
+      3092.4,
+      178.2
+     ],
+     [
+      3060.3,
+      181.0
+     ],
+     [
+      2921.9,
+      183.6
+     ],
+     [
+      1778.1,
+      184.1
+     ],
+     [
+      1595.4,
+      182.1
+     ],
+     [
+      1279.1,
+      184.2
+     ],
+     [
+      875.3,
+      183.1
+     ],
+     [
+      794.9,
+      179.7
+     ],
+     [
+      772.0,
+      176.7
+     ],
+     [
+      755.3,
+      171.8
+     ],
+     [
+      755.0,
+      173.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "review_status": "native_png_reference_reviewed_before_model_generation",
+ "review_method": "Source topology aided identity assignment. All original PNG overviews, arrow-tip crops and proposed intersection crops reviewed visually with registered node IDs. Colors, route and marker positions were measured against native pixels. Approximate path vertices include interpolation across printed dash gaps and edge labels.",
+ "reviewer": "Codex vision-assisted source/reference annotation",
+ "coordinate_accuracy": "Node boxes enclose matched fill components; compound shapes can extend beyond the measured fill. Paths describe approximate centerlines. Tip and crossing locations are pixel estimates.",
+ "review_note": "Sustainable Aviation chart. The long yellow return to N1 runs under the horizontal chain. Its contact at N1 is an edge endpoint.",
+ "excluded_intersections": []
+}

@@ -1,0 +1,945 @@
+{
+  "manifest_sha256": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+  "method_source_sha256": {
+    "recover_arrows": "7f9d2123736e7d704096675c362381851d4b8777d1213bb4ce662897ad513c78",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_trace": "bfb2de9b63dd97b2df62211397dcfa81d8784e9ca1e2308e68e60d2d03ac6eb2",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f"
+  },
+  "summary": {
+    "baseline": {
+      "diagrams": 8,
+      "correct_edges": 5,
+      "reaches_both_nodes": 5,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0
+    },
+    "nodes": {
+      "diagrams": 8,
+      "correct_edges": 4,
+      "reaches_both_nodes": 4,
+      "correct_edges_lost": 1,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0
+    },
+    "ports": {
+      "diagrams": 8,
+      "correct_edges": 5,
+      "reaches_both_nodes": 5,
+      "correct_edges_lost": 0,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0
+    },
+    "both": {
+      "diagrams": 8,
+      "correct_edges": 4,
+      "reaches_both_nodes": 4,
+      "correct_edges_lost": 1,
+      "correct_edges_gained": 0,
+      "wrong": 0,
+      "duplicate": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_14.dot",
+      "target": [
+        "Product Recommendation",
+        "Loyalty Points"
+      ],
+      "input_sha256": "4648b6395e9c681a3c71a35085ec96772a3d6bf645e0e47ed490eeb9d3a3b4f9",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Product Recommendation",
+              "Loyalty Points"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "rejected_nodes": 1,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "rejected_nodes": 1
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Product Recommendation",
+              "Loyalty Points"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "rejected_nodes": 1,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "rejected_nodes": 1
+        }
+      }
+    },
+    {
+      "source": "graphviz_119.dot",
+      "target": [
+        "Renewable Energy Potential Assessment",
+        "Climate Change Vulnerability Assessment"
+      ],
+      "input_sha256": "aae3ba3413379716cec2b926087310760798b12f4fc42576cb589bb197595ffe",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "rejected_nodes": 2,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "rejected_nodes": 2
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "rejected_nodes": 2,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "rejected_nodes": 2
+        }
+      }
+    },
+    {
+      "source": "graphviz_307.dot",
+      "target": [
+        "Cyber Surveillance",
+        "GPS Tracking"
+      ],
+      "input_sha256": "ecf54ed799592bf5dd55c27487fabfdf9fb2dab196e623af179b1cb9702846c0",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "rejected_nodes": 0
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "rejected_nodes": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_103.dot",
+      "target": [
+        "Issue Escalation",
+        "Customer Journey Mapping"
+      ],
+      "input_sha256": "97f85dc2c53335c5cc9affa19c54853b19c3b3b2ac7b25f7f265e67b38413797",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "rejected_nodes": 1,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "rejected_nodes": 1
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "rejected_nodes": 1,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "rejected_nodes": 1
+        }
+      }
+    },
+    {
+      "source": "graphviz_20.dot",
+      "target": [
+        "Distributed Generation Management",
+        "Grid Balancing"
+      ],
+      "input_sha256": "a0bd5108e64aff33b08ff93951ab7291b121e07098280a0684a9ed863e676e33",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "rejected_nodes": 2,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "rejected_nodes": 2
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "rejected_nodes": 2,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "rejected_nodes": 2
+        }
+      }
+    },
+    {
+      "source": "graphviz_162.dot",
+      "target": [
+        "Nanoscale Imaging",
+        "Regulatory Framework for Nanotech"
+      ],
+      "input_sha256": "cdafbe292a8df303ae638a54f24f8fe4fd4e8d7b5b564a4fca4e543013f8cb4a",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "rejected_nodes": 5,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "rejected_nodes": 5
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "rejected_nodes": 5,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "rejected_nodes": 5
+        }
+      }
+    },
+    {
+      "source": "graphviz_75.dot",
+      "target": [
+        "Monoclonal Antibody Production",
+        "Data Management and Analysis"
+      ],
+      "input_sha256": "0df60e12b137625d7d37ed13389949161205cad916f429a7b6d28158908d4bd2",
+      "baseline": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "rejected_nodes": 0
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "categories": [
+            "correct"
+          ],
+          "correct": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "rejected_nodes": 0,
+          "recovered": true,
+          "reaches_both_nodes": true
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "rejected_nodes": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_230.dot",
+      "target": [
+        "Featured Snippets Optimization",
+        "Indexing Content"
+      ],
+      "input_sha256": "5ad35609261fb918c725c2c3bb757a49feb4f8594d3ea3c0bc57ba1a262156ce",
+      "baseline": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "rejected_nodes": 0
+        }
+      },
+      "nodes": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "rejected_nodes": 18,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "rejected_nodes": 18
+        }
+      },
+      "ports": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "rejected_nodes": 0,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "rejected_nodes": 0
+        }
+      },
+      "both": {
+        "deleted": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "rejected_nodes": 18,
+          "recovered": false,
+          "reaches_both_nodes": false
+        },
+        "intact": {
+          "added": [],
+          "categories": [],
+          "correct": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "rejected_nodes": 18
+        }
+      }
+    }
+  ]
+}

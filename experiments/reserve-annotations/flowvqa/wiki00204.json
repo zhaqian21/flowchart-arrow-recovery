@@ -1,0 +1,2411 @@
+{
+ "sample_id": "flowvqa:test:wiki00204",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "875a7938d457d071687e9f607bc847f25687918ae9bf382571df636e446cc9e9",
+ "image_size_px": [
+  1568,
+  5036
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start Rat Care Process",
+   "bbox_xyxy_px": [
+    182,
+    11,
+    454,
+    62
+   ],
+   "ocr": "Sta rt Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Obtain a Cage",
+   "bbox_xyxy_px": [
+    215,
+    135,
+    422,
+    186
+   ],
+   "ocr": "Obtain a Cage",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Is Cage Floor Wire?",
+   "bbox_xyxy_px": [
+    181,
+    258,
+    456,
+    533
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "D",
+   "label": "Avoid Using Cage",
+   "bbox_xyxy_px": [
+    22,
+    633,
+    259,
+    684
+   ],
+   "ocr": "Avoid Using Cage",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "E",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    11,
+    757,
+    270,
+    808
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "F",
+   "label": "Set Up Cage",
+   "bbox_xyxy_px": [
+    421,
+    633,
+    573,
+    684
+   ],
+   "ocr": "Set Up Cage",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "G",
+   "label": "Provide Time Outside Cage",
+   "bbox_xyxy_px": [
+    343,
+    757,
+    651,
+    808
+   ],
+   "ocr": "Provide Time Outside Cage",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H",
+   "label": "Acquire Food",
+   "bbox_xyxy_px": [
+    398,
+    881,
+    595,
+    932
+   ],
+   "ocr": "Acquire FOOd",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "I",
+   "label": "Is Food a Seed Mix?",
+   "bbox_xyxy_px": [
+    358,
+    1005,
+    635,
+    1282
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "J",
+   "label": "Do Not Use Seed Mix",
+   "bbox_xyxy_px": [
+    149,
+    1382,
+    424,
+    1433
+   ],
+   "ocr": "DO Not U se Seed Mix",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "K",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    157,
+    1506,
+    416,
+    1557
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "L",
+   "label": "Use Non-Seed Mix Food",
+   "bbox_xyxy_px": [
+    572,
+    1382,
+    842,
+    1433
+   ],
+   "ocr": "Use Non-Seed Mix Food",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "M",
+   "label": "Provide Fresh Fruits and Vegetables",
+   "bbox_xyxy_px": [
+    489,
+    1506,
+    925,
+    1557
+   ],
+   "ocr": "Provide Fresh Fruits and Vegetables",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "N",
+   "label": "Provide Fresh Water",
+   "bbox_xyxy_px": [
+    571,
+    1630,
+    842,
+    1681
+   ],
+   "ocr": "Provi de Fresh Water",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "O",
+   "label": "Use Rat-Designed Water Bottle",
+   "bbox_xyxy_px": [
+    531,
+    1753,
+    882,
+    1805
+   ],
+   "ocr": "U se Rat-Designed Water Bottle",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "P",
+   "label": "Consider Rat's Social Needs",
+   "bbox_xyxy_px": [
+    534,
+    1877,
+    880,
+    1928
+   ],
+   "ocr": "Consider Rat's Social Need s",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "Q",
+   "label": "Will Rat Be Alone Often?",
+   "bbox_xyxy_px": [
+    540,
+    2001,
+    873,
+    2334
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "R",
+   "label": "Get At Least Two Rats",
+   "bbox_xyxy_px": [
+    392,
+    2434,
+    681,
+    2485
+   ],
+   "ocr": "Get At Least Two Rats",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "S",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    407,
+    2558,
+    666,
+    2608
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "T",
+   "label": "Single Rat Ownership",
+   "bbox_xyxy_px": [
+    753,
+    2433,
+    1001,
+    2485
+   ],
+   "ocr": "Single Rat Ownership",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "U",
+   "label": "Clean Urine Daily",
+   "bbox_xyxy_px": [
+    773,
+    2557,
+    981,
+    2609
+   ],
+   "ocr": "Clean Urine Dai ly",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "V",
+   "label": "Cage Smelling Quickly?",
+   "bbox_xyxy_px": [
+    719,
+    2681,
+    1035,
+    2998
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "W",
+   "label": "Add Old Bedding To New",
+   "bbox_xyxy_px": [
+    553,
+    3098,
+    835,
+    3149
+   ],
+   "ocr": "Add Old Bedding TO New",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "X",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    564,
+    3222,
+    823,
+    3272
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "Y",
+   "label": "Continue Cleaning Routine",
+   "bbox_xyxy_px": [
+    908,
+    3098,
+    1213,
+    3149
+   ],
+   "ocr": "Continue Cleaning Routine",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "Z",
+   "label": "Use White Vinegar",
+   "bbox_xyxy_px": [
+    934,
+    3222,
+    1186,
+    3272
+   ],
+   "ocr": "U se Whi te Vi negar",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "A1",
+   "label": "Using Harsh Chemicals?",
+   "bbox_xyxy_px": [
+    900,
+    3345,
+    1221,
+    3666
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "B1",
+   "label": "Avoid Harsh Chemicals",
+   "bbox_xyxy_px": [
+    728,
+    3766,
+    1024,
+    3817
+   ],
+   "ocr": "Avoid Harsh Chemicals",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C1",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    746,
+    3890,
+    1005,
+    3941
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "D1",
+   "label": "Use Pet-Friendly Cleaners",
+   "bbox_xyxy_px": [
+    1096,
+    3766,
+    1393,
+    3817
+   ],
+   "ocr": "U se Pet-Friendly Cleaners",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "E1",
+   "label": "Socialize and Train Rats",
+   "bbox_xyxy_px": [
+    1108,
+    3890,
+    1382,
+    3941
+   ],
+   "ocr": "Socialize and Train Rats",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "F1",
+   "label": "Teach Tricks",
+   "bbox_xyxy_px": [
+    1152,
+    4014,
+    1338,
+    4065
+   ],
+   "ocr": "Teach Tricks",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "G1",
+   "label": "Well-Socialized Rats",
+   "bbox_xyxy_px": [
+    1109,
+    4138,
+    1380,
+    4189
+   ],
+   "ocr": "Well-Socialized Rats",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H1",
+   "label": "Provide Chew Toys",
+   "bbox_xyxy_px": [
+    1118,
+    4262,
+    1371,
+    4313
+   ],
+   "ocr": "Provide Chew Toys",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "I1",
+   "label": "Rat Not Chewing Toys?",
+   "bbox_xyxy_px": [
+    1089,
+    4385,
+    1400,
+    4696
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "J1",
+   "label": "Monitor Self-Grooming",
+   "bbox_xyxy_px": [
+    948,
+    4796,
+    1210,
+    4847
+   ],
+   "ocr": "Monitor Self-Grooming",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "K1",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    949,
+    4920,
+    1208,
+    4971
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "L1",
+   "label": "Rat Uses Chew Toys",
+   "bbox_xyxy_px": [
+    1295,
+    4796,
+    1526,
+    4847
+   ],
+   "ocr": "Rat U ses Chew Toys",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "M1",
+   "label": "End Rat Care Process",
+   "bbox_xyxy_px": [
+    1281,
+    4920,
+    1540,
+    4971
+   ],
+   "ocr": "End Rat Care Process",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    319,
+    134
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     318.0,
+     61.2
+    ],
+    [
+     319.0,
+     127.3
+    ]
+   ],
+   "registered_tip": [
+    319.0,
+    127.3
+   ],
+   "tip_offset_px": 6.7,
+   "visible_route_segments_px": [
+    [
+     [
+      318.0,
+      61.2
+     ],
+     [
+      319.0,
+      127.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    319,
+    258
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     319.2,
+     186.2
+    ],
+    [
+     319.0,
+     250.7
+    ]
+   ],
+   "registered_tip": [
+    319.0,
+    250.7
+   ],
+   "tip_offset_px": 7.3,
+   "visible_route_segments_px": [
+    [
+     [
+      319.2,
+      186.2
+     ],
+     [
+      319.0,
+      250.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    141,
+    632
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     252.3,
+     463.8
+    ],
+    [
+     193.9,
+     524.6
+    ],
+    [
+     158.7,
+     568.0
+    ],
+    [
+     149.4,
+     583.4
+    ],
+    [
+     143.3,
+     598.1
+    ],
+    [
+     141.0,
+     609.2
+    ],
+    [
+     140.9,
+     625.3
+    ]
+   ],
+   "registered_tip": [
+    140.9,
+    625.3
+   ],
+   "tip_offset_px": 6.7,
+   "visible_route_segments_px": [
+    [
+     [
+      253.7,
+      465.2
+     ],
+     [
+      214.3,
+      504.9
+     ],
+     [
+      159.6,
+      568.4
+     ],
+     [
+      145.1,
+      592.3
+     ],
+     [
+      141.0,
+      609.8
+     ],
+     [
+      140.9,
+      625.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    140,
+    756
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     141.1,
+     684.2
+    ],
+    [
+     140.3,
+     749.0
+    ]
+   ],
+   "registered_tip": [
+    140.3,
+    749.0
+   ],
+   "tip_offset_px": 7.0,
+   "visible_route_segments_px": [
+    [
+     [
+      141.1,
+      684.2
+     ],
+     [
+      140.3,
+      748.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e05",
+   "source": "C",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    497,
+    632
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     386.0,
+     464.1
+    ],
+    [
+     426.2,
+     507.9
+    ],
+    [
+     480.8,
+     572.9
+    ],
+    [
+     494.7,
+     600.1
+    ],
+    [
+     497.1,
+     624.7
+    ]
+   ],
+   "registered_tip": [
+    497.1,
+    624.7
+   ],
+   "tip_offset_px": 7.3,
+   "visible_route_segments_px": [
+    [
+     [
+      385.3,
+      464.8
+     ],
+     [
+      422.5,
+      503.9
+     ],
+     [
+      490.8,
+      585.4
+     ],
+     [
+      494.8,
+      601.2
+     ],
+     [
+      497.1,
+      624.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "G",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    497,
+    756
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     497.0,
+     683.5
+    ],
+    [
+     497.0,
+     749.0
+    ]
+   ],
+   "registered_tip": [
+    497.0,
+    749.0
+   ],
+   "tip_offset_px": 7.0,
+   "visible_route_segments_px": [
+    [
+     [
+      497.0,
+      683.5
+     ],
+     [
+      497.0,
+      749.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e07",
+   "source": "G",
+   "target": "H",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    497,
+    880
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     497.0,
+     807.6
+    ],
+    [
+     497.2,
+     873.8
+    ]
+   ],
+   "registered_tip": [
+    497.2,
+    873.8
+   ],
+   "tip_offset_px": 6.2,
+   "visible_route_segments_px": [
+    [
+     [
+      497.0,
+      807.6
+     ],
+     [
+      497.2,
+      873.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e08",
+   "source": "H",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    497,
+    1004
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     497.3,
+     932.5
+    ],
+    [
+     497.3,
+     998.2
+    ]
+   ],
+   "registered_tip": [
+    497.3,
+    998.2
+   ],
+   "tip_offset_px": 5.8,
+   "visible_route_segments_px": [
+    [
+     [
+      497.3,
+      932.5
+     ],
+     [
+      497.3,
+      998.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e09",
+   "source": "I",
+   "target": "J",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    287,
+    1381
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     424.4,
+     1208.0
+    ],
+    [
+     351.7,
+     1272.8
+    ],
+    [
+     309.9,
+     1315.8
+    ],
+    [
+     298.0,
+     1332.0
+    ],
+    [
+     289.9,
+     1347.9
+    ],
+    [
+     287.1,
+     1358.7
+    ],
+    [
+     286.9,
+     1374.6
+    ]
+   ],
+   "registered_tip": [
+    286.9,
+    1374.6
+   ],
+   "tip_offset_px": 6.4,
+   "visible_route_segments_px": [
+    [
+     [
+      424.4,
+      1208.0
+     ],
+     [
+      367.7,
+      1258.6
+     ],
+     [
+      316.6,
+      1309.2
+     ],
+     [
+      298.5,
+      1332.9
+     ],
+     [
+      289.9,
+      1348.6
+     ],
+     [
+      287.2,
+      1358.3
+     ],
+     [
+      286.9,
+      1374.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e10",
+   "source": "J",
+   "target": "K",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    286,
+    1505
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     287.1,
+     1433.4
+    ],
+    [
+     286.3,
+     1498.2
+    ]
+   ],
+   "registered_tip": [
+    286.3,
+    1498.2
+   ],
+   "tip_offset_px": 6.8,
+   "visible_route_segments_px": [
+    [
+     [
+      287.1,
+      1433.4
+     ],
+     [
+      286.3,
+      1497.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e11",
+   "source": "I",
+   "target": "L",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    707,
+    1381
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     570.2,
+     1208.0
+    ],
+    [
+     616.7,
+     1250.8
+    ],
+    [
+     686.0,
+     1319.6
+    ],
+    [
+     696.4,
+     1333.6
+    ],
+    [
+     703.6,
+     1347.3
+    ],
+    [
+     706.6,
+     1358.1
+    ],
+    [
+     707.1,
+     1373.8
+    ]
+   ],
+   "registered_tip": [
+    707.1,
+    1373.8
+   ],
+   "tip_offset_px": 7.2,
+   "visible_route_segments_px": [
+    [
+     [
+      569.6,
+      1208.7
+     ],
+     [
+      617.3,
+      1251.4
+     ],
+     [
+      685.4,
+      1319.0
+     ],
+     [
+      693.0,
+      1328.3
+     ],
+     [
+      699.9,
+      1333.7
+     ],
+     [
+      706.3,
+      1357.2
+     ],
+     [
+      707.1,
+      1373.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.991,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e12",
+   "source": "L",
+   "target": "M",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    707,
+    1505
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     707.0,
+     1432.6
+    ],
+    [
+     707.6,
+     1498.8
+    ]
+   ],
+   "registered_tip": [
+    707.6,
+    1498.8
+   ],
+   "tip_offset_px": 6.2,
+   "visible_route_segments_px": [
+    [
+     [
+      707.0,
+      1432.6
+     ],
+     [
+      707.6,
+      1498.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e13",
+   "source": "M",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    707,
+    1629
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     707.7,
+     1557.4
+    ],
+    [
+     707.3,
+     1622.8
+    ]
+   ],
+   "registered_tip": [
+    707.3,
+    1622.8
+   ],
+   "tip_offset_px": 6.2,
+   "visible_route_segments_px": [
+    [
+     [
+      707.7,
+      1557.4
+     ],
+     [
+      707.3,
+      1622.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e14",
+   "source": "N",
+   "target": "O",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    706,
+    1753
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     707.3,
+     1681.5
+    ],
+    [
+     706.6,
+     1745.9
+    ]
+   ],
+   "registered_tip": [
+    706.6,
+    1745.9
+   ],
+   "tip_offset_px": 7.1,
+   "visible_route_segments_px": [
+    [
+     [
+      707.3,
+      1681.5
+     ],
+     [
+      706.6,
+      1745.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e15",
+   "source": "O",
+   "target": "P",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    707,
+    1876
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     706.6,
+     1804.4
+    ],
+    [
+     707.5,
+     1870.3
+    ]
+   ],
+   "registered_tip": [
+    707.5,
+    1870.3
+   ],
+   "tip_offset_px": 5.7,
+   "visible_route_segments_px": [
+    [
+     [
+      706.6,
+      1804.4
+     ],
+     [
+      707.5,
+      1870.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e16",
+   "source": "P",
+   "target": "Q",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    707,
+    2000
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     707.7,
+     1928.9
+    ],
+    [
+     707.4,
+     1995.3
+    ]
+   ],
+   "registered_tip": [
+    707.4,
+    1995.3
+   ],
+   "tip_offset_px": 4.7,
+   "visible_route_segments_px": [
+    [
+     [
+      707.7,
+      1928.9
+     ],
+     [
+      707.4,
+      1994.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e17",
+   "source": "Q",
+   "target": "R",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    537,
+    2433
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     634.1,
+     2259.8
+    ],
+    [
+     582.8,
+     2324.6
+    ],
+    [
+     552.4,
+     2368.9
+    ],
+    [
+     538.9,
+     2399.7
+    ],
+    [
+     536.9,
+     2426.7
+    ]
+   ],
+   "registered_tip": [
+    536.9,
+    2426.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      634.1,
+      2259.8
+     ],
+     [
+      583.2,
+      2324.1
+     ],
+     [
+      555.1,
+      2365.4
+     ],
+     [
+      539.0,
+      2399.7
+     ],
+     [
+      536.9,
+      2426.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e18",
+   "source": "R",
+   "target": "S",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    536,
+    2557
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     537.1,
+     2485.5
+    ],
+    [
+     536.2,
+     2550.0
+    ]
+   ],
+   "registered_tip": [
+    536.2,
+    2550.0
+   ],
+   "tip_offset_px": 7.0,
+   "visible_route_segments_px": [
+    [
+     [
+      537.1,
+      2485.5
+     ],
+     [
+      536.2,
+      2549.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e19",
+   "source": "Q",
+   "target": "T",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    877,
+    2433
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     780.5,
+     2259.8
+    ],
+    [
+     827.2,
+     2320.3
+    ],
+    [
+     862.5,
+     2372.2
+    ],
+    [
+     874.9,
+     2399.6
+    ],
+    [
+     877.2,
+     2425.7
+    ]
+   ],
+   "registered_tip": [
+    877.2,
+    2425.7
+   ],
+   "tip_offset_px": 7.3,
+   "visible_route_segments_px": [
+    [
+     [
+      780.5,
+      2259.8
+     ],
+     [
+      826.9,
+      2320.0
+     ],
+     [
+      872.5,
+      2386.1
+     ],
+     [
+      877.2,
+      2425.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e20",
+   "source": "T",
+   "target": "U",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    877,
+    2557
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     877.1,
+     2484.3
+    ],
+    [
+     877.2,
+     2549.9
+    ]
+   ],
+   "registered_tip": [
+    877.2,
+    2549.9
+   ],
+   "tip_offset_px": 7.1,
+   "visible_route_segments_px": [
+    [
+     [
+      877.1,
+      2484.3
+     ],
+     [
+      877.2,
+      2549.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e21",
+   "source": "U",
+   "target": "V",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    878,
+    2680
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     877.1,
+     2608.5
+    ],
+    [
+     878.0,
+     2675.7
+    ]
+   ],
+   "registered_tip": [
+    878.0,
+    2675.7
+   ],
+   "tip_offset_px": 4.3,
+   "visible_route_segments_px": [
+    [
+     [
+      876.4,
+      2608.5
+     ],
+     [
+      878.0,
+      2675.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e22",
+   "source": "V",
+   "target": "W",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    694,
+    3097
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     804.0,
+     2923.8
+    ],
+    [
+     743.8,
+     2991.9
+    ],
+    [
+     711.5,
+     3034.1
+    ],
+    [
+     696.6,
+     3063.7
+    ],
+    [
+     694.1,
+     3074.5
+    ],
+    [
+     693.8,
+     3090.1
+    ]
+   ],
+   "registered_tip": [
+    693.8,
+    3090.1
+   ],
+   "tip_offset_px": 6.9,
+   "visible_route_segments_px": [
+    [
+     [
+      804.0,
+      2923.8
+     ],
+     [
+      744.4,
+      2991.2
+     ],
+     [
+      712.9,
+      3032.6
+     ],
+     [
+      696.4,
+      3064.5
+     ],
+     [
+      694.2,
+      3074.2
+     ],
+     [
+      693.8,
+      3090.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e23",
+   "source": "W",
+   "target": "X",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    694,
+    3221
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     693.8,
+     3148.8
+    ],
+    [
+     693.5,
+     3214.2
+    ]
+   ],
+   "registered_tip": [
+    693.5,
+    3214.2
+   ],
+   "tip_offset_px": 6.8,
+   "visible_route_segments_px": [
+    [
+     [
+      693.8,
+      3148.8
+     ],
+     [
+      693.5,
+      3214.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e24",
+   "source": "V",
+   "target": "Y",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1061,
+    3097
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     951.8,
+     2923.6
+    ],
+    [
+     1001.6,
+     2981.8
+    ],
+    [
+     1045.1,
+     3038.8
+    ],
+    [
+     1058.4,
+     3066.1
+    ],
+    [
+     1060.6,
+     3090.2
+    ]
+   ],
+   "registered_tip": [
+    1060.6,
+    3090.2
+   ],
+   "tip_offset_px": 6.8,
+   "visible_route_segments_px": [
+    [
+     [
+      951.8,
+      2923.6
+     ],
+     [
+      1021.4,
+      3006.2
+     ],
+     [
+      1048.0,
+      3043.7
+     ],
+     [
+      1055.2,
+      3051.3
+     ],
+     [
+      1058.5,
+      3067.4
+     ],
+     [
+      1060.5,
+      3089.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e25",
+   "source": "Y",
+   "target": "Z",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1061,
+    3221
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1060.5,
+     3148.8
+    ],
+    [
+     1060.8,
+     3214.8
+    ]
+   ],
+   "registered_tip": [
+    1060.8,
+    3214.8
+   ],
+   "tip_offset_px": 6.2,
+   "visible_route_segments_px": [
+    [
+     [
+      1060.5,
+      3148.8
+     ],
+     [
+      1060.8,
+      3214.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e26",
+   "source": "Z",
+   "target": "A1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1061,
+    3345
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1060.9,
+     3273.3
+    ],
+    [
+     1061.1,
+     3339.9
+    ]
+   ],
+   "registered_tip": [
+    1061.1,
+    3339.9
+   ],
+   "tip_offset_px": 5.1,
+   "visible_route_segments_px": [
+    [
+     [
+      1060.9,
+      3273.3
+     ],
+     [
+      1061.1,
+      3339.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e27",
+   "source": "A1",
+   "target": "B1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    877,
+    3765
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     986.3,
+     3591.5
+    ],
+    [
+     928.7,
+     3656.8
+    ],
+    [
+     894.7,
+     3700.9
+    ],
+    [
+     884.6,
+     3718.2
+    ],
+    [
+     878.8,
+     3732.6
+    ],
+    [
+     876.5,
+     3743.4
+    ],
+    [
+     876.4,
+     3759.0
+    ]
+   ],
+   "registered_tip": [
+    876.4,
+    3759.0
+   ],
+   "tip_offset_px": 6.0,
+   "visible_route_segments_px": [
+    [
+     [
+      986.3,
+      3591.5
+     ],
+     [
+      929.4,
+      3656.0
+     ],
+     [
+      895.3,
+      3700.4
+     ],
+     [
+      880.9,
+      3724.5
+     ],
+     [
+      876.5,
+      3744.0
+     ],
+     [
+      876.4,
+      3758.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e28",
+   "source": "B1",
+   "target": "C1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    876,
+    3889
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     876.6,
+     3817.7
+    ],
+    [
+     875.4,
+     3882.7
+    ]
+   ],
+   "registered_tip": [
+    875.4,
+    3882.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      876.6,
+      3817.7
+     ],
+     [
+      875.4,
+      3882.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e29",
+   "source": "A1",
+   "target": "D1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1245,
+    3765
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1136.0,
+     3591.2
+    ],
+    [
+     1188.6,
+     3652.2
+    ],
+    [
+     1228.9,
+     3705.4
+    ],
+    [
+     1242.3,
+     3732.4
+    ],
+    [
+     1244.6,
+     3743.0
+    ],
+    [
+     1244.8,
+     3758.3
+    ]
+   ],
+   "registered_tip": [
+    1244.8,
+    3758.3
+   ],
+   "tip_offset_px": 6.7,
+   "visible_route_segments_px": [
+    [
+     [
+      1136.0,
+      3591.2
+     ],
+     [
+      1188.2,
+      3651.8
+     ],
+     [
+      1229.2,
+      3706.0
+     ],
+     [
+      1239.5,
+      3723.3
+     ],
+     [
+      1244.5,
+      3742.7
+     ],
+     [
+      1244.8,
+      3758.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.99,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e30",
+   "source": "D1",
+   "target": "E1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1245,
+    3889
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1244.7,
+     3816.9
+    ],
+    [
+     1245.0,
+     3882.4
+    ]
+   ],
+   "registered_tip": [
+    1245.0,
+    3882.4
+   ],
+   "tip_offset_px": 6.6,
+   "visible_route_segments_px": [
+    [
+     [
+      1244.7,
+      3816.9
+     ],
+     [
+      1245.0,
+      3882.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e31",
+   "source": "E1",
+   "target": "F1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1245,
+    4013
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1245.0,
+     3941.0
+    ],
+    [
+     1245.6,
+     4007.3
+    ]
+   ],
+   "registered_tip": [
+    1245.6,
+    4007.3
+   ],
+   "tip_offset_px": 5.7,
+   "visible_route_segments_px": [
+    [
+     [
+      1245.0,
+      3941.0
+     ],
+     [
+      1245.6,
+      4007.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e32",
+   "source": "F1",
+   "target": "G1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1246,
+    4137
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1245.7,
+     4065.8
+    ],
+    [
+     1245.3,
+     4131.5
+    ]
+   ],
+   "registered_tip": [
+    1245.3,
+    4131.5
+   ],
+   "tip_offset_px": 5.5,
+   "visible_route_segments_px": [
+    [
+     [
+      1245.7,
+      4065.8
+     ],
+     [
+      1245.3,
+      4131.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e33",
+   "source": "G1",
+   "target": "H1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1245,
+    4261
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1245.3,
+     4190.0
+    ],
+    [
+     1245.2,
+     4255.6
+    ]
+   ],
+   "registered_tip": [
+    1245.2,
+    4255.6
+   ],
+   "tip_offset_px": 5.4,
+   "visible_route_segments_px": [
+    [
+     [
+      1245.3,
+      4190.0
+     ],
+     [
+      1245.2,
+      4255.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e34",
+   "source": "H1",
+   "target": "I1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1246,
+    4385
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1245.3,
+     4314.1
+    ],
+    [
+     1245.4,
+     4381.3
+    ]
+   ],
+   "registered_tip": [
+    1245.4,
+    4381.3
+   ],
+   "tip_offset_px": 3.7,
+   "visible_route_segments_px": [
+    [
+     [
+      1245.3,
+      4314.1
+     ],
+     [
+      1245.4,
+      4381.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e35",
+   "source": "I1",
+   "target": "J1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1079,
+    4795
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1176.1,
+     4628.6
+    ],
+    [
+     1123.2,
+     4693.8
+    ],
+    [
+     1095.2,
+     4733.2
+    ],
+    [
+     1081.3,
+     4762.8
+    ],
+    [
+     1078.8,
+     4788.7
+    ]
+   ],
+   "registered_tip": [
+    1078.8,
+    4788.7
+   ],
+   "tip_offset_px": 6.3,
+   "visible_route_segments_px": [
+    [
+     [
+      1176.1,
+      4628.6
+     ],
+     [
+      1123.2,
+      4693.8
+     ],
+     [
+      1097.7,
+      4729.7
+     ],
+     [
+      1081.6,
+      4761.9
+     ],
+     [
+      1078.8,
+      4788.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.99,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e36",
+   "source": "J1",
+   "target": "K1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1079,
+    4919
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1078.9,
+     4847.2
+    ],
+    [
+     1078.5,
+     4913.1
+    ]
+   ],
+   "registered_tip": [
+    1078.5,
+    4913.1
+   ],
+   "tip_offset_px": 5.9,
+   "visible_route_segments_px": [
+    [
+     [
+      1078.9,
+      4847.2
+     ],
+     [
+      1078.5,
+      4913.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e37",
+   "source": "I1",
+   "target": "L1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1411,
+    4795
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1314.8,
+     4628.2
+    ],
+    [
+     1364.9,
+     4690.9
+    ],
+    [
+     1395.5,
+     4735.2
+    ],
+    [
+     1408.2,
+     4763.0
+    ],
+    [
+     1410.7,
+     4788.8
+    ]
+   ],
+   "registered_tip": [
+    1410.7,
+    4788.8
+   ],
+   "tip_offset_px": 6.2,
+   "visible_route_segments_px": [
+    [
+     [
+      1314.8,
+      4628.2
+     ],
+     [
+      1364.7,
+      4690.7
+     ],
+     [
+      1398.2,
+      4740.4
+     ],
+     [
+      1405.1,
+      4748.3
+     ],
+     [
+      1408.4,
+      4764.3
+     ],
+     [
+      1410.6,
+      4788.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e38",
+   "source": "L1",
+   "target": "M1",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1411,
+    4919
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1410.6,
+     4847.3
+    ],
+    [
+     1410.7,
+     4913.1
+    ]
+   ],
+   "registered_tip": [
+    1410.7,
+    4913.1
+   ],
+   "tip_offset_px": 5.9,
+   "visible_route_segments_px": [
+    [
+     [
+      1410.6,
+      4847.3
+     ],
+     [
+      1410.7,
+      4913.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 5,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

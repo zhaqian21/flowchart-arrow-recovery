@@ -1,0 +1,1408 @@
+{
+ "sample_id": "flowvqa:test:wiki00669",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "3b597f231a413fb99f9e594b1853c50e77cd56da3f1f24ac30c2573be1816a8f",
+ "image_size_px": [
+  1568,
+  7826
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start",
+   "bbox_xyxy_px": [
+    492,
+    32,
+    751,
+    183
+   ],
+   "ocr": "Start",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Draw the Body of the Car",
+   "bbox_xyxy_px": [
+    191,
+    397,
+    1052,
+    547
+   ],
+   "ocr": "Draw the B0dy of the Car",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Get Drawing Tools",
+   "bbox_xyxy_px": [
+    306,
+    761,
+    937,
+    912
+   ],
+   "ocr": "Get Drawing 0 [ s",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.889
+  },
+  {
+   "id": "D",
+   "label": "Is the trapezoid the right size?",
+   "bbox_xyxy_px": [
+    37,
+    1125,
+    1206,
+    2294
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "E",
+   "label": "Draw two circles for Wheels",
+   "bbox_xyxy_px": [
+    148,
+    2953,
+    1094,
+    3103
+   ],
+   "ocr": "D raw two circles fo r Wheels",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "F",
+   "label": "Adjust the size of the trapezoid",
+   "bbox_xyxy_px": [
+    455,
+    2588,
+    1519,
+    2739
+   ],
+   "ocr": "Adjust the size Of the trapezoid",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "G",
+   "label": "Add details to Wheels",
+   "bbox_xyxy_px": [
+    246,
+    3317,
+    996,
+    3468
+   ],
+   "ocr": "Ad d details to Wheels",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "H",
+   "label": "Draw Wheel Arches",
+   "bbox_xyxy_px": [
+    287,
+    3682,
+    955,
+    3832
+   ],
+   "ocr": "Draw Wheel Arches",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "I",
+   "label": "Outline the Car with a Marker",
+   "bbox_xyxy_px": [
+    120,
+    4046,
+    1122,
+    4197
+   ],
+   "ocr": "Outline the Car with a Marker",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "J",
+   "label": "Look at Reference Image",
+   "bbox_xyxy_px": [
+    198,
+    4411,
+    1044,
+    4561
+   ],
+   "ocr": "LOOk at Reference lmage",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.95
+  },
+  {
+   "id": "K",
+   "label": "Draw the Windows",
+   "bbox_xyxy_px": [
+    297,
+    4775,
+    945,
+    4926
+   ],
+   "ocr": "Draw the Windows",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "L",
+   "label": "Want to add more details?",
+   "bbox_xyxy_px": [
+    103,
+    5139,
+    1139,
+    6175
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "M",
+   "label": "Add Additional Small Details",
+   "bbox_xyxy_px": [
+    479,
+    6469,
+    1430,
+    6619
+   ],
+   "ocr": "Ad d Additional Small Details",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "N",
+   "label": "Review the Drawing for Corrections",
+   "bbox_xyxy_px": [
+    32,
+    6833,
+    1210,
+    6984
+   ],
+   "ocr": "Revi ew the Drawing fO r Corrections",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "O",
+   "label": "Completed Cartoon Car Drawing",
+   "bbox_xyxy_px": [
+    33,
+    7198,
+    1209,
+    7348
+   ],
+   "ocr": "CompIeted Cartoon Car Drawing",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.962
+  },
+  {
+   "id": "P",
+   "label": "End",
+   "bbox_xyxy_px": [
+    511,
+    7562,
+    732,
+    7713
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    395
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.6,
+     181.4
+    ],
+    [
+     621.6,
+     373.4
+    ]
+   ],
+   "registered_tip": [
+    621.6,
+    373.4
+   ],
+   "tip_offset_px": 21.6,
+   "visible_route_segments_px": [
+    [
+     [
+      621.6,
+      181.4
+     ],
+     [
+      621.6,
+      373.4
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    759
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.5,
+     546.1
+    ],
+    [
+     621.5,
+     738.1
+    ]
+   ],
+   "registered_tip": [
+    621.5,
+    738.1
+   ],
+   "tip_offset_px": 20.9,
+   "visible_route_segments_px": [
+    [
+     [
+      621.5,
+      546.1
+     ],
+     [
+      621.5,
+      738.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    622,
+    1124
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.5,
+     911.3
+    ],
+    [
+     623.3,
+     1107.1
+    ]
+   ],
+   "registered_tip": [
+    623.3,
+    1107.1
+   ],
+   "tip_offset_px": 16.9,
+   "visible_route_segments_px": [
+    [
+     [
+      621.5,
+      911.3
+     ],
+     [
+      623.3,
+      1107.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    444,
+    2951
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     428.1,
+     2091.7
+    ],
+    [
+     368.4,
+     2207.2
+    ],
+    [
+     331.8,
+     2284.0
+    ],
+    [
+     298.9,
+     2363.0
+    ],
+    [
+     278.0,
+     2425.5
+    ],
+    [
+     264.3,
+     2483.4
+    ],
+    [
+     256.2,
+     2542.4
+    ],
+    [
+     253.0,
+     2601.6
+    ],
+    [
+     253.1,
+     2693.3
+    ],
+    [
+     256.0,
+     2739.0
+    ],
+    [
+     263.3,
+     2777.7
+    ],
+    [
+     274.9,
+     2808.4
+    ],
+    [
+     292.7,
+     2836.1
+    ],
+    [
+     320.7,
+     2864.0
+    ],
+    [
+     352.5,
+     2887.4
+    ],
+    [
+     392.3,
+     2910.7
+    ],
+    [
+     451.2,
+     2940.6
+    ]
+   ],
+   "registered_tip": [
+    451.2,
+    2940.6
+   ],
+   "tip_offset_px": 12.6,
+   "visible_route_segments_px": [
+    [
+     [
+      428.4,
+      2091.9
+     ],
+     [
+      334.1,
+      2283.9
+     ],
+     [
+      317.9,
+      2320.4
+     ],
+     [
+      293.7,
+      2381.7
+     ],
+     [
+      279.1,
+      2425.2
+     ],
+     [
+      267.2,
+      2471.7
+     ],
+     [
+      256.2,
+      2542.8
+     ],
+     [
+      252.8,
+      2622.7
+     ],
+     [
+      250.8,
+      2628.7
+     ],
+     [
+      243.5,
+      2638.7
+     ],
+     [
+      242.8,
+      2642.7
+     ],
+     [
+      251.7,
+      2652.7
+     ],
+     [
+      248.0,
+      2672.7
+     ],
+     [
+      254.1,
+      2690.7
+     ],
+     [
+      256.0,
+      2738.6
+     ],
+     [
+      263.4,
+      2777.9
+     ],
+     [
+      274.7,
+      2807.8
+     ],
+     [
+      291.9,
+      2834.8
+     ],
+     [
+      320.0,
+      2863.3
+     ],
+     [
+      352.1,
+      2887.1
+     ],
+     [
+      391.7,
+      2910.4
+     ],
+     [
+      450.6,
+      2940.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.971,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e05",
+   "source": "D",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    987,
+    2586
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     817.8,
+     2092.6
+    ],
+    [
+     906.9,
+     2275.6
+    ],
+    [
+     938.9,
+     2348.0
+    ],
+    [
+     960.5,
+     2403.0
+    ],
+    [
+     974.2,
+     2446.7
+    ],
+    [
+     982.8,
+     2485.0
+    ],
+    [
+     986.8,
+     2517.7
+    ],
+    [
+     987.3,
+     2564.1
+    ]
+   ],
+   "registered_tip": [
+    987.3,
+    2564.1
+   ],
+   "tip_offset_px": 21.9,
+   "visible_route_segments_px": [
+    [
+     [
+      817.8,
+      2092.6
+     ],
+     [
+      907.1,
+      2276.0
+     ],
+     [
+      938.6,
+      2347.4
+     ],
+     [
+      958.3,
+      2397.7
+     ],
+     [
+      958.9,
+      2401.7
+     ],
+     [
+      954.5,
+      2413.5
+     ],
+     [
+      955.0,
+      2417.5
+     ],
+     [
+      972.2,
+      2443.6
+     ],
+     [
+      982.5,
+      2463.7
+     ],
+     [
+      983.3,
+      2469.7
+     ],
+     [
+      981.2,
+      2480.4
+     ],
+     [
+      986.8,
+      2517.9
+     ],
+     [
+      987.3,
+      2563.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.957,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    798,
+    2951
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     987.2,
+     2737.6
+    ],
+    [
+     986.5,
+     2776.2
+    ],
+    [
+     980.9,
+     2801.2
+    ],
+    [
+     969.5,
+     2824.3
+    ],
+    [
+     953.1,
+     2844.2
+    ],
+    [
+     928.1,
+     2865.1
+    ],
+    [
+     895.2,
+     2886.5
+    ],
+    [
+     790.3,
+     2941.2
+    ]
+   ],
+   "registered_tip": [
+    790.3,
+    2941.2
+   ],
+   "tip_offset_px": 12.5,
+   "visible_route_segments_px": [
+    [
+     [
+      987.2,
+      2737.6
+     ],
+     [
+      986.5,
+      2775.6
+     ],
+     [
+      980.9,
+      2801.0
+     ],
+     [
+      969.5,
+      2824.3
+     ],
+     [
+      952.9,
+      2844.3
+     ],
+     [
+      928.4,
+      2864.9
+     ],
+     [
+      894.9,
+      2886.7
+     ],
+     [
+      790.3,
+      2941.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e07",
+   "source": "E",
+   "target": "G",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    3315
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     620.9,
+     3102.0
+    ],
+    [
+     621.0,
+     3294.0
+    ]
+   ],
+   "registered_tip": [
+    621.0,
+    3294.0
+   ],
+   "tip_offset_px": 21.0,
+   "visible_route_segments_px": [
+    [
+     [
+      620.9,
+      3102.0
+     ],
+     [
+      621.0,
+      3294.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e08",
+   "source": "G",
+   "target": "H",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    3680
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.0,
+     3466.8
+    ],
+    [
+     621.0,
+     3659.1
+    ]
+   ],
+   "registered_tip": [
+    621.0,
+    3659.1
+   ],
+   "tip_offset_px": 20.9,
+   "visible_route_segments_px": [
+    [
+     [
+      621.0,
+      3466.8
+     ],
+     [
+      621.0,
+      3658.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e09",
+   "source": "H",
+   "target": "I",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    4044
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.0,
+     3831.8
+    ],
+    [
+     621.0,
+     4024.1
+    ]
+   ],
+   "registered_tip": [
+    621.0,
+    4024.1
+   ],
+   "tip_offset_px": 19.9,
+   "visible_route_segments_px": [
+    [
+     [
+      621.0,
+      3831.8
+     ],
+     [
+      621.0,
+      4023.8
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e10",
+   "source": "I",
+   "target": "J",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    4409
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.0,
+     4196.5
+    ],
+    [
+     621.0,
+     4388.8
+    ]
+   ],
+   "registered_tip": [
+    621.0,
+    4388.8
+   ],
+   "tip_offset_px": 20.2,
+   "visible_route_segments_px": [
+    [
+     [
+      621.0,
+      4196.5
+     ],
+     [
+      621.0,
+      4388.5
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e11",
+   "source": "J",
+   "target": "K",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    4773
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.0,
+     4561.2
+    ],
+    [
+     621.0,
+     4753.9
+    ]
+   ],
+   "registered_tip": [
+    621.0,
+    4753.9
+   ],
+   "tip_offset_px": 19.1,
+   "visible_route_segments_px": [
+    [
+     [
+      621.0,
+      4561.2
+     ],
+     [
+      621.0,
+      4753.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e12",
+   "source": "K",
+   "target": "L",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    623,
+    5138
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     621.0,
+     4926.4
+    ],
+    [
+     622.8,
+     5126.3
+    ]
+   ],
+   "registered_tip": [
+    622.8,
+    5126.3
+   ],
+   "tip_offset_px": 11.7,
+   "visible_route_segments_px": [
+    [
+     [
+      621.0,
+      4926.4
+     ],
+     [
+      622.8,
+      5126.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e13",
+   "source": "L",
+   "target": "M",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    955,
+    6467
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     795.7,
+     6004.1
+    ],
+    [
+     879.5,
+     6174.2
+    ],
+    [
+     908.9,
+     6240.1
+    ],
+    [
+     928.1,
+     6288.6
+    ],
+    [
+     941.9,
+     6331.8
+    ],
+    [
+     950.4,
+     6369.6
+    ],
+    [
+     954.3,
+     6401.5
+    ],
+    [
+     954.8,
+     6446.7
+    ]
+   ],
+   "registered_tip": [
+    954.8,
+    6446.7
+   ],
+   "tip_offset_px": 20.3,
+   "visible_route_segments_px": [
+    [
+     [
+      795.7,
+      6004.1
+     ],
+     [
+      879.7,
+      6174.5
+     ],
+     [
+      926.9,
+      6282.7
+     ],
+     [
+      923.7,
+      6294.3
+     ],
+     [
+      933.6,
+      6299.5
+     ],
+     [
+      934.4,
+      6314.0
+     ],
+     [
+      941.4,
+      6322.2
+     ],
+     [
+      942.3,
+      6332.4
+     ],
+     [
+      944.4,
+      6338.1
+     ],
+     [
+      953.1,
+      6348.5
+     ],
+     [
+      948.9,
+      6361.7
+     ],
+     [
+      954.3,
+      6401.3
+     ],
+     [
+      954.8,
+      6446.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.946,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e14",
+   "source": "L",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    457,
+    6831
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     449.8,
+     6004.5
+    ],
+    [
+     393.0,
+     6113.9
+    ],
+    [
+     359.3,
+     6184.1
+    ],
+    [
+     331.4,
+     6249.9
+    ],
+    [
+     310.2,
+     6311.5
+    ],
+    [
+     296.6,
+     6368.7
+    ],
+    [
+     288.5,
+     6427.1
+    ],
+    [
+     285.4,
+     6486.3
+    ],
+    [
+     285.3,
+     6571.7
+    ],
+    [
+     287.3,
+     6617.6
+    ],
+    [
+     292.9,
+     6656.5
+    ],
+    [
+     302.3,
+     6687.8
+    ],
+    [
+     317.6,
+     6716.8
+    ],
+    [
+     343.4,
+     6746.7
+    ],
+    [
+     373.9,
+     6771.7
+    ],
+    [
+     407.0,
+     6793.2
+    ],
+    [
+     464.7,
+     6824.6
+    ]
+   ],
+   "registered_tip": [
+    464.7,
+    6824.6
+   ],
+   "tip_offset_px": 10.0,
+   "visible_route_segments_px": [
+    [
+     [
+      449.8,
+      6004.5
+     ],
+     [
+      392.7,
+      6114.6
+     ],
+     [
+      359.0,
+      6184.9
+     ],
+     [
+      331.6,
+      6249.3
+     ],
+     [
+      310.1,
+      6311.7
+     ],
+     [
+      296.7,
+      6368.2
+     ],
+     [
+      288.5,
+      6427.6
+     ],
+     [
+      285.4,
+      6485.5
+     ],
+     [
+      285.3,
+      6571.5
+     ],
+     [
+      287.3,
+      6617.5
+     ],
+     [
+      293.1,
+      6657.0
+     ],
+     [
+      302.3,
+      6687.7
+     ],
+     [
+      318.3,
+      6717.6
+     ],
+     [
+      343.1,
+      6746.4
+     ],
+     [
+      374.0,
+      6771.8
+     ],
+     [
+      407.6,
+      6793.5
+     ],
+     [
+      463.8,
+      6824.1
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.983,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e15",
+   "source": "M",
+   "target": "N",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    786,
+    6831
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     954.7,
+     6619.5
+    ],
+    [
+     954.5,
+     6653.3
+    ],
+    [
+     950.4,
+     6679.9
+    ],
+    [
+     940.8,
+     6704.8
+    ],
+    [
+     925.8,
+     6726.8
+    ],
+    [
+     901.8,
+     6749.7
+    ],
+    [
+     869.4,
+     6773.1
+    ],
+    [
+     835.2,
+     6793.7
+    ],
+    [
+     776.7,
+     6825.2
+    ]
+   ],
+   "registered_tip": [
+    776.7,
+    6825.2
+   ],
+   "tip_offset_px": 11.0,
+   "visible_route_segments_px": [
+    [
+     [
+      954.7,
+      6619.5
+     ],
+     [
+      954.5,
+      6653.5
+     ],
+     [
+      950.5,
+      6679.2
+     ],
+     [
+      940.5,
+      6705.3
+     ],
+     [
+      925.8,
+      6726.8
+     ],
+     [
+      901.2,
+      6750.2
+     ],
+     [
+      868.7,
+      6773.5
+     ],
+     [
+      834.4,
+      6794.1
+     ],
+     [
+      776.7,
+      6825.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e16",
+   "source": "N",
+   "target": "O",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    623,
+    7196
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     620.9,
+     6983.9
+    ],
+    [
+     622.7,
+     7178.4
+    ]
+   ],
+   "registered_tip": [
+    622.7,
+    7178.4
+   ],
+   "tip_offset_px": 17.6,
+   "visible_route_segments_px": [
+    [
+     [
+      620.9,
+      6983.9
+     ],
+     [
+      622.7,
+      7177.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e17",
+   "source": "O",
+   "target": "P",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    621,
+    7560
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     623.2,
+     7350.6
+    ],
+    [
+     621.1,
+     7540.6
+    ]
+   ],
+   "registered_tip": [
+    621.1,
+    7540.6
+   ],
+   "tip_offset_px": 19.4,
+   "visible_route_segments_px": [
+    [
+     [
+      623.2,
+      7350.6
+     ],
+     [
+      621.1,
+      7540.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 3,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

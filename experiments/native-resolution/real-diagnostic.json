@@ -1,0 +1,476 @@
+{
+  "method_commit": "e4ae079",
+  "scope": "Post-freeze diagnosis on four already reviewed omissions in three existing Unlimited-SVG outputs. Both-mode directions and node identities were inspected against the PNG and reference. This subset was known before implementation.",
+  "samples": [
+    {
+      "source": "graphviz_193",
+      "edge": "edge6",
+      "target": [
+        "Consensus Mechanism Development",
+        "Energy Trading on Blockchain"
+      ],
+      "spatial_predicted_node_labels": [
+        "OpenShift Builds Export",
+        "Toll Pool Tools build"
+      ],
+      "resized": {
+        "dashes_near_target": 7,
+        "raw_chains": [
+          {
+            "dashes": 3,
+            "span_fraction": 0.164
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.145
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 3,
+            "span_fraction": 0.164,
+            "disposition": "short"
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.145,
+            "disposition": "short"
+          }
+        ]
+      },
+      "native": {
+        "dashes_near_target": 36,
+        "raw_chains": [
+          {
+            "dashes": 27,
+            "span_fraction": 0.945
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 27,
+            "span_fraction": 0.945,
+            "disposition": "added"
+          }
+        ]
+      },
+      "native_reaches_both_nodes": true,
+      "additions_in_image": [
+        {
+          "source": "OpenShift Builds Export",
+          "target": "Toll Pool Tools build",
+          "d": "M876.029,544.222 L873.964,542.774 L872.562,542.551 L872.249,542.513 L870.828,542.293 L870.520,542.250 L869.097,541.993 L868.771,541.986 L867.396,541.721 L867.081,541.662 L865.679,541.452 L865.331,541.395 L863.929,541.172 L863.592,541.114 L862.189,540.922 L861.886,540.871 L860.464,540.614 L860.133,540.602 L858.733,540.342 L858.369,540.271 L856.983,540.086 L856.613,540.015 L855.312,539.789 L854.917,539.748 L853.534,539.529 L853.228,539.468 L851.825,539.245 L851.469,539.201 L850.068,538.961 L849.728,538.895 L848.325,538.696 L847.981,538.619 L846.579,538.426 L842.831,537.833 L841.409,537.555 L841.088,537.526 L839.666,537.293 L839.342,537.248 L837.921,537.027 L837.609,536.989 L836.206,536.766 L835.882,536.708 L834.500,536.485 L834.151,536.400 L832.692,536.203 L832.404,536.123 L831.019,535.921 L830.685,535.849 L829.282,535.656 L828.970,535.617 L827.547,535.369 L827.333,535.301 L825.946,535.189 L822.568,535.528 L821.538,535.236 L820.000,534.000"
+        },
+        {
+          "source": "Maven build flow",
+          "target": "OpenShift Builds Export",
+          "d": "M969.498,531.000 L969.083,531.387 L967.695,531.531 L967.482,531.609 L966.084,531.891 L965.739,532.004 L964.438,532.283 L964.028,532.392 L962.661,532.701 L962.348,532.755 L961.020,533.111 L960.635,533.161 L959.247,533.506 L958.953,533.548 L957.564,533.886 L957.213,533.959 L955.849,534.278 L955.467,534.348 L954.169,534.683 L953.819,534.756 L952.424,535.059 L952.107,535.118 L950.779,535.466 L950.341,535.513 L949.014,535.878 L948.694,535.922 L947.303,536.252 L946.936,536.340 L945.566,536.632 L945.186,536.709 L943.888,537.044 L943.538,537.109 L942.146,537.430 L941.844,537.493 L940.478,537.805 L940.134,537.890 L938.773,538.220 L938.436,538.300 L937.040,538.592 L936.708,538.657 L935.380,539.013 L935.029,539.073 L933.639,539.405 L933.316,539.477 L931.922,539.786 L931.560,539.873 L930.259,540.168 L929.884,540.282 L928.509,540.553 L928.198,540.656 L926.803,540.954 L926.438,541.029 L925.110,541.385 L921.000,542.500"
+        },
+        {
+          "source": "Zoozeit Synthesis zoo.html Static Subdomains Check",
+          "target": "Zoozeit Builds Zoozeit Zookit",
+          "d": "M460.000,487.314 L458.165,487.573 L456.722,487.812 L456.410,487.876 L455.025,488.074 L454.693,488.154 L453.290,488.347 L452.987,488.397 L451.565,488.654 L451.226,488.700 L449.804,488.926 L449.462,488.994 L448.078,489.200 L447.711,489.266 L446.410,489.492 L446.055,489.562 L444.671,489.769 L444.317,489.806 L442.895,490.084 L442.568,490.111 L441.146,490.360 L437.500,491.000"
+        }
+      ],
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622"
+    },
+    {
+      "source": "graphviz_89",
+      "edge": "edge24",
+      "target": [
+        "Catering Operations",
+        "Waste Reduction"
+      ],
+      "spatial_predicted_node_labels": [
+        "Custody Operations",
+        "Waste Reduction Field Management"
+      ],
+      "resized": {
+        "dashes_near_target": 8,
+        "raw_chains": [],
+        "final_chains": []
+      },
+      "native": {
+        "dashes_near_target": 21,
+        "raw_chains": [
+          {
+            "dashes": 5,
+            "span_fraction": 0.179
+          },
+          {
+            "dashes": 13,
+            "span_fraction": 0.493
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 18,
+            "span_fraction": 0.91,
+            "disposition": "added"
+          }
+        ]
+      },
+      "native_reaches_both_nodes": true,
+      "additions_in_image": [
+        {
+          "source": "Custody Operations",
+          "target": "Waste Reduction Field Management",
+          "d": "M458.931,552.598 L460.927,551.430 L463.077,550.812 L463.595,550.688 L465.604,550.042 L466.150,549.904 L468.306,549.311 L468.745,549.136 L470.904,548.550 L471.385,548.399 L473.536,547.785 L474.018,547.638 L476.220,547.006 L476.690,546.903 L478.827,546.239 L479.313,546.111 L481.470,545.518 L482.014,545.348 L484.124,544.777 L484.539,544.643 L486.696,544.052 L487.239,543.915 L489.309,543.283 L489.824,543.173 L492.029,542.558 L492.447,542.458 L494.589,541.814 L495.442,541.602 L496.404,541.337 L497.367,541.073 L498.330,540.810 L499.294,540.549 L500.258,540.289 L501.222,540.030 L502.186,539.773 L503.151,539.516 L504.116,539.261 L505.082,539.008 L506.048,538.755 L507.014,538.504 L507.980,538.254 L508.374,538.160 L510.488,537.603 L510.992,537.471 L513.154,536.902 L513.629,536.816 L515.791,536.245 L516.308,536.096 L518.437,535.590 L518.930,535.489 L521.145,534.941 L527.500,533.500"
+        }
+      ],
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378"
+    },
+    {
+      "source": "graphviz_337",
+      "edge": "edge23",
+      "target": [
+        "Audit Planning",
+        "Customer Feedback Analysis"
+      ],
+      "spatial_predicted_node_labels": [
+        "Audit Planning",
+        "Customer Feedback Analysis"
+      ],
+      "resized": {
+        "dashes_near_target": 25,
+        "raw_chains": [
+          {
+            "dashes": 21,
+            "span_fraction": 0.757
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 21,
+            "span_fraction": 0.757,
+            "disposition": "orientation"
+          }
+        ]
+      },
+      "native": {
+        "dashes_near_target": 24,
+        "raw_chains": [
+          {
+            "dashes": 21,
+            "span_fraction": 0.764
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 21,
+            "span_fraction": 0.764,
+            "disposition": "orientation"
+          }
+        ]
+      },
+      "native_reaches_both_nodes": false,
+      "additions_in_image": [
+        {
+          "source": "Corrective and Preventive Actions",
+          "target": "Lean Principles in Quality",
+          "d": "M572.811,295.000 L571.785,296.207 L568.817,298.881 L568.007,299.431 L565.057,302.434 L564.487,303.016 L561.696,306.170 L561.017,306.976 L558.565,310.201 L558.023,310.973 L555.802,314.496 L555.383,315.297 L553.555,318.952 L553.204,319.814 L551.855,323.850 L551.662,324.745 L550.991,328.742 L550.879,329.926 L550.794,333.931 L550.879,334.996 L550.794,339.000 L550.879,340.065 L550.794,344.069 L550.879,345.134 L550.794,349.139 L550.879,350.204 L550.794,354.208 L550.849,355.326 L550.849,358.947 L550.879,360.342 L550.794,364.347 L550.879,365.412 L550.794,369.416 L550.879,370.481 L550.794,374.485 L550.879,375.550 L550.794,379.554 L550.879,380.619 L550.794,384.624 L550.879,385.689 L550.794,389.693 L550.879,390.758 L550.794,394.762 L550.879,395.827 L550.794,399.832 L550.879,400.897 L550.794,404.901 L550.879,405.966 L550.794,409.970 L550.879,411.035 L550.794,415.040 L550.849,416.157 L550.849,419.778 L550.879,421.174 L550.794,425.178 L550.879,426.243 L550.794,430.248 L550.879,431.313 L550.794,435.317 L550.849,436.435 L550.849,440.056 L550.849,441.504 L550.849,445.125 L550.879,446.520 L550.794,450.525 L550.849,451.643 L550.849,455.263 L550.849,456.712 L550.849,460.333 L550.879,461.728 L550.794,465.733 L550.849,466.850 L550.849,470.471 L550.879,471.867 L550.794,475.871 L550.641,481.938 L551.400,485.705 L551.789,486.690 L552.968,490.661 L553.354,491.540 L554.639,495.477 L555.050,496.250 L556.352,500.181 L556.707,501.052 L558.209,504.899 L558.512,505.746 L559.983,509.607 L560.298,510.535 L561.877,514.493 L562.112,515.257 L563.637,519.022 L563.972,520.000 L565.517,523.971 L565.859,524.769 L567.404,528.595 L567.728,529.470 L569.231,533.317 L569.591,534.125 L571.126,537.957 L573.431,543.634 L575.021,547.436 L577.169,552.954 L578.996,556.779 L579.246,557.709 L580.826,561.517 L581.117,562.406 L582.849,566.101 L583.157,566.944 L584.808,570.935 L585.152,571.815 L586.855,575.521 L587.160,576.349 L588.790,580.130 L589.235,581.073 L590.860,584.857 L591.237,585.570 L592.821,589.376 L593.253,590.255 L597.307,598.410 L597.573,599.459 L599.567,603.030 L599.881,604.007 L603.075,606.750 L604.035,607.175 L607.802,607.928 L609.080,608.033 L612.727,608.129 L612.828,608.735 L613.794,609.143 L614.751,609.603 L615.689,610.114 L616.599,610.675 L617.471,611.285 L618.296,611.943 L619.066,612.647 L619.770,613.396 L620.399,614.190 L620.944,615.027 L620.998,615.450 L622.759,619.151 L623.107,619.980 L624.081,624.000 L624.271,625.007 L624.295,628.994 L624.129,630.068 L623.056,633.909 L622.831,634.922 L621.361,638.784 L620.961,639.607 L619.157,643.279 L618.755,644.260 L616.657,647.769 L616.130,648.506 L613.827,651.754 L613.071,652.562 L610.536,655.701 L609.625,656.459 L606.835,659.250 L606.069,659.862 L602.951,662.691 L590.500,671.000"
+        }
+      ],
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e"
+    },
+    {
+      "source": "graphviz_337",
+      "edge": "edge24",
+      "target": [
+        "Corrective and Preventive Actions",
+        "Lean Principles in Quality"
+      ],
+      "spatial_predicted_node_labels": [
+        "Corrective and Preventive Actions",
+        "Lean Principles in Quality"
+      ],
+      "resized": {
+        "dashes_near_target": 55,
+        "raw_chains": [
+          {
+            "dashes": 8,
+            "span_fraction": 0.084
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.024
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.024
+          },
+          {
+            "dashes": 27,
+            "span_fraction": 0.361
+          },
+          {
+            "dashes": 10,
+            "span_fraction": 0.123
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 8,
+            "span_fraction": 0.084,
+            "disposition": "orientation"
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.024,
+            "disposition": "short"
+          },
+          {
+            "dashes": 3,
+            "span_fraction": 0.024,
+            "disposition": "short"
+          },
+          {
+            "dashes": 27,
+            "span_fraction": 0.361,
+            "disposition": "orientation"
+          },
+          {
+            "dashes": 10,
+            "span_fraction": 0.123,
+            "disposition": "orientation"
+          }
+        ]
+      },
+      "native": {
+        "dashes_near_target": 76,
+        "raw_chains": [
+          {
+            "dashes": 63,
+            "span_fraction": 0.807
+          },
+          {
+            "dashes": 11,
+            "span_fraction": 0.123
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 74,
+            "span_fraction": 0.966,
+            "disposition": "added"
+          }
+        ]
+      },
+      "native_reaches_both_nodes": true,
+      "additions_in_image": [
+        {
+          "source": "Corrective and Preventive Actions",
+          "target": "Lean Principles in Quality",
+          "d": "M572.811,295.000 L571.785,296.207 L568.817,298.881 L568.007,299.431 L565.057,302.434 L564.487,303.016 L561.696,306.170 L561.017,306.976 L558.565,310.201 L558.023,310.973 L555.802,314.496 L555.383,315.297 L553.555,318.952 L553.204,319.814 L551.855,323.850 L551.662,324.745 L550.991,328.742 L550.879,329.926 L550.794,333.931 L550.879,334.996 L550.794,339.000 L550.879,340.065 L550.794,344.069 L550.879,345.134 L550.794,349.139 L550.879,350.204 L550.794,354.208 L550.849,355.326 L550.849,358.947 L550.879,360.342 L550.794,364.347 L550.879,365.412 L550.794,369.416 L550.879,370.481 L550.794,374.485 L550.879,375.550 L550.794,379.554 L550.879,380.619 L550.794,384.624 L550.879,385.689 L550.794,389.693 L550.879,390.758 L550.794,394.762 L550.879,395.827 L550.794,399.832 L550.879,400.897 L550.794,404.901 L550.879,405.966 L550.794,409.970 L550.879,411.035 L550.794,415.040 L550.849,416.157 L550.849,419.778 L550.879,421.174 L550.794,425.178 L550.879,426.243 L550.794,430.248 L550.879,431.313 L550.794,435.317 L550.849,436.435 L550.849,440.056 L550.849,441.504 L550.849,445.125 L550.879,446.520 L550.794,450.525 L550.849,451.643 L550.849,455.263 L550.849,456.712 L550.849,460.333 L550.879,461.728 L550.794,465.733 L550.849,466.850 L550.849,470.471 L550.879,471.867 L550.794,475.871 L550.641,481.938 L551.400,485.705 L551.789,486.690 L552.968,490.661 L553.354,491.540 L554.639,495.477 L555.050,496.250 L556.352,500.181 L556.707,501.052 L558.209,504.899 L558.512,505.746 L559.983,509.607 L560.298,510.535 L561.877,514.493 L562.112,515.257 L563.637,519.022 L563.972,520.000 L565.517,523.971 L565.859,524.769 L567.404,528.595 L567.728,529.470 L569.231,533.317 L569.591,534.125 L571.126,537.957 L573.431,543.634 L575.021,547.436 L577.169,552.954 L578.996,556.779 L579.246,557.709 L580.826,561.517 L581.117,562.406 L582.849,566.101 L583.157,566.944 L584.808,570.935 L585.152,571.815 L586.855,575.521 L587.160,576.349 L588.790,580.130 L589.235,581.073 L590.860,584.857 L591.237,585.570 L592.821,589.376 L593.253,590.255 L597.307,598.410 L597.573,599.459 L599.567,603.030 L599.881,604.007 L603.075,606.750 L604.035,607.175 L607.802,607.928 L609.080,608.033 L612.727,608.129 L612.828,608.735 L613.794,609.143 L614.751,609.603 L615.689,610.114 L616.599,610.675 L617.471,611.285 L618.296,611.943 L619.066,612.647 L619.770,613.396 L620.399,614.190 L620.944,615.027 L620.998,615.450 L622.759,619.151 L623.107,619.980 L624.081,624.000 L624.271,625.007 L624.295,628.994 L624.129,630.068 L623.056,633.909 L622.831,634.922 L621.361,638.784 L620.961,639.607 L619.157,643.279 L618.755,644.260 L616.657,647.769 L616.130,648.506 L613.827,651.754 L613.071,652.562 L610.536,655.701 L609.625,656.459 L606.835,659.250 L606.069,659.862 L602.951,662.691 L590.500,671.000"
+        }
+      ],
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e"
+    }
+  ],
+  "image_audits": [
+    {
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge19",
+          "edge6"
+        ]
+      ],
+      "original_decisions": {
+        "edge19": "wrong_nodes",
+        "edge6": "missing_shaft"
+      },
+      "methods": {
+        "resized": {
+          "target_edges": {
+            "edge19": false,
+            "edge6": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "native": {
+          "target_edges": {
+            "edge19": false,
+            "edge6": true
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 1,
+            "duplicate": 1,
+            "wrong": 1,
+            "unresolved": 0
+          }
+        }
+      },
+      "source": "graphviz_193",
+      "archive_status": "available",
+      "addition_audit": [
+        {
+          "status": "correct_new",
+          "reference_edge": "edge6",
+          "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+        },
+        {
+          "status": "wrong",
+          "reference_edge": null,
+          "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+        },
+        {
+          "status": "duplicate",
+          "reference_edge": "edge18",
+          "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+        }
+      ]
+    },
+    {
+      "target_edges": 2,
+      "target_pairs": 1,
+      "pairs": [
+        [
+          "edge13",
+          "edge24"
+        ]
+      ],
+      "original_decisions": {
+        "edge13": "present",
+        "edge24": "missing_shaft"
+      },
+      "methods": {
+        "resized": {
+          "target_edges": {
+            "edge13": true,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "native": {
+          "target_edges": {
+            "edge13": true,
+            "edge24": true
+          },
+          "crossing_pairs": [
+            true
+          ],
+          "additions": {
+            "correct_new": 1,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      },
+      "source": "graphviz_89",
+      "archive_status": "available",
+      "addition_audit": [
+        {
+          "status": "correct_new",
+          "reference_edge": "edge24",
+          "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+        }
+      ]
+    },
+    {
+      "target_edges": 3,
+      "target_pairs": 2,
+      "pairs": [
+        [
+          "edge12",
+          "edge24"
+        ],
+        [
+          "edge23",
+          "edge24"
+        ]
+      ],
+      "original_decisions": {
+        "edge12": "present",
+        "edge23": "missing_shaft",
+        "edge24": "missing_shaft"
+      },
+      "methods": {
+        "resized": {
+          "target_edges": {
+            "edge12": true,
+            "edge23": false,
+            "edge24": false
+          },
+          "crossing_pairs": [
+            false,
+            false
+          ],
+          "additions": {
+            "correct_new": 0,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        },
+        "native": {
+          "target_edges": {
+            "edge12": true,
+            "edge23": false,
+            "edge24": true
+          },
+          "crossing_pairs": [
+            true,
+            false
+          ],
+          "additions": {
+            "correct_new": 1,
+            "duplicate": 0,
+            "wrong": 0,
+            "unresolved": 0
+          }
+        }
+      },
+      "source": "graphviz_337",
+      "archive_status": "available",
+      "addition_audit": [
+        {
+          "status": "correct_new",
+          "reference_edge": "edge24",
+          "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "images": 3,
+    "known_missing_edges": 4,
+    "resized_recovered": 0,
+    "native_recovered": 3,
+    "native_added": 5,
+    "correct_additions": 3,
+    "wrong_node_additions": 1,
+    "duplicate_additions": 1,
+    "resized_target_edges": 2,
+    "native_target_edges": 5,
+    "target_edges": 7,
+    "resized_crossings": 0,
+    "native_crossings": 2,
+    "target_crossings": 4
+  }
+}

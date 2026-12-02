@@ -1,0 +1,123 @@
+{
+  "seed": "flowgen-stroke-ownership-v1/",
+  "requested_count": 12,
+  "eligible_remaining_count": 9,
+  "selection_note": "After excluding every previously used topology family, only nine eligible families remain; all nine are retained without relaxing exclusions.",
+  "excluded_manifest_sha256": {
+    "experiments/dashed-recovery/holdout.json": "1c9367f89f304aa223591b13509c9ca1f5a5b28b2cea05d7a8a38e9c05f86ab7",
+    "experiments/dashed-recovery-v2/development-manifest.json": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+    "experiments/dashed-recovery-v2/real-manifest.json": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28",
+    "experiments/native-resolution/holdout.json": "1fa752bb46573b798f1d6b4983f4d6f0f0a4360b55625b5b939ea2978a8b35db",
+    "experiments/node-port-recovery/holdout.json": "9455d41b2ee1c6eaa743f04602b491105c61670124abf30d51176d5a9e01ac27"
+  },
+  "samples": [
+    {
+      "source": "graphviz_320.dot",
+      "layout": "layout/graphviz_320.svg",
+      "layout_sha256": "dc35833376a148000f7ac1759b38c40e381bca228d4c34d7709d4b20a92f95d9",
+      "family": "3ac2fa6ba953d7a3e9af7f56ff91dcd0",
+      "removed": "edge20",
+      "peer": "edge19",
+      "target": [
+        "Glacial Seismology",
+        "Seismic Hazard Assessment"
+      ]
+    },
+    {
+      "source": "graphviz_210.dot",
+      "layout": "layout/graphviz_210.svg",
+      "layout_sha256": "891b10211b147bb9cd74c475c486089a187fa9a5936cc7c31b95f79a7676012c",
+      "family": "468e8a7d96101f59043c62588186490a",
+      "removed": "edge17",
+      "peer": "edge19",
+      "target": [
+        "Edge_to_Cloud Integration",
+        "Cloud Architecture Design"
+      ]
+    },
+    {
+      "source": "graphviz_112.dot",
+      "layout": "layout/graphviz_112.svg",
+      "layout_sha256": "c76114de41a47e2505e3e47c4764e4dfa6321a8b154e6d233c4c8c13e5181a92",
+      "family": "98267378ce2f6ae11bbe46d1ba583d5a",
+      "removed": "edge30",
+      "peer": "edge22",
+      "target": [
+        "Marine Research",
+        "Ballast Water Management"
+      ]
+    },
+    {
+      "source": "graphviz_62.dot",
+      "layout": "layout/graphviz_62.svg",
+      "layout_sha256": "e109d2afad475ddcd7aad42355f9fa1cf58f8c20f0fa8520b755f342d5ebd482",
+      "family": "3a2f7bec5960bc965bca8b9be66fcf78",
+      "removed": "edge17",
+      "peer": "edge15",
+      "target": [
+        "Claim Adjustment",
+        "Investment Management for Reserves"
+      ]
+    },
+    {
+      "source": "graphviz_95.dot",
+      "layout": "layout/graphviz_95.svg",
+      "layout_sha256": "958120a89b5aae802ee511d77718d971cda5e1a8ea758240639e9a52aaba3cc0",
+      "family": "77417526bfaada0e48cee25f5bd729de",
+      "removed": "edge21",
+      "peer": "edge23",
+      "target": [
+        "Trend Research",
+        "Design Sketching"
+      ]
+    },
+    {
+      "source": "graphviz_68.dot",
+      "layout": "layout/graphviz_68.svg",
+      "layout_sha256": "a7138061b258909681bcd946c9de34a834c2cbaea77929508a47310b3ad59e78",
+      "family": "bd3854ea39414205b703d52e9c210d57",
+      "removed": "edge19",
+      "peer": "edge20",
+      "target": [
+        "Automated Vacuum Cleaning",
+        "Window Sensor Monitoring"
+      ]
+    },
+    {
+      "source": "graphviz_10.dot",
+      "layout": "layout/graphviz_10.svg",
+      "layout_sha256": "1054ff55022f96f90c8d522602a86241e3a8d5a1886af627c4223c182f7d7093",
+      "family": "88583b233b671e05abe7b25d5ad718af",
+      "removed": "edge20",
+      "peer": "edge18",
+      "target": [
+        "Timetable Scheduling",
+        "Advisory Committee Meeting"
+      ]
+    },
+    {
+      "source": "graphviz_221.dot",
+      "layout": "layout/graphviz_221.svg",
+      "layout_sha256": "8578c3f939140b1f938488944ad7a8e3d74456eaba3f122349257cf39dbbf5c1",
+      "family": "17601b161ba340d0aa1638e2536cce15",
+      "removed": "edge14",
+      "peer": "edge18",
+      "target": [
+        "Enclosure Design",
+        "Thermal Management"
+      ]
+    },
+    {
+      "source": "graphviz_139.dot",
+      "layout": "layout/graphviz_139.svg",
+      "layout_sha256": "24bb345189d1709970024926aa1a0139bf6c7a765d30b759a1befdb1734c64bc",
+      "family": "6841abaca9ee0f2061ec6d1ca1ce76b3",
+      "removed": "edge23",
+      "peer": "edge22",
+      "target": [
+        "Child Psychology Application",
+        "Curriculum Planning"
+      ]
+    }
+  ]
+}

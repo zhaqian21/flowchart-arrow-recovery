@@ -1,0 +1,49 @@
+{
+  "primary_cpu": {
+    "os": "Windows",
+    "machine": "AMD64",
+    "python": "3.12.13",
+    "versions": {
+      "numpy": "2.5.5",
+      "opencv-python-headless": "5.1.0.95",
+      "Pillow": "13.0.0",
+      "resvg-py": "0.5.0",
+      "scipy": "1.18.1",
+      "svgelements": "1.9.6",
+      "networkx": "3.7"
+    }
+  },
+  "reserve_cpu_and_final_statistics": {
+    "os": "Linux",
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "versions": {
+      "numpy": "2.5.5",
+      "opencv-python-headless": "5.1.0.95",
+      "Pillow": "13.0.0",
+      "resvg-py": "0.5.0",
+      "scipy": "1.18.1",
+      "svgelements": "1.9.6",
+      "networkx": "3.7"
+    },
+    "cpu_quota": "1600000 100000"
+  },
+  "primary_backend": "Existing Windows baseline and new CPU search using the same installed environment.",
+  "reserve_backend": "Old CPU and new CPU search on the same 16-core-quota Linux host in a separately installed, version-matched environment.",
+  "review": "Single AI-assisted inspection of original PNG and rendered outputs; absolute verdicts pending independent review. Confirmed unchanged SVG byte digests are independent of reviewer judgement.",
+  "linux_old_review_render": "Linux for old-only review composites; additional native and SVG close-ups rendered on the evaluation workstation.",
+  "freeze_before_reserve_inference": "93c987f",
+  "old_opportunity_commit_before_search": "4f9c1f6368d4df6ae64f5f6bd6e0411e70adc90c",
+  "local_archive_verified_utc": "2026-12-02T05:58:08.286667+00:00",
+  "reserve_archive_sha256": "a9475326ffc15c330d0d364bfc8e669993057295636a7073afd955c237ec2723",
+  "reserve_old_transfer_sha256": "890957f4b7bd29f1cdbb28ad216dc50bc77583ce9487f6dec8af061b8e966057",
+  "reserve_search_transfer_sha256": "4ceb5d53e0a025f81657918d4823b36a05f0ff6696d47737ec2ff2c6d425f656",
+  "server_statistics_archive_sha256": "8b06be3e139538b7907e304a862c2722800fdcf58ca20203152a6ebe0c31e5d3",
+  "server_statistics_files": {
+    "paired-summary.json": "e9e6d48aa8939d29cdce46a87f68893d2827f84b7bcdad05c3751f68dd4eff41",
+    "primary-documents.csv": "e40e79709e2779b9ec4c891cc8722b04db4a9941bf1fd213e5d8c80f97d253ba",
+    "reserve-documents.csv": "c2e98b64df029f2969fd14fa8202fdec0f20c9e47c8a05669a46d45a4e50caae",
+    "primary-opportunity-outcomes.json": "24961a85b65de3b3ab25d50a674ccbe351d883cf812757c1a1733ff823203582",
+    "reserve-opportunity-outcomes.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

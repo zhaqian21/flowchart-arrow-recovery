@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <style>.edge{stroke-width:1}.node{stroke-width:1}</style><defs>
+    <marker id="arrow" viewBox="0 0 5 4" refX="4.5" refY="2" markerWidth="3" markerHeight="2" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 5 2 0 4Z" fill="#555" font-size="200%"/>
+    </marker>
+    </defs>
+
+  <g id="background">
+    <path d="M0 474H1024V550H0Z" fill="#fff"/>
+  </g>
+
+  <g id="workflow-panels" font-size="8">
+    <g id="initialization-panel">
+      <path d="M117 476H279V495H117Z" fill="#fff7df" stroke="#8b8b83" stroke-width="1"/>
+      <text class="heading" x="198" y="479" data-ocr="LogStack Initloction" font-family="Georgia,'Times New Roman',serif" font-size="3" font-weight="bold" fill="#111" text-anchor="middle">LogStack Initloction</text>
+    </g>
+    <g id="plugin-initialization-panel">
+      <path d="M297 491H621V510H297Z" fill="#e5f3f2" stroke="#8b8b83" stroke-width="1"/>
+      <text class="heading" x="459" y="494" data-ocr="Load Plugins From User Preferences" font-family="Georgia,'Times New Roman',serif" font-size="3" font-weight="bold" fill="#111" text-anchor="middle">Load Plugins From User Preferences</text>
+    </g>
+  </g>
+
+  <g id="workflow-connections">
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M38 500H71" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M99 498 120 494" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M99 503 114 511" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M150 487H192" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M228 487H245" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M152 514H187" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M152 517H187" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M232 517H245" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M272 517H368" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M344 500H368" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M406 500H442" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M406 517H487" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" marker-end="url(#arrow)" d="M475 504C500 504 540 508 592 517" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M475 502H590" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M526 523H531" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M577 523H589" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M620 523H629" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M650 523H691" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M712 523H747" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M770 523H805" fill="none" stroke-dasharray="1 1"/>
+    <path class="edge" stroke="#8b8b83" d="M825 519H855" fill="none" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M621 496H840" fill="none" marker-end="url(#arrow)" opacity=".65"/>
+    <path class="edge" stroke="#8b8b83" d="M870 492 882 497" fill="none" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M910 502 934 510" fill="none" marker-end="url(#arrow)" opacity=".55"/>
+    <path class="edge" stroke="#8b8b83" d="M959 515 993 519" fill="none" stroke-dasharray="1 1" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M857 520C884 525 920 525 993 525" fill="none" stroke-dasharray="1 1" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M266 523C275 533 280 536 293 536H733C744 536 750 530 755 525" fill="none" stroke-dasharray="1 1" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M135 519C143 536 150 548 164 548H640C650 548 656 544 663 539" fill="none" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M860 520C884 512 911 512 934 512" fill="none" stroke-dasharray="1 1" marker-end="url(#arrow)"/>
+    <path class="edge" stroke="#8b8b83" d="M135 519C143 536 150 548 164 548H640C650 548 656 544 663 539" fill="none" stroke-width="1"/>
+  </g>
+
+  <g id="entry-actions" font-size="8">
+    <g id="openstack-setup">
+      <path class="node" fill="#e5f4f2" d="M1 494H38V502H1Z" stroke="#8e958e"/>
+      <text class="label" x="19" y="499" data-ocr="Install OpenStack" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Install OpenStack</text>
+    </g>
+    <g id="install-plugin">
+      <path class="node" fill="#e9e0f1" d="M71 496H99V503H71Z" stroke="#8e958e"/>
+      <text class="label" x="85" y="501" data-ocr="Install Plugin" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Install Plugin</text>
+    </g>
+    <g id="setup-plugin-provider">
+      <path class="node" fill="#e5f4f2" d="M120 485H150V490H120Z" stroke="#8e958e"/>
+      <path d="M122 485V490M124 485V490" fill="none" stroke="#b3b7b1" stroke-width="1"/>
+      <text class="label" x="135" y="488" data-ocr="Setup Plugins" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup Plugins</text>
+    </g>
+    <g id="setup-plugin-gui">
+      <path class="node" fill="#e5f4f2" d="M114 513H152V519H114Z" stroke="#8e958e"/>
+      <text class="label" x="133" y="517" data-ocr="Gui (起停/Pluginmanager)" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Gui (起停/Pluginmanager)</text>
+    </g>
+    <g id="setup-plugin-notification">
+      <path class="node" fill="#e5f4f2" d="M187 514H232V520H187Z" stroke="#8e958e"/>
+      <path d="M189 510H197V514H189Z" fill="#fafaf6" stroke="#a0a49a" stroke-width="1"/>
+      <text class="label" x="210" y="518" data-ocr="Update Packet Sensor" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Update Packet Sensor</text>
+    </g>
+    <g id="setup-plugin-server">
+      <path class="node" fill="#e5f4f2" d="M245 515H275V523H245Z" stroke="#8e958e"/>
+      <path d="M247 515V523M249 515V523" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="260" y="520" data-ocr="Setup Packet" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup Packet</text>
+    </g>
+  </g>
+
+  <g id="plugin-callbacks" font-size="8">
+    <g id="setup-preparation-loop">
+      <path d="M192 483H228V490H192Z" fill="#e9e0f1" stroke="#8e958e" stroke-width="1"/>
+      <path class="node" fill="#e5f4f2" d="M245 483H275V490H245Z" stroke="#8e958e"/>
+      <text class="label" x="210" y="488" data-ocr="Setup Plugins (init)" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup Plugins (init)</text>
+      <text class="label" x="260" y="488" data-ocr="Call callback()" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Call callback()</text>
+    </g>
+    <g id="setup-preparation-plugin">
+      <path class="node" fill="#e5f4f2" d="M299 498H344V506H299Z" stroke="#8e958e"/>
+      <path class="node" fill="#e5f4f2" d="M368 498H406V506H368Z" stroke="#8e958e"/>
+      <text class="label" x="322" y="503" data-ocr="Setup Plugin callbackbacks" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup Plugin callbackbacks</text>
+      <text class="label" x="387" y="503" data-ocr="Call~startPacket call" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Call~startPacket call</text>
+    </g>
+    <g id="setup-preparation-server">
+      <path class="node" fill="#e5f4f2" d="M368 517H406V525H368Z" stroke="#8e958e"/>
+      <path d="M370 517V525M372 517V525" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="387" y="522" data-ocr="Setup Packet Server" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup Packet Server</text>
+    </g>
+  </g>
+
+  <g id="plugin-callwork" font-size="8">
+    <g id="setup-gui-block">
+      <path class="node" fill="#e5f4f2" d="M442 498H475V506H442Z" stroke="#8e958e"/>
+      <path d="M444 498V506M446 498V506" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="459" y="503" data-ocr="Setup GUI Block" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup GUI Block</text>
+    </g>
+    <g id="setup-postgresql-block">
+      <path class="node" fill="#e5f4f2" d="M487 519H526V527H487Z" stroke="#8e958e"/>
+      <path d="M489 519V527M491 519V527" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="506" y="524" data-ocr="Setup PostgreSQL Block" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Setup PostgreSQL Block</text>
+    </g>
+    <g id="query-gui-dialog">
+      <path class="node" fill="#e5f4f2" d="M534 519H577V527H534Z" stroke="#8e958e"/>
+      <path d="M536 519V527M538 519V527" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="556" y="524" data-ocr="Query GUI Dialog dialog" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Query GUI Dialog dialog</text>
+    </g>
+    <g id="postgresql-call-bridge">
+      <path class="node" fill="#e5f4f2" d="M589 519H620V527H589Z" stroke="#8e958e"/>
+      <path d="M591 519V527M593 519V527" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="605" y="524" data-ocr="Call postgresql command" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Call postgresql command</text>
+    </g>
+    <g id="main-loop">
+      <path class="node" fill="#e5f4f2" d="M629 519H650V527H629Z" stroke="#8e958e"/>
+      <path d="M631 519V527M633 519V527" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="640" y="524" data-ocr="Main loop" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Main loop</text>
+    </g>
+  </g>
+
+  <g id="linter-workflow" font-size="8">
+    <g id="restart-sdk">
+      <path class="node" fill="#e5f4f2" d="M590 496H621V508H590Z" stroke="#8e958e"/>
+      <path d="M592 496V508M594 496V508" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="605" y="501" data-ocr="Get pacak count" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Get pacak count</text>
+      <text class="label" x="605" y="506" data-ocr="Fetch pacak count" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Fetch pacak count</text>
+    </g>
+    <g id="restart-end">
+      <path d="M660 535 666 536 663 539Z" fill="#fff" stroke="#8b8b83" stroke-width="1"/>
+      <path d="M662 536 664 536 663 538Z" fill="#e5f4f2" stroke="#8b8b83" stroke-width="1"/>
+    </g>
+    <g id="restart-plugin-hardware">
+      <path class="node" fill="#e5f4f2" d="M691 519C691 515 712 515 712 519V523C712 527 691 527 691 523Z" stroke="#8e958e"/>
+      <path d="M691 519C691 523 712 523 712 519" fill="none" stroke="#8e958e" stroke-width="1"/>
+      <text class="label" x="701" y="522" data-ocr="Hardware" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Hardware</text>
+    </g>
+    <g id="launch-additional-daps">
+      <path class="node" fill="#e5f4f2" d="M747 519H770V525H747Z" stroke="#8e958e"/>
+      <path d="M749 519V525M751 519V525" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="759" y="523" data-ocr="Launch Adapter" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Launch Adapter</text>
+    </g>
+    <g id="launch-plugin-chain">
+      <path class="node" fill="#e5f4f2" d="M805 515H825V523H805Z" stroke="#8e958e"/>
+      <path d="M807 515V523M809 515V523" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="815" y="520" data-ocr="Run Plugin Chain" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Run Plugin Chain</text>
+    </g>
+    <g id="plugin-gui-handler">
+      <path class="node" fill="#e5f4f2" d="M840 485H870V492H840Z" stroke="#8e958e"/>
+      <path d="M842 485V492M844 485V492" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="855" y="489" data-ocr="Handle Adapter" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Handle Adapter</text>
+    </g>
+    <g id="check-dependencies">
+      <path class="node" fill="#e5f4f2" d="M882 496H910V502H882Z" stroke="#8e958e"/>
+      <path d="M884 496V502M886 496V502" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+      <text class="label" x="896" y="500" data-ocr="Check extras" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Check extras</text>
+    </g>
+  </g>
+
+  <g id="handoff-connections" font-size="8">
+    <path class="edge" d="M828 519H855" fill="none" stroke="#8b8b83" marker-end="url(#arrow)"/>
+    <path class="edge" d="M910 502 934 510" fill="none" stroke="#8b8b83" marker-end="url(#arrow)"/>
+    <text class="label" x="947" y="524" data-ocr="Drop handler" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="white" text-anchor="middle">Drop handler</text>
+  </g>
+
+  <g id="handoff-return-connection" font-size="8">
+    <path d="M993 519 993 519" fill="none" stroke="#b8b8b5" stroke-width="1"/>
+    <path d="M992 520C992 521 991 521 990 521" fill="none" stroke="#b8b8b5" stroke-width="1"/>
+    <path d="M990 520 992 521 990 521Z" fill="#d7d7d4"/>
+  </g>
+
+  <g id="connection-annotations" font-size="8">
+    <path d="M353 498H361V501H353Z" fill="#fff"/>
+    <text class="edge-label" x="357" y="500" data-ocr="return" font-family="Georgia,'Times New Roman',serif" font-size="2" fill="#555" text-anchor="middle">return</text>
+  </g>
+
+  <g id="workflow-end">
+    <path d="M994 513H1023V525H994Z" fill="#fff" stroke="#8b8b83" stroke-width="1"/>
+    <path d="M995 513H1003V517H995Z" fill="#e5f4f2"/>
+    <path d="M996 513V517M997 513V517" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+    <path d="M995 519H1022V523H995Z" fill="#e5f4f2"/>
+    <path d="M1003 519V523M1004 519V523" fill="none" stroke="#a5aaa0" stroke-width="1"/>
+    <text class="label" x="1009" y="516" data-ocr="Delete" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="#555" text-anchor="middle">Delete</text>
+    <text class="label" x="1009" y="522" data-ocr="Show error" font-family="Georgia,'Times New Roman',serif" font-size="3" fill="#555" text-anchor="middle">Show error</text>
+  </g>
+</svg>

@@ -1,0 +1,4632 @@
+{
+  "scope": "Fixed independent one-factor and interaction controls; no dataset labels or coordinates.",
+  "case_definition_sha256": "e28a9cf4e9fb077ed10188cce4b7898e1613e4db8e8ac05393d5be72cbe5d637",
+  "generator_source_sha256": "a4de74bfce8eb44f9f88666784f5ac3e368d62fac5ed77507c2261ffbf7019e7",
+  "method_source_sha256": {
+    "recover_arrows": "78764b5898ee51f8d94004b14b223f8c1fe5094fe89fffe43d96f6769b9af6ff",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513"
+  },
+  "summary": {
+    "baseline": {
+      "correct": 15,
+      "missed": 1,
+      "wrong": 0,
+      "duplicate": 9,
+      "deferred": 0,
+      "expected_additions": 16,
+      "parallel_recovered": 11,
+      "parallel_expected": 12,
+      "correct_lost": 0
+    },
+    "ownership": {
+      "correct": 15,
+      "missed": 1,
+      "wrong": 0,
+      "duplicate": 0,
+      "deferred": 0,
+      "expected_additions": 16,
+      "parallel_recovered": 11,
+      "parallel_expected": 12,
+      "correct_lost": 0
+    }
+  },
+  "samples": [
+    {
+      "id": "center-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "4eda5ef13ef81fcd7527920f0263e2bd90a6b34dda609f4e29f26c86c0870bc5"
+    },
+    {
+      "id": "center-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "2fa8afea5c5be6555179c9f9e06ca3c714ac93f129134b8ecca4cc97c39c82c4",
+      "prediction_sha256": "4eda5ef13ef81fcd7527920f0263e2bd90a6b34dda609f4e29f26c86c0870bc5"
+    },
+    {
+      "id": "width-0.8-duplicate",
+      "kind": "duplicate",
+      "width": 0.8,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "ac2a1e1b478f2f35c54f8be443e8f00dd57e9c69ad3ac4b1ec708515d9445616",
+      "prediction_sha256": "a536ef1b2d1b8826e630ede81608827f3c17890380a0ed8dcd8f08dce61dc9a3"
+    },
+    {
+      "id": "width-0.8-parallel",
+      "kind": "parallel",
+      "width": 0.8,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "ea80edd6c6597d11722719e1dd6d1b3ca84179c450a042cb9e98d982fe518c52",
+      "prediction_sha256": "a536ef1b2d1b8826e630ede81608827f3c17890380a0ed8dcd8f08dce61dc9a3"
+    },
+    {
+      "id": "width-1.5-duplicate",
+      "kind": "duplicate",
+      "width": 1.5,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        }
+      },
+      "input_sha256": "7ca216acc6842ef3333be84d7ce0d87b9f694170658367b02fdecca2e8158461",
+      "prediction_sha256": "7dcccaf5f645c82413da52923d284f7474a006c47d71e836ffcbe20781c05283"
+    },
+    {
+      "id": "width-1.5-parallel",
+      "kind": "parallel",
+      "width": 1.5,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 1,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 1,
+          "deferred": 0,
+          "decisions": []
+        }
+      },
+      "input_sha256": "4ed8a04ad4a643a8124ba11e0164f58a339a9e1734ffa25eb5aaf8506d499ca2",
+      "prediction_sha256": "7dcccaf5f645c82413da52923d284f7474a006c47d71e836ffcbe20781c05283"
+    },
+    {
+      "id": "gap-0-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 0,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "f1d14765e17faf7e376d99c7f8678549a8b99e509aaed841244c90c594b7878b"
+    },
+    {
+      "id": "gap-0-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 0,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "2fa8afea5c5be6555179c9f9e06ca3c714ac93f129134b8ecca4cc97c39c82c4",
+      "prediction_sha256": "f1d14765e17faf7e376d99c7f8678549a8b99e509aaed841244c90c594b7878b"
+    },
+    {
+      "id": "gap-12-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 12,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "d97c089f602d07e4233f2b0ed7d0ed0e299c8c6c543b13f745101d3b27e08e16"
+    },
+    {
+      "id": "gap-12-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 12,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "2fa8afea5c5be6555179c9f9e06ca3c714ac93f129134b8ecca4cc97c39c82c4",
+      "prediction_sha256": "d97c089f602d07e4233f2b0ed7d0ed0e299c8c6c543b13f745101d3b27e08e16"
+    },
+    {
+      "id": "offset--10-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 24,
+      "offset": -10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 19.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "49d5d1b923e31c6dcefad549e3b0372468e9f677b65129f9869dba161d3fe2e7"
+    },
+    {
+      "id": "offset--10-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 24,
+      "offset": -10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    },
+                    {
+                      "track": 1,
+                      "distance": 19.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "beee220b6417f678ead93b2b2901dc6427b72dbc9122b4992113e9d6f390fbd3",
+      "prediction_sha256": "49d5d1b923e31c6dcefad549e3b0372468e9f677b65129f9869dba161d3fe2e7"
+    },
+    {
+      "id": "offset-14-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 14,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "283dd470e5e5445895b5f9b9fa6476afc0b2dbd923258458c0423d755fa764f6"
+    },
+    {
+      "id": "offset-14-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 14,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "4ed055090b99c71f9dfd32e3684c2ff8a247ac6e24710186dc910495cff41957",
+      "prediction_sha256": "283dd470e5e5445895b5f9b9fa6476afc0b2dbd923258458c0423d755fa764f6"
+    },
+    {
+      "id": "color-#245d9b-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "db554092cdaa589f3583a2863d6356bdb40975ef60029081072660b641cbebb1",
+      "prediction_sha256": "5b12939dc5682c645e5cb63f25a1960543d5f651a85f0eea5caad389140788ee"
+    },
+    {
+      "id": "color-#245d9b-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "292eaaa1f8460ab4fce261c80686ccb404ccd32de81d53e3cc24643a5e12f2b0",
+      "prediction_sha256": "5b12939dc5682c645e5cb63f25a1960543d5f651a85f0eea5caad389140788ee"
+    },
+    {
+      "id": "color-#973c45-duplicate",
+      "kind": "duplicate",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#973c45",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "39d4b1b8491244cd38507ba5fb6842e0cdf201cd6335499e1754d30e1583741a",
+      "prediction_sha256": "dcc21ec1c662d3a15c41dc892f4bbe62a4d65e84e469a01bde4a6d3be3d09e17"
+    },
+    {
+      "id": "color-#973c45-parallel",
+      "kind": "parallel",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#973c45",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "c0ab6a09b8d9ea98d8f0551766ae34e5fef57043ef20b3139c8efe02334c43b2",
+      "prediction_sha256": "dcc21ec1c662d3a15c41dc892f4bbe62a4d65e84e469a01bde4a6d3be3d09e17"
+    },
+    {
+      "id": "interaction-0-duplicate",
+      "kind": "duplicate",
+      "width": 0.8,
+      "gap": 0,
+      "offset": -10,
+      "color": "#245d9b",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 19.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "16b04ef4aea4622cdfa3d6099d765170c5565b953e675a259d8b144670a2899a",
+      "prediction_sha256": "b9eea52238d15d0264dc429b7600acf500a127d128344a02907622119dbf8456"
+    },
+    {
+      "id": "interaction-0-parallel",
+      "kind": "parallel",
+      "width": 0.8,
+      "gap": 0,
+      "offset": -10,
+      "color": "#245d9b",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    },
+                    {
+                      "track": 1,
+                      "distance": 19.5,
+                      "coverage": 0.9677,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "e528fdf3de367425652210b2143dc3c32e6091e8a1987a002b653c4c5e6e7740",
+      "prediction_sha256": "b9eea52238d15d0264dc429b7600acf500a127d128344a02907622119dbf8456"
+    },
+    {
+      "id": "interaction-1-duplicate",
+      "kind": "duplicate",
+      "width": 1.5,
+      "gap": 12,
+      "offset": 14,
+      "color": "#973c45",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "0847b31e1d876fa7f233e87c529a6390b2d2de882d2b515f2dc12b1ab19a7221",
+      "prediction_sha256": "2370d9e0c75fd0fabcd6fb690d38e82d8a8872f0650f4aa98daebc35b6154f30"
+    },
+    {
+      "id": "interaction-1-parallel",
+      "kind": "parallel",
+      "width": 1.5,
+      "gap": 12,
+      "offset": 14,
+      "color": "#973c45",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "c11e1508f51aa3d7f7d852debe9faca5a43e64a04f3ecd7d09a6af208fa5d07d",
+      "prediction_sha256": "2370d9e0c75fd0fabcd6fb690d38e82d8a8872f0650f4aa98daebc35b6154f30"
+    },
+    {
+      "id": "interaction-2-duplicate",
+      "kind": "duplicate",
+      "width": 0.8,
+      "gap": 24,
+      "offset": 14,
+      "color": "#973c45",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "10d33bb7965f4bd3ae002d7cd14b7b5549186f8db5bcf784a9d17aa9a99cb70f",
+      "prediction_sha256": "47864368babedd32f311bb20b81628c78ce88b95cd01344b55d1a451f92e3ada"
+    },
+    {
+      "id": "interaction-2-parallel",
+      "kind": "parallel",
+      "width": 0.8,
+      "gap": 24,
+      "offset": 14,
+      "color": "#973c45",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "parallel",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "parallel",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 1,
+                      "distance": 0.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79
+                      ]
+                    },
+                    {
+                      "track": 0,
+                      "distance": 28.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "c24966c230137c8bccca39a73f141665929e3dfafe599c9de7a7ec5ad072310c",
+      "prediction_sha256": "47864368babedd32f311bb20b81628c78ce88b95cd01344b55d1a451f92e3ada"
+    },
+    {
+      "id": "reversed-333333",
+      "kind": "reversed",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "unrelated",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": []
+            }
+          ]
+        }
+      },
+      "input_sha256": "ffb0ceb055e05add7828a4852399a138dc36c368000d68428e795847c9b21277",
+      "prediction_sha256": "c1f9b94e2cce75463c989bf58aa3137d76a88aea449ab3b91ce77acf4401a56b"
+    },
+    {
+      "id": "reversed-245d9b",
+      "kind": "reversed",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "unrelated",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": []
+            }
+          ]
+        }
+      },
+      "input_sha256": "7f2ba0c02d3e76302dc6daf3dcf6bc6121a7490012efc9823676c45482b24a8e",
+      "prediction_sha256": "3f73146cc291b6a563e052f1d6886250f4e1c0eefbf7a77c17ba79a24fc737cb"
+    },
+    {
+      "id": "missing-333333",
+      "kind": "missing",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "unrelated",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": []
+            }
+          ]
+        }
+      },
+      "input_sha256": "813d6929e4096430795957c74a3bcdd6bd93b56df0046e216d02a9549835aec4",
+      "prediction_sha256": "c9fb6e66adfb79fb189417e305b5c962fc5d02dc754d3e7ca2fada5195e9463e"
+    },
+    {
+      "id": "missing-245d9b",
+      "kind": "missing",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [
+        [
+          "Origin",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 1,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "unrelated",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": []
+            }
+          ]
+        }
+      },
+      "input_sha256": "db554092cdaa589f3583a2863d6356bdb40975ef60029081072660b641cbebb1",
+      "prediction_sha256": "3aa079063ff71279115a049f51e226c41440d7c1de38d28d8ff53451401cc077"
+    },
+    {
+      "id": "noise-333333",
+      "kind": "noise",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "697531cba202aba274a244f525a204eac45f3db7f58ae4159be12cb06ed563ba",
+      "prediction_sha256": "fc93254295ad14dd332086fdd57271abbd2ab172a6599f2ee548d7b517533f34"
+    },
+    {
+      "id": "noise-245d9b",
+      "kind": "noise",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 1,
+          "wrong": 0,
+          "added": [
+            [
+              "Origin",
+              "Destination"
+            ]
+          ],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": [
+            {
+              "source": "Origin",
+              "target": "Destination",
+              "dashes": 40,
+              "status": "duplicate",
+              "pair": [
+                0,
+                1
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 0,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 0.0,
+                      "coverage": 0.9524,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 0,
+                      "distance": 20.5,
+                      "coverage": 0.9683,
+                      "dash_ids": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "input_sha256": "e63741433b2b65232280f558609a3c79ccbc6896d703ffdcfaa9e6c35bd99e2a",
+      "prediction_sha256": "3e5af1603b385a70b3ccef890f399d9b0896c307bd75f424a18e70b27e3bbedc"
+    },
+    {
+      "id": "intact-333333",
+      "kind": "intact",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#333333",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        }
+      },
+      "input_sha256": "2fa8afea5c5be6555179c9f9e06ca3c714ac93f129134b8ecca4cc97c39c82c4",
+      "prediction_sha256": "6e7efe17bfb2b05ae8ae33ba2777d48c581bd5e9c72543f702aaf39a9776626a"
+    },
+    {
+      "id": "intact-245d9b",
+      "kind": "intact",
+      "width": 1.2,
+      "gap": 24,
+      "offset": 10,
+      "color": "#245d9b",
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        },
+        "ownership": {
+          "correct": 0,
+          "duplicate": 0,
+          "wrong": 0,
+          "added": [],
+          "missed": 0,
+          "deferred": 0,
+          "decisions": []
+        }
+      },
+      "input_sha256": "292eaaa1f8460ab4fce261c80686ccb404ccd32de81d53e3cc24643a5e12f2b0",
+      "prediction_sha256": "320f923ab889aa95b242ab6585d9d2fd040de82cf2a7c8aa5372291d5b188754"
+    }
+  ]
+}

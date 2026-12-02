@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <marker id="arrow" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 3 2 1 3" fill="none" stroke="#555" stroke-width="1" />
+    </marker>
+    <marker id="inhibit-arrow" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 3 2 1 3" fill="none" stroke="#d9a5e1" stroke-width="1" />
+    </marker>
+    <marker id="success-arrow" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 3 2 1 3" fill="none" stroke="#8c9b9d" stroke-width="1" />
+    </marker>
+    <marker id="failure-arrow" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 3 2 1 3" fill="none" stroke="#b8a0c1" stroke-width="1" />
+    </marker>
+    <g id="container-file" stroke="#777" stroke-width="1" stroke-linejoin="round">
+      <path d="M395 0H401V6H395Z" />
+      <path d="M396 1H398M396 2H398M396 3H398" fill="none" />
+      <path d="M399 3V5" fill="none" />
+    </g>
+  <marker id="raster-arrow-tip-43" viewBox="0 0 8 6" markerWidth="1.427" markerHeight="1.070" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 3 L0 6 Z" fill="#bdbdbd" /></marker></defs>
+
+  <g id="background">
+    <path d="M395 0H629V1024H395Z" fill="#fff" />
+  </g>
+
+  <g id="workflow-stage-panels" stroke="#666" stroke-width="1">
+    <path d="M497 99H601V259H497Z" fill="#e5f5e8" />
+    <path d="M549 415H629V615H549Z" fill="#fce4ec" />
+  </g>
+
+  <g id="workflow-connections" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <g id="task-connections" stroke="#555" stroke-dasharray="2 2">
+      <path d="M466 85 517 109" />
+      <path d="M440 85C420 90 399 100 399 115V333C399 337 400 340 400 344V525C400 549 420 560 456 569" />
+      <path d="M453 186V241" />
+      <path d="M447 255 400 316" />
+      <path d="M500 351V424" />
+      <path d="M504 351 571 415" />
+      <path d="M446 380C446 400 456 432 491 456" />
+      <path d="M479 560V584" />
+      <path d="M479 581 504 661" />
+      <path d="M584 610C576 640 550 670 520 691" />
+      <path d="M504 696V756" />
+      <path d="M504 773 485 830" />
+      <path d="M475 844 450 896" />
+      <path d="M485 844C492 850 496 857 496 866V950" stroke-dasharray="2 2" />
+      <path d="M475 991 504 1010" />
+      <path d="M496 956 508 1010" />
+    </g>
+    <g id="task-entry-connections" stroke="#d9a5e1" stroke-dasharray="2 2">
+      <path d="M453 85V177" />
+      <path d="M456 324 450 365" />
+      <path d="M450 371C440 380 440 390 440 404V510C440 523 448 530 464 536" />
+      <path d="M500 470 479 536" />
+      <path d="M520 635C512 643 507 651 504 661" />
+      <path d="M504 635C480 636 452 645 452 666V808C452 819 460 825 470 830" />
+      <path d="M504 635C530 635 555 645 555 666V982C555 996 545 1004 530 1010" />
+      <path d="M500 770 485 830" />
+      <path d="M448 907C444 930 444 944 460 980" />
+      <path d="M496 956 475 980" />
+    </g>
+    <g id="task-safety-connections" stroke="#8c9b9d" stroke-dasharray="2 2">
+      <path d="M530 120 546 152" />
+      <path d="M546 189V241" />
+      <path d="M586 440 589 506" />
+      <path d="M589 520 586 598" />
+    </g>
+    <g id="connection-annotations" stroke="none" in="rightmost-arrow">
+      <path d="M455 38H480V45H455Z" />
+      <path d="M425 279H445V286H425Z" />
+      <path d="M500 386H518V393H500Z" />
+      <path d="M515 647H545V654H515Z" />
+      <path d="M555 815H595V822H555Z" />
+      <path d="M444 932H490V939H444Z" />
+    </g>
+  </g>
+
+  <g id="task-nodes" stroke="#777" stroke-width="1" stroke-linejoin="round">
+    <g id="optical-character-recognition">
+      <path d="M402 3H504V14H402Z" fill="#d0d2d4" />
+      <path d="M402 3 405 1H505L504 3Z" fill="#e4e5e6" />
+      <path d="M504 3 505 1V12L504 14Z" fill="#c8cacc" />
+    </g>
+    <g id="automated-data-validation">
+      <path d="M421 79H484V90H421Z" fill="#f0e0ed" />
+      <path d="M421 79 424 75H486L484 79Z" fill="#f8eef7" />
+      <path d="M484 79 486 75V86L484 90Z" fill="#e8d7e6" />
+    </g>
+    <g id="fabric-management-package">
+      <path d="M501 109H549V120H501Z" fill="#d0d2d4" />
+      <path d="M501 109 504 107H545L549 109Z" fill="#e4e5e6" />
+      <path d="M545 109 545 107 549 109V120H545Z" fill="#c8cacc" />
+    </g>
+    <g id="physical-fabric">
+      <path d="M431 174H444L447 180H433Z" fill="#f0e0ed" />
+      <path d="M431 174V180H447L444 174Z" fill="none" opacity=".45" />
+    </g>
+    <g id="hardware-removal">
+      <path d="M414 243H492V254H414Z" fill="#d0d2d4" />
+      <path d="M414 243 417 241H494L492 243Z" fill="#e4e5e6" />
+      <path d="M492 243 494 241V252L492 254Z" fill="#c8cacc" />
+    </g>
+    <g id="robotic-preference-implementation">
+      <path d="M416 314H514V325H416Z" fill="#f0e0ed" />
+      <path d="M416 314 419 312H512L514 314Z" fill="#f8eef7" />
+      <path d="M514 314 512 312V323L514 325Z" fill="#e8d7e6" />
+    </g>
+    <g id="processing-queue">
+      <path d="M483 341H519V351H483Z" fill="#d0d2d4" />
+      <path d="M483 341 485 339H517L519 341Z" fill="#e4e5e6" />
+      <path d="M517 341 517 339 519 341V351H517Z" fill="#c8cacc" />
+    </g>
+    <g id="chunk-insertion">
+      <path d="M473 456H525V467H473Z" fill="#f5f5f3" />
+      <path d="M473 456 475 454H527L525 456Z" fill="#e8e8e6" />
+      <path d="M525 456 527 454V465L525 467Z" fill="#d6d7d4" />
+    </g>
+    <g id="change-management">
+      <path d="M436 536H518V547H436Z" fill="#f5f5f3" />
+      <path d="M436 536H514L518 536 518 536Z" fill="#e8e8e6" />
+      <path d="M514 536H518V547L514 547Z" fill="#f5f5f3" />
+    </g>
+    <g id="automated-testing">
+      <path d="M455 565H468L471 571H457Z" fill="#f5f5f3" />
+      <path d="M455 565V571H471L468 565Z" fill="#e8e8e6" />
+    </g>
+    <g id="data-entry">
+      <path d="M558 506H570L573 512H560Z" fill="#f0e0ed" />
+      <path d="M558 506V512H573L570 506Z" fill="none" opacity=".45" />
+    </g>
+    <g id="data-arithmetic">
+      <path d="M558 598H615V609H558Z" fill="#f0e0ed" />
+      <path d="M558 598 560 597H614L615 598Z" fill="#f8eef7" />
+      <path d="M614 598 614 597V608L614 609Z" fill="#e8d7e6" />
+    </g>
+    <g id="performance-monitoring">
+      <path d="M471 665C471 660 540 660 540 665V672C540 677 471 677 471 672Z" fill="#f5f5f3" />
+      <path d="M471 665C471 670 540 670 540 665" fill="none" opacity=".55" />
+    </g>
+    <g id="process-removal">
+      <path d="M477 696H534V702H477Z" fill="#d0d2d4" />
+      <path d="M477 696 480 693H536L534 696Z" fill="#e4e5e6" />
+      <path d="M534 696 536 693V700L534 702Z" fill="#c8cacc" />
+    </g>
+    <g id="processing-removal">
+      <path d="M467 833H511V844H467Z" fill="#f5f5f3" />
+      <path d="M467 833 470 830H512L511 833Z" fill="#e8e8e6" />
+      <path d="M511 833 512 830V841L511 844Z" fill="#c8cacc" />
+    </g>
+    <g id="workflow-analysis">
+      <path d="M426 898H470V909H426Z" fill="#f0e0ed" />
+      <path d="M426 898 429 896H472L470 898Z" fill="#f8eef7" />
+      <path d="M470 898 472 896V907L470 909Z" fill="#e8d7e6" />
+    </g>
+    <g id="supply-chain">
+      <path d="M435 976H450V987H435Z" fill="#f5f5f3" />
+      <path d="M435 976H448L450 976H435Z" fill="#e8e8e6" />
+    </g>
+    <g id="supply-chain-arithmetic">
+      <path d="M499 1010H537V1016H499Z" fill="#f5f5f3" />
+      <path d="M499 1010 501 1009H539L537 1010Z" fill="#e8e8e6" />
+      <path d="M537 1010 539 1009V1015L537 1016Z" fill="#f5f5f3" />
+    </g>
+  </g>
+
+  <g id="task-nodes" fill="#d5e7df" stroke="#777" stroke-width="1">
+    <g id="fabric-management-packets">
+      <path d="M508 109H546V120H508Z" />
+      <path d="M508 109 510 107H543L546 109Z" fill="#e4e8e8" />
+      <path d="M543 109 543 107 546 109V120H543Z" fill="#cbd3d3" />
+    </g>
+    <g id="physical-fabric">
+      <path d="M501 179C501 170 597 170 597 179 597 188 501 188 501 179Z" />
+      <path d="M501 179C501 186 597 186 597 179" fill="none" opacity=".45" />
+    </g>
+    <g id="physical-copy-decision">
+      <path d="M504 247C504 238 589 238 589 247 589 256 504 256 504 247Z" />
+      <path d="M504 247C504 253 589 253 589 247" fill="none" opacity=".45" />
+    </g>
+    <g id="chunk-removal">
+      <path d="M485 428C485 424 524 424 524 428 524 433 485 433 485 428Z" />
+    </g>
+    <g id="scalability-analysis">
+      <path d="M558 429C558 424 614 424 614 429 614 435 558 435 558 429Z" />
+    </g>
+    <g id="data-entry-analysis">
+      <path d="M558 510H625V520H558Z" />
+      <path d="M558 510 560 508H572L575 510Z" fill="#e8e8e6" />
+      <path d="M558 510H572L575 516 575 520H558Z" fill="none" />
+      <path d="M575 516H625L625 520M575 516 558 516" fill="none" />
+    </g>
+    <g id="test-arithmetic">
+      <path d="M558 601H612V611H558Z" />
+      <path d="M558 601 561 598H614L612 601Z" fill="#e8e8e6" />
+      <path d="M612 601 614 598V609L612 611Z" fill="#c8cacc" />
+    </g>
+    <g id="performance-monitoring">
+      <path d="M471 665C471 660 540 660 540 665V672C540 677 471 677 471 672Z" />
+      <path d="M472 665C472 670 539 670 539 665" fill="none" opacity=".45" />
+    </g>
+    <g id="process-removal">
+      <path d="M471 763C471 755 540 755 540 763 540 771 471 771 471 763Z" />
+    </g>
+  </g>
+
+  <g id="workflow-legend" stroke="#777" stroke-width="1">
+    <path d="M496 950C496 947 499 947 499 950 499 953 496 953 496 950Z" fill="#d5d5d5" />
+    <path d="M496 950H499M497 949V951" fill="none" />
+    <path d="M496 1010C496 1007 499 1007 499 1010 499 1013 496 1013 496 1010Z" fill="#d5d5d5" />
+    <path d="M496 1010H499M497 1009V1011" fill="none" />
+  </g>
+
+  <g id="labels" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="4" font-weight="400">
+    <g id="stage-titles" text-anchor="middle" font-size="5" font-weight="bold">
+      <text x="453" y="10" data-ocr="Optical Character Recognition for Automation">Optical Character Recognition for Automation</text>
+      <text x="549" y="103" data-ocr="API Automation">API Automation</text>
+      <text x="589" y="419" data-ocr="Task Automation">Task Automation</text>
+    </g>
+    <g id="transition-labels" font-size="4" text-anchor="middle">
+      <text x="466" y="45" data-ocr="tasks.handles">tasks.handles</text>
+      <text x="436" y="285" data-ocr="improves">improves</text>
+      <text x="509" y="391" data-ocr="supports">supports</text>
+      <text x="530" y="652" data-ocr="improves, accurately">improves, accurately</text>
+      <text x="575" y="820" data-ocr="increases, efficiency">increases, efficiency</text>
+      <text x="467" y="938" data-ocr="enhances, compliance">enhances, compliance</text>
+    </g>
+    <g id="task-labels" text-anchor="middle">
+      <text x="453" y="87" data-ocr="Automated Data Validation">Automated Data Validation</text>
+      <text x="450" y="183" data-ocr="Hyperautomation">Hyperautomation</text>
+      <text x="454" y="252" data-ocr="Return on investment Calculation">Return on investment Calculation</text>
+      <text x="465" y="320" data-ocr="Robotic Process Automation Implementation">Robotic Process Automation Implementation</text>
+      <text x="501" y="347" data-ocr="Processing Queue">Processing Queue</text>
+      <text x="500" y="432" data-ocr="Chunk Insertion">Chunk Insertion</text>
+      <text x="499" y="464" data-ocr="Initialization Automation">Initialization Automation</text>
+      <text x="476" y="543" data-ocr="Change Management for Automation">Change Management for Automation</text>
+      <text x="472" y="576" data-ocr="Automated Testing">Automated Testing</text>
+      <text x="586" y="516" data-ocr="Business Process Management">Business Process Management</text>
+      <text x="586" y="607" data-ocr="Data Entry Automation">Data Entry Automation</text>
+      <text x="505" y="670" data-ocr="Performance Monitoring of Tools">Performance Monitoring of Tools</text>
+      <text x="504" y="700" data-ocr="Orchestration of Process">Orchestration of Process</text>
+      <text x="505" y="767" data-ocr="Document Processing Automation">Document Processing Automation</text>
+      <text x="484" y="840" data-ocr="Scraping for Automation">Scraping for Automation</text>
+      <text x="448" y="905" data-ocr="Workflow Analysis">Workflow Analysis</text>
+      <text x="462" y="987" data-ocr="Supply Chain Automation">Supply Chain Automation</text>
+      <text x="518" y="1017" data-ocr="Audit Tracker for Automation">Audit Tracker for Automation</text>
+    </g>
+    <g id="activity-labels" text-anchor="middle" font-size="4">
+      <text x="524" y="116" data-ocr="Process Mapping">Process Mapping</text>
+      <text x="545" y="144" data-ocr="Physical Fabric Provisioning">Physical Fabric Provisioning</text>
+      <text x="549" y="179" data-ocr="Natural Language Processing for Automation">Natural Language Processing for Automation</text>
+      <text x="546" y="249" data-ocr="Automated Opportunity Identification">Automated Opportunity Identification</text>
+      <text x="500" y="432" data-ocr="Chunk Insertion">Chunk Insertion</text>
+      <text x="591" y="432" data-ocr="Scalability of Automation">Scalability of Automation</text>
+      <text x="586" y="608" data-ocr="Data Entry Automation">Data Entry Automation</text>
+      <text x="504" y="699" data-ocr="Orchestration of Processing">Orchestration of Processing</text>
+    </g>
+  </g>
+<path stroke-width="0.285" stroke-dasharray="2.286 1.714" marker-end="url(#raster-arrow-tip-43)" data-recovery-source="Automated Opportunity Identification" data-recovery-target="Initialization Automation" d="M545.608,253.745 L545.327,262.036 L545.327,264.036 L545.180,265.946 L545.029,267.935 L545.041,270.036 L545.041,272.321 L545.041,274.036 L545.041,276.321 L545.041,278.036 L545.041,280.321 L545.041,282.036 L545.041,284.321 L545.041,286.036 L545.041,288.321 L545.041,290.036 L545.041,292.321 L545.041,294.036 L545.041,296.321 L545.041,298.036 L545.041,300.321 L545.041,302.036 L545.041,304.321 L545.041,306.036 L545.041,308.321 L545.041,310.036 L545.041,312.321 L545.041,314.036 L545.041,316.321 L545.041,318.036 L545.041,320.321 L545.041,322.036 L545.041,324.321 L545.041,326.036 L545.041,328.321 L545.041,330.036 L545.041,332.321 L545.041,334.036 L545.041,336.321 L545.041,338.036 L545.041,340.321 L545.041,342.036 L545.041,344.321 L545.041,346.036 L545.041,348.321 L545.041,350.036 L545.041,352.321 L545.041,354.036 L545.041,356.321 L545.041,358.036 L545.041,360.321 L545.041,362.036 L545.041,364.321 L545.041,366.036 L545.041,368.321 L545.041,370.036 L545.041,372.321 L545.041,374.036 L545.041,376.321 L545.041,378.036 L545.041,380.321 L545.041,382.036 L545.041,384.321 L545.041,386.036 L545.041,388.321 L545.041,394.036 L545.041,396.036 L544.756,398.036 L544.756,400.321 L544.509,402.137 L544.360,404.148 L544.094,405.957 L543.762,408.000 L543.328,410.076 L542.810,412.099 L542.277,413.794 L541.589,415.770 L540.830,417.829 L540.118,419.508 L539.289,421.098 L538.347,423.088 L537.310,424.839 L536.406,426.566 L535.297,428.306 L534.169,430.083 L533.178,431.516 L532.069,433.413 L530.898,435.023 L529.783,436.619 L528.614,438.309 L527.499,439.905 L526.239,441.443 L524.895,442.788 L523.511,444.427 L522.167,445.772 L520.656,446.998 L519.313,448.343 L517.585,449.533 L516.191,450.824 L514.342,452.147 L512.695,453.190 L510.000,455.000" fill="none" stroke="#bdbdbd" /></svg>

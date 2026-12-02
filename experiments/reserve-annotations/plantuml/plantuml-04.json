@@ -1,0 +1,850 @@
+{
+ "sample_id": "flowgen/test/plantuml/graph_easy/plantuml_148.puml",
+ "batch": "reserve",
+ "image_sha256": "3803a453db16943ff429ddab289f408029f21c7bd4a54e66358802b84b6f68da",
+ "size": [
+  2856,
+  172
+ ],
+ "coordinates": "original PNG pixels, origin upper left",
+ "nodes": [
+  {
+   "id": "N0",
+   "text": "Supply Chain Management",
+   "source_layout_bbox": [
+    16.0,
+    108.0,
+    244.8,
+    154.3
+   ],
+   "native_bbox": [
+    17.0,
+    118.0,
+    233.0,
+    153.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N1",
+   "text": "Rules of Engagement",
+   "source_layout_bbox": [
+    499.2,
+    109.2,
+    683.6,
+    154.0
+   ],
+   "native_bbox": [
+    500.0,
+    110.0,
+    682.0,
+    152.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N2",
+   "text": "Operations Planning",
+   "source_layout_bbox": [
+    908.9,
+    64.9,
+    1082.1,
+    113.1
+   ],
+   "native_bbox": [
+    909.0,
+    65.0,
+    1080.0,
+    111.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N3",
+   "text": "Logistics Support",
+   "source_layout_bbox": [
+    1142.0,
+    59.0,
+    1292.6,
+    113.3
+   ],
+   "native_bbox": [
+    1142.0,
+    80.0,
+    1291.0,
+    112.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N4",
+   "text": "Readiness Assessment",
+   "source_layout_bbox": [
+    1354.0,
+    63.5,
+    1534.2,
+    108.8
+   ],
+   "native_bbox": [
+    1354.0,
+    76.0,
+    1532.0,
+    107.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N5",
+   "text": "Reconnaissance",
+   "source_layout_bbox": [
+    1719.0,
+    59.0,
+    1862.2,
+    113.3
+   ],
+   "native_bbox": [
+    1719.0,
+    80.0,
+    1860.0,
+    112.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N6",
+   "text": "Naval Operations",
+   "source_layout_bbox": [
+    1923.0,
+    63.5,
+    2064.2,
+    108.8
+   ],
+   "native_bbox": [
+    1923.0,
+    77.0,
+    2062.0,
+    107.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N7",
+   "text": "Military Strategy Development",
+   "source_layout_bbox": [
+    2303.0,
+    60.0,
+    2558.0,
+    106.3
+   ],
+   "native_bbox": [
+    2303.0,
+    60.0,
+    2556.0,
+    105.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N8",
+   "text": "Peacekeeping Missions",
+   "source_layout_bbox": [
+    2670.0,
+    26.0,
+    2851.4,
+    62.3
+   ],
+   "native_bbox": [
+    2670.0,
+    26.0,
+    2850.0,
+    61.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    193,
+    7
+   ],
+   "native_ink_supported_fraction": 0.711,
+   "native_ink_supported_by_section": [
+    0.571,
+    0.762,
+    0.667,
+    0.762,
+    0.667,
+    0.762,
+    0.7,
+    0.8
+   ],
+   "tip_to_native_ink_px": 2.2,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.97,
+   "arrow_tip_px": [
+    499,
+    131
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      233.6,
+      129.9
+     ],
+     [
+      287.4,
+      131.4
+     ],
+     [
+      378.3,
+      130.6
+     ],
+     [
+      499.6,
+      131.7
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "dashed": true,
+   "color_rgb": [
+    175,
+    86,
+    166
+   ],
+   "native_ink_supported_fraction": 0.735,
+   "native_ink_supported_by_section": [
+    0.737,
+    0.737,
+    0.737,
+    0.632,
+    0.789,
+    0.737,
+    0.737,
+    0.778
+   ],
+   "tip_to_native_ink_px": 2.8,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.869,
+   "arrow_tip_px": [
+    908,
+    95
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      678.0,
+      121.3
+     ],
+     [
+      766.1,
+      110.7
+     ],
+     [
+      829.3,
+      104.7
+     ],
+     [
+      842.8,
+      102.2
+     ],
+     [
+      856.4,
+      101.7
+     ],
+     [
+      886.3,
+      97.3
+     ],
+     [
+      901.6,
+      98.3
+     ],
+     [
+      909.1,
+      97.5
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.622,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.833,
+    0.0
+   ],
+   "tip_to_native_ink_px": 8.79,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.833,
+   "arrow_tip_px": [
+    1141,
+    86
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1079.4,
+      86.1
+     ],
+     [
+      1112.3,
+      86.7
+     ],
+     [
+      1130.1,
+      92.8
+     ],
+     [
+      1142.9,
+      94.6
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "dashed": false,
+   "color_rgb": [
+    175,
+    86,
+    166
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.2,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.993,
+   "arrow_tip_px": [
+    1353,
+    86
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1291.9,
+      86.0
+     ],
+     [
+      1329.6,
+      86.1
+     ],
+     [
+      1354.3,
+      88.4
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.4,
+   "native_ink_supported_by_section": [
+    0.867,
+    0.6,
+    0.667,
+    0.733,
+    0.333,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tip_to_native_ink_px": 9.39,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.83,
+   "arrow_tip_px": [
+    1718,
+    86
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1532.0,
+      85.7
+     ],
+     [
+      1632.5,
+      86.8
+     ],
+     [
+      1671.6,
+      93.5
+     ],
+     [
+      1675.8,
+      96.0
+     ],
+     [
+      1681.2,
+      102.7
+     ],
+     [
+      1693.2,
+      104.7
+     ],
+     [
+      1699.3,
+      104.2
+     ],
+     [
+      1708.4,
+      96.8
+     ],
+     [
+      1718.8,
+      96.5
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": false,
+   "determinability": "requires_native_review"
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.2,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.896,
+   "arrow_tip_px": [
+    1922,
+    86
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1860.3,
+      86.2
+     ],
+     [
+      1898.5,
+      86.1
+     ],
+     [
+      1923.2,
+      89.1
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    188,
+    212
+   ],
+   "native_ink_supported_fraction": 0.477,
+   "native_ink_supported_by_section": [
+    0.7,
+    0.3,
+    0.2,
+    0.737,
+    0.737,
+    0.053,
+    0.368,
+    0.737
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.893,
+   "arrow_tip_px": [
+    2302,
+    84
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2062.3,
+      85.4
+     ],
+     [
+      2092.5,
+      84.6
+     ],
+     [
+      2135.1,
+      85.6
+     ],
+     [
+      2147.4,
+      83.8
+     ],
+     [
+      2193.2,
+      83.7
+     ],
+     [
+      2223.8,
+      85.0
+     ],
+     [
+      2302.7,
+      82.9
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": false,
+   "determinability": "requires_native_review"
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    193,
+    7
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.946,
+   "arrow_tip_px": [
+    2669,
+    55
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2556.5,
+      66.8
+     ],
+     [
+      2669.6,
+      55.4
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N1->N6",
+   "source": "N1",
+   "target": "N6",
+   "dashed": false,
+   "color_rgb": [
+    255,
+    193,
+    7
+   ],
+   "native_ink_supported_fraction": 0.994,
+   "native_ink_supported_by_section": [
+    0.972,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.981
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "status": "native_pixel_supported",
+   "tip_template_correlation": 0.888,
+   "arrow_tip_px": [
+    1959,
+    109
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      657.5,
+      152.5
+     ],
+     [
+      671.9,
+      156.6
+     ],
+     [
+      710.3,
+      164.3
+     ],
+     [
+      733.1,
+      166.2
+     ],
+     [
+      1536.0,
+      165.6
+     ],
+     [
+      1656.1,
+      165.8
+     ],
+     [
+      1706.7,
+      167.7
+     ],
+     [
+      1764.5,
+      165.8
+     ],
+     [
+      1798.5,
+      166.1
+     ],
+     [
+      1819.1,
+      164.2
+     ],
+     [
+      1838.4,
+      160.8
+     ],
+     [
+      1853.2,
+      157.2
+     ],
+     [
+      1883.0,
+      146.9
+     ],
+     [
+      1923.0,
+      128.9
+     ],
+     [
+      1954.4,
+      110.7
+     ]
+    ]
+   ],
+   "line_style": "solid",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N8->N2",
+   "source": "N8",
+   "target": "N2",
+   "dashed": true,
+   "color_rgb": [
+    255,
+    193,
+    7
+   ],
+   "native_ink_supported_fraction": 0.591,
+   "native_ink_supported_by_section": [
+    0.62,
+    0.745,
+    0.766,
+    0.723,
+    0.175,
+    0.715,
+    0.715,
+    0.265
+   ],
+   "tip_to_native_ink_px": 2.2,
+   "status": "requires_visual_trace",
+   "tip_template_correlation": 0.828,
+   "arrow_tip_px": [
+    1034,
+    63
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      2669.8,
+      27.0
+     ],
+     [
+      2619.0,
+      19.6
+     ],
+     [
+      2543.5,
+      11.3
+     ],
+     [
+      2492.7,
+      7.5
+     ],
+     [
+      2446.4,
+      5.7
+     ],
+     [
+      1995.9,
+      5.8
+     ],
+     [
+      1918.8,
+      7.2
+     ],
+     [
+      1841.7,
+      5.9
+     ],
+     [
+      1796.3,
+      8.0
+     ],
+     [
+      1730.9,
+      13.8
+     ],
+     [
+      1720.8,
+      17.6
+     ],
+     [
+      1713.4,
+      14.4
+     ],
+     [
+      1678.0,
+      12.9
+     ],
+     [
+      1616.2,
+      6.5
+     ],
+     [
+      1600.9,
+      6.0
+     ],
+     [
+      1393.1,
+      5.7
+     ],
+     [
+      1353.3,
+      6.7
+     ],
+     [
+      1250.6,
+      5.7
+     ],
+     [
+      1212.7,
+      7.7
+     ],
+     [
+      1190.9,
+      10.7
+     ],
+     [
+      1169.5,
+      15.9
+     ],
+     [
+      1117.6,
+      31.4
+     ],
+     [
+      1082.9,
+      38.5
+     ],
+     [
+      1050.6,
+      53.2
+     ],
+     [
+      1043.8,
+      59.4
+     ],
+     [
+      1033.2,
+      63.7
+     ]
+    ]
+   ],
+   "line_style": "dashed",
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  }
+ ],
+ "crossings": [],
+ "group": "plantuml",
+ "review_method": "Source-aided registration to the original PNG, measured node shapes, native ink and arrowhead evidence. Single AI-assisted pass.",
+ "group_index": 4,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-12-02T04:32:51.625681+00:00",
+  "stage": "old_only_before_new_endpoint_search",
+  "primary_images": 60,
+  "first_pass": {
+    "success": 58,
+    "invalid_svg": 2
+  },
+  "cpu_outcomes": {
+    "ran": 57,
+    "baseline_error": 1,
+    "generation_invalid_svg": 2
+  },
+  "routes": {
+    "orientation": 47,
+    "added": 4,
+    "duplicate": 5
+  },
+  "condition": "Wrong or deferred source from the old recovery, missing visible directed reference edge, both true nodes present in cached SVG; once per sample and reference edge.",
+  "opportunity_count": 2,
+  "opportunity_edges": [
+    [
+      "flowgen/test/graphviz/graph_medium/graphviz_191.dot",
+      "N2->nest0_0"
+    ],
+    [
+      "flowgen/test/plantuml/graph_medium/plantuml_283.puml",
+      "M1->N5"
+    ]
+  ],
+  "review": "AI-assisted source-guided single review of old-only geometry and rendered image pairs; no independent second review",
+  "threshold": 20,
+  "comparison": "strictly_less_than",
+  "activate_reserve": true,
+  "activated_count": 60,
+  "reserve_group_counts": {
+    "graphviz": 20,
+    "mermaid": 10,
+    "plantuml": 10,
+    "flowvqa": 20
+  },
+  "reserve_png_sha256_verified": 60,
+  "reserve_inference_started": false,
+  "new_endpoint_search_run": false,
+  "freeze_lock_sha256_lf": "894c9b8fb9cf8b2d102656932a28549898441120221168521f331ed3e4e55998",
+  "primary_archive_sha256": "7d99a3d8870cc9845c38f808a5a774331b16381db9b48cdc26968586da59413f",
+  "protocol_sha256_lf": "9a2e58843c0401ea6657aa4079735b116cb4acc41421d8623976e63d36ae9d77",
+  "file_sha256": {
+    "primary-60.csv": "5103c429f626b83e8e034402a1a7f6ecd963d2e8bc26299fc24334426f0939f7",
+    "edge-review.csv": "86df96bb2ccc2415fec18f69a07697976173ee15e854ad61bd48e1155f4fdb85",
+    "baseline-spatial-review.json": "7dc50d2d6e18454c9e1cdf9b706202718fdead87f1c175b1a5ad06933ef252b8",
+    "archive-verification.json": "ce0b8813ea265334b7580e8725a62af09b18bb2bd44e67ff628723db5c4f4cf3",
+    "baseline-execution.json": "3f2a246efdc6d4ac94ac3a8a56bba8b78bba710802260879049a725ce3e44640",
+    "activated-reserve.json": "abdafa41f7b5f9552713e9ac159d5d74779f7c721daa97c695cf1bd3e33cfb7d"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "review_type": "AI-assisted source-guided single review of old-only geometry and rendered image pairs; no independent second review",
+  "decisions": [
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_166.dot",
+      "decision": 0, "reference_edge": "N9->N10", "opportunity": false,
+      "old_geometric_source": "N9", "correct_source_in_prediction": "node-11",
+      "correct_target_in_prediction": "node-2",
+      "reason": "两端轮廓分别覆盖原图 N9 和 N10。预测文字有误，几何起点正确。"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_206.dot",
+      "decision": 0, "reference_edge": "N12->nest0_0", "opportunity": false,
+      "old_geometric_source": "N12", "correct_source_in_prediction": "node-12",
+      "correct_target_in_prediction": "node-13",
+      "reason": "原图左侧长虚线连接 Edge Application Development 和 Telecom Edge Computing。旧版起点、终点轮廓与两框相符。"
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_191.dot",
+      "decision": 0, "reference_edge": "N2->nest0_0", "opportunity": true,
+      "old_geometric_source": "nest0_1", "correct_source_in_prediction": "node-2",
+      "correct_target_in_prediction": "node-3",
+      "reason": "原图右上 Display Advertising 的虚线穿过交叉点，箭尖落在左下 Video Advertising。旧版在交叉处换线，从右下 A or B Testing for Ads 出发。缓存 SVG 中两端框均存在，缺少右上指向左下的完整有向边。"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_283.puml",
+      "decision": 0, "reference_edge": "M1->N5", "opportunity": true,
+      "old_geometric_source": "N3", "correct_source_in_prediction": "circle[cx=498,cy=364,r=3]",
+      "correct_target_in_prediction": "node-20",
+      "reason": "旧版从 Presentation Skills 穿过可见汇合圆点 M1，直接连至 Political Feasibility Assessment。原图以 M1 分隔两条有向边。缓存 SVG 明确绘制了该圆点和目标框，但 M498 369V472 对应路径的有效 stroke 与 fill 都为 none，仅有箭尖。按源端点改接只计以原目标 N5 结尾的 M1→N5 一条。冻结节点解析器未提取无文字圆点。"
+    }
+  ],
+  "duplicate_route_screen": {
+    "flowgen/test/graphviz/graph_medium/graphviz_191.dot": {"1": "nest0_0->nest0_1"},
+    "flowgen/test/plantuml/graph_medium/plantuml_153.puml": {"1": "N1->N2"},
+    "flowgen/test/plantuml/graph_hard/plantuml_228.puml": {"3": "nest1_1->nest1_2"},
+    "flowgen/test/plantuml/graph_medium/plantuml_283.puml": {"3": "N8->N9", "5": "N7->N8"}
+  }
+}

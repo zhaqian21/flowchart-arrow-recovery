@@ -1,0 +1,342 @@
+{
+  "primary": {
+    "pairs": 117,
+    "native_reference_edges": {
+      "graphviz": {
+        "dashed/determinate": 177,
+        "solid/determinate": 183
+      },
+      "mermaid": {
+        "dashed/determinate": 104,
+        "solid/determinate": 117
+      },
+      "plantuml": {
+        "solid/determinate": 136,
+        "dashed/determinate": 147,
+        "dashed/indeterminate": 4,
+        "solid/indeterminate": 1
+      },
+      "flowvqa": {
+        "solid/determinate": 439,
+        "dashed/determinate": 13
+      }
+    },
+    "outcomes": {
+      "raw": {
+        "all": {
+          "unresolved": 17,
+          "failed_trace": 91,
+          "confirmed": 4,
+          "no_output": 5
+        },
+        "source/graphviz": {
+          "unresolved": 7,
+          "failed_trace": 18,
+          "confirmed": 2
+        },
+        "line/dashed/solid": {
+          "unresolved": 9,
+          "failed_trace": 42,
+          "confirmed": 2,
+          "no_output": 1
+        },
+        "role/dashed_source_candidate": {
+          "unresolved": 17,
+          "failed_trace": 91,
+          "confirmed": 3,
+          "no_output": 5
+        },
+        "line/dashed/dashed": {
+          "unresolved": 6,
+          "failed_trace": 32,
+          "no_output": 3
+        },
+        "line/solid/solid": {
+          "failed_trace": 17,
+          "confirmed": 2,
+          "unresolved": 2,
+          "no_output": 1
+        },
+        "source/mermaid": {
+          "failed_trace": 56,
+          "unresolved": 6
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "no_output": 5,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "source/flowvqa": {
+          "confirmed": 1
+        },
+        "role/solid_control": {
+          "confirmed": 1
+        }
+      },
+      "old": {
+        "all": {
+          "unresolved": 17,
+          "failed_trace": 73,
+          "confirmed": 4,
+          "no_output": 23
+        },
+        "source/graphviz": {
+          "unresolved": 7,
+          "failed_trace": 18,
+          "confirmed": 2
+        },
+        "line/dashed/solid": {
+          "unresolved": 9,
+          "failed_trace": 38,
+          "confirmed": 2,
+          "no_output": 5
+        },
+        "role/dashed_source_candidate": {
+          "unresolved": 17,
+          "failed_trace": 73,
+          "confirmed": 3,
+          "no_output": 23
+        },
+        "line/dashed/dashed": {
+          "unresolved": 6,
+          "failed_trace": 18,
+          "no_output": 17
+        },
+        "line/solid/solid": {
+          "failed_trace": 17,
+          "confirmed": 2,
+          "unresolved": 2,
+          "no_output": 1
+        },
+        "source/mermaid": {
+          "failed_trace": 38,
+          "unresolved": 6,
+          "no_output": 18
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "no_output": 5,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "source/flowvqa": {
+          "confirmed": 1
+        },
+        "role/solid_control": {
+          "confirmed": 1
+        }
+      },
+      "new": {
+        "all": {
+          "unresolved": 17,
+          "failed_trace": 73,
+          "confirmed": 4,
+          "no_output": 23
+        },
+        "source/graphviz": {
+          "unresolved": 7,
+          "failed_trace": 18,
+          "confirmed": 2
+        },
+        "line/dashed/solid": {
+          "unresolved": 9,
+          "failed_trace": 38,
+          "confirmed": 2,
+          "no_output": 5
+        },
+        "role/dashed_source_candidate": {
+          "unresolved": 17,
+          "failed_trace": 73,
+          "confirmed": 3,
+          "no_output": 23
+        },
+        "line/dashed/dashed": {
+          "unresolved": 6,
+          "failed_trace": 18,
+          "no_output": 17
+        },
+        "line/solid/solid": {
+          "failed_trace": 17,
+          "confirmed": 2,
+          "unresolved": 2,
+          "no_output": 1
+        },
+        "source/mermaid": {
+          "failed_trace": 38,
+          "unresolved": 6,
+          "no_output": 18
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "no_output": 5,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "source/flowvqa": {
+          "confirmed": 1
+        },
+        "role/solid_control": {
+          "confirmed": 1
+        }
+      }
+    }
+  },
+  "reserve": {
+    "pairs": 118,
+    "native_reference_edges": {
+      "graphviz": {
+        "solid/indeterminate": 8,
+        "solid/determinate": 164,
+        "dashed/determinate": 140,
+        "dashed/indeterminate": 12
+      },
+      "mermaid": {
+        "solid/determinate": 124,
+        "dashed/determinate": 143,
+        "dashed/indeterminate": 3,
+        "solid/indeterminate": 4
+      },
+      "plantuml": {
+        "solid/determinate": 121,
+        "dashed/determinate": 113,
+        "dashed/indeterminate": 27,
+        "solid/indeterminate": 5
+      },
+      "flowvqa": {
+        "solid/determinate": 435
+      }
+    },
+    "outcomes": {
+      "raw": {
+        "all": {
+          "failed_trace": 103,
+          "unresolved": 14,
+          "confirmed": 1
+        },
+        "source/graphviz": {
+          "failed_trace": 8
+        },
+        "line/dashed/solid": {
+          "failed_trace": 53,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "role/dashed_source_candidate": {
+          "failed_trace": 103,
+          "unresolved": 13,
+          "confirmed": 1
+        },
+        "line/dashed/dashed": {
+          "failed_trace": 16,
+          "unresolved": 7
+        },
+        "line/solid/solid": {
+          "failed_trace": 34,
+          "unresolved": 3
+        },
+        "source/mermaid": {
+          "failed_trace": 78,
+          "unresolved": 9,
+          "confirmed": 1
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "unresolved": 4
+        },
+        "source/flowvqa": {
+          "unresolved": 1
+        },
+        "role/solid_control": {
+          "unresolved": 1
+        }
+      },
+      "old": {
+        "all": {
+          "failed_trace": 103,
+          "unresolved": 14,
+          "confirmed": 1
+        },
+        "source/graphviz": {
+          "failed_trace": 8
+        },
+        "line/dashed/solid": {
+          "failed_trace": 53,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "role/dashed_source_candidate": {
+          "failed_trace": 103,
+          "unresolved": 13,
+          "confirmed": 1
+        },
+        "line/dashed/dashed": {
+          "failed_trace": 16,
+          "unresolved": 7
+        },
+        "line/solid/solid": {
+          "failed_trace": 34,
+          "unresolved": 3
+        },
+        "source/mermaid": {
+          "failed_trace": 78,
+          "unresolved": 9,
+          "confirmed": 1
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "unresolved": 4
+        },
+        "source/flowvqa": {
+          "unresolved": 1
+        },
+        "role/solid_control": {
+          "unresolved": 1
+        }
+      },
+      "new": {
+        "all": {
+          "failed_trace": 103,
+          "unresolved": 14,
+          "confirmed": 1
+        },
+        "source/graphviz": {
+          "failed_trace": 8
+        },
+        "line/dashed/solid": {
+          "failed_trace": 53,
+          "unresolved": 4,
+          "confirmed": 1
+        },
+        "role/dashed_source_candidate": {
+          "failed_trace": 103,
+          "unresolved": 13,
+          "confirmed": 1
+        },
+        "line/dashed/dashed": {
+          "failed_trace": 16,
+          "unresolved": 7
+        },
+        "line/solid/solid": {
+          "failed_trace": 34,
+          "unresolved": 3
+        },
+        "source/mermaid": {
+          "failed_trace": 78,
+          "unresolved": 9,
+          "confirmed": 1
+        },
+        "source/plantuml": {
+          "failed_trace": 17,
+          "unresolved": 4
+        },
+        "source/flowvqa": {
+          "unresolved": 1
+        },
+        "role/solid_control": {
+          "unresolved": 1
+        }
+      }
+    }
+  }
+}

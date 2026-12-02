@@ -1,0 +1,322 @@
+[
+  {
+    "source": "graphviz_108.dot",
+    "target": [
+      "Circular Economy Practices",
+      "Material Flow Management"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_137.dot",
+    "target": [
+      "Medical Record Keeping",
+      "Wildlife Rehabilitation"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_265.dot",
+    "target": [
+      "Drone Regulations Compliance",
+      "Ethical Drone Use"
+    ],
+    "deleted": {
+      "added": [
+        [
+          "Drone Regulations Compliance",
+          "Ethical Drone Use"
+        ]
+      ],
+      "target_recovered": true,
+      "target_crossing_recovered": true,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_113.dot",
+    "target": [
+      "Terminal Management",
+      "Ship Registry"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_71.dot",
+    "target": [
+      "Water Management System",
+      "Cybersecurity for Infrastructure"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_66.dot",
+    "target": [
+      "Vulnerability Assessment",
+      "Risk Management Framework"
+    ],
+    "deleted": {
+      "added": [
+        [
+          "Vulnerability Assessment",
+          "Risk Management Framework"
+        ]
+      ],
+      "target_recovered": true,
+      "target_crossing_recovered": true,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_234.dot",
+    "target": [
+      "Privacy Management",
+      "Identity Proofing"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_315.dot",
+    "target": [
+      "Habitat Restoration",
+      "Protected Area Management"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_266.dot",
+    "target": [
+      "Flight Planning Software",
+      "Search and Rescue Operations"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_356.dot",
+    "target": [
+      "Ethical Implications",
+      "Cell_Free Systems"
+    ],
+    "deleted": {
+      "added": [
+        [
+          "Ethical Implications",
+          "Cell_Free Systems"
+        ]
+      ],
+      "target_recovered": true,
+      "target_crossing_recovered": true,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_29.dot",
+    "target": [
+      "Roaming Activation",
+      "Bandwidth Allocation"
+    ],
+    "deleted": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  },
+  {
+    "source": "graphviz_167.dot",
+    "target": [
+      "Virtual Tourism Experiences",
+      "User Interface Design"
+    ],
+    "deleted": {
+      "added": [
+        [
+          "Virtual Tourism Experiences",
+          "User Interface Design"
+        ]
+      ],
+      "target_recovered": true,
+      "target_crossing_recovered": true,
+      "false_additions": 0
+    },
+    "intact": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    },
+    "layout_drift": {
+      "added": [],
+      "target_recovered": false,
+      "target_crossing_recovered": false,
+      "false_additions": 0
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "method_commit": "9d1d0736ce85484bbad4402220d65061319f2cba",
+  "artifacts_sha256_lf": {
+    "experiments/independent-validation/exposure-manifest.json": "3f25f736cfd533ba4f7b8cd7a87a1f8967f72da28233ec50eb3c1141bb720f03",
+    "experiments/independent-validation/flowgen-inventory.json": "3472d6a948cac9492c367230f7d2e2cb71f6613d9205f00b2e9ba740add25f05",
+    "experiments/independent-validation/flowvqa-inventory.json": "635dd7cf413552660d384f2f3a97d11fa4d7a502b5f11e0d451fac3fdc84a4f8",
+    "experiments/independent-validation/generation-config.json": "15c7137604f0348e49cd0859212bdbf846d3b641b4aab4ec13d33730f7db2804",
+    "experiments/independent-validation/sampling-plan.json": "d59e9b441534f51253cb91efa9de99bc6a40b19e2f729e459163f221c36cde4d",
+    "experiments/independent-validation/selection-audit.json": "bf543efb5cbe6b5880286a523085c39eeafc249a60e7a20643868e5f531f6d2b",
+    "experiments/independent-validation/test-manifest.json": "014a2c1f224525113a5d9457d4f19c018e468caaa44c854ceb42c22dc573fbf4",
+    "experiments/independent-validation/evaluation-protocol.md": "9a2e58843c0401ea6657aa4079735b116cb4acc41421d8623976e63d36ae9d77",
+    "experiments/independent-validation/README.md": "9e1e84a4d5285523f8869e46d5e43b10d209402a2b672d3f9439c26324a56016",
+    "requirements-recovery.txt": "09958a9ec305f85d64e6b3051dcf1679f7a9886668e35d260f7661c6bb7139cf",
+    "tools/build_exposure_manifest.py": "da8558dc9afdd0c543d4837b80a85eece25c2769e9534fad31cd6918a591597c",
+    "tools/inventory_flowgen.py": "ff487fafb4727ecd13496a3e392e527a761a56c2fb5c4dfc29b0e57fe46b0443",
+    "tools/inventory_flowvqa.py": "8d3048e9dfffc698fa874f3c0c1d940342fb91a8b3033835a31ad4017fa67bc1",
+    "tools/validation_graphs.py": "51dab0d5f428ca0d408038b2fc8298c4f490894dc4ec22fd5683eeca20ced756",
+    "tools/freeze_independent_validation.py": "11d3bd969bd467a9469bb5a9e68ea5119f5f0e7c8d8bc6756468721d304ca86f",
+    "tools/verify_independent_validation.py": "ab1da4139e624d7947ae85a4e1e7463ff1740a9ad08f852157acc414252eff9a",
+    "tools/screen_crossings.py": "7ac8d9899249c57b96d8c07677e7e0c4a2030c363e2a9c4514341e347f01c1be",
+    "tools/crossing_geometry.py": "a658baea7233c72df887c132cdf0e5712aa757a940d3216253737a6b3ea84f65",
+    "tools/benchmark_recovery.py": "e4b6e105bce0f319a844bc642acb18fd5252ec86a4af458c2bc25ac9268ea6c3"
+  },
+  "method_source_sha256_lf": {
+    "tools/recover_arrows.py": "9724aa205ba9f07bf1dbfca35913b6507d2b9253a5ac266243f57ed333e3f3ba",
+    "tools/recovery_boundary.py": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "tools/recovery_endpoints.py": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "tools/recovery_guards.py": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "tools/recovery_inputs.py": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "tools/recovery_native.py": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "tools/recovery_ownership.py": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "tools/recovery_recheck.py": "aa0ff42d1383fbc48e80eb3cc35b031eee5f2f2083a4beee91ab2c9a3ad26a62",
+    "tools/recovery_terminal.py": "13ab366135eff272cfee610fa2bd9a98d47b264d377236ca456df36be344f2eb",
+    "tools/recovery_trace.py": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "hash_policy": "LF-normalized repository text; exact native PNG bytes in test manifest. Lock/report excluded from self-hashing."
+}

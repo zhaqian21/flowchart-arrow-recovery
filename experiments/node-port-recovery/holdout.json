@@ -1,0 +1,156 @@
+{
+  "seed": "flowgen-node-port-audit-v1/",
+  "dataset_revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c",
+  "excluded_manifest_sha256": {
+    "experiments/dashed-recovery/holdout.json": "1c9367f89f304aa223591b13509c9ca1f5a5b28b2cea05d7a8a38e9c05f86ab7",
+    "experiments/dashed-recovery-v2/development-manifest.json": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+    "experiments/dashed-recovery-v2/real-manifest.json": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28",
+    "experiments/native-resolution/holdout.json": "1fa752bb46573b798f1d6b4983f4d6f0f0a4360b55625b5b939ea2978a8b35db"
+  },
+  "samples": [
+    {
+      "source": "graphviz_239.dot",
+      "layout": "layout/graphviz_239.svg",
+      "layout_sha256": "f1a1edb6d0b88484692f734147be0ff5fda0c153747d6a66b4db60e04cebff69",
+      "family": "c6ea7aba34bf8b5f77d07155b68aa6f7",
+      "removed": "edge14",
+      "peer": "edge7",
+      "target": [
+        "Translation and Localization",
+        "University Partnerships"
+      ]
+    },
+    {
+      "source": "graphviz_246.dot",
+      "layout": "layout/graphviz_246.svg",
+      "layout_sha256": "0d4faa1f28f080aa9ecdab969d66e39d6079a43c63313bf770edd1aedcd81f85",
+      "family": "ea20c9df56ef918ec4527ae2c2587dc1",
+      "removed": "edge17",
+      "peer": "edge15",
+      "target": [
+        "Online Tutoring Sessions",
+        "Personalized Learning Paths"
+      ]
+    },
+    {
+      "source": "graphviz_152.dot",
+      "layout": "layout/graphviz_152.svg",
+      "layout_sha256": "0bda47e42e0b92c9e6b860c59426d5b88ad6b57b1710418bf11ad13b8a61bc98",
+      "family": "7161e2578de4a22a577adfafd0757af6",
+      "removed": "edge22",
+      "peer": "edge24",
+      "target": [
+        "Passenger Boarding",
+        "Airspace Management"
+      ]
+    },
+    {
+      "source": "graphviz_176.dot",
+      "layout": "layout/graphviz_176.svg",
+      "layout_sha256": "350a5cfdc39dddce59090bb84e600153addcdded742a0077cc14104ac372d6b0",
+      "family": "36c501284046f3dd2068e58099a40aa5",
+      "removed": "edge17",
+      "peer": "edge11",
+      "target": [
+        "Post_production Audio",
+        "Production Scheduling"
+      ]
+    },
+    {
+      "source": "graphviz_124.dot",
+      "layout": "layout/graphviz_124.svg",
+      "layout_sha256": "12b0a4b8fa42245cf8e592c288c392ca788d2fdbab433e0418e4c4c6bbd9fec8",
+      "family": "b1d8b8eff42c4f7630db7c3af300e808",
+      "removed": "edge24",
+      "peer": "edge22",
+      "target": [
+        "Hazardous Waste Disposal",
+        "Construction and Demolition Waste Management"
+      ]
+    },
+    {
+      "source": "graphviz_323.dot",
+      "layout": "layout/graphviz_323.svg",
+      "layout_sha256": "5e50102b7fc059fa90db940d8f073a28cb910a6dc7e013ac9760d1756069922d",
+      "family": "ff67bdc98ab525b99d2e087928c2d447",
+      "removed": "edge23",
+      "peer": "edge8",
+      "target": [
+        "Metabolomics",
+        "Genomic Data Sharing"
+      ]
+    },
+    {
+      "source": "graphviz_155.dot",
+      "layout": "layout/graphviz_155.svg",
+      "layout_sha256": "cd14bdb6e6d8a960d07dc6604194770d11a28d6c8fb11c6db099725503502c67",
+      "family": "cc741f3d6093503692a63bec57756fbc",
+      "removed": "edge15",
+      "peer": "edge16",
+      "target": [
+        "Cycle Route Planning",
+        "Lane Guidance"
+      ]
+    },
+    {
+      "source": "graphviz_70.dot",
+      "layout": "layout/graphviz_70.svg",
+      "layout_sha256": "a56947f31100bb5f6288388dddc650e360788bd3d5972988548aa7dd2361a6ea",
+      "family": "81acf7c9648aa2798433c79b2ee1a8fc",
+      "removed": "edge14",
+      "peer": "edge3",
+      "target": [
+        "Public Safety Monitoring",
+        "Smart Water Meters"
+      ]
+    },
+    {
+      "source": "graphviz_300.dot",
+      "layout": "layout/graphviz_300.svg",
+      "layout_sha256": "cdf230fdafc4be0b2f7727de61ae649699a69118c593c0577d7e08c857419385",
+      "family": "39e22660ae52c22bd39501d4c94de3a9",
+      "removed": "edge19",
+      "peer": "edge17",
+      "target": [
+        "Code of Conduct Implementation",
+        "Data Ethics"
+      ]
+    },
+    {
+      "source": "graphviz_305.dot",
+      "layout": "layout/graphviz_305.svg",
+      "layout_sha256": "a17ea397de57e7fef9ab7fe85c3284eb5c372ecdc137bd18ec3819a719e724cd",
+      "family": "ca538688474978ca7b30eea09bbdf21c",
+      "removed": "edge21",
+      "peer": "edge31",
+      "target": [
+        "Airport Security",
+        "Homeland Security Planning"
+      ]
+    },
+    {
+      "source": "graphviz_67.dot",
+      "layout": "layout/graphviz_67.svg",
+      "layout_sha256": "0de7166ab13de3b31211d2835a43958793041c3fec0cc8bb2380d16d11412385",
+      "family": "5db41ba2b0bc234636c0d88877d242b6",
+      "removed": "edge24",
+      "peer": "edge26",
+      "target": [
+        "Power Outage Notification",
+        "Security Alert"
+      ]
+    },
+    {
+      "source": "graphviz_128.dot",
+      "layout": "layout/graphviz_128.svg",
+      "layout_sha256": "1ff017f28717b5656321b481da8b856d3fc3bcd333a912ad0cb364886c84a603",
+      "family": "ba4f1aeb50a71ccd358d9ba2dd243295",
+      "removed": "edge24",
+      "peer": "edge22",
+      "target": [
+        "Agricultural Water Use Efficiency",
+        "Environmental Flow Assessment"
+      ]
+    }
+  ]
+}

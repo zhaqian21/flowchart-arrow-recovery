@@ -1,0 +1,844 @@
+{
+ "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_22.mmd",
+ "batch": "primary",
+ "image_sha256": "a4166c29a49ec7e6577c38a46b8d286e1abdeb97a1dff6bfd9c54703582b5fc2",
+ "size": [
+  570,
+  2460
+ ],
+ "coordinates": "original PNG pixels, origin upper left",
+ "nodes": [
+  {
+   "id": "N0",
+   "text": "Intel Property Licensing",
+   "native_bbox": [
+    166.0,
+    17.0,
+    536.0,
+    89.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N1",
+   "text": "Closing Argument",
+   "native_bbox": [
+    206.0,
+    237.0,
+    496.0,
+    309.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N2",
+   "text": "Immigration Petition",
+   "native_bbox": [
+    57.0,
+    457.0,
+    376.0,
+    529.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N3",
+   "text": "Due Diligence",
+   "native_bbox": [
+    92.0,
+    630.0,
+    341.0,
+    731.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N4",
+   "text": "Amicus Brief Submission",
+   "native_bbox": [
+    17.0,
+    832.0,
+    416.0,
+    934.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N5",
+   "text": "Appeal Submission",
+   "native_bbox": [
+    71.0,
+    1113.0,
+    362.0,
+    1234.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N6",
+   "text": "Judgment Writing",
+   "native_bbox": [
+    83.0,
+    1412.0,
+    350.0,
+    1530.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N7",
+   "text": "Evidence Collection",
+   "native_bbox": [
+    52.0,
+    1678.0,
+    380.0,
+    1779.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N8",
+   "text": "Legal Research",
+   "native_bbox": [
+    51.0,
+    1881.0,
+    382.0,
+    1982.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N9",
+   "text": "Pre_Trial Hearing",
+   "native_bbox": [
+    208.0,
+    2083.0,
+    495.0,
+    2155.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  },
+  {
+   "id": "N10",
+   "text": "Verdict Announcement",
+   "native_bbox": [
+    173.0,
+    2303.0,
+    529.0,
+    2375.0
+   ],
+   "status": "native_fill_component_registered",
+   "visibility": "visible"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "dashed": true,
+   "color_rgb": [
+    129,
+    199,
+    132
+   ],
+   "native_ink_supported_fraction": 0.702,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.5,
+    0.333,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.79,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    351,
+    235
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      351.0,
+      91.6
+     ],
+     [
+      351.0,
+      234.1
+     ],
+     [
+      351.0,
+      235.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "dashed": false,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 0.712,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    0.25,
+    0.333,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "tip_template_correlation": 0.848,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    216,
+    455
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      304.1,
+      311.5
+     ],
+     [
+      246.6,
+      360.9
+     ],
+     [
+      229.4,
+      384.1
+     ],
+     [
+      223.0,
+      397.0
+     ],
+     [
+      218.3,
+      413.7
+     ],
+     [
+      216.8,
+      428.3
+     ],
+     [
+      216.5,
+      454.1
+     ],
+     [
+      216.0,
+      455.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "dashed": false,
+   "color_rgb": [
+    161,
+    136,
+    127
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.0,
+   "tip_template_correlation": 0.86,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    216,
+    629
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      216.5,
+      531.7
+     ],
+     [
+      216.5,
+      627.6
+     ],
+     [
+      216.0,
+      629.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "dashed": false,
+   "color_rgb": [
+    161,
+    136,
+    127
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.705,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    216,
+    831
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      216.3,
+      734.3
+     ],
+     [
+      216.4,
+      830.6
+     ],
+     [
+      216.0,
+      831.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "dashed": false,
+   "color_rgb": [
+    161,
+    136,
+    127
+   ],
+   "native_ink_supported_fraction": 0.702,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.333,
+    0.667,
+    0.818
+   ],
+   "tip_to_native_ink_px": 16.0,
+   "tip_template_correlation": 0.883,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    216,
+    1080
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      216.4,
+      938.2
+     ],
+     [
+      216.7,
+      1080.0
+     ],
+     [
+      216.0,
+      1080.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "dashed": false,
+   "color_rgb": [
+    184,
+    192,
+    245
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.733,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    191,
+    1381
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      187.5,
+      1249.6
+     ],
+     [
+      182.4,
+      1266.5
+     ],
+     [
+      177.2,
+      1290.0
+     ],
+     [
+      175.6,
+      1323.7
+     ],
+     [
+      178.2,
+      1341.7
+     ],
+     [
+      188.4,
+      1381.7
+     ],
+     [
+      191.0,
+      1381.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "dashed": true,
+   "color_rgb": [
+    184,
+    192,
+    245
+   ],
+   "native_ink_supported_fraction": 0.702,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.333,
+    0.5,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "tip_template_correlation": 0.912,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    216,
+    1677
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      215.8,
+      1544.4
+     ],
+     [
+      216.0,
+      1676.1
+     ],
+     [
+      216.0,
+      1677.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "dashed": false,
+   "color_rgb": [
+    129,
+    199,
+    132
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 2.0,
+   "tip_template_correlation": 0.846,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    216,
+    1879
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      215.9,
+      1782.4
+     ],
+     [
+      216.3,
+      1878.6
+     ],
+     [
+      216.0,
+      1879.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N8->N9",
+   "source": "N8",
+   "target": "N9",
+   "dashed": true,
+   "color_rgb": [
+    0,
+    0,
+    0
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 3.6,
+   "tip_template_correlation": 0.821,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    293,
+    2081
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      216.7,
+      1985.2
+     ],
+     [
+      217.2,
+      1999.8
+     ],
+     [
+      219.1,
+      2011.3
+     ],
+     [
+      223.3,
+      2022.3
+     ],
+     [
+      229.6,
+      2032.4
+     ],
+     [
+      239.8,
+      2043.4
+     ],
+     [
+      253.4,
+      2054.9
+     ],
+     [
+      292.6,
+      2081.6
+     ],
+     [
+      293.0,
+      2081.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N9->N10",
+   "source": "N9",
+   "target": "N10",
+   "dashed": false,
+   "color_rgb": [
+    129,
+    199,
+    132
+   ],
+   "native_ink_supported_fraction": 0.723,
+   "native_ink_supported_by_section": [
+    1.0,
+    0.5,
+    0.417,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.0,
+   "tip_template_correlation": 0.86,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    351,
+    2301
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      351.5,
+      2158.1
+     ],
+     [
+      351.0,
+      2300.8
+     ],
+     [
+      351.0,
+      2301.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N6->N5",
+   "source": "N6",
+   "target": "N5",
+   "dashed": true,
+   "color_rgb": [
+    161,
+    136,
+    127
+   ],
+   "native_ink_supported_fraction": 0.692,
+   "native_ink_supported_by_section": [
+    0.727,
+    1.0,
+    0.1,
+    0.6,
+    1.0
+   ],
+   "tip_to_native_ink_px": 0.0,
+   "tip_template_correlation": 0.876,
+   "pixel_registration_status": "requires_visual_trace",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    261,
+    1234
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      255.6,
+      1389.0
+     ],
+     [
+      265.7,
+      1373.4
+     ],
+     [
+      279.8,
+      1346.4
+     ],
+     [
+      285.8,
+      1329.1
+     ],
+     [
+      288.2,
+      1313.9
+     ],
+     [
+      287.1,
+      1295.5
+     ],
+     [
+      284.4,
+      1283.8
+     ],
+     [
+      276.6,
+      1265.0
+     ],
+     [
+      262.4,
+      1241.9
+     ],
+     [
+      261.0,
+      1234.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  },
+  {
+   "id": "N9->N1",
+   "source": "N9",
+   "target": "N1",
+   "dashed": true,
+   "color_rgb": [
+    161,
+    136,
+    127
+   ],
+   "native_ink_supported_fraction": 1.0,
+   "native_ink_supported_by_section": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tip_to_native_ink_px": 1.4,
+   "tip_template_correlation": 0.863,
+   "pixel_registration_status": "native_pixel_supported",
+   "status": "visible_directed_edge",
+   "line_style": "dashed",
+   "arrow_tip_px": [
+    398,
+    311
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      411.1,
+      2080.6
+     ],
+     [
+      447.7,
+      2055.1
+     ],
+     [
+      460.7,
+      2042.8
+     ],
+     [
+      469.9,
+      2031.2
+     ],
+     [
+      475.9,
+      2021.0
+     ],
+     [
+      479.8,
+      2009.9
+     ],
+     [
+      484.2,
+      1989.9
+     ],
+     [
+      486.5,
+      1966.7
+     ],
+     [
+      487.0,
+      1879.6
+     ],
+     [
+      485.0,
+      1770.9
+     ],
+     [
+      487.2,
+      1395.7
+     ],
+     [
+      487.2,
+      710.4
+     ],
+     [
+      484.2,
+      605.2
+     ],
+     [
+      484.0,
+      449.7
+     ],
+     [
+      482.9,
+      435.3
+     ],
+     [
+      477.8,
+      406.8
+     ],
+     [
+      471.3,
+      390.5
+     ],
+     [
+      454.2,
+      362.7
+     ],
+     [
+      429.2,
+      337.8
+     ],
+     [
+      397.8,
+      311.2
+     ],
+     [
+      398.0,
+      311.0
+     ]
+    ]
+   ],
+   "reference_scorable": true
+  }
+ ],
+ "crossings": [],
+ "review_status": "native_png_reference_reviewed_before_model_generation",
+ "review_method": "Source topology aided identity assignment. All original PNG overviews, arrow-tip crops and proposed intersection crops reviewed visually with registered node IDs. Colors, route and marker positions were measured against native pixels. Approximate path vertices include interpolation across printed dash gaps and edge labels.",
+ "reviewer": "Codex vision-assisted source/reference annotation",
+ "coordinate_accuracy": "Node boxes enclose matched fill components; compound shapes can extend beyond the measured fill. Paths describe approximate centerlines. Tip and crossing locations are pixel estimates.",
+ "review_note": "Legal process chart; two returns track the outside of the main column and terminate at separate boundaries. There is no visible transverse shaft crossing.",
+ "excluded_intersections": []
+}

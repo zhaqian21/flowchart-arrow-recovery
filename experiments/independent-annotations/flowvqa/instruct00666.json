@@ -1,0 +1,605 @@
+{
+  "sample_id": "flowvqa:test:instruct00666",
+  "image_sha256": "3f3641353bfab06fb052779d4e580b663f58ef39349720b8f072197fbda39e0f",
+  "image_size_px": [
+    1568,
+    5032
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start: Begin Moose Head Creation",
+      "bbox_xyxy_px": [
+        557,
+        15,
+        1100,
+        86
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Gather all materials and tools",
+      "bbox_xyxy_px": [
+        569,
+        186,
+        1088,
+        257
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Is a projector available?",
+      "bbox_xyxy_px": [
+        602,
+        358,
+        1056,
+        812
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Cut up the cardboard box into flat pieces",
+      "bbox_xyxy_px": [
+        108,
+        951,
+        750,
+        1021
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Project template files onto a wall",
+      "bbox_xyxy_px": [
+        164,
+        1122,
+        694,
+        1192
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Trace around the projected template with a pencil",
+      "bbox_xyxy_px": [
+        15,
+        1293,
+        843,
+        1364
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Ensure 'Actual Size' is selected in the image viewer",
+      "bbox_xyxy_px": [
+        38,
+        1465,
+        820,
+        1535
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Print the template using Poster Printing",
+      "bbox_xyxy_px": [
+        921,
+        1465,
+        1536,
+        1535
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Proceed to cut out template pieces",
+      "bbox_xyxy_px": [
+        529,
+        1636,
+        1129,
+        1707
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Use a new blade to carefully cut out the template pieces",
+      "bbox_xyxy_px": [
+        391,
+        1807,
+        1266,
+        1878
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Maintain blade at 90 degrees for clean edges",
+      "bbox_xyxy_px": [
+        482,
+        1979,
+        1175,
+        2049
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Adjust widths for fitting slots based on cardboard thickness",
+      "bbox_xyxy_px": [
+        375,
+        2150,
+        1283,
+        2221
+      ]
+    },
+    {
+      "id": "M",
+      "label": "All template pieces cut and ready for assembly",
+      "bbox_xyxy_px": [
+        442,
+        2322,
+        1215,
+        2392
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Start assembly at the nose end, excluding the nose piece",
+      "bbox_xyxy_px": [
+        391,
+        2493,
+        1266,
+        2563
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Slide and glue each piece to the central head piece from the back",
+      "bbox_xyxy_px": [
+        324,
+        2664,
+        1333,
+        2735
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Attach the main head side pieces with hot glue from the back",
+      "bbox_xyxy_px": [
+        356,
+        2836,
+        1301,
+        2906
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Assemble the rear mounting shield using the same method",
+      "bbox_xyxy_px": [
+        382,
+        3007,
+        1276,
+        3078
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Assembled moose head without chevron for hanging",
+      "bbox_xyxy_px": [
+        406,
+        3179,
+        1251,
+        3249
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Cut out a chevron shape for hanging",
+      "bbox_xyxy_px": [
+        546,
+        3350,
+        1111,
+        3420
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Reinforce chevron with Sellotape",
+      "bbox_xyxy_px": [
+        569,
+        3521,
+        1089,
+        3592
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Mark and cut small pieces from the main head for chevron placement",
+      "bbox_xyxy_px": [
+        299,
+        3693,
+        1358,
+        3763
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Glue the chevron in place with a hot glue gun",
+      "bbox_xyxy_px": [
+        475,
+        3864,
+        1182,
+        3935
+      ]
+    },
+    {
+      "id": "W",
+      "label": "Complete moose head with hanging mechanism",
+      "bbox_xyxy_px": [
+        440,
+        4035,
+        1217,
+        4106
+      ]
+    },
+    {
+      "id": "X",
+      "label": "Hang the completed moose head on the wall",
+      "bbox_xyxy_px": [
+        483,
+        4207,
+        1174,
+        4277
+      ]
+    },
+    {
+      "id": "Y",
+      "label": "Enjoy the cardboard moose head display",
+      "bbox_xyxy_px": [
+        491,
+        4378,
+        1166,
+        4449
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "End: Finish and Display Moose Head",
+      "bbox_xyxy_px": [
+        542,
+        4550,
+        1115,
+        4620
+      ]
+    },
+    {
+      "id": "AA",
+      "label": "Save or share the images of the completed moose head",
+      "bbox_xyxy_px": [
+        381,
+        4721,
+        1276,
+        4792
+      ]
+    },
+    {
+      "id": "AB",
+      "label": "Encourage others to post their creations",
+      "bbox_xyxy_px": [
+        493,
+        4892,
+        1165,
+        4963
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        830,
+        184
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        357
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        429,
+        949
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        429,
+        1120
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        430,
+        1291
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        429,
+        1463
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        654,
+        1634
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "C",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1228,
+        1463
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "I",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1005,
+        1634
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "H",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        1805
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        1977
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        2148
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        830,
+        2320
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        2491
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        2662
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        2834
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        3005
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        830,
+        3177
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        828,
+        3348
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        3519
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        3691
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        3862
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        830,
+        4033
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "W",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        4205
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "X",
+      "target": "Y",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        830,
+        4376
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "Y",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        829,
+        4548
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "Z",
+      "target": "AA",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        829,
+        4719
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e28",
+      "source": "AA",
+      "target": "AB",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        830,
+        4890
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

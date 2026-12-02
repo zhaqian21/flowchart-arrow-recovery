@@ -1,0 +1,937 @@
+{
+  "method_commit": "bc3767b",
+  "method_source_sha256": {
+    "recover_arrows": "acac1df7f2d5bb260468115c8c89a968b23acae144950d53b55bc1f0bc93a4bb",
+    "recovery_boundary": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "recovery_endpoints": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_recheck": "e72f0e40895fdb2b4cb540af299cf5d2d534994de6dbadf6a6f3d327791ede79",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "scope": "Known cases only. All retained paths and both input hashes exactly match previously spatially adjudicated paths. The wrong source is deferred, not repaired.",
+  "prior_review": "../native-resolution/real-diagnostic.json",
+  "prior_review_sha256": "3e9f18e341f99ed3513b8e27ab49742164335b3cf090bf7dd6abe0b55dcc47d9",
+  "summary": {
+    "baseline": {
+      "correct_new": 3,
+      "wrong": 1,
+      "duplicate": 0,
+      "pending": 0,
+      "correct_lost": 0
+    },
+    "recheck": {
+      "correct_new": 3,
+      "wrong": 0,
+      "duplicate": 0,
+      "pending": 1,
+      "correct_lost": 0
+    },
+    "paired": {
+      "correct_reattach": 0,
+      "suppressed_wrong": 1,
+      "correct_lost": 0,
+      "new_wrong": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "source_id": "node-25",
+              "target_id": "node-10",
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "source_id": "node-2",
+              "target_id": "node-25",
+              "predicted_pair": [
+                "Maven build flow",
+                "OpenShift Builds Export"
+              ],
+              "path_sha256": "5fdaa9311416fe0a7e3a0f7c8b99244dc4861ee344d1d91d69d8fbbf09d69255",
+              "status": "wrong",
+              "reference_edge": null,
+              "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 1,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [],
+          "report_sha256": "a3bc90e169f692b1b9307b6fe5f07ed77c4559891494c328a3b3c3406fb9a084"
+        },
+        "recheck": {
+          "added": [
+            {
+              "source_id": "node-25",
+              "target_id": "node-10",
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 1,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-25",
+                "target_id": "node-10"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.5156,
+                "clear_fraction": 0.125,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 3,
+                    "clear": 0,
+                    "observable": 4
+                  },
+                  {
+                    "index": 3,
+                    "supported": 4,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 5,
+                    "clear": 3,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 4,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 8
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            },
+            {
+              "action": "deferred",
+              "before": {
+                "source_id": "node-2",
+                "target_id": "node-25"
+              },
+              "source_evidence": {
+                "status": "unknown",
+                "supported_fraction": 0.0938,
+                "clear_fraction": 0.0938,
+                "observable_fraction": 0.2969,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 2
+                  },
+                  {
+                    "index": 1,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 2,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 3,
+                    "supported": 3,
+                    "clear": 1,
+                    "observable": 7
+                  },
+                  {
+                    "index": 4,
+                    "supported": 2,
+                    "clear": 1,
+                    "observable": 4
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 0,
+                    "clear": 4,
+                    "observable": 6
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.6875,
+                "clear_fraction": 0.0156,
+                "observable_fraction": 0.75,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 5,
+                    "clear": 1,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 6,
+                    "supported": 0,
+                    "clear": 0,
+                    "observable": 0
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 13
+              },
+              "alternatives": [],
+              "candidate_points_svg": [
+                [
+                  969.498068384023,
+                  531.0
+                ],
+                [
+                  969.0826667401354,
+                  531.3874532390017
+                ],
+                [
+                  967.6946222790893,
+                  531.5313517463354
+                ],
+                [
+                  967.4820134454563,
+                  531.6085324036791
+                ],
+                [
+                  966.0843548212514,
+                  531.8914675963209
+                ],
+                [
+                  965.7393207259744,
+                  532.00403301931
+                ],
+                [
+                  964.437772789829,
+                  532.2833570100155
+                ],
+                [
+                  964.0279796521944,
+                  532.3921178651395
+                ],
+                [
+                  962.6614737308076,
+                  532.7005547194684
+                ],
+                [
+                  962.348291857535,
+                  532.7545311315009
+                ],
+                [
+                  961.0203509788499,
+                  533.110670580475
+                ],
+                [
+                  960.6349389643855,
+                  533.1612953173532
+                ],
+                [
+                  959.2470129829316,
+                  533.5058601078669
+                ],
+                [
+                  958.9527424001229,
+                  533.548085946666
+                ],
+                [
+                  957.5635746161942,
+                  533.8863264151656
+                ],
+                [
+                  957.2126346677533,
+                  533.9593559456572
+                ],
+                [
+                  955.8486450870748,
+                  534.2776457187639
+                ],
+                [
+                  955.4671598653076,
+                  534.3478154173606
+                ],
+                [
+                  954.1690408515383,
+                  534.6826098025808
+                ],
+                [
+                  953.8193469323404,
+                  534.7557424549834
+                ],
+                [
+                  952.4242863443998,
+                  535.0587736740488
+                ],
+                [
+                  952.1073773067802,
+                  535.1177834951054
+                ],
+                [
+                  950.7791764023542,
+                  535.4657942175045
+                ],
+                [
+                  950.3414382421666,
+                  535.5131827418886
+                ],
+                [
+                  949.0138892260642,
+                  535.8783128592845
+                ],
+                [
+                  948.6939799786161,
+                  535.9219286939059
+                ],
+                [
+                  947.3033384541862,
+                  536.2522608915741
+                ],
+                [
+                  946.9359011604483,
+                  536.3402693729215
+                ],
+                [
+                  945.5655108087058,
+                  536.6322379584567
+                ],
+                [
+                  945.1862866166925,
+                  536.7088857985922
+                ],
+                [
+                  943.8881676029232,
+                  537.0436801838124
+                ],
+                [
+                  943.5381471122636,
+                  537.1087617430499
+                ],
+                [
+                  942.1459347933804,
+                  537.4300945619354
+                ],
+                [
+                  941.8436382522094,
+                  537.492823678834
+                ],
+                [
+                  940.478163021205,
+                  537.8053652725806
+                ],
+                [
+                  940.1342503824366,
+                  537.8895548433165
+                ],
+                [
+                  938.7734771475322,
+                  538.2196826933402
+                ],
+                [
+                  938.4363713798117,
+                  538.2995770237234
+                ],
+                [
+                  937.0398674351369,
+                  538.5919749726673
+                ],
+                [
+                  936.7083880240828,
+                  538.6569247274429
+                ],
+                [
+                  935.3804471453977,
+                  539.013064176417
+                ],
+                [
+                  935.0288905038423,
+                  539.0729453058751
+                ],
+                [
+                  933.6385736109904,
+                  539.4050605592275
+                ],
+                [
+                  933.3159010184714,
+                  539.476972620978
+                ],
+                [
+                  931.921648848111,
+                  539.7855105366665
+                ],
+                [
+                  931.5598452982873,
+                  539.8734082245679
+                ],
+                [
+                  930.258825278448,
+                  540.168380631737
+                ],
+                [
+                  929.8838687274991,
+                  540.2816854985866
+                ],
+                [
+                  928.509159197787,
+                  540.5529621989643
+                ],
+                [
+                  928.1984325341729,
+                  540.6561909656244
+                ],
+                [
+                  926.8026828379103,
+                  540.9542872658216
+                ],
+                [
+                  926.4382234313374,
+                  541.028724679888
+                ],
+                [
+                  925.1102825526524,
+                  541.3848641288621
+                ],
+                [
+                  921.0,
+                  542.5
+                ]
+              ],
+              "final_outcome": "deferred_endpoint"
+            }
+          ],
+          "report_sha256": "d8ca05ca1460bc8bbc8e2a0b31c0081959c1fdbe4665ed87cd16707e8e76736f"
+        }
+      }
+    },
+    {
+      "source": "graphviz_89",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "source_id": "node-12",
+              "target_id": "node-8",
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [],
+          "report_sha256": "8e6e770e9c71cc065e0cb73091e4f19c455666647f3cc26f3d0f04f4b31c3532"
+        },
+        "recheck": {
+          "added": [
+            {
+              "source_id": "node-12",
+              "target_id": "node-8",
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-12",
+                "target_id": "node-8"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.9531,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.9531,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 7,
+                    "clear": 0,
+                    "observable": 7
+                  },
+                  {
+                    "index": 6,
+                    "supported": 6,
+                    "clear": 0,
+                    "observable": 6
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 0.8281,
+                "clear_fraction": 0.0,
+                "observable_fraction": 0.8281,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 1,
+                    "clear": 0,
+                    "observable": 1
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 4,
+                    "clear": 0,
+                    "observable": 4
+                  }
+                ],
+                "search_radius_native": 10
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ],
+          "report_sha256": "7ddfbceea355ffba0ae7ffce0e4904e870696b9aa8544a5cf2dbeda49cc8a087"
+        }
+      }
+    },
+    {
+      "source": "graphviz_337",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "source_id": "node-28",
+              "target_id": "node-26",
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [],
+          "report_sha256": "168c5c664e5689bc895caa431866bb6bc9556124c22ec943e5c28c25654c626e"
+        },
+        "recheck": {
+          "added": [
+            {
+              "source_id": "node-28",
+              "target_id": "node-26",
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0
+          },
+          "pending": 0,
+          "pending_duplicates": 0,
+          "decisions": [
+            {
+              "action": "keep",
+              "before": {
+                "source_id": "node-28",
+                "target_id": "node-26"
+              },
+              "source_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "target_evidence": {
+                "status": "supported",
+                "supported_fraction": 1.0,
+                "clear_fraction": 0.0,
+                "observable_fraction": 1.0,
+                "arcs": [
+                  {
+                    "index": 0,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 1,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 2,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 3,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 4,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 5,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 6,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  },
+                  {
+                    "index": 7,
+                    "supported": 8,
+                    "clear": 0,
+                    "observable": 8
+                  }
+                ],
+                "search_radius_native": 6
+              },
+              "alternatives": [],
+              "final_outcome": "added"
+            }
+          ],
+          "report_sha256": "1221bd1e94c3de8b438bc9e8e050cdd191456041d9791d9abd18a5fd20f4daaa"
+        }
+      }
+    }
+  ]
+}

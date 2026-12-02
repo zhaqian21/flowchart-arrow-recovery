@@ -1,6 +1,33 @@
 # flowchart-arrow-recovery
 Research on recovering directed connections at arrow crossings in raster flowcharts.
 
+## 从原图补回 SVG 漏掉的虚线箭头
+
+已有流程图 PNG 和同一张图的 Unlimited-SVG 输出时，可以在 CPU 上运行后处理。以下命令使用 Python 3.12。
+
+```shell
+python -m pip install -r requirements-recovery.txt
+python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --report arrows.json
+```
+
+脚本对齐两张图，从 PNG 中追踪预测 SVG 遗漏的虚线笔画，用原图箭尖确定方向，再与 SVG 中带文字的节点边界匹配。只有走向、两端归属和箭尖均有足够证据时才追加路径。报告记录新增箭头的起终点、虚线段数、箭尖位置和跳过的重复候选数。没有新增时，输出 SVG 与输入预测逐字节相同。
+
+恢复方法针对**整条遗漏的虚线箭头**。第一版基线在固定的 12 张 Graphviz 留出图上补回了 4 条人为删除的交叉虚线，同组图的完整布局和连线偏移对照中各误补 0 条。三张已有模型输出的评分及复现步骤见[实验记录](experiments/dashed-recovery/README.md)。
+
+使用 `--method v1` 复现上述基线。默认 `v2` 会对剩余片段额外检查一次，要求原图中可见的墨迹和空隙符合虚线周期。加 `--trace-geometry` 可将笔画中心、串联片段和过滤原因写入报告。两种方法在独立开发图和真实模型输出上的对比见[虚线续接实验](experiments/dashed-recovery-v2/README.md)。
+
+超宽 PNG 可用 `--extraction native` 从原分辨率分块提取笔画，再映射回同一 SVG 坐标系。新盲测的人工删边恢复由 3/12 提高到 4/12；在三张已知真实预测上补回 3 条漏边，同时出现 1 条错连和 1 条重复补线。[原分辨率实验与逐图结果](experiments/native-resolution/README.md)
+
+新增两个独立实验开关：`--node-check` 用原始 PNG 核验预测节点框，`--port-dedup` 按端部方向与节点归属去重。它们减少了控制图上的错连和重复；已知真实输出中，节点核验也丢失了 2 条正确补边，重复线仍未解决，故保持默认关闭。[四组消融与失败诊断](experiments/node-port-recovery/README.md)
+
+后续的 `--stroke-dedup` 沿用原节点处理，把已有箭头和拟补箭头匹配到同一批原始笔画。三张已知真实输出的重复补线由 1 条降为 0，3 条正确补边全部保留，1 条错连仍存在。冲突证据不足的候选单独记录为待判定。该开关与 `--extraction native` 一起使用，默认关闭。[笔画归属去重的实验与使用方法](experiments/stroke-ownership/README.md)
+
+`--endpoint-recheck` 在笔画去重后核验原图局部边界，并在有反证时释放局部框遮罩、追踪替代端点。新样式合成留出的正确补边从 6/12 提高到 9/12；三张已知真实输出中，3 条正确补边全部保留，剩余错连进入待判定，尚未自动改接。该开关默认关闭，并区分真正改接与仅抑制错误新增。[局部端点重判的证据与评测](experiments/local-endpoints/README.md)
+
+额外开启 `--endpoint-search` 后，源框证据未知也会进入局部候选搜索。改接仍需新源端口、原箭身和原箭尖支持，并比较争议框处的实测穿越笔画与独立入边箭尖。该开关与 `--extraction native --stroke-dedup --endpoint-recheck` 一起使用，默认关闭。[待定端点搜索的 CPU 回归与实际改接统计](experiments/endpoint-search/README.md)
+
+为检验端点搜索能否推广到新图，已从 3,833 张候选源图中冻结 60 张主测试图和 60 张备用图。首批已完成一次性推理，58 张首次 SVG 有效，57 张完成冻结旧版处理。逐边核查找到 2 条可改接机会，已按协议启用备用集。3 张事后修复版的 CPU 输出另行记录。[首批结果与逐图清单](experiments/primary-results/README.md) · [独立验证名单与冻结协议](experiments/independent-validation/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：
@@ -19,6 +46,8 @@ python tools/screen_crossings.py path/to/graph_hard --out screening --review-svg
 - `layout/` 保存命中样本的干净 SVG。`review/` 保存同一布局的编号交点图，编号与该图的 JSON 一致。两类 SVG 都由 `--review-svg` 开启。
 
 交点坐标属于重渲染 SVG 的 graph 分组。发布版 PNG 可能使用不同字体或 Graphviz 版本；用它做评测时，应在原图中沿候选的两条边核实是否相交，另记原图像素坐标。如果选用本地重渲染版做实验，从 `layout/` 的干净 SVG 导出 PNG，向被测模型仅提供 PNG。
+
+独立验证的首批与备用批各分配 60 张。117 张产出可配对的 SVG，新旧输出逐字节相同；冻结的两条源端点错连均未实际接回。[配对结果、归档与复算](experiments/paired-validation/README.md)
 
 ## Unlimited-SVG 矢量转换台
 

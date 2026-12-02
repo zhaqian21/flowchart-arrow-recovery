@@ -1,0 +1,461 @@
+{
+ "batch": "reserve",
+ "manifest_sha256_lf": "014a2c1f224525113a5d9457d4f19c018e468caaa44c854ceb42c22dc573fbf4",
+ "review_type": "single AI-assisted original-PNG annotation before generation",
+ "summary": {
+  "flowvqa": {
+   "images": 20,
+   "nodes": 409,
+   "edges": 435,
+   "scorable": 435,
+   "crossings": 1,
+   "ambiguous_crossings": 0
+  },
+  "graphviz": {
+   "images": 20,
+   "nodes": 261,
+   "edges": 324,
+   "scorable": 304,
+   "crossings": 8,
+   "ambiguous_crossings": 2
+  },
+  "mermaid": {
+   "images": 10,
+   "nodes": 191,
+   "edges": 274,
+   "scorable": 267,
+   "crossings": 88,
+   "ambiguous_crossings": 2
+  },
+  "plantuml": {
+   "images": 10,
+   "nodes": 189,
+   "edges": 266,
+   "scorable": 234,
+   "crossings": 21,
+   "ambiguous_crossings": 2
+  }
+ },
+ "samples": [
+  {
+   "id": "flowvqa:test:code00104",
+   "image_sha256": "e8f6c66f8984e5f5b2cf76d13f1d5683d67a96151a6565550207f7ca92768544",
+   "annotation_path": "flowvqa/code00104.json",
+   "annotation_sha256": "d902094b34d289ba7fba5cf8e8d1abee8213e708668250b3b12b09df70111b7b",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:code00132",
+   "image_sha256": "031442a070ec86f7948a619fc64c3bbc40e3908eceaa10ef443d8f3a4e634487",
+   "annotation_path": "flowvqa/code00132.json",
+   "annotation_sha256": "d8a11958bdada0848fecfd6b5685b8f30855a3b39de4a30a574c7ab9c78edae2",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:code00330",
+   "image_sha256": "07b1a15338fd61314f954eeccfc9c57278b7ad8eeb11df3fcc949b7c7eea8a0b",
+   "annotation_path": "flowvqa/code00330.json",
+   "annotation_sha256": "1db1dd10bf77e92a037aa6d8235cb541fd19ab579722cb603281888d0f9e62a1",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:code00476",
+   "image_sha256": "f107c286284caee7e9ada5d297d5eb7abfff66e621709731435a0ceaa9689879",
+   "annotation_path": "flowvqa/code00476.json",
+   "annotation_sha256": "9f559d59524969e9c872bbd98aba684126fed32a498254317d52b61c86794946",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:instruct00188",
+   "image_sha256": "a2a5034ee8a0eec73878bf5fb731c73bd7866cbcb0bea0d496e95890094c1731",
+   "annotation_path": "flowvqa/instruct00188.json",
+   "annotation_sha256": "3cf214a92ffe8b7fbaf24323982a94d3da14c582f47f9ca5e11d020f47348e90",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:instruct00255",
+   "image_sha256": "afbbcab4864efdb70c9a84a92b7f4733b54a02c2716645a8517c65f2ee81925d",
+   "annotation_path": "flowvqa/instruct00255.json",
+   "annotation_sha256": "531c815261ac988b39c94ee1349b8a48b6127e3f637df8d181c982b2ec51155e",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:instruct00465",
+   "image_sha256": "6b7c1627a721ec6e8d0d38af8749c8234a4812b67b3f91a8f5f4bf95f770db4c",
+   "annotation_path": "flowvqa/instruct00465.json",
+   "annotation_sha256": "8bc83b6eba8e251937062906ca37b97bb4d993979bed2691907c657e3d13fc44",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:instruct00672",
+   "image_sha256": "27fff495b174daf52e4f8066942a77898edf307394c39a1fd2a2cb694fe2a3ec",
+   "annotation_path": "flowvqa/instruct00672.json",
+   "annotation_sha256": "3c840f8a0c6e59db7ea26b913dbbd19117c7e09f90edf2945060933f37038a87",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:instruct00710",
+   "image_sha256": "bcf63a388e92a749afe7c2c245924ff4e1ee7a906b48d7c83deafcad0fb83926",
+   "annotation_path": "flowvqa/instruct00710.json",
+   "annotation_sha256": "e45a84e3a995380a5f10f73c848aaf3bbc9cc516f6f0852bc99a16350003f6d4",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00066",
+   "image_sha256": "8d785bdde50e1b4778ea02282bf913671d120b0b97ff9fada1d61c0228fc87c8",
+   "annotation_path": "flowvqa/wiki00066.json",
+   "annotation_sha256": "e13621af6f30de1b982192f00b983f3a9b7f17604305b96b6e90c0f221551ae3",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00147",
+   "image_sha256": "ee113259498e2b90a62adf0db0afcf7166f7c651a7783e3b22ce43ca46c599db",
+   "annotation_path": "flowvqa/wiki00147.json",
+   "annotation_sha256": "7a0b4e219d5d8fc2925e45c253c9f60cd89f05a9034496da1af0d74af57dc7be",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00204",
+   "image_sha256": "875a7938d457d071687e9f607bc847f25687918ae9bf382571df636e446cc9e9",
+   "annotation_path": "flowvqa/wiki00204.json",
+   "annotation_sha256": "bd9d172761e802253c2ee26209f138ac9e630d363250f19d2ec5f4ccb91185ab",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00233",
+   "image_sha256": "cc9935326f77e1080303069449b3221d5eb891236af29b50c054c8b118bd8321",
+   "annotation_path": "flowvqa/wiki00233.json",
+   "annotation_sha256": "31396429fc54ba3cbfed189137799a3d6db454ebfaa8de6160489e7f41575a82",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00493",
+   "image_sha256": "bfb0bc42804cbc03dfede945c4c9e8c865c94fe3d2467180a0a14787862a94fb",
+   "annotation_path": "flowvqa/wiki00493.json",
+   "annotation_sha256": "182dfc06869140aa5f505fb9476d7a09be39fd40a690f13c8d28aea796c12977",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00640",
+   "image_sha256": "90fabb29abec38c4a4ffbd009c583d9d36c3cbf5b3c45f890250d7d029121cac",
+   "annotation_path": "flowvqa/wiki00640.json",
+   "annotation_sha256": "0ee47d62204970b6e174fcc116e38734b001413a4b53de7d19342a93b582798e",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00669",
+   "image_sha256": "3b597f231a413fb99f9e594b1853c50e77cd56da3f1f24ac30c2573be1816a8f",
+   "annotation_path": "flowvqa/wiki00669.json",
+   "annotation_sha256": "bd3fe7c146dddb2861e9b19203b581626a90594234b66a88b16d6cf8a68fa08b",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00775",
+   "image_sha256": "093a3916fbc7274f6aa21789fbda6b9a1441587fea33461ef0c8f9d905330eb4",
+   "annotation_path": "flowvqa/wiki00775.json",
+   "annotation_sha256": "4dbc210c1eead87aca3ba4e8a915a0fe5649d37e66ec9d292aa068c002102017",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki00911",
+   "image_sha256": "c48f72180f39a4af30cab077fffc2e678c01516788db8b9cc57bb96c9378cd62",
+   "annotation_path": "flowvqa/wiki00911.json",
+   "annotation_sha256": "0c9466273164d2a3732b0970a8d9a420b8355c0eaba6d76da21f7c85f476e1f4",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki01179",
+   "image_sha256": "8c6c1cdbb2aeb606ca3f87c2c974ca4ee92efd7a5d1b7f050cda8e38d6afd5df",
+   "annotation_path": "flowvqa/wiki01179.json",
+   "annotation_sha256": "d6fc4eed721e75ea78d5444f9ba7baa302cf7bc39adefca0befd869c4ebc3bc5",
+   "status": "complete"
+  },
+  {
+   "id": "flowvqa:test:wiki01324",
+   "image_sha256": "574f27653a18e4b221d9369bd87d355281c51a51223d523402cb9d6ea053e6cf",
+   "annotation_path": "flowvqa/wiki01324.json",
+   "annotation_sha256": "62af9400327282e074b67d60dfd041ad7bfebe352f4cbeba5e8ee9d14474679b",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_251.dot",
+   "image_sha256": "0a8ccc5c2a0093d78db4646096a4605618f470aa8897d8279527c3b96b35bbd8",
+   "annotation_path": "graphviz/graphviz-01.json",
+   "annotation_sha256": "6bda70076cf394dd22d160d5e704399acaf52131472312acda3f41b5e3ac763f",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_44.dot",
+   "image_sha256": "7feaae48013729f116d39163a49a15ce9fa94e1787183bc11c0df0484ee24737",
+   "annotation_path": "graphviz/graphviz-02.json",
+   "annotation_sha256": "031c098e6f840d420c5a6a0423fa165ca0620fe52959f984edaa8df11752b715",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_227.dot",
+   "image_sha256": "7ff438518a14ea53cca007d58d2e1a6f2ee78c77cf71dd02339960ab1538a01b",
+   "annotation_path": "graphviz/graphviz-03.json",
+   "annotation_sha256": "8bff14365fda8f5406f8a3b49db996c66198eca055a4f5607df000302a100920",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_45.dot",
+   "image_sha256": "745ba899df318400693469b62ceb3ac80d092aa82fd079c8cdb901ef4406617f",
+   "annotation_path": "graphviz/graphviz-04.json",
+   "annotation_sha256": "cadfd52dc94926415534bafb415b8d4c7bfc34a90c34e85edab14572a0637c1c",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_243.dot",
+   "image_sha256": "38b5efe3616a17c4c068798108ecd50029f231013284978c49c485ab937f3bf3",
+   "annotation_path": "graphviz/graphviz-05.json",
+   "annotation_sha256": "07436024c205b4e1c773b1b038c38d81c18a11ff6d00c6e9f2c1ad1b73be576c",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_25.dot",
+   "image_sha256": "abaf2d02e42d4176281866109f677fc987ab779492b9887f9a10f1d1ee150e68",
+   "annotation_path": "graphviz/graphviz-06.json",
+   "annotation_sha256": "d7b2ebc2dc8e867ef89906ba3feaa254fa9733c46faa83d0704d0577526b9e1a",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_161.dot",
+   "image_sha256": "9f0a55070957cfe2c1e44974e76949c17c94133c6fe42a0e96eef69d905215e6",
+   "annotation_path": "graphviz/graphviz-07.json",
+   "annotation_sha256": "1c06dcc1f859323885db9b8753b9500e60640cde11dcf278190e4744c55d8ec7",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_281.dot",
+   "image_sha256": "7c5bd26f26b42075745356d9ccec663dc1e2f6a7a94d3be339c993cae82c89bc",
+   "annotation_path": "graphviz/graphviz-08.json",
+   "annotation_sha256": "2293564621f644fd251d04e44ead1ee7da3cd00ebb64a66e3e3cded8ebb7a295",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_50.dot",
+   "image_sha256": "2dac893f0f57707bb6cfa2465b533cb54af67979dc4b13af109374212c124926",
+   "annotation_path": "graphviz/graphviz-09.json",
+   "annotation_sha256": "ca2b6ed8606e2af973b57d236a71c2d010c44c514526090906c17e7ccc3eb1b2",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_141.dot",
+   "image_sha256": "50971b9c7f48f7f119bc90762e468413589d01ef1d5a93dc5ed975f1aa63a137",
+   "annotation_path": "graphviz/graphviz-10.json",
+   "annotation_sha256": "7fde7d7a24077303f4f2b06a06ac7030cff5daba317443fea5583816108d164e",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_253.dot",
+   "image_sha256": "f6724d228948bdaed65c3f1d15c4c105cfc62115ec4e5b5e0d453448f76cf44c",
+   "annotation_path": "graphviz/graphviz-11.json",
+   "annotation_sha256": "3877e6133a9e9f4788f31c909d1bd956589eaef2114ac2da862c33a8860fb0b6",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_61.dot",
+   "image_sha256": "f65470f7ed32a5ba8ceb34c12d8cde8b0f7b82f7ea309c40e34c4d7bc799be7b",
+   "annotation_path": "graphviz/graphviz-12.json",
+   "annotation_sha256": "dbac111f7601650e6d8ff6895ce310aee3c16e17e14704aa5cddb811d5ab9aa4",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_201.dot",
+   "image_sha256": "a9627d15da4c2899691a39cd3352c6cb20f05c3b10668d533252512d5d63d1d1",
+   "annotation_path": "graphviz/graphviz-13.json",
+   "annotation_sha256": "e1d12b923fcd0db81e9549f1b657f6f475b72de031760bcedc5af31a0f8ccc03",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_medium/graphviz_145.dot",
+   "image_sha256": "d8e59c79ff86a3e33c05bff8006f07c260566084b1d5a81e792455b1a2f58b3d",
+   "annotation_path": "graphviz/graphviz-14.json",
+   "annotation_sha256": "c6efa8eff47b5f71c562a756b073add1792644ee065f968b16f3f4081be57e96",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_146.dot",
+   "image_sha256": "55c2f7d9a790e4f8e07af0d83d1519fd02849632d4ae4b8523b77c21079dd1c0",
+   "annotation_path": "graphviz/graphviz-15.json",
+   "annotation_sha256": "d1d4e05cf979bd37a3f27aca1bbadc826b4824782609fc51c89020311a85848d",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_211.dot",
+   "image_sha256": "71eed24cc1eb6f685b1504be2b4144c11cde7f014bc3a9d760ff29f7ba18cac3",
+   "annotation_path": "graphviz/graphviz-16.json",
+   "annotation_sha256": "485cd0bfb7d5e8fe7b681547dc3265acb9c8f914ba7cb86d37d515e99e6fb171",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_216.dot",
+   "image_sha256": "4fcdaddf5909af17f939db30332ff02997788de3ebe3e8d878ba5dda365f0e48",
+   "annotation_path": "graphviz/graphviz-17.json",
+   "annotation_sha256": "6f7101912862aa128681b053ed46675d829acca70743b98e4eb569b98f15704e",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_57.dot",
+   "image_sha256": "f0b6f32a764e280177024316dcce5452c99d20e648e352e5217425187327bb28",
+   "annotation_path": "graphviz/graphviz-18.json",
+   "annotation_sha256": "4e013794bfdb76f9592116fb10c798406920eabb8e11ede6e7b04285b2402256",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_182.dot",
+   "image_sha256": "d4a9358c558575b2c9f30addd2f8b80a26081efb24754d833aeaa30ffdb5a290",
+   "annotation_path": "graphviz/graphviz-19.json",
+   "annotation_sha256": "110e9f41072e59c81a1b0ebafe528bf2f8c8331fc6c8423157c0ee3fa31dc21a",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/graphviz/graph_easy/graphviz_268.dot",
+   "image_sha256": "c7ba6467073bd0541ad00c3e7428a808257ce1a28a49dfebb707165368a25dba",
+   "annotation_path": "graphviz/graphviz-20.json",
+   "annotation_sha256": "582d92582d737e9f92b2a65331be5584744c4a29e8a5fb5e6f1218fc0f4be2be",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_352.mmd",
+   "image_sha256": "7eeea2d87db4a8911b809f757e0a31d4ecdc3689584386ada6d20e1a62d42116",
+   "annotation_path": "mermaid/mermaid-01.json",
+   "annotation_sha256": "132197efb2a0f8b4051412b53b64850f042faa422162c0a77669037023d85899",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_medium/mermaid_48.mmd",
+   "image_sha256": "424514b3531b90584ce60c2fa4ba0dc293b96415811afddac01db7cad3b8c9d7",
+   "annotation_path": "mermaid/mermaid-02.json",
+   "annotation_sha256": "e9b69d888a5013b721eb1fd54aecd6acf7028692d5fd3df25dfd8e098d167962",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_199.mmd",
+   "image_sha256": "0aa8afc896e9fd20841543772c1d5d47acf13622189f8d25b00167fdb58416fc",
+   "annotation_path": "mermaid/mermaid-03.json",
+   "annotation_sha256": "e6b52a906d1b8ff7b85d0f5e77a6d061f320e3e4dd568cb789d618f1c3accaba",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_easy/mermaid_197.mmd",
+   "image_sha256": "fca581896bc2da2c6b9bea60b6936850cf8e3039148f7395e2cc504b3d427c56",
+   "annotation_path": "mermaid/mermaid-04.json",
+   "annotation_sha256": "223295ddd543bb767a0598ff5958d153b1fc8239c2a2706027c3c194a5954faf",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_313.mmd",
+   "image_sha256": "380d34a1a80e680505a800308df44a0b5579a77b7689a2b36efd806eaa9f6d84",
+   "annotation_path": "mermaid/mermaid-05.json",
+   "annotation_sha256": "ca213d8798b208f894c54ab89147e71e76cb583fe322b15b94d405546a35b176",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_medium/mermaid_59.mmd",
+   "image_sha256": "d4d4872b7f6669caf93db694b3586b59ee295f309c5e7f969df0f07cf48b81b9",
+   "annotation_path": "mermaid/mermaid-06.json",
+   "annotation_sha256": "c01523d3c041f78fdcc5cb7429887b985f1871c7c6f66e40e652031d78b46209",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_286.mmd",
+   "image_sha256": "d339bf06b09fbc4b052c815b0bf00cc69780aa4d57f3f19d2449f4bd5f4b5edc",
+   "annotation_path": "mermaid/mermaid-07.json",
+   "annotation_sha256": "031997b00e6224e1685c7d44e40b1b0e28c1de87dd4c58e3536ea048b0a57092",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_259.mmd",
+   "image_sha256": "1a8d43428e60e758369d8d127c3bdf758ed575a985daf6fcaa13a8dcc9642c6f",
+   "annotation_path": "mermaid/mermaid-08.json",
+   "annotation_sha256": "86b859d573cb93914f74f3bc165245bfd2619fb0d385ae4ccc983efd63d4a525",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_hard/mermaid_256.mmd",
+   "image_sha256": "9c23c545c747b807421a2151f2780ae240523e295e0ba7be75017b90831683e6",
+   "annotation_path": "mermaid/mermaid-09.json",
+   "annotation_sha256": "04c71c6733a51f7a6432e904c38d6c77a23271231de58b92ba2e045d64ea21b8",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/mermaid/graph_easy/mermaid_339.mmd",
+   "image_sha256": "4af585b4a54e37763578f80349527f0c9e9ddabe116fab49cc431e9af8badf20",
+   "annotation_path": "mermaid/mermaid-10.json",
+   "annotation_sha256": "aaac87654928fc875683a2bf4513ea523f5d6fd2077b28459219f05e20d09699",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_hard/plantuml_333.puml",
+   "image_sha256": "a666ca68a854fab41a86ef446e615428b3d7b131f4c1ad649166756fd352e73f",
+   "annotation_path": "plantuml/plantuml-01.json",
+   "annotation_sha256": "c10b06f74bf8d889988a2d53e3875946ebfc435b02c20075bafc4cfbc537aa82",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_medium/plantuml_215.puml",
+   "image_sha256": "9708fe4163bd39c19e26516baf7841a99005a022f19adee663a4f0983293b70e",
+   "annotation_path": "plantuml/plantuml-02.json",
+   "annotation_sha256": "f694d94c7e64bfd2ee2c0ca080fd79276ce13c97cd7f5a11cfde41dc54f4b690",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_hard/plantuml_90.puml",
+   "image_sha256": "efd0c7aa3885e9ab2a94879f68a6514ab0012de87b35c4c00076a3d643d5cfac",
+   "annotation_path": "plantuml/plantuml-03.json",
+   "annotation_sha256": "40b1ca3efa4dbdf8c01b9c94cfb9a272ed4ce5d8cda2dc0ff4be4775345f495f",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_easy/plantuml_148.puml",
+   "image_sha256": "3803a453db16943ff429ddab289f408029f21c7bd4a54e66358802b84b6f68da",
+   "annotation_path": "plantuml/plantuml-04.json",
+   "annotation_sha256": "ec01cf9574edc4c437214738ca2a28250c0b2644d7cf2debfdd27c226cc01ba3",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_easy/plantuml_332.puml",
+   "image_sha256": "a996705862ac6e8f821a73179dcb9a0ef896d88508536262cddde72e7c22bb1a",
+   "annotation_path": "plantuml/plantuml-05.json",
+   "annotation_sha256": "265c2bc4ed3b0c5b5fa1bfb9aabec91d174172eddd10c7fa84bbecf74efaaa98",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_medium/plantuml_114.puml",
+   "image_sha256": "f43afe3e9699ae2523bf091d3d3c6cc4c755a69960abdef2aeafcc7c82259487",
+   "annotation_path": "plantuml/plantuml-06.json",
+   "annotation_sha256": "fa0464f087233291f1b53b27150ef5aff0596b17aecd04bbde2e7a642d3ed6d9",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_hard/plantuml_117.puml",
+   "image_sha256": "5fa1ff1ee489eeece4b55ac7b80f45fc9891e273d6133156fff4de4745af3364",
+   "annotation_path": "plantuml/plantuml-07.json",
+   "annotation_sha256": "6aa16be1a4889ed9b0acd9976dbf126626e9436f0df05f80048cfdbabe208874",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_hard/plantuml_183.puml",
+   "image_sha256": "d3d94bbd7026b770782279751e451a2259aaceadcc20b4045db688f68ed838de",
+   "annotation_path": "plantuml/plantuml-08.json",
+   "annotation_sha256": "3c96f8cf401edda3d7c847799fa466cf2f8df78da810b460503d3d0de4354708",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_medium/plantuml_73.puml",
+   "image_sha256": "9a0564cbd7b1c2321cb58cf9d88d001c117465f106d4a5cb2e41f9ada0004312",
+   "annotation_path": "plantuml/plantuml-09.json",
+   "annotation_sha256": "9766024db2afdbd8f451a74f8cc6f18530db26e4db94028674197d3a3bb7a72d",
+   "status": "complete"
+  },
+  {
+   "id": "flowgen/test/plantuml/graph_medium/plantuml_219.puml",
+   "image_sha256": "6b1c4c80039a58533f9fbf9cff18abb2b47cec8809c022225f74e4f5a2d929b6",
+   "annotation_path": "plantuml/plantuml-10.json",
+   "annotation_sha256": "67f683a8554f5ed61c034b4838408f66051c9a228850b8027b7fbaba69b457b6",
+   "status": "complete"
+  }
+ ]
+}

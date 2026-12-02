@@ -1,0 +1,108 @@
+{
+  "dataset_revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c",
+  "method_commit": "566aec8a65bd61f4fe5f7e388190e79018c17976",
+  "seed": "flowgen-real-output-audit-v1/",
+  "purpose": "Prospective evaluation on new, authentic Unlimited-SVG predictions. Select by source layout only, excluding all topology families from the pilot and the first held-out benchmark. Use every preselected crossing in each diagram. One archived prediction per PNG. Measure paired directed edges and complete crossings before/after; audit each added edge and report missing-edge frequency. Report the two strata separately.",
+  "quotas": {
+    "with_dashed_target": 8,
+    "solid_targets_only": 4
+  },
+  "samples": [
+    {
+      "source": "graphviz_111.dot",
+      "family": "05485324bf80b75a48eac9f5ae02d1a0",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_111.svg",
+      "layout_sha256": "78df056e3f8eab8bfaa6bbd0331718491599e1e711cc808e5c6817ce99063072",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_193.dot",
+      "family": "cea86399d283163042a99fc335586a8d",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_193.svg",
+      "layout_sha256": "d4f30d12cbc6fe74d8d6bb0672a1ac5d3ab3239b3adb2ebfaf7972f60fe65ec4",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_89.dot",
+      "family": "9ac71e68a9e636d6479246b4eb644644",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_89.svg",
+      "layout_sha256": "f263d18c0c12b0e4c290951aa3aed6a88baa1a35bc706510824fe7e9d9dc7be1",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_5.dot",
+      "family": "b429ab01cba2d0afb74ec2e9ebe125a3",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_5.svg",
+      "layout_sha256": "fe4709b7e4dc7336140faee274b7353c2efac992699430dc753eeba0a512d0d9",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_163.dot",
+      "family": "761dc6054180bff824d3f28aac2b9bf1",
+      "stratum": "solid_targets_only",
+      "layout": "layout/graphviz_163.svg",
+      "layout_sha256": "cfc1be0b199441ff053a636bd4f426a32ae1e1f6c378537eb1d8ce3bb9224330",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_218.dot",
+      "family": "b366f900f2675f9125be12b30083a5e6",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_218.svg",
+      "layout_sha256": "2504cb689edad4a1cc483d4a89b1a9f14995aa998bf0198d709c55c6f9476213",
+      "target_crossings": 2
+    },
+    {
+      "source": "graphviz_99.dot",
+      "family": "e8ecdeaedf24dd0b3d1dcd3fefb2b1f2",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_99.svg",
+      "layout_sha256": "0d093a98d60828a7eefd159a9291b27c5a32bf9e88335ba5c8ff6ed36801100f",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_337.dot",
+      "family": "333e80f20a535c67a014bb86ffd15cf2",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_337.svg",
+      "layout_sha256": "d92afac3966021a0f4e90768147f40899179c631f50410964605abf8a296f073",
+      "target_crossings": 2
+    },
+    {
+      "source": "graphviz_173.dot",
+      "family": "fc91a3edc35b82b1f5a3230fbb2f872d",
+      "stratum": "with_dashed_target",
+      "layout": "layout/graphviz_173.svg",
+      "layout_sha256": "b3aa00561568061c508a039da80793744113a166aaf2cfdb1319fa0620fc8c45",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_110.dot",
+      "family": "b3b2b3fe7c1ac35c0c8f22bb923bfc22",
+      "stratum": "solid_targets_only",
+      "layout": "layout/graphviz_110.svg",
+      "layout_sha256": "d3bff137c244ab3385b8e9d0dd5a03ce7830128234cfca1232cf8a31982812dd",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_344.dot",
+      "family": "71621c4f30d5f681d47ab19c61b0dbcd",
+      "stratum": "solid_targets_only",
+      "layout": "layout/graphviz_344.svg",
+      "layout_sha256": "620e0e7135f3e9533e7e563af304934f7e847023e698ae1a331add8e19a20f4b",
+      "target_crossings": 1
+    },
+    {
+      "source": "graphviz_72.dot",
+      "family": "c99ff004c207b79d0aa6f31eba4d3a5c",
+      "stratum": "solid_targets_only",
+      "layout": "layout/graphviz_72.svg",
+      "layout_sha256": "15a1a8f456ca8e3f0cb143c7a5b7c815c3b5ed9e29c896b126e5e2ea5ed7df77",
+      "target_crossings": 1
+    }
+  ]
+}

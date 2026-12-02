@@ -1,0 +1,647 @@
+{
+  "scope": "Independent parameterized controls, generated without dataset labels or coordinates.",
+  "summary": {
+    "baseline": {
+      "correct": 2,
+      "missed": 4,
+      "wrong": 2,
+      "duplicate": 1,
+      "false_additions": 3
+    },
+    "nodes": {
+      "correct": 4,
+      "missed": 2,
+      "wrong": 0,
+      "duplicate": 1,
+      "false_additions": 1
+    },
+    "ports": {
+      "correct": 2,
+      "missed": 4,
+      "wrong": 2,
+      "duplicate": 0,
+      "false_additions": 2
+    },
+    "both": {
+      "correct": 4,
+      "missed": 2,
+      "wrong": 0,
+      "duplicate": 0,
+      "false_additions": 0
+    }
+  },
+  "samples": [
+    {
+      "condition": "annotation",
+      "font": 9,
+      "source_gap": 14,
+      "stroke_width": 0.8,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "handling",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 1,
+          "duplicate": 0,
+          "false_additions": 1
+        },
+        "nodes": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [
+            [
+              "handling",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 1,
+          "duplicate": 0,
+          "false_additions": 1
+        },
+        "both": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "port_gap",
+      "font": 9,
+      "source_gap": 14,
+      "stroke_width": 0.8,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 1,
+          "false_additions": 1
+        },
+        "nodes": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 1,
+          "false_additions": 1
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "parallel",
+      "font": 9,
+      "source_gap": 14,
+      "stroke_width": 0.8,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "intact",
+      "font": 9,
+      "source_gap": 14,
+      "stroke_width": 0.8,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "annotation",
+      "font": 13,
+      "source_gap": 18,
+      "stroke_width": 1.2,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "handling",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 1,
+          "duplicate": 0,
+          "false_additions": 1
+        },
+        "nodes": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [
+            [
+              "handling",
+              "Destination"
+            ]
+          ],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 1,
+          "duplicate": 0,
+          "false_additions": 1
+        },
+        "both": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "port_gap",
+      "font": 13,
+      "source_gap": 18,
+      "stroke_width": 1.2,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "parallel",
+      "font": 13,
+      "source_gap": 18,
+      "stroke_width": 1.2,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [
+            [
+              "Source",
+              "Destination"
+            ]
+          ],
+          "correct": 1,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "intact",
+      "font": 13,
+      "source_gap": 18,
+      "stroke_width": 1.2,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "annotation",
+      "font": 18,
+      "source_gap": 22,
+      "stroke_width": 1.5,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "port_gap",
+      "font": 18,
+      "source_gap": 22,
+      "stroke_width": 1.5,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "parallel",
+      "font": 18,
+      "source_gap": 22,
+      "stroke_width": 1.5,
+      "expected": [
+        [
+          "Source",
+          "Destination"
+        ]
+      ],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 1,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "condition": "intact",
+      "font": 18,
+      "source_gap": 22,
+      "stroke_width": 1.5,
+      "expected": [],
+      "variants": {
+        "baseline": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "nodes": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "ports": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        },
+        "both": {
+          "added": [],
+          "correct": 0,
+          "missed": 0,
+          "wrong": 0,
+          "duplicate": 0,
+          "false_additions": 0
+        }
+      }
+    }
+  ]
+}

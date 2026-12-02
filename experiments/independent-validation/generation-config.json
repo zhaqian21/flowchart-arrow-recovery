@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "model": "baidu/Unlimited-SVG",
+  "expected_weights_sha256": "50b172bc0f6537cb5c941f3fd0e449e0a96758f2dafde79d42799c648f818cdc",
+  "expected_tokenizer_json_sha256": "1c48b414abc79b697aeda45882188988393557ac349850e684fa1cd5c47304ad",
+  "provenance": {
+    "record": "experiments/dashed-recovery-v2/generation.json",
+    "record_sha256_lf": "c44f4ae81b8d331a63f875eecfa9874324ef98b860c7741d02b83a390945e7a5",
+    "status": "Expected identities from the prior archived run; remote runtime was not contacted during this preparation."
+  },
+  "prompt": "<image> SVG:",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 30000,
+    "no_repeat_ngram_size": 0,
+    "repetition_penalty": 1
+  },
+  "image": {
+    "base_size": 2048,
+    "image_size": 2048,
+    "crop_mode": false,
+    "eval_mode": true,
+    "source": "Publisher native PNG, preserved bytes and original aspect ratio; EXIF orientation and white alpha composition as frozen engine",
+    "prepad_size": [
+      2048,
+      2048
+    ],
+    "prepad_resampling": "PIL.Image.Resampling.BICUBIC",
+    "prepad_color_rgb": [
+      127,
+      127,
+      127
+    ],
+    "prepad_centering": [
+      0.5,
+      0.5
+    ]
+  },
+  "inference": {
+    "torch_dtype": "bfloat16",
+    "attn_implementation": "eager",
+    "batch_size": 1,
+    "device": "cuda"
+  },
+  "cpu_recovery_requirements_sha256_lf": "09958a9ec305f85d64e6b3051dcf1679f7a9886668e35d260f7661c6bb7139cf",
+  "local_adapter_source_sha256_lf": {
+    "engine.py": "de1629628da7952a5806b15a86c28b7eb644344d83d35a7826c2a678657e2907",
+    "svg_output.py": "06c8ff8e03bb03b0ff474c63c7fcbb79cb480cc6cff476cdf0e234ce5c2252db"
+  },
+  "runtime_record_required": [
+    "model implementation source hashes",
+    "torch/transformers/CUDA versions",
+    "GPU model",
+    "raw generated text hash",
+    "finalized SVG hash",
+    "input PNG hash",
+    "job ID and terminal state",
+    "elapsed seconds and token count"
+  ],
+  "retry_policy": "At most one retry only for proven infrastructure failure before token generation; no retries for truncated/invalid output or missing nodes.",
+  "status": "configuration_frozen_no_inference_performed",
+  "svg_finalization": {
+    "policy": "Extract first complete SVG; remove only identical duplicate XML attribute values if that is the parse error; validate final SVG.",
+    "record": [
+      "raw SVG validity",
+      "identical-duplicate-attribute normalization flag",
+      "final SVG validity"
+    ],
+    "failures": [
+      "missing closing SVG",
+      "conflicting duplicate attributes",
+      "other XML parse errors"
+    ]
+  },
+  "execution_preflight": {
+    "ready_for_inference": false,
+    "reason": "Current adapter saves raw text only for duplicate-attribute repairs. Batch executor must archive raw text/token sequence and terminal state for every outcome before using frozen test inputs.",
+    "validation_inputs": "Previously exposed development inputs only",
+    "archive_layer_hash_required_before_test_inference": true
+  }
+}
