@@ -1,0 +1,68 @@
+{
+  "elapsed_sec": 35.5,
+  "methods": {
+    "Unlimited-SVG (Raw)": {
+      "full_graph": {
+        "valid_svgs": 60,
+        "gt_edges": 1299,
+        "pred_edges": 1144,
+        "TP": 914,
+        "REV": 47,
+        "precision": 0.799,
+        "recall": 0.7036,
+        "f1": 0.7483,
+        "crossings_total": 118,
+        "complete_crossings": 46,
+        "partial_crossings": 47,
+        "crossing_edge_recall": 0.589
+      },
+      "added_spatial": null
+    },
+    "Unlimited-SVG + Residual-HoughLinesP+Template": {
+      "full_graph": {
+        "valid_svgs": 60,
+        "gt_edges": 1299,
+        "pred_edges": 1161,
+        "TP": 928,
+        "REV": 47,
+        "precision": 0.7993,
+        "recall": 0.7144,
+        "f1": 0.7545,
+        "crossings_total": 118,
+        "complete_crossings": 46,
+        "partial_crossings": 47,
+        "crossing_edge_recall": 0.589
+      },
+      "added_spatial": {
+        "added_total": 17,
+        "spatial_tp": 15,
+        "spatial_rev": 0,
+        "spatial_fp": 2,
+        "spatial_precision": 0.8824
+      }
+    },
+    "Unlimited-SVG + Residual-LSD+WidthFlare": {
+      "full_graph": {
+        "valid_svgs": 60,
+        "gt_edges": 1299,
+        "pred_edges": 1180,
+        "TP": 931,
+        "REV": 51,
+        "precision": 0.789,
+        "recall": 0.7167,
+        "f1": 0.7511,
+        "crossings_total": 118,
+        "complete_crossings": 46,
+        "partial_crossings": 47,
+        "crossing_edge_recall": 0.589
+      },
+      "added_spatial": {
+        "added_total": 36,
+        "spatial_tp": 20,
+        "spatial_rev": 4,
+        "spatial_fp": 12,
+        "spatial_precision": 0.5556
+      }
+    }
+  }
+}
