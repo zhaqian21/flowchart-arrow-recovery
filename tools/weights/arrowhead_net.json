@@ -1,0 +1,9 @@
+{
+  "samples": 12000,
+  "epochs": 18,
+  "seed": 20261202,
+  "best_val_acc": 0.9325,
+  "weights_kb": 204.7,
+  "numpy_max_prob_diff": 2.5331974029541016e-07,
+  "elapsed_sec": 79.2
+}
