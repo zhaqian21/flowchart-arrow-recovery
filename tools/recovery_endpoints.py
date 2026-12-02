@@ -172,13 +172,16 @@ def _orient_template(route, inputs, points, reach):
     return alternatives[0] if len(alternatives) == 1 else None
 
 
-def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70, margin=0.30, end_margin=0.25):
+def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70, margin=0.30, end_margin=0.25,
+                    extended_attachment=False):
     from recovery_arrowhead_net import (
         analysis_to_native_transform,
         canonical_tip_to_native,
         extract_endpoint_patch,
         load_arrowhead_net,
     )
+    if extended_attachment:
+        from recovery_attachment import attach_endpoint_extended
 
     rgb = native_rgb if native_rgb is not None else inputs.original_rgb
     factor, offset = analysis_to_native_transform(rgb.shape[:2], inputs)
@@ -186,13 +189,24 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
     width_native = max(1.0, float(route.stroke_width) / max(area_scale, 1e-6))
     net = load_arrowhead_net()
 
+    def _attach(origin, direction, r_lim):
+        if extended_attachment:
+            return attach_endpoint_extended(inputs, origin, direction, r_lim, route.stroke_width, native_rgb=rgb)
+        hit = _node_attachment(inputs.nodes, origin, direction, r_lim, route.stroke_width)
+        return hit, ("svg_strict" if hit is not None else "none")
+
+    is_solid = bool(getattr(route, "is_solid", False))
+    total_len = float(np.linalg.norm(np.diff(points, axis=0), axis=1).sum())
+    backoff = min(6.0 * route.stroke_width, 0.25 * total_len) if is_solid else 0.0
+
     scored = []
     for oriented in (points, points[::-1]):
         target_dir = _outward(oriented[::-1], 1.5 * route.dash_length)
         source_dir = _outward(oriented, 1.5 * route.dash_length)
-        source = _node_attachment(inputs.nodes, oriented[0], source_dir, reach, route.stroke_width)
-        target_pre = _node_attachment(inputs.nodes, oriented[-1], target_dir, reach, route.stroke_width)
-        origin_nat = (oriented[-1] - offset) / factor
+        source, src_mode = _attach(oriented[0], source_dir, reach)
+        target_pre, tgt_mode = _attach(oriented[-1], target_dir, reach)
+        query_pt = oriented[-1] - backoff * target_dir
+        origin_nat = (query_pt - offset) / factor
         dir_nat = target_dir / factor
         dir_nat /= max(float(np.linalg.norm(dir_nat)), 1e-8)
         patch = extract_endpoint_patch(rgb, origin_nat, dir_nat, width_native, route_color=getattr(route, "color", None))
@@ -200,21 +214,20 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
         p_none, p_fwd, p_rev = float(probs[0]), float(probs[1]), float(probs[2])
         tip_nat = canonical_tip_to_native(tip_norm, origin_nat, dir_nat, width_native)
         tip = tip_nat * factor + offset
-        scored.append((p_fwd, p_none, p_rev, oriented, source, target_pre, target_dir, tip))
+        scored.append((p_fwd, p_none, p_rev, oriented, source, src_mode, target_pre, tgt_mode, target_dir, tip))
 
     scored.sort(key=lambda item: item[0], reverse=True)
     best, other = scored[0], scored[1]
-    p_fwd, p_none, p_rev, oriented, source, target_pre, target_dir, tip = best
+    p_fwd, p_none, p_rev, oriented, source, src_mode, target_pre, tgt_mode, target_dir, tip = best
     if source is None or target_pre is None:
         return None
     if p_fwd < threshold or (p_fwd - max(p_none, p_rev)) < margin:
         return None
     if (p_fwd - other[0]) < end_margin:
         return None
-    target = _node_attachment(inputs.nodes, tip, target_dir,
-                              max(8 * inputs.scale, 2.5 * route.dash_length), route.stroke_width)
+    target, tip_mode = _attach(tip, target_dir, max(8 * inputs.scale, 2.5 * route.dash_length))
     if target is None:
-        target = target_pre
+        target, tip_mode = target_pre, tgt_mode
     if target is None or source[3] == target[3]:
         return None
     traced = np.vstack([source[2], oriented, tip]).tolist()
@@ -224,6 +237,8 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
         tip_to_boundary_px=float(np.linalg.norm(tip - target[2])),
         source_extension_px=float(np.linalg.norm(oriented[0] - source[2])),
         orientation_source="learned",
+        source_attach_mode=src_mode,
+        target_attach_mode=tip_mode,
         learned_probs=dict(p_none=round(p_none, 4), p_forward=round(p_fwd, 4), p_reversed=round(p_rev, 4)),
         opposite_p_forward=round(other[0], 4),
     )
@@ -231,7 +246,7 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
                          source_id=source[3], target_id=target[3])
 
 
-def orient_route(route, inputs, *, orientation="template", native_rgb=None):
+def orient_route(route, inputs, *, orientation="template", native_rgb=None, extended_attachment=False):
     """Associate an undirected candidate with two distinct nodes, or abstain."""
     if orientation not in {"template", "learned", "hybrid"}:
         raise ValueError("orientation must be template, learned, or hybrid")
@@ -245,4 +260,4 @@ def orient_route(route, inputs, *, orientation="template", native_rgb=None):
         hit = _orient_template(route, inputs, points, reach)
         if hit is not None:
             return hit
-    return _orient_learned(route, inputs, points, reach, native_rgb)
+    return _orient_learned(route, inputs, points, reach, native_rgb, extended_attachment=extended_attachment)

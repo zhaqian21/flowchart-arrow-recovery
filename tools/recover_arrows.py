@@ -81,7 +81,7 @@ def already_drawn(arrow, route, inputs, shafts, *, port_dedup=False):
     return False
 
 
-def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target):
+def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target, *, is_solid=False):
     number = len(used_ids)
     marker_id = f"raster-arrow-tip-{number}"
     while marker_id in used_ids:
@@ -96,17 +96,22 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
                            refX="8", refY="3", orient="auto", markerUnits="userSpaceOnUse")
     ET.SubElement(marker, tag("path"), d="M0 0 L8 3 L0 6 Z", fill=color)
     path = "M" + " L".join(f"{x:.3f},{y:.3f}" for x, y in points)
-    ET.SubElement(root, tag("path"), d=path, fill="none", stroke=color, attrib={
-        "stroke-width": f"{width:.3f}", "stroke-dasharray": f"{dash:.3f} {max(width, pitch-dash):.3f}",
-        "marker-end": f"url(#{marker_id})", "data-recovery-source": source,
+    attrib = {
+        "stroke-width": f"{width:.3f}",
+        "marker-end": f"url(#{marker_id})",
+        "data-recovery-source": source,
         "data-recovery-target": target,
-    })
+    }
+    if not is_solid:
+        attrib["stroke-dasharray"] = f"{dash:.3f} {max(width, pitch-dash):.3f}"
+    ET.SubElement(root, tag("path"), d=path, fill="none", stroke=color, attrib=attrib)
     return path
 
 
 def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024,
             node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False,
-            endpoint_search=False, orientation="template"):
+            endpoint_search=False, orientation="template", extended_attachment=False,
+            solid_recovery=False):
     if extraction not in {"resized", "native"}:
         raise ValueError("extraction must be resized or native")
     if orientation not in {"template", "learned", "hybrid"}:
@@ -121,7 +126,7 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
     native_rgb = None
-    if orientation != "template":
+    if orientation != "template" or extended_attachment:
         from recovery_arrowhead_net import load_native_rgb
         native_rgb = load_native_rgb(png)
     node_evidence = verify_nodes(png, inputs) if node_check else []
@@ -135,6 +140,12 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     routes = propose_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
                             rgb=inputs.original_rgb, method=method, stages=stages, geometry=geometry,
                             extracted_dashes=dashes)
+    if solid_recovery:
+        from recovery_solid import propose_solid_routes
+        solid_routes = propose_solid_routes(inputs.ink, inputs.predicted_ink, inputs.node_mask,
+                                            rgb=inputs.original_rgb, scale=inputs.scale)
+        stages["solid_candidates"] = len(solid_routes)
+        routes = list(routes) + solid_routes
     if geometry is not None:
         geometry["routes"] = [dict(points=route.points.tolist(), dash_length=route.dash_length,
                                    stroke_width=route.stroke_width, dash_ids=list(route.dash_ids)) for route in routes]
@@ -152,7 +163,8 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     shafts = list(inputs.predicted_shafts)
     duplicates = 0
     for route in routes:
-        arrow = orient_route(route, inputs, orientation=orientation, native_rgb=native_rgb)
+        arrow = orient_route(route, inputs, orientation=orientation, native_rgb=native_rgb,
+                             extended_attachment=extended_attachment)
         if arrow is None:
             if geometry is not None:
                 geometry["route_decisions"].append("orientation")
@@ -217,9 +229,10 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
         rgb = route.color if route.color is not None else (0, 0, 0)
         color = "#" + "".join(f"{round(float(channel)):02x}" for channel in rgb)
         path = add_arrow(root, used_ids, points, color, route.stroke_width/inputs.scale,
-                         route.dash_length/inputs.scale, route.pitch/inputs.scale, arrow.source, arrow.target)
+                         route.dash_length/inputs.scale, route.pitch/inputs.scale, arrow.source, arrow.target,
+                         is_solid=bool(getattr(route, "is_solid", False)))
         additions.append(dict(source=arrow.source, target=arrow.target, source_id=arrow.source_id,
-                              target_id=arrow.target_id, d=path,
+                              target_id=arrow.target_id, d=path, is_solid=bool(getattr(route, "is_solid", False)),
                               dashes=route.dash_count, unexplained_fraction=route.novel_fraction,
                               arrow_score=float(arrow.arrow_score), evidence=arrow.evidence))
     result = ET.tostring(root, encoding="utf-8") if additions else original
@@ -272,6 +285,10 @@ def main():
                    help="search unknown source endpoints and compare incoming terminal evidence")
     p.add_argument("--orientation", choices=["template", "learned", "hybrid"], default="template",
                    help="arrowhead orientation backend: template (baseline), learned (native CNN), or hybrid")
+    p.add_argument("--extended-attachment", action="store_true",
+                   help="enable ink-gated extended SVG attachment and native PNG node fallback")
+    p.add_argument("--solid-recovery", action="store_true",
+                   help="extract unexplained solid arrow shafts and stitch across crossings")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
@@ -279,7 +296,8 @@ def main():
                              extraction=args.extraction, tile_size=args.tile_size,
                              node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup,
                              endpoint_recheck=args.endpoint_recheck, endpoint_search=args.endpoint_search,
-                             orientation=args.orientation)
+                             orientation=args.orientation, extended_attachment=args.extended_attachment,
+                             solid_recovery=args.solid_recovery)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
