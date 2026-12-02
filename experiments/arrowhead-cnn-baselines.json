@@ -1,0 +1,61 @@
+{
+  "train_samples": 4000,
+  "val_samples": 1500,
+  "epochs": 12,
+  "models": [
+    {
+      "model": "ArrowheadNet (Ours, 6-ch Canonical)",
+      "params": 56005,
+      "weight_mb": 0.21,
+      "cpu_ms_per_endpoint": 0.64,
+      "val_acc_pct": 89.87,
+      "det_precision_pct": 92.15,
+      "det_recall_pct": 88.73,
+      "det_f1_pct": 90.41,
+      "border_tail_fpr_pct": 6.41,
+      "med_tip_err_w": 1.67,
+      "train_sec": 9.6,
+      "numpy_exported_mb": 0.2,
+      "numpy_cpu_ms_per_endpoint": 1.47
+    },
+    {
+      "model": "MobileNetV3-Small (6-ch Canonical)",
+      "params": 930325,
+      "weight_mb": 3.55,
+      "cpu_ms_per_endpoint": 6.93,
+      "val_acc_pct": 43.2,
+      "det_precision_pct": 0.0,
+      "det_recall_pct": 0.0,
+      "det_f1_pct": 0.0,
+      "border_tail_fpr_pct": 0.0,
+      "med_tip_err_w": 5.13,
+      "train_sec": 81.2
+    },
+    {
+      "model": "ResNet-18 (6-ch Canonical)",
+      "params": 11173125,
+      "weight_mb": 42.62,
+      "cpu_ms_per_endpoint": 15.54,
+      "val_acc_pct": 94.73,
+      "det_precision_pct": 95.79,
+      "det_recall_pct": 94.75,
+      "det_f1_pct": 95.27,
+      "border_tail_fpr_pct": 4.27,
+      "med_tip_err_w": 1.15,
+      "train_sec": 143.7
+    },
+    {
+      "model": "ResNet-18 (Raw Axis-Aligned RGB)",
+      "params": 11171397,
+      "weight_mb": 42.62,
+      "cpu_ms_per_endpoint": 15.3,
+      "val_acc_pct": 69.53,
+      "det_precision_pct": 75.16,
+      "det_recall_pct": 70.52,
+      "det_f1_pct": 72.77,
+      "border_tail_fpr_pct": 20.64,
+      "med_tip_err_w": 4.22,
+      "train_sec": 141.9
+    }
+  ]
+}
