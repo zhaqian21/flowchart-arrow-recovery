@@ -1,0 +1,76 @@
+{
+  "method_commit": "566aec8",
+  "dataset_revision": "61803d14034df2dc26e6c70b1f89606f33cc0e9c",
+  "scope": "Development examples with archived Unlimited-SVG predictions. Count each selected directed edge once per diagram and count each selected crossing pair geometrically. Audit all newly added arrows against the reference DOT and original prediction.",
+  "samples": [
+    {
+      "image": "graphviz_2.png",
+      "baseline_edges": 2,
+      "repaired_edges": 2,
+      "target_edges": 2,
+      "baseline_pairs": 1,
+      "repaired_pairs": 1,
+      "target_pairs": 1,
+      "additions": [],
+      "input_sha256": "6bb0370ae0a875a8ac682aa4b6ffff3aaa87644f33d7c15c2785a5a7222f17e0",
+      "prediction_sha256": "6399120646c2966e80f42ad7fc70fcb8fb5fc20a4b9ac2400c0eea77ef54ed20",
+      "repaired_sha256": "6399120646c2966e80f42ad7fc70fcb8fb5fc20a4b9ac2400c0eea77ef54ed20"
+    },
+    {
+      "image": "graphviz_28.png",
+      "baseline_edges": 1,
+      "repaired_edges": 2,
+      "target_edges": 2,
+      "baseline_pairs": 0,
+      "repaired_pairs": 1,
+      "target_pairs": 1,
+      "additions": [
+        [
+          "Customer Support",
+          "Device Setup"
+        ]
+      ],
+      "input_sha256": "57f27f9b579f2c99ab7ab1a98455e76ae1db00bc2f3daddfad13a59bbc2c2a90",
+      "prediction_sha256": "0c4e78175ce0a93777dfbe2873cebff93cc32bf5ee18ff79cf229ba7286e1992",
+      "repaired_sha256": "24b4890089f7d2ad133e8776c79cd37e01d6afc65c88256cad6bafaf00c75430",
+      "addition_audit": [
+        {
+          "source": "Customer Support",
+          "target": "Device Setup",
+          "reference_dot_edge": "nest1_1 -> N4",
+          "present_in_reference": true,
+          "present_in_original_prediction": false,
+          "selected_target": true
+        }
+      ]
+    },
+    {
+      "image": "graphviz_18.png",
+      "baseline_edges": 5,
+      "repaired_edges": 5,
+      "target_edges": 5,
+      "baseline_pairs": 4,
+      "repaired_pairs": 4,
+      "target_pairs": 4,
+      "additions": [
+        [
+          "Driver Allocation",
+          "Delay Alert"
+        ]
+      ],
+      "input_sha256": "34ee84d6103ac22ba8830067f239726511fe3140b0410689a1c9cbd2911cf2bf",
+      "prediction_sha256": "d3f848d4fd74f4ac5be11287afe4a3ff9e3b503d54c2eaf45dc499b22b17b499",
+      "repaired_sha256": "7d034f167b7787e0e0f30ea2b468d3af59c7269871c16ee8f2b73eb0ac7bf2ed",
+      "addition_audit": [
+        {
+          "source": "Driver Allocation",
+          "target": "Delay Alert",
+          "reference_dot_edge": "N6 -> N7",
+          "present_in_reference": true,
+          "present_in_original_prediction": false,
+          "selected_target": false
+        }
+      ]
+    }
+  ]
+}

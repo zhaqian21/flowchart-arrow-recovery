@@ -1,6 +1,19 @@
 # flowchart-arrow-recovery
 Research on recovering directed connections at arrow crossings in raster flowcharts.
 
+## 从原图补回 SVG 漏掉的虚线箭头
+
+已有流程图 PNG 和同一张图的 Unlimited-SVG 输出时，可以在 CPU 上运行后处理。以下命令使用 Python 3.12。
+
+```shell
+python -m pip install -r requirements-recovery.txt
+python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --report arrows.json
+```
+
+脚本对齐两张图，从 PNG 中追踪预测 SVG 遗漏的虚线笔画，用原图箭尖确定方向，再与 SVG 中带文字的节点边界匹配。只有走向、两端归属和箭尖均有足够证据时才追加路径。报告记录新增箭头的起终点、虚线段数、箭尖位置和跳过的重复候选数。没有新增时，输出 SVG 与输入预测逐字节相同。
+
+当前版本针对**整条遗漏的虚线箭头**。在固定的 12 张 Graphviz 留出图上，人为删去一条交叉虚线后恢复了 4 条；在同组图的完整布局和连线偏移对照中各误补 0 条。三张已有模型输出的评分及复现步骤见[实验记录](experiments/dashed-recovery/README.md)。
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：
