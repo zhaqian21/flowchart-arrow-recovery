@@ -26,6 +26,7 @@ class Node:
     label: str
     bbox: tuple
     contour: np.ndarray
+    uid: str = ""
 
     @property
     def center(self):
@@ -229,7 +230,7 @@ def _layout(root, scale, origin):
         a = contour.min(axis=0)
         b = contour.max(axis=0)
         nodes.append(Node(" ".join(dict.fromkeys(words)), (float(a[0]), float(a[1]),
-                          float(b[0]), float(b[1])), contour))
+                          float(b[0]), float(b[1])), contour, uid=f"node-{idx}"))
     return nodes, shafts
 
 

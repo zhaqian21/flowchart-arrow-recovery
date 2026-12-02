@@ -18,6 +18,8 @@ class DirectedRoute:
     points: list
     arrow_score: float
     evidence: dict
+    source_id: str | None = None
+    target_id: str | None = None
 
 
 def _outward(points, span):
@@ -58,13 +60,19 @@ def _closest_boundary(node, origin, direction, reach):
     return None
 
 
+def node_identity(node, index):
+    """Use the SVG outline ID, or list position for legacy in-memory nodes."""
+    return getattr(node, "uid", "") or f"legacy-node-{index}"
+
+
 def _node_attachment(nodes, origin, direction, reach, width):
+    """Return distance, display label, attachment point and stable node ID."""
     candidates = []
-    for node in nodes:
+    for index, node in enumerate(nodes):
         hit = _closest_boundary(node, origin, direction, reach)
         if hit is not None:
             distance, point = hit
-            candidates.append((distance, node.label, point))
+            candidates.append((distance, node.label, point, node_identity(node, index)))
     candidates.sort(key=lambda x: x[0])
     if not candidates or (len(candidates) > 1 and candidates[1][0] - candidates[0][0] < width):
         return None
@@ -155,11 +163,12 @@ def orient_route(route, inputs):
         score, tip = arrow
         target = _node_attachment(inputs.nodes, tip, target_dir, max(6 * inputs.scale, 1.5 * route.dash_length),
                                   route.stroke_width)
-        if target is None or source[1] == target[1]:
+        if target is None or source[3] == target[3]:
             continue
         traced = np.vstack([source[2], oriented, tip]).tolist()
         evidence = dict(tip_xy=tip.tolist(), source_attach_xy=source[2].tolist(),
                         tip_to_boundary_px=float(np.linalg.norm(tip-target[2])),
                         source_extension_px=float(np.linalg.norm(oriented[0]-source[2])))
-        alternatives.append(DirectedRoute(source[1], target[1], traced, float(score), evidence))
+        alternatives.append(DirectedRoute(source[1], target[1], traced, float(score), evidence,
+                                          source_id=source[3], target_id=target[3]))
     return alternatives[0] if len(alternatives) == 1 else None
