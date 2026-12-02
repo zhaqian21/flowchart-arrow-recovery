@@ -5,10 +5,13 @@ import csv
 import gzip
 import hashlib
 import json
+from math import comb
+import shutil
+import tarfile
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 import numpy as np
-from scipy.stats import beta
 
 SEED = "independent-endpoint-validation-bootstrap-v1"
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +25,12 @@ def save(path, data):
     path.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode())
 
 
-def report(path):
+def file_hash(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def report(path, expected):
+    check(file_hash(path) == expected, path)
     with gzip.open(path, "rt", encoding="utf8") as stream:
         return json.load(stream)
 
@@ -34,6 +42,22 @@ def check(ok, detail):
 
 def review_keys(row, side):
     return Counter(tuple(x) for x in row.get(side, []))
+
+
+def harm_upper_bound(k, n):
+    if k == n:
+        return 1.
+    if k == 0:
+        return 1. - .05 ** (1. / n)
+    low, high = 0., 1.
+    for _ in range(64):
+        p = (low + high) / 2
+        cdf = sum(comb(n,j) * p**j * (1-p)**(n-j) for j in range(k+1))
+        if cdf > .05:
+            low = p
+        else:
+            high = p
+    return high
 
 
 def stats(rows):
@@ -49,7 +73,7 @@ def stats(rows):
         bootstrap += rng.choice(values, size=(10000, len(values)), replace=True).sum(axis=1)
     lo, hi = np.percentile(bootstrap / len(rows), [2.5, 97.5])
     harms = sum(r["harm"] for r in rows)
-    upper = float(beta.ppf(.95, harms + 1, len(rows) - harms)) if harms < len(rows) else 1.
+    upper = harm_upper_bound(harms, len(rows))
     return dict(documents=len(rows), mean_correct_delta=float(np.mean([r["net_correct"] for r in rows])),
                 paired_ci95=[float(lo), float(hi)], harmed_documents=harms,
                 one_sided_harm_upper95=upper, passes_both_thresholds=bool(lo > 0 and upper < .05))
@@ -82,7 +106,7 @@ def evaluate(batch, data, paired, opportunity, changed, out):
             reviewed = Counter(tuple(e["path_key"]) for e in entries if e["side"] == side)
             check(reviewed == review_keys(sample, side), (sid, side))
         if ok:
-            new_report = report(paired/batch/sample["job_id"]/"report.json.gz")
+            new_report = report(paired/batch/sample["job_id"]/"report.json.gz", sample["report_sha256"])
             check(sample["old_svg_sha256"] == sample["new_svg_sha256"] or entries,
                   "Nonidentical SVG without a reviewed path: " + sid)
         resolved = [r for r in opportunity if r["sample_id"] == sid and r["opportunity"]]
@@ -90,7 +114,7 @@ def evaluate(batch, data, paired, opportunity, changed, out):
         for r in resolved:
             check(ok, sid)
             decision = new_report["endpoint_decisions"][r["decision"]]
-            old_decision = report(base/"old"/sample["job_id"]/"report.json.gz")["endpoint_decisions"][r["decision"]]
+            old_decision = report(base/"old"/sample["job_id"]/"report.json.gz",prev["report_sha256"])["endpoint_decisions"][r["decision"]]
             check(old_decision["before"] == decision["before"], "Changed proposal identity: " + sid)
             correct_ids = (r["correct_source_in_prediction"],r["correct_target_in_prediction"])
             reached = any((x["source_id"],x["target_id"]) == correct_ids for x in decision["alternatives"])
@@ -131,20 +155,70 @@ def evaluate(batch, data, paired, opportunity, changed, out):
                 stats=stats(rows))
 
 
+def stage_reports(archive, dest, prefix):
+    with tarfile.open(archive, "r:gz") as source:
+        for member in source:
+            parts = member.name.split("/")
+            if parts[-1] != "report.json.gz":
+                continue
+            check(member.isfile() and parts[:-2] == prefix, member.name)
+            job = parts[-2]
+            check(len(job) == 64 and all(c in "0123456789abcdef" for c in job), job)
+            folder = dest / job
+            folder.mkdir(parents=True, exist_ok=True)
+            with source.extractfile(member) as incoming, (folder/"report.json.gz").open("xb") as target:
+                shutil.copyfileobj(incoming, target)
+
+
+def stage_publication(data, paired, published):
+    primary = ROOT/"experiments/primary-results/primary-baseline"
+    for batch in ("primary","reserve"):
+        base=data/(batch+"-baseline")
+        base.mkdir(parents=True)
+        paired.mkdir(parents=True, exist_ok=True)
+        for filename in ("baseline-execution.json","archive-verification.json"):
+            source = primary/filename if batch == "primary" else published/("reserve-"+filename)
+            shutil.copyfile(source,base/filename)
+        old_pack=primary/"old-cpu.tar.gz" if batch == "primary" else published/"reserve-old-cpu.tar.gz"
+        stage_reports(old_pack,base/"old",["old"])
+        stage_reports(published/(batch+"-search-cpu.tar.gz"),paired/batch,[])
+        shutil.copyfile(published/(batch+"-search-execution.json"),paired/(batch+".json"))
+
+
+def score(data, paired, gatefile, changes_file, out):
+    out.mkdir(parents=True,exist_ok=True)
+    gate=read(gatefile)
+    for batch in ("primary", "reserve"):
+        check(file_hash(data/(batch+"-baseline")/"baseline-execution.json")==gate["old_execution_sha256"][batch],batch)
+        check(read(paired/(batch+".json"))["gate_sha256"]==file_hash(gatefile),batch)
+    check(file_hash(gatefile.parent/gate["review_filename"])==gate["review_sha256"],"Reserve review changed")
+    primary=read(ROOT/"experiments/primary-results/primary-baseline/baseline-spatial-review.json")["decisions"]
+    reserve=read(gatefile.parent/gate["review_filename"])["decisions"]
+    changes=read(changes_file)
+    results={batch:evaluate(batch,data,paired,refs,changes,out)
+             for batch,refs in (("primary",primary),("reserve",reserve))}
+    save(out/"paired-summary.json",dict(seed=SEED,bootstrap_repetitions=10000,
+         rng="NumPy default_rng(PCG64), full SHA-256 seed interpreted as a big-endian integer",batches=results))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    for option in ("data","paired","gate","changes","out"):
-        parser.add_argument("--"+option,type=Path,required=True)
+    parser.add_argument("--published",action="store_true",help="Score the published PR archives with no GPU or input PNGs.")
+    for option in ("data","paired","gate","changes"):
+        parser.add_argument("--"+option,type=Path)
+    parser.add_argument("--out",type=Path,required=True)
     args=parser.parse_args()
-    args.out.mkdir(parents=True,exist_ok=True)
-    gate=read(args.gate)
-    primary=read(ROOT/"experiments/primary-results/primary-baseline/baseline-spatial-review.json")["decisions"]
-    reserve=read(args.gate.parent/gate["review_filename"])["decisions"]
-    changes=read(args.changes)
-    results={batch:evaluate(batch,args.data,args.paired,refs,changes,args.out)
-             for batch,refs in (("primary",primary),("reserve",reserve))}
-    save(args.out/"paired-summary.json",dict(seed=SEED,bootstrap_repetitions=10000,
-         rng="NumPy default_rng(PCG64), full SHA-256 seed interpreted as a big-endian integer",batches=results))
+    if args.published:
+        published=ROOT/"experiments/paired-validation"
+        with TemporaryDirectory() as temp:
+            data=Path(temp)/"data"
+            paired=Path(temp)/"paired"
+            stage_publication(data,paired,published)
+            score(data,paired,published/"reserve-opportunity-lock.json",published/"changed-path-review.json",args.out)
+    else:
+        if not all((args.data,args.paired,args.gate,args.changes)):
+            parser.error("Specify --published or supply --data, --paired, --gate and --changes.")
+        score(args.data,args.paired,args.gate,args.changes,args.out)
 
 
 if __name__ == "__main__":

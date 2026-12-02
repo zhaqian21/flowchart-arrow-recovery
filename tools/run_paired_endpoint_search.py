@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from datetime import datetime, timezone
 import gzip
 import hashlib
 import json
@@ -106,10 +107,12 @@ def main():
         rows=verification["samples"]
         require(len(rows)==len(old)==60 and len({r["job_id"] for r in rows})==60,batch)
         items=[(r,old[r["job_id"]],bundle,base,args.out/batch) for r in rows]
+        started = datetime.now(timezone.utc).isoformat()
         with ProcessPoolExecutor(max_workers=3) as pool:
             result=list(pool.map(worker,items))
         save(args.out/(batch+".json"),dict(batch=batch, flags=FLAGS, gate_sha256=file_hash(args.gate),
-             counts=dict(Counter(r["state"] for r in result)),samples=result))
+             started_utc=started, completed_utc=datetime.now(timezone.utc).isoformat(),
+             runner_sha256_lf=text_hash(Path(__file__)),counts=dict(Counter(r["state"] for r in result)),samples=result))
         print(batch,Counter(r["state"] for r in result),flush=True)
 
 
