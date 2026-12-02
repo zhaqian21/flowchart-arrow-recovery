@@ -111,7 +111,7 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target,
 def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024,
             node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False,
             endpoint_search=False, orientation="template", extended_attachment=False,
-            solid_recovery=False):
+            solid_recovery=False, direction_audit=False):
     if extraction not in {"resized", "native"}:
         raise ValueError("extraction must be resized or native")
     if orientation not in {"template", "learned", "hybrid"}:
@@ -126,9 +126,13 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
     native_rgb = None
-    if orientation != "template" or extended_attachment:
+    if orientation != "template" or extended_attachment or direction_audit:
         from recovery_arrowhead_net import load_native_rgb
         native_rgb = load_native_rgb(png)
+    flipped_edges = []
+    if direction_audit:
+        from recovery_direction_audit import audit_and_flip_directions
+        flipped_edges = audit_and_flip_directions(root, inputs, native_rgb)
     node_evidence = verify_nodes(png, inputs) if node_check else []
     stages = {}
     dashes = extract_native(png, inputs, stages, tile_size) if extraction == "native" else None
@@ -235,13 +239,14 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
                               target_id=arrow.target_id, d=path, is_solid=bool(getattr(route, "is_solid", False)),
                               dashes=route.dash_count, unexplained_fraction=route.novel_fraction,
                               arrow_score=float(arrow.arrow_score), evidence=arrow.evidence))
-    result = ET.tostring(root, encoding="utf-8") if additions else original
+    result = ET.tostring(root, encoding="utf-8") if (additions or flipped_edges) else original
     stages.update(rejected_orientation=len(routes)-duplicates-deferred-deferred_endpoints-len(additions),
                   rejected_duplicate=duplicates, deferred_duplicates=deferred,
-                  deferred_endpoints=deferred_endpoints, added=len(additions))
+                  deferred_endpoints=deferred_endpoints, added=len(additions), flipped=len(flipped_edges))
     report = dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
                   method=method, extraction=extraction, orientation=orientation, stages=stages,
-                  candidate_count=len(routes), skipped_duplicates=duplicates, added=additions)
+                  candidate_count=len(routes), skipped_duplicates=duplicates, added=additions,
+                  flipped_edges=flipped_edges)
     report.update(node_check=node_check, port_dedup=port_dedup, node_evidence=node_evidence)
     report.update(stroke_dedup=stroke_dedup, stroke_decisions=stroke_decisions)
     report.update(endpoint_recheck=endpoint_recheck, endpoint_search=endpoint_search,
@@ -289,6 +294,8 @@ def main():
                    help="enable ink-gated extended SVG attachment and native PNG node fallback")
     p.add_argument("--solid-recovery", action="store_true",
                    help="extract unexplained solid arrow shafts and stitch across crossings")
+    p.add_argument("--direction-audit", action="store_true",
+                   help="audit existing predicted SVG arrows with ArrowheadNet and flip confirmed reversals")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
@@ -297,7 +304,7 @@ def main():
                              node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup,
                              endpoint_recheck=args.endpoint_recheck, endpoint_search=args.endpoint_search,
                              orientation=args.orientation, extended_attachment=args.extended_attachment,
-                             solid_recovery=args.solid_recovery)
+                             solid_recovery=args.solid_recovery, direction_audit=args.direction_audit)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
