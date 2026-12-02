@@ -45,6 +45,7 @@ class Inputs:
     origin: tuple
     registration_shift_px: tuple
     predicted_shafts: list[np.ndarray]
+    text_mask: np.ndarray | None = None
 
     def to_svg(self, point):
         return (point[0] / self.scale + self.origin[0],
@@ -261,7 +262,8 @@ def load_inputs(png: Path, svg: Path, scale=2) -> Inputs:
             if _tag(el) in _SHAPES | {"line", "polyline", "image", "use"}:
                 parent.remove(el)
     mask = (_raster(text, width, height).min(axis=2) < 230).astype(np.uint8)
+    text_mask = mask.astype(bool)
     for node in nodes:
         cv2.fillPoly(mask, [np.rint(node.contour).astype(np.int32)], 1)
     return Inputs(original, pred, ink, predicted_ink, mask.astype(bool),
-                  nodes, scale, (x0, y0), shift, shafts)
+                  nodes, scale, (x0, y0), shift, shafts, text_mask)

@@ -60,6 +60,7 @@ class DuplicateTests(unittest.TestCase):
                 for missing in (None, *paths):
                     with self.subTest(missing=missing, extraction=extraction):
                         prediction.write_text(svg(missing), encoding="utf-8")
-                        _, report = recover(png, prediction, method="v2", extraction=extraction, tile_size=128)
+                        _, report = recover(png, prediction, method="v2", extraction=extraction, tile_size=128,
+                                             node_check=True, port_dedup=True)
                         added = [(a["source"], a["target"]) for a in report["added"]]
                         self.assertEqual(added, [] if missing is None else [missing])

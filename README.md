@@ -18,6 +18,8 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 超宽 PNG 可用 `--extraction native` 从原分辨率分块提取笔画，再映射回同一 SVG 坐标系。新盲测的人工删边恢复由 3/12 提高到 4/12；在三张已知真实预测上补回 3 条漏边，同时出现 1 条错连和 1 条重复补线。[原分辨率实验与逐图结果](experiments/native-resolution/README.md)
 
+新增两个独立实验开关：`--node-check` 用原始 PNG 核验预测节点框，`--port-dedup` 按端部方向与节点归属去重。它们减少了控制图上的错连和重复；已知真实输出中，节点核验也丢失了 2 条正确补边，重复线仍未解决，故保持默认关闭。[四组消融与失败诊断](experiments/node-port-recovery/README.md)
+
 ## 从 FlowGen 源码筛选交叉样本
 
 运行环境为 Python 3.8 或更高版本和 Graphviz 的 `dot` 命令，筛选过程在 CPU 上完成。将 FlowGen 的 `.dot` 文件放在一个目录中，从仓库根目录运行：
