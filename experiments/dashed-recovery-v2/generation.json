@@ -1,0 +1,119 @@
+{
+  "model": "baidu/Unlimited-SVG",
+  "model_weights_sha256": "50b172bc0f6537cb5c941f3fd0e449e0a96758f2dafde79d42799c648f818cdc",
+  "tokenizer_json_sha256": "1c48b414abc79b697aeda45882188988393557ac349850e684fa1cd5c47304ad",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "input_render": "resvg-py 0.5.0, white, 2 pixels per Graphviz point, original aspect ratio",
+  "studio_server_sha256": "b704e09acfcb9d2c93f6443e53b3288a0018b02fd4769d91d37a1028846d3b4a",
+  "studio_engine_sha256": "eef38304a5d9edaec744008ccd143825fccbacafaf108e295bebb2e19d51aebe",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 30000,
+    "base_size": 2048,
+    "image_size": 2048,
+    "crop_mode": false
+  },
+  "selection_sha256": "3cd7ee59fcec893f35349683458865cd86fff8fe43e1de6a6ce039bd59608c28",
+  "method_commit": "45e365436578da95483ec44771a6bd4187ff3e76",
+  "submitted_once": 12,
+  "total_job_seconds": 1558.3,
+  "total_output_tokens": 82516,
+  "samples": [
+    {
+      "source": "graphviz_111.dot",
+      "input_sha256": "f8ed7503f22ad945187bc8a80cc3781fdd046752116e69784f537978c0ce146b",
+      "state": "done",
+      "elapsed_seconds": 62.5,
+      "output_tokens": 3372,
+      "prediction_sha256": "55cf8640071aebfc60df82a8cdf2d8f5033abdb0e40a3ed308c92bf2ee01e79a"
+    },
+    {
+      "source": "graphviz_193.dot",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "state": "done",
+      "elapsed_seconds": 99.0,
+      "output_tokens": 5260,
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622"
+    },
+    {
+      "source": "graphviz_89.dot",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "state": "done",
+      "elapsed_seconds": 60.0,
+      "output_tokens": 3130,
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378"
+    },
+    {
+      "source": "graphviz_5.dot",
+      "input_sha256": "f6af0f5b1d7668232563118dec8063f70fad9397b2da89b412f8abbb093b5f0d",
+      "state": "done",
+      "elapsed_seconds": 75.9,
+      "output_tokens": 4116,
+      "prediction_sha256": "5148b8f97a215622c3d357b423270b08010f613cbb4668b560bbabf2819626c6"
+    },
+    {
+      "source": "graphviz_163.dot",
+      "input_sha256": "4c6aec0cb5c88aebe1e1adf1dea3e8dbbd9778a650c604b9a130bcf268460a14",
+      "state": "done",
+      "elapsed_seconds": 53.0,
+      "output_tokens": 2765,
+      "prediction_sha256": "69b4784e2ac959968a8fcef36cdb630408a568e4a81d39ce4ccbe49081c61217"
+    },
+    {
+      "source": "graphviz_218.dot",
+      "input_sha256": "d09d58caa823eb5080e7a68b6fdfa6aace49bae9d850396d778e3cf823ddb28c",
+      "state": "done",
+      "elapsed_seconds": 53.4,
+      "output_tokens": 2891,
+      "prediction_sha256": "5d58c62a220be3498ddbf19bc8f14d55eeb77b37991e7b4222170da9791dd785"
+    },
+    {
+      "source": "graphviz_99.dot",
+      "input_sha256": "2c5fe2fdff9dbf7db1d919c626d94b5a99ba4c41ad83f830f3ef4a634d3625d6",
+      "state": "error",
+      "elapsed_seconds": 61.9,
+      "output_tokens": 3261,
+      "failure": "XML mismatched tag, line 77 column 4. No raw SVG retained by this Studio job."
+    },
+    {
+      "source": "graphviz_337.dot",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "state": "done",
+      "elapsed_seconds": 73.9,
+      "output_tokens": 3938,
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e"
+    },
+    {
+      "source": "graphviz_173.dot",
+      "input_sha256": "60f7894bc6fe7fdfc3670aefcd9cc384f138059b86ce7e46a5e20b542042abdb",
+      "state": "done",
+      "elapsed_seconds": 54.3,
+      "output_tokens": 2954,
+      "prediction_sha256": "8ffbb4e5f2271fae473465ed127ca953e0fffa9adff706e5fc2a7d602254974f"
+    },
+    {
+      "source": "graphviz_110.dot",
+      "input_sha256": "a6cf689b144b393941e931d7e7c90043cf68d0af26df908ad21c2e3a540f1493",
+      "state": "done",
+      "elapsed_seconds": 53.4,
+      "output_tokens": 2788,
+      "prediction_sha256": "c9944d75b9c6e69860c98d0df234a60118863bdd801954f00a92b8b3e2f461d4"
+    },
+    {
+      "source": "graphviz_344.dot",
+      "input_sha256": "28a89d92f559ef1ae476954e500a35dd9da49ce23f255e970784cacc441373c1",
+      "state": "error",
+      "elapsed_seconds": 336.2,
+      "output_tokens": 18041,
+      "failure": "Duplicate XML attribute, line 330 column 45. No raw SVG retained by this Studio job."
+    },
+    {
+      "source": "graphviz_72.dot",
+      "input_sha256": "27f76dd346f56cec0f74a1b1b0ea6df59956c7252d2ca8ab23d9234f416c3c6c",
+      "state": "error",
+      "elapsed_seconds": 574.8,
+      "output_tokens": 30000,
+      "failure": "Reached the 30000-token limit. The archived preview text has no closing SVG tag."
+    }
+  ]
+}

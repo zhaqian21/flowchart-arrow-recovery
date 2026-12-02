@@ -1,0 +1,1222 @@
+{
+  "manifest_sha256": "357ebfd30e207fe4ec4d92c871e40334c30cdf6927b0e0979ade72c1ad1ddacf",
+  "method_source_sha256": {
+    "recover_arrows": "3c8edeb2e63f3e331ac03fc5d242928262284fdf974caf6f0572e638babc73a7",
+    "recovery_inputs": "0a219b84c50d6eecb16da92afe8d6ab41f3d58f029d22103a87680c27043440e",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_trace": "bfb2de9b63dd97b2df62211397dcfa81d8784e9ca1e2308e68e60d2d03ac6eb2",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513"
+  },
+  "summary": {
+    "resized": {
+      "diagrams": 8,
+      "reaches_both_nodes": 3,
+      "correct_edges": 3,
+      "correct_crossings": 3,
+      "false_added_deleted": 0,
+      "false_added_intact": 0
+    },
+    "native": {
+      "diagrams": 8,
+      "reaches_both_nodes": 5,
+      "correct_edges": 5,
+      "correct_crossings": 5,
+      "false_added_deleted": 0,
+      "false_added_intact": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_14.dot",
+      "target": [
+        "Product Recommendation",
+        "Loyalty Points"
+      ],
+      "layout_sha256": "aa550ec0061af27cc59da637255caad00e66a8792b70a14617e824fd59523dbd",
+      "input_sha256": "4648b6395e9c681a3c71a35085ec96772a3d6bf645e0e47ed490eeb9d3a3b4f9",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.688,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 54,
+            "chains_after": 46,
+            "unchained_dashes_before": 59,
+            "baseline_bridges": 1,
+            "periodic_bridges": 7,
+            "rejected_short": 35,
+            "rejected_explained": 10,
+            "proposed": 1,
+            "components": 776,
+            "rejected_components": {
+              "size": 269,
+              "area": 66,
+              "principal_axis": 70,
+              "length_to_width": 16
+            },
+            "extracted_dashes": 355,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 33,
+            "raw_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.113
+              },
+              {
+                "dashes": 21,
+                "span_fraction": 0.458
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 27,
+                "span_fraction": 0.631,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.25
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "ca61f48712da837c425e2a51e342e10261f862b4d735eb7fc3f8542200020c39",
+          "added": [
+            [
+              "Product Recommendation",
+              "Loyalty Points"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.953,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1563,
+            "rejected_components": {
+              "size": 347,
+              "area": 60,
+              "principal_axis": 14,
+              "length_to_width": 2,
+              "tile_boundary": 23
+            },
+            "native_tile_count": 5,
+            "native_overlap_dashes_discarded": 408,
+            "native_image_size": [
+              4867,
+              610
+            ],
+            "native_to_analysis_scale": [
+              0.4207930963632628,
+              0.42131147540983604
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 69,
+            "chains_after": 65,
+            "unchained_dashes_before": 93,
+            "baseline_bridges": 4,
+            "periodic_bridges": 0,
+            "rejected_short": 52,
+            "rejected_explained": 12,
+            "proposed": 1,
+            "extracted_dashes": 709,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 70,
+            "raw_chains": [
+              {
+                "dashes": 7,
+                "span_fraction": 0.089
+              },
+              {
+                "dashes": 52,
+                "span_fraction": 0.798
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 59,
+                "span_fraction": 0.961,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "2856be6f778865680ac9121c59be4e46ba951dc7ac5148df502a25565b680bdf",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.719
+        }
+      }
+    },
+    {
+      "source": "graphviz_119.dot",
+      "target": [
+        "Renewable Energy Potential Assessment",
+        "Climate Change Vulnerability Assessment"
+      ],
+      "layout_sha256": "f2974973acb549f995ad939dc0fce9d06986b9520831ed036223591a4a6e7479",
+      "input_sha256": "aae3ba3413379716cec2b926087310760798b12f4fc42576cb589bb197595ffe",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.109,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 61,
+            "chains_after": 60,
+            "unchained_dashes_before": 60,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 49,
+            "rejected_explained": 11,
+            "proposed": 0,
+            "components": 1016,
+            "rejected_components": {
+              "size": 204,
+              "area": 83,
+              "principal_axis": 257,
+              "length_to_width": 16
+            },
+            "extracted_dashes": 456,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 32,
+            "raw_chains": [
+              {
+                "dashes": 3,
+                "span_fraction": 0.055
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.208
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.051
+              },
+              {
+                "dashes": 14,
+                "span_fraction": 0.349
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 3,
+                "span_fraction": 0.055,
+                "disposition": "short"
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.208,
+                "disposition": "short"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.051,
+                "disposition": "short"
+              },
+              {
+                "dashes": 14,
+                "span_fraction": 0.349,
+                "disposition": "explained"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.172
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "5569869dff311bf0288f5ad5b0dba179c4212514a829c6e6a813f6881753b494",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.078,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 3107,
+            "rejected_components": {
+              "size": 207,
+              "area": 55,
+              "principal_axis": 49,
+              "length_to_width": 2,
+              "tile_boundary": 52
+            },
+            "native_tile_count": 7,
+            "native_overlap_dashes_discarded": 1211,
+            "native_image_size": [
+              6628,
+              652
+            ],
+            "native_to_analysis_scale": [
+              0.30899215449607725,
+              0.30828220858895705
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 89,
+            "chains_after": 84,
+            "unchained_dashes_before": 120,
+            "baseline_bridges": 5,
+            "periodic_bridges": 0,
+            "rejected_short": 63,
+            "rejected_explained": 20,
+            "proposed": 1,
+            "extracted_dashes": 1531,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 139,
+            "raw_chains": [
+              {
+                "dashes": 59,
+                "span_fraction": 0.494
+              },
+              {
+                "dashes": 52,
+                "span_fraction": 0.431
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 52,
+                "span_fraction": 0.431,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9e036aca4bc3120bd1d9fb4befe72cf86503c73942e24d29bfe6f4c2601e7a27",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.203
+        }
+      }
+    },
+    {
+      "source": "graphviz_307.dot",
+      "target": [
+        "Cyber Surveillance",
+        "GPS Tracking"
+      ],
+      "layout_sha256": "5f28778f68fa552e6964146c2a5a8f69c195ba9eea5116085a044a70d206cc90",
+      "input_sha256": "ecf54ed799592bf5dd55c27487fabfdf9fb2dab196e623af179b1cb9702846c0",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.734,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 66,
+            "chains_after": 66,
+            "unchained_dashes_before": 128,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 50,
+            "rejected_explained": 15,
+            "proposed": 1,
+            "components": 993,
+            "rejected_components": {
+              "size": 311,
+              "area": 60,
+              "principal_axis": 19,
+              "length_to_width": 21
+            },
+            "extracted_dashes": 582,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 14,
+            "raw_chains": [
+              {
+                "dashes": 14,
+                "span_fraction": 0.792
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 14,
+                "span_fraction": 0.792,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.625
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "8ff0a558d23cdb870e96ee788b184e413342b157bde1be5729669ca00864dd3f",
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.329,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1426,
+            "rejected_components": {
+              "size": 479,
+              "area": 99,
+              "principal_axis": 9,
+              "length_to_width": 0,
+              "tile_boundary": 107
+            },
+            "native_tile_count": 4,
+            "native_overlap_dashes_discarded": 206,
+            "native_image_size": [
+              1500,
+              1890
+            ],
+            "native_to_analysis_scale": [
+              1.0833333333333333,
+              1.0835978835978837
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 51,
+            "chains_after": 51,
+            "unchained_dashes_before": 109,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 41,
+            "rejected_explained": 9,
+            "proposed": 1,
+            "extracted_dashes": 526,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 14,
+            "raw_chains": [
+              {
+                "dashes": 14,
+                "span_fraction": 0.792
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 14,
+                "span_fraction": 0.792,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "7f205dffac860be8d097c94b6098327ae3fbdc6f968c787ec7e9b7bb0f3d160c",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.968
+        }
+      }
+    },
+    {
+      "source": "graphviz_103.dot",
+      "target": [
+        "Issue Escalation",
+        "Customer Journey Mapping"
+      ],
+      "layout_sha256": "3018b19a28199caa54e7da9a6abbaf3f12b53b0db8e58f875a2e95bc0c6f7aec",
+      "input_sha256": "97f85dc2c53335c5cc9affa19c54853b19c3b3b2ac7b25f7f265e67b38413797",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.89,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 45,
+            "chains_after": 44,
+            "unchained_dashes_before": 70,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 30,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "components": 1179,
+            "rejected_components": {
+              "size": 471,
+              "area": 66,
+              "principal_axis": 15,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 627,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 17,
+            "raw_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.844
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "f325a00653a84aa4594c973cd0745ae7636409d13e5bbdbf9cb3d0af8cf8a71d",
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.235,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1568,
+            "rejected_components": {
+              "size": 584,
+              "area": 102,
+              "principal_axis": 4,
+              "length_to_width": 0,
+              "tile_boundary": 43
+            },
+            "native_tile_count": 4,
+            "native_overlap_dashes_discarded": 221,
+            "native_image_size": [
+              1788,
+              1960
+            ],
+            "native_to_analysis_scale": [
+              1.0447427293064877,
+              1.0448979591836736
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 45,
+            "chains_after": 45,
+            "unchained_dashes_before": 52,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 32,
+            "rejected_explained": 12,
+            "proposed": 1,
+            "extracted_dashes": 614,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 18,
+            "raw_chains": [
+              {
+                "dashes": 18,
+                "span_fraction": 0.927
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 18,
+                "span_fraction": 0.927,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "1a68a40cda25d31587d931de65717282f11393049f70d1ffd24cdc89a982bf38",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.343
+        }
+      }
+    },
+    {
+      "source": "graphviz_20.dot",
+      "target": [
+        "Distributed Generation Management",
+        "Grid Balancing"
+      ],
+      "layout_sha256": "4900cb10fdde7db25f931bca88269241aaf1112a811815893483f6765a32b930",
+      "input_sha256": "a0bd5108e64aff33b08ff93951ab7291b121e07098280a0684a9ed863e676e33",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.39,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 30,
+            "chains_after": 27,
+            "unchained_dashes_before": 28,
+            "baseline_bridges": 2,
+            "periodic_bridges": 1,
+            "rejected_short": 22,
+            "rejected_explained": 5,
+            "proposed": 0,
+            "components": 599,
+            "rejected_components": {
+              "size": 211,
+              "area": 31,
+              "principal_axis": 26,
+              "length_to_width": 25
+            },
+            "extracted_dashes": 306,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 2,
+            "raw_chains": [],
+            "final_chains": []
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.344
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "1285bfe7710d52af057daeedb3ffc4991f5b4178a4cd1ceb33c54fb24e4dda6e",
+          "added": [
+            [
+              "Distributed Generation Management",
+              "Grid Balancing"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.235,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1890,
+            "rejected_components": {
+              "size": 200,
+              "area": 41,
+              "principal_axis": 42,
+              "length_to_width": 1,
+              "tile_boundary": 39
+            },
+            "native_tile_count": 7,
+            "native_overlap_dashes_discarded": 666,
+            "native_image_size": [
+              6359,
+              835
+            ],
+            "native_to_analysis_scale": [
+              0.32206321748702627,
+              0.3221556886227545
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 51,
+            "chains_after": 51,
+            "unchained_dashes_before": 72,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 40,
+            "rejected_explained": 10,
+            "proposed": 1,
+            "extracted_dashes": 901,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 28,
+            "raw_chains": [
+              {
+                "dashes": 28,
+                "span_fraction": 0.957
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 28,
+                "span_fraction": 0.957,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "9a32937eb6d847aa818d16368afcee6e82c831fa9750d7feca21b53b4f337d68",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.453
+        }
+      }
+    },
+    {
+      "source": "graphviz_162.dot",
+      "target": [
+        "Nanoscale Imaging",
+        "Regulatory Framework for Nanotech"
+      ],
+      "layout_sha256": "bb3fe4786158ad62ae8d5d622d180086d1db4ad71a953a625ff7d2f5af565441",
+      "input_sha256": "cdafbe292a8df303ae638a54f24f8fe4fd4e8d7b5b564a4fca4e543013f8cb4a",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.031,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 21,
+            "chains_after": 21,
+            "unchained_dashes_before": 32,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 20,
+            "rejected_explained": 0,
+            "proposed": 1,
+            "components": 366,
+            "rejected_components": {
+              "size": 193,
+              "area": 49,
+              "principal_axis": 2,
+              "length_to_width": 0
+            },
+            "extracted_dashes": 122,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 57,
+            "raw_chains": [
+              {
+                "dashes": 30,
+                "span_fraction": 0.203
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.051
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.05
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.154
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.014
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 30,
+                "span_fraction": 0.203,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.051,
+                "disposition": "short"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.05,
+                "disposition": "short"
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.154,
+                "disposition": "short"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.014,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.203
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "a4edf7987f86cb28c598f13e8c6300a592b642724825c221a7304ec5f716f2bc",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.187,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 2217,
+            "rejected_components": {
+              "size": 117,
+              "area": 56,
+              "principal_axis": 68,
+              "length_to_width": 2,
+              "tile_boundary": 50
+            },
+            "native_tile_count": 9,
+            "native_overlap_dashes_discarded": 988,
+            "native_image_size": [
+              8491,
+              570
+            ],
+            "native_to_analysis_scale": [
+              0.2411965610646567,
+              0.24035087719298245
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 71,
+            "chains_after": 69,
+            "unchained_dashes_before": 114,
+            "baseline_bridges": 2,
+            "periodic_bridges": 0,
+            "rejected_short": 55,
+            "rejected_explained": 10,
+            "proposed": 4,
+            "extracted_dashes": 936,
+            "rejected_orientation": 4,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 292,
+            "raw_chains": [
+              {
+                "dashes": 126,
+                "span_fraction": 0.328
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.006
+              },
+              {
+                "dashes": 8,
+                "span_fraction": 0.022
+              },
+              {
+                "dashes": 69,
+                "span_fraction": 0.182
+              },
+              {
+                "dashes": 65,
+                "span_fraction": 0.18
+              },
+              {
+                "dashes": 12,
+                "span_fraction": 0.028
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 126,
+                "span_fraction": 0.328,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.006,
+                "disposition": "short"
+              },
+              {
+                "dashes": 77,
+                "span_fraction": 0.216,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 65,
+                "span_fraction": 0.18,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 12,
+                "span_fraction": 0.028,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "825fab242368e665d7ed4920771aede1633bee08559e72cdaf7dab22aae595ce",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 3.516
+        }
+      }
+    },
+    {
+      "source": "graphviz_75.dot",
+      "target": [
+        "Monoclonal Antibody Production",
+        "Data Management and Analysis"
+      ],
+      "layout_sha256": "009fbf6f716334aca4b8b42234551207942ad936e7838c2958d706dd700456a9",
+      "input_sha256": "0df60e12b137625d7d37ed13389949161205cad916f429a7b6d28158908d4bd2",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 2.969,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "chains_before": 39,
+            "chains_after": 39,
+            "unchained_dashes_before": 76,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 30,
+            "rejected_explained": 8,
+            "proposed": 1,
+            "components": 994,
+            "rejected_components": {
+              "size": 414,
+              "area": 63,
+              "principal_axis": 6,
+              "length_to_width": 36
+            },
+            "extracted_dashes": 475,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 89,
+            "raw_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.656
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "37be9e5121bbb0c5c642683913f5d144a5ab59b1fae98691bb730c123917716a",
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "false_additions": 0,
+          "seconds": 3.187,
+          "reaches_both_nodes": true,
+          "recovered": true,
+          "crossing_recovered": true,
+          "stages": {
+            "components": 1194,
+            "rejected_components": {
+              "size": 419,
+              "area": 66,
+              "principal_axis": 3,
+              "length_to_width": 0,
+              "tile_boundary": 41
+            },
+            "native_tile_count": 4,
+            "native_overlap_dashes_discarded": 216,
+            "native_image_size": [
+              2004,
+              1832
+            ],
+            "native_to_analysis_scale": [
+              1.0219560878243512,
+              1.0218340611353711
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 25,
+            "chains_after": 25,
+            "unchained_dashes_before": 40,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 17,
+            "rejected_explained": 7,
+            "proposed": 1,
+            "extracted_dashes": 449,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1
+          },
+          "target_evidence": {
+            "dashes_near_target": 90,
+            "raw_chains": [
+              {
+                "dashes": 90,
+                "span_fraction": 0.973
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 90,
+                "span_fraction": 0.973,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "1c9bc7f57c986a8e00b1e6bbea0f3613b84a09412cf90c2a2d67e31719595560",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.953
+        }
+      }
+    },
+    {
+      "source": "graphviz_230.dot",
+      "target": [
+        "Featured Snippets Optimization",
+        "Indexing Content"
+      ],
+      "layout_sha256": "f4fb3c26868acdd2db4e9ccfa4c760089a72b1c54ff6c7ad6d66ae5c7d9964cf",
+      "input_sha256": "5ad35609261fb918c725c2c3bb757a49feb4f8594d3ea3c0bc57ba1a262156ce",
+      "resized": {
+        "deleted": {
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.11,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "chains_before": 39,
+            "chains_after": 36,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 3,
+            "periodic_bridges": 0,
+            "rejected_short": 33,
+            "rejected_explained": 3,
+            "proposed": 0,
+            "components": 361,
+            "rejected_components": {
+              "size": 92,
+              "area": 8,
+              "principal_axis": 0,
+              "length_to_width": 13
+            },
+            "extracted_dashes": 248,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 0,
+            "raw_chains": [],
+            "final_chains": []
+          }
+        },
+        "intact": {
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 2.219
+        }
+      },
+      "native": {
+        "deleted": {
+          "prediction_sha256": "9c63649d9663f839503848e8ddf385bae761f4bec10ebeaf19318f78b1df5ba8",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 4.359,
+          "reaches_both_nodes": false,
+          "recovered": false,
+          "crossing_recovered": false,
+          "stages": {
+            "components": 5124,
+            "rejected_components": {
+              "size": 47,
+              "area": 12,
+              "principal_axis": 87,
+              "length_to_width": 11,
+              "tile_boundary": 85
+            },
+            "native_tile_count": 11,
+            "native_overlap_dashes_discarded": 2771,
+            "native_image_size": [
+              10678,
+              743
+            ],
+            "native_to_analysis_scale": [
+              0.19179621651994755,
+              0.19246298788694483
+            ],
+            "native_tile_core": 1024,
+            "chains_before": 60,
+            "chains_after": 59,
+            "unchained_dashes_before": 64,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 33,
+            "rejected_explained": 23,
+            "proposed": 3,
+            "extracted_dashes": 2111,
+            "rejected_orientation": 3,
+            "rejected_duplicate": 0,
+            "added": 0
+          },
+          "target_evidence": {
+            "dashes_near_target": 416,
+            "raw_chains": [
+              {
+                "dashes": 133,
+                "span_fraction": 0.32
+              },
+              {
+                "dashes": 239,
+                "span_fraction": 0.559
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.014
+              },
+              {
+                "dashes": 29,
+                "span_fraction": 0.075
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 133,
+                "span_fraction": 0.32,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 239,
+                "span_fraction": 0.559,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.014,
+                "disposition": "short"
+              },
+              {
+                "dashes": 29,
+                "span_fraction": 0.075,
+                "disposition": "orientation"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "prediction_sha256": "2d7dec1ebc8ee539bfffb25e6fd3dfb4554bb8efdb52c86d2f95294ce0605473",
+          "added": [],
+          "false_additions": 0,
+          "seconds": 4.437
+        }
+      }
+    }
+  ]
+}

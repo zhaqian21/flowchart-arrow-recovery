@@ -12,7 +12,11 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 脚本对齐两张图，从 PNG 中追踪预测 SVG 遗漏的虚线笔画，用原图箭尖确定方向，再与 SVG 中带文字的节点边界匹配。只有走向、两端归属和箭尖均有足够证据时才追加路径。报告记录新增箭头的起终点、虚线段数、箭尖位置和跳过的重复候选数。没有新增时，输出 SVG 与输入预测逐字节相同。
 
-当前版本针对**整条遗漏的虚线箭头**。在固定的 12 张 Graphviz 留出图上，人为删去一条交叉虚线后恢复了 4 条；在同组图的完整布局和连线偏移对照中各误补 0 条。三张已有模型输出的评分及复现步骤见[实验记录](experiments/dashed-recovery/README.md)。
+恢复方法针对**整条遗漏的虚线箭头**。第一版基线在固定的 12 张 Graphviz 留出图上补回了 4 条人为删除的交叉虚线，同组图的完整布局和连线偏移对照中各误补 0 条。三张已有模型输出的评分及复现步骤见[实验记录](experiments/dashed-recovery/README.md)。
+
+使用 `--method v1` 复现上述基线。默认 `v2` 会对剩余片段额外检查一次，要求原图中可见的墨迹和空隙符合虚线周期。加 `--trace-geometry` 可将笔画中心、串联片段和过滤原因写入报告。两种方法在独立开发图和真实模型输出上的对比见[虚线续接实验](experiments/dashed-recovery-v2/README.md)。
+
+超宽 PNG 可用 `--extraction native` 从原分辨率分块提取笔画，再映射回同一 SVG 坐标系。新盲测的人工删边恢复由 3/12 提高到 4/12；在三张已知真实预测上补回 3 条漏边，同时出现 1 条错连和 1 条重复补线。[原分辨率实验与逐图结果](experiments/native-resolution/README.md)
 
 ## 从 FlowGen 源码筛选交叉样本
 

@@ -1,0 +1,1103 @@
+{
+  "diagnostic": "Dash centers within 3 SVG units of the reference. Target-like chains require at least three such centers and at least 80% purity. Span is the arclength range covered, not a continuous coverage score.",
+  "summary": {
+    "v1": {
+      "cases": 8,
+      "target_edges": 3,
+      "target_crossings": 3,
+      "false_on_deletion": 0,
+      "false_on_intact": 0
+    },
+    "v2": {
+      "cases": 8,
+      "target_edges": 3,
+      "target_crossings": 3,
+      "false_on_deletion": 0,
+      "false_on_intact": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_14.dot",
+      "target": [
+        "Product Recommendation",
+        "Loyalty Points"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 528,
+            "extracted_dashes": 405,
+            "chains_before": 38,
+            "chains_after": 37,
+            "unchained_dashes_before": 24,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 9,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 74,
+              "area": 16,
+              "principal_axis": 3,
+              "length_to_width": 30
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 52,
+            "raw_chains": [
+              {
+                "dashes": 5,
+                "span_fraction": 0.074
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.069
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.044
+              },
+              {
+                "dashes": 15,
+                "span_fraction": 0.246
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.03
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.108
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.153
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 5,
+                "span_fraction": 0.074,
+                "disposition": "short"
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.069,
+                "disposition": "short"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.044,
+                "disposition": "short"
+              },
+              {
+                "dashes": 15,
+                "span_fraction": 0.246,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.03,
+                "disposition": "short"
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.108,
+                "disposition": "short"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.153,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 528,
+            "extracted_dashes": 405,
+            "chains_before": 38,
+            "chains_after": 37,
+            "unchained_dashes_before": 24,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 9,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 74,
+              "area": 16,
+              "principal_axis": 3,
+              "length_to_width": 30
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 52,
+            "raw_chains": [
+              {
+                "dashes": 5,
+                "span_fraction": 0.074
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.069
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.044
+              },
+              {
+                "dashes": 15,
+                "span_fraction": 0.246
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.03
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.108
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.153
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 5,
+                "span_fraction": 0.074,
+                "disposition": "short"
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.069,
+                "disposition": "short"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.044,
+                "disposition": "short"
+              },
+              {
+                "dashes": 15,
+                "span_fraction": 0.246,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 3,
+                "span_fraction": 0.03,
+                "disposition": "short"
+              },
+              {
+                "dashes": 7,
+                "span_fraction": 0.108,
+                "disposition": "short"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.153,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_119.dot",
+      "target": [
+        "Renewable Energy Potential Assessment",
+        "Climate Change Vulnerability Assessment"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 833,
+            "extracted_dashes": 478,
+            "chains_before": 62,
+            "chains_after": 55,
+            "unchained_dashes_before": 49,
+            "baseline_bridges": 7,
+            "periodic_bridges": 0,
+            "rejected_short": 41,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 69,
+              "area": 61,
+              "principal_axis": 214,
+              "length_to_width": 11
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 46,
+            "raw_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.075
+              },
+              {
+                "dashes": 8,
+                "span_fraction": 0.184
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.082
+              },
+              {
+                "dashes": 14,
+                "span_fraction": 0.298
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 12,
+                "span_fraction": 0.31,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 18,
+                "span_fraction": 0.431,
+                "disposition": "explained"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 833,
+            "extracted_dashes": 478,
+            "chains_before": 62,
+            "chains_after": 55,
+            "unchained_dashes_before": 49,
+            "baseline_bridges": 7,
+            "periodic_bridges": 0,
+            "rejected_short": 41,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 69,
+              "area": 61,
+              "principal_axis": 214,
+              "length_to_width": 11
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 46,
+            "raw_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.075
+              },
+              {
+                "dashes": 8,
+                "span_fraction": 0.184
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.082
+              },
+              {
+                "dashes": 14,
+                "span_fraction": 0.298
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 12,
+                "span_fraction": 0.31,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 18,
+                "span_fraction": 0.431,
+                "disposition": "explained"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_307.dot",
+      "target": [
+        "Cyber Surveillance",
+        "GPS Tracking"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 738,
+            "extracted_dashes": 466,
+            "chains_before": 54,
+            "chains_after": 53,
+            "unchained_dashes_before": 30,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 39,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 205,
+              "area": 63,
+              "principal_axis": 4,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 15,
+            "raw_chains": [
+              {
+                "dashes": 15,
+                "span_fraction": 0.792
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 15,
+                "span_fraction": 0.792,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [
+            [
+              "Cyber Surveillance",
+              "GPS Tracking"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 738,
+            "extracted_dashes": 466,
+            "chains_before": 54,
+            "chains_after": 53,
+            "unchained_dashes_before": 30,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 39,
+            "rejected_explained": 13,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 205,
+              "area": 63,
+              "principal_axis": 4,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 15,
+            "raw_chains": [
+              {
+                "dashes": 15,
+                "span_fraction": 0.792
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 15,
+                "span_fraction": 0.792,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_103.dot",
+      "target": [
+        "Issue Escalation",
+        "Customer Journey Mapping"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 867,
+            "extracted_dashes": 566,
+            "chains_before": 40,
+            "chains_after": 40,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 12,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 254,
+              "area": 41,
+              "principal_axis": 6,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 17,
+            "raw_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [
+            [
+              "Issue Escalation",
+              "Customer Journey Mapping"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 867,
+            "extracted_dashes": 566,
+            "chains_before": 40,
+            "chains_after": 40,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 27,
+            "rejected_explained": 12,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 254,
+              "area": 41,
+              "principal_axis": 6,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 17,
+            "raw_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 17,
+                "span_fraction": 0.88,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_20.dot",
+      "target": [
+        "Distributed Generation Management",
+        "Grid Balancing"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 498,
+            "extracted_dashes": 307,
+            "chains_before": 37,
+            "chains_after": 36,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 29,
+            "rejected_explained": 7,
+            "proposed": 0,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 122,
+              "area": 19,
+              "principal_axis": 29,
+              "length_to_width": 21
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 9,
+            "raw_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.507
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.507,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 498,
+            "extracted_dashes": 307,
+            "chains_before": 37,
+            "chains_after": 36,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 1,
+            "periodic_bridges": 0,
+            "rejected_short": 29,
+            "rejected_explained": 7,
+            "proposed": 0,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 122,
+              "area": 19,
+              "principal_axis": 29,
+              "length_to_width": 21
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 9,
+            "raw_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.507
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 6,
+                "span_fraction": 0.507,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_162.dot",
+      "target": [
+        "Nanoscale Imaging",
+        "Regulatory Framework for Nanotech"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 417,
+            "extracted_dashes": 271,
+            "chains_before": 30,
+            "chains_after": 24,
+            "unchained_dashes_before": 24,
+            "baseline_bridges": 6,
+            "periodic_bridges": 0,
+            "rejected_short": 18,
+            "rejected_explained": 5,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 119,
+              "area": 21,
+              "principal_axis": 6,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 98,
+            "raw_chains": [
+              {
+                "dashes": 43,
+                "span_fraction": 0.318
+              },
+              {
+                "dashes": 22,
+                "span_fraction": 0.152
+              },
+              {
+                "dashes": 26,
+                "span_fraction": 0.174
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.028
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 91,
+                "span_fraction": 0.714,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.028,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 417,
+            "extracted_dashes": 271,
+            "chains_before": 30,
+            "chains_after": 24,
+            "unchained_dashes_before": 24,
+            "baseline_bridges": 6,
+            "periodic_bridges": 0,
+            "rejected_short": 18,
+            "rejected_explained": 5,
+            "proposed": 1,
+            "rejected_orientation": 1,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 119,
+              "area": 21,
+              "principal_axis": 6,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 98,
+            "raw_chains": [
+              {
+                "dashes": 43,
+                "span_fraction": 0.318
+              },
+              {
+                "dashes": 22,
+                "span_fraction": 0.152
+              },
+              {
+                "dashes": 26,
+                "span_fraction": 0.174
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.028
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 91,
+                "span_fraction": 0.714,
+                "disposition": "orientation"
+              },
+              {
+                "dashes": 4,
+                "span_fraction": 0.028,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_75.dot",
+      "target": [
+        "Monoclonal Antibody Production",
+        "Data Management and Analysis"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 672,
+            "extracted_dashes": 440,
+            "chains_before": 32,
+            "chains_after": 32,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 0,
+            "periodic_bridges": 0,
+            "rejected_short": 24,
+            "rejected_explained": 7,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 183,
+              "area": 48,
+              "principal_axis": 1,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 89,
+            "raw_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [
+            [
+              "Monoclonal Antibody Production",
+              "Data Management and Analysis"
+            ]
+          ],
+          "false_additions": 0,
+          "target_recovered": true,
+          "target_crossing_recovered": true,
+          "stages": {
+            "components": 672,
+            "extracted_dashes": 440,
+            "chains_before": 32,
+            "chains_after": 31,
+            "unchained_dashes_before": 22,
+            "baseline_bridges": 0,
+            "periodic_bridges": 1,
+            "rejected_short": 22,
+            "rejected_explained": 8,
+            "proposed": 1,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 1,
+            "rejected_components": {
+              "size": 183,
+              "area": 48,
+              "principal_axis": 1,
+              "length_to_width": 0
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 89,
+            "raw_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 89,
+                "span_fraction": 0.973,
+                "disposition": "added"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    },
+    {
+      "source": "graphviz_230.dot",
+      "target": [
+        "Featured Snippets Optimization",
+        "Indexing Content"
+      ],
+      "v1": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 826,
+            "extracted_dashes": 478,
+            "chains_before": 49,
+            "chains_after": 40,
+            "unchained_dashes_before": 37,
+            "baseline_bridges": 9,
+            "periodic_bridges": 0,
+            "rejected_short": 30,
+            "rejected_explained": 10,
+            "proposed": 0,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 317,
+              "area": 12,
+              "principal_axis": 5,
+              "length_to_width": 14
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 23,
+            "raw_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.04
+              },
+              {
+                "dashes": 9,
+                "span_fraction": 0.259
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.187
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.04,
+                "disposition": "short"
+              },
+              {
+                "dashes": 9,
+                "span_fraction": 0.259,
+                "disposition": "explained"
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.187,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      },
+      "v2": {
+        "deleted": {
+          "added": [],
+          "false_additions": 0,
+          "target_recovered": false,
+          "target_crossing_recovered": false,
+          "stages": {
+            "components": 826,
+            "extracted_dashes": 478,
+            "chains_before": 49,
+            "chains_after": 40,
+            "unchained_dashes_before": 37,
+            "baseline_bridges": 9,
+            "periodic_bridges": 0,
+            "rejected_short": 30,
+            "rejected_explained": 10,
+            "proposed": 0,
+            "rejected_orientation": 0,
+            "rejected_duplicate": 0,
+            "added": 0,
+            "rejected_components": {
+              "size": 317,
+              "area": 12,
+              "principal_axis": 5,
+              "length_to_width": 14
+            }
+          },
+          "target_evidence": {
+            "dashes_near_target": 23,
+            "raw_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.04
+              },
+              {
+                "dashes": 9,
+                "span_fraction": 0.259
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.187
+              }
+            ],
+            "final_chains": [
+              {
+                "dashes": 4,
+                "span_fraction": 0.04,
+                "disposition": "short"
+              },
+              {
+                "dashes": 9,
+                "span_fraction": 0.259,
+                "disposition": "explained"
+              },
+              {
+                "dashes": 5,
+                "span_fraction": 0.187,
+                "disposition": "short"
+              }
+            ]
+          }
+        },
+        "intact": {
+          "added": [],
+          "false_additions": 0
+        }
+      }
+    }
+  ]
+}

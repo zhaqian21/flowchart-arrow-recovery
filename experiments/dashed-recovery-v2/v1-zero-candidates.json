@@ -1,0 +1,183 @@
+{
+  "method": "v1",
+  "diagnostic_commit": "45e3654",
+  "scope": "Post-freeze diagnosis only: the five previously observed zero-candidate failures in the first synthetic holdout. Proximity does not identify individual dash ownership conclusively.",
+  "samples": [
+    {
+      "source": "graphviz_137.dot",
+      "target": [
+        "Medical Record Keeping",
+        "Wildlife Rehabilitation"
+      ],
+      "stages": {
+        "components": 742,
+        "extracted_dashes": 508,
+        "chains_before": 61,
+        "chains_after": 54,
+        "unchained_dashes_before": 42,
+        "baseline_bridges": 7,
+        "periodic_bridges": 0,
+        "rejected_short": 39,
+        "rejected_explained": 15,
+        "proposed": 0,
+        "rejected_components": {
+          "size": 70,
+          "area": 25,
+          "principal_axis": 114,
+          "length_to_width": 25
+        },
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "added": 0
+      },
+      "target_evidence": {
+        "dashes_near_target": 2,
+        "raw_chains": [],
+        "final_chains": []
+      }
+    },
+    {
+      "source": "graphviz_234.dot",
+      "target": [
+        "Privacy Management",
+        "Identity Proofing"
+      ],
+      "stages": {
+        "components": 903,
+        "extracted_dashes": 414,
+        "chains_before": 40,
+        "chains_after": 37,
+        "unchained_dashes_before": 26,
+        "baseline_bridges": 3,
+        "periodic_bridges": 0,
+        "rejected_short": 28,
+        "rejected_explained": 9,
+        "proposed": 0,
+        "rejected_components": {
+          "size": 463,
+          "area": 21,
+          "principal_axis": 4,
+          "length_to_width": 1
+        },
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "added": 0
+      },
+      "target_evidence": {
+        "dashes_near_target": 4,
+        "raw_chains": [],
+        "final_chains": []
+      }
+    },
+    {
+      "source": "graphviz_315.dot",
+      "target": [
+        "Habitat Restoration",
+        "Protected Area Management"
+      ],
+      "stages": {
+        "components": 980,
+        "extracted_dashes": 320,
+        "chains_before": 44,
+        "chains_after": 39,
+        "unchained_dashes_before": 23,
+        "baseline_bridges": 5,
+        "periodic_bridges": 0,
+        "rejected_short": 36,
+        "rejected_explained": 3,
+        "proposed": 0,
+        "rejected_components": {
+          "size": 616,
+          "area": 31,
+          "principal_axis": 6,
+          "length_to_width": 7
+        },
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "added": 0
+      },
+      "target_evidence": {
+        "dashes_near_target": 2,
+        "raw_chains": [],
+        "final_chains": []
+      }
+    },
+    {
+      "source": "graphviz_266.dot",
+      "target": [
+        "Flight Planning Software",
+        "Search and Rescue Operations"
+      ],
+      "stages": {
+        "components": 790,
+        "extracted_dashes": 177,
+        "chains_before": 30,
+        "chains_after": 30,
+        "unchained_dashes_before": 60,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 28,
+        "rejected_explained": 2,
+        "proposed": 0,
+        "rejected_components": {
+          "size": 116,
+          "area": 166,
+          "principal_axis": 331,
+          "length_to_width": 0
+        },
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "added": 0
+      },
+      "target_evidence": {
+        "dashes_near_target": 12,
+        "raw_chains": [
+          {
+            "dashes": 7,
+            "span_fraction": 0.628
+          }
+        ],
+        "final_chains": [
+          {
+            "dashes": 7,
+            "span_fraction": 0.628,
+            "disposition": "short"
+          }
+        ]
+      }
+    },
+    {
+      "source": "graphviz_29.dot",
+      "target": [
+        "Roaming Activation",
+        "Bandwidth Allocation"
+      ],
+      "stages": {
+        "components": 548,
+        "extracted_dashes": 359,
+        "chains_before": 64,
+        "chains_after": 61,
+        "unchained_dashes_before": 46,
+        "baseline_bridges": 3,
+        "periodic_bridges": 0,
+        "rejected_short": 54,
+        "rejected_explained": 7,
+        "proposed": 0,
+        "rejected_components": {
+          "size": 52,
+          "area": 23,
+          "principal_axis": 21,
+          "length_to_width": 93
+        },
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "added": 0
+      },
+      "target_evidence": {
+        "dashes_near_target": 4,
+        "raw_chains": [],
+        "final_chains": []
+      }
+    }
+  ]
+}
