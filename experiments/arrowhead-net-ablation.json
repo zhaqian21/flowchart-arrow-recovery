@@ -1,0 +1,92 @@
+{
+  "train_samples": 6000,
+  "val_samples": 2000,
+  "epochs": 16,
+  "operating_point": {
+    "p_fwd_min": 0.65,
+    "margin_min": 0.25
+  },
+  "runtime": {
+    "weights_kb": 204.7,
+    "numpy_inference_ms_per_endpoint": 1.236,
+    "n_iters": 200
+  },
+  "variants": [
+    {
+      "variant": "Full (Dual-Scale + ColorAbs + 50% BorderNeg)",
+      "in_channels": 6,
+      "params": 56005,
+      "val_acc_pct": 92.6,
+      "det_precision_pct": 95.83,
+      "det_recall_pct": 91.79,
+      "det_f1_pct": 93.77,
+      "tp": 805,
+      "fp": 35,
+      "fn": 72,
+      "border_tail_fp": 17,
+      "border_tail_total": 407,
+      "border_tail_fpr_pct": 4.18,
+      "long_range_recall_pct": 88.15,
+      "colored_recall_pct": 91.12,
+      "med_tip_err_w": 1.47,
+      "train_sec": 18.5
+    },
+    {
+      "variant": "w/o Dual-Scale (Tight-Scale Only)",
+      "in_channels": 3,
+      "params": 55573,
+      "val_acc_pct": 93.35,
+      "det_precision_pct": 95.89,
+      "det_recall_pct": 93.04,
+      "det_f1_pct": 94.44,
+      "tp": 816,
+      "fp": 35,
+      "fn": 61,
+      "border_tail_fp": 16,
+      "border_tail_total": 407,
+      "border_tail_fpr_pct": 3.93,
+      "long_range_recall_pct": 91.49,
+      "colored_recall_pct": 92.46,
+      "med_tip_err_w": 1.36,
+      "train_sec": 16.7
+    },
+    {
+      "variant": "w/o Color Absorption (Luma + Prior Only)",
+      "in_channels": 4,
+      "params": 55717,
+      "val_acc_pct": 90.55,
+      "det_precision_pct": 94.17,
+      "det_recall_pct": 90.31,
+      "det_f1_pct": 92.2,
+      "tp": 792,
+      "fp": 49,
+      "fn": 85,
+      "border_tail_fp": 23,
+      "border_tail_total": 407,
+      "border_tail_fpr_pct": 5.65,
+      "long_range_recall_pct": 91.49,
+      "colored_recall_pct": 89.2,
+      "med_tip_err_w": 1.61,
+      "train_sec": 18.0
+    },
+    {
+      "variant": "w/o Border-Tail Hard Negs (8% Naive)",
+      "in_channels": 6,
+      "params": 56005,
+      "val_acc_pct": 85.45,
+      "det_precision_pct": 84.96,
+      "det_recall_pct": 93.39,
+      "det_f1_pct": 88.97,
+      "tp": 819,
+      "fp": 145,
+      "fn": 58,
+      "border_tail_fp": 130,
+      "border_tail_total": 407,
+      "border_tail_fpr_pct": 31.94,
+      "long_range_recall_pct": 94.22,
+      "colored_recall_pct": 92.9,
+      "med_tip_err_w": 1.45,
+      "train_sec": 18.7
+    }
+  ]
+}

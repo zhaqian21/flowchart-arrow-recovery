@@ -1,0 +1,254 @@
+{
+  "n_bootstrap": 10000,
+  "splits": {
+    "Primary-58": {
+      "ours_full_vs_raw": {
+        "n_diagrams": 58,
+        "delta_TP_total": 15,
+        "delta_REV_total": 1,
+        "delta_complete_crossings": 4,
+        "delta_TP_mean_per_doc": 0.2586,
+        "boot95_delta_TP_total": [
+          7.0,
+          24.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.1207,
+          0.4138
+        ],
+        "micro_delta_F1_pp": 0.747,
+        "boot95_micro_delta_F1_pp": [
+          0.281,
+          1.264
+        ],
+        "wilcoxon_TP_p": 0.0002441,
+        "wilcoxon_F1_p": 0.04163,
+        "sign_test_TP_p": 0.0002441,
+        "docs_improved": 12,
+        "docs_tied": 46,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      },
+      "ours_full_audit_vs_raw": {
+        "n_diagrams": 58,
+        "delta_TP_total": 19,
+        "delta_REV_total": -4,
+        "delta_complete_crossings": 4,
+        "delta_TP_mean_per_doc": 0.3276,
+        "boot95_delta_TP_total": [
+          10.0,
+          30.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.1724,
+          0.5172
+        ],
+        "micro_delta_F1_pp": 1.095,
+        "boot95_micro_delta_F1_pp": [
+          0.476,
+          1.777
+        ],
+        "wilcoxon_TP_p": 0.0001221,
+        "wilcoxon_F1_p": 0.01008,
+        "sign_test_TP_p": 0.0001221,
+        "docs_improved": 13,
+        "docs_tied": 45,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      },
+      "ours_full_vs_baseline": {
+        "n_diagrams": 58,
+        "delta_TP_total": 13,
+        "delta_REV_total": 1,
+        "delta_complete_crossings": 2,
+        "delta_TP_mean_per_doc": 0.2241,
+        "boot95_delta_TP_total": [
+          6.0,
+          21.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.1034,
+          0.3621
+        ],
+        "micro_delta_F1_pp": 0.656,
+        "boot95_micro_delta_F1_pp": [
+          0.176,
+          1.186
+        ],
+        "wilcoxon_TP_p": 0.0009766,
+        "wilcoxon_F1_p": 0.04529,
+        "sign_test_TP_p": 0.0009766,
+        "docs_improved": 10,
+        "docs_tied": 48,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      }
+    },
+    "Reserve-60": {
+      "ours_full_vs_raw": {
+        "n_diagrams": 60,
+        "delta_TP_total": 36,
+        "delta_REV_total": 1,
+        "delta_complete_crossings": 0,
+        "delta_TP_mean_per_doc": 0.6,
+        "boot95_delta_TP_total": [
+          18.0,
+          61.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.3,
+          1.0167
+        ],
+        "micro_delta_F1_pp": 1.541,
+        "boot95_micro_delta_F1_pp": [
+          0.635,
+          2.909
+        ],
+        "wilcoxon_TP_p": 2.184e-05,
+        "wilcoxon_F1_p": 9.431e-05,
+        "sign_test_TP_p": 9.537e-07,
+        "docs_improved": 20,
+        "docs_tied": 40,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      },
+      "ours_full_audit_vs_raw": {
+        "n_diagrams": 60,
+        "delta_TP_total": 38,
+        "delta_REV_total": -3,
+        "delta_complete_crossings": 2,
+        "delta_TP_mean_per_doc": 0.6333,
+        "boot95_delta_TP_total": [
+          18.0,
+          63.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.3,
+          1.05
+        ],
+        "micro_delta_F1_pp": 1.671,
+        "boot95_micro_delta_F1_pp": [
+          0.549,
+          3.112
+        ],
+        "wilcoxon_TP_p": 6.145e-05,
+        "wilcoxon_F1_p": 0.0002954,
+        "sign_test_TP_p": 3.302e-05,
+        "docs_improved": 21,
+        "docs_tied": 37,
+        "docs_hurt": 2,
+        "damage_rate_pct": 3.33
+      },
+      "ours_full_vs_baseline": {
+        "n_diagrams": 60,
+        "delta_TP_total": 31,
+        "delta_REV_total": 1,
+        "delta_complete_crossings": 0,
+        "delta_TP_mean_per_doc": 0.5167,
+        "boot95_delta_TP_total": [
+          14.0,
+          55.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.2333,
+          0.9167
+        ],
+        "micro_delta_F1_pp": 1.285,
+        "boot95_micro_delta_F1_pp": [
+          0.427,
+          2.633
+        ],
+        "wilcoxon_TP_p": 4.027e-05,
+        "wilcoxon_F1_p": 0.000227,
+        "sign_test_TP_p": 3.815e-06,
+        "docs_improved": 18,
+        "docs_tied": 42,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      }
+    },
+    "Combined-118": {
+      "ours_full_vs_raw": {
+        "n_diagrams": 118,
+        "delta_TP_total": 51,
+        "delta_REV_total": 2,
+        "delta_complete_crossings": 4,
+        "delta_TP_mean_per_doc": 0.4322,
+        "boot95_delta_TP_total": [
+          31.0,
+          77.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.2627,
+          0.6525
+        ],
+        "micro_delta_F1_pp": 1.203,
+        "boot95_micro_delta_F1_pp": [
+          0.63,
+          1.98
+        ],
+        "wilcoxon_TP_p": 1.14e-07,
+        "wilcoxon_F1_p": 2.769e-05,
+        "sign_test_TP_p": 2.328e-10,
+        "docs_improved": 32,
+        "docs_tied": 86,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      },
+      "ours_full_audit_vs_raw": {
+        "n_diagrams": 118,
+        "delta_TP_total": 57,
+        "delta_REV_total": -7,
+        "delta_complete_crossings": 6,
+        "delta_TP_mean_per_doc": 0.4831,
+        "boot95_delta_TP_total": [
+          35.0,
+          85.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.2966,
+          0.7203
+        ],
+        "micro_delta_F1_pp": 1.447,
+        "boot95_micro_delta_F1_pp": [
+          0.78,
+          2.292
+        ],
+        "wilcoxon_TP_p": 2.565e-07,
+        "wilcoxon_F1_p": 3.209e-05,
+        "sign_test_TP_p": 9.706e-09,
+        "docs_improved": 34,
+        "docs_tied": 82,
+        "docs_hurt": 2,
+        "damage_rate_pct": 1.69
+      },
+      "ours_full_vs_baseline": {
+        "n_diagrams": 118,
+        "delta_TP_total": 44,
+        "delta_REV_total": 2,
+        "delta_complete_crossings": 2,
+        "delta_TP_mean_per_doc": 0.3729,
+        "boot95_delta_TP_total": [
+          25.0,
+          70.0
+        ],
+        "boot95_delta_TP_mean": [
+          0.2119,
+          0.5932
+        ],
+        "micro_delta_F1_pp": 1.027,
+        "boot95_micro_delta_F1_pp": [
+          0.478,
+          1.785
+        ],
+        "wilcoxon_TP_p": 5.422e-07,
+        "wilcoxon_F1_p": 6.952e-05,
+        "sign_test_TP_p": 3.725e-09,
+        "docs_improved": 28,
+        "docs_tied": 90,
+        "docs_hurt": 0,
+        "damage_rate_pct": 0.0
+      }
+    }
+  }
+}
