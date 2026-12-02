@@ -72,12 +72,14 @@ def _edge_tip_and_boxes(edge: dict, nodes_by_id: dict):
     return tip_pt, src_pt, src_box, tgt_box
 
 
-def evaluate_ablation(ablation_path: Path, repo: Path, *, tip_tol_px: float = 32.0, src_tol_px: float = 45.0):
+def evaluate_ablation(ablation_path: Path, repo: Path, *, batch: str = "primary",
+                      tip_tol_px: float = 32.0, src_tol_px: float = 45.0):
     data = json.loads(ablation_path.read_text(encoding="utf-8"))
 
     # Load native image sizes from annotations or frozen-inputs
+    anno_dir = repo / ("experiments/independent-annotations" if batch == "primary" else "experiments/reserve-annotations")
     annos = {}
-    for root, _, fs in os.walk(repo / "experiments/independent-annotations"):
+    for root, _, fs in os.walk(anno_dir):
         for fn in fs:
             if fn.endswith(".json"):
                 d = json.loads(Path(root, fn).read_text(encoding="utf-8"))
@@ -98,9 +100,13 @@ def evaluate_ablation(ablation_path: Path, repo: Path, *, tip_tol_px: float = 32
                     with Image.open(fp) as im:
                         size_by_sha[h] = im.size  # (w, h)
 
-    # Load SVG viewports from primary-60.tar.gz
+    # Load SVG viewports from batch archive
     vp_by_sha = {}
-    tar_path = repo / "experiments/primary-results/primary-baseline/primary-60.tar.gz"
+    tar_path = repo / (
+        "experiments/primary-results/primary-baseline/primary-60.tar.gz"
+        if batch == "primary"
+        else "experiments/paired-validation/reserve-60.tar.gz"
+    )
     with tarfile.open(tar_path) as tf:
         members = {m.name: m for m in tf.getmembers()}
         for name, m in members.items():
@@ -112,9 +118,14 @@ def evaluate_ablation(ablation_path: Path, repo: Path, *, tip_tol_px: float = 32
             if sha and svg_name in members and st.get("final_svg_valid"):
                 vp_by_sha[sha] = _svg_viewport(tf.extractfile(members[svg_name]).read())
 
-    # Load 117 primary crossings
+    # Load batch crossings
+    crossing_csv = repo / (
+        "experiments/paired-validation/primary-crossings.csv"
+        if batch == "primary"
+        else "experiments/paired-validation/reserve-crossings.csv"
+    )
     crossing_edges = set()
-    with open(repo / "experiments/paired-validation/primary-crossings.csv", encoding="utf-8") as f:
+    with open(crossing_csv, encoding="utf-8") as f:
         for r in csv.DictReader(f):
             sid = r["sample_id"]
             crossing_edges.add((sid, r["edge_a"]))
@@ -218,10 +229,14 @@ def evaluate_ablation(ablation_path: Path, repo: Path, *, tip_tol_px: float = 32
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--ablation", type=Path, default=TOOLS.parent / "experiments" / "primary-dev-ablation.json")
+    p.add_argument("--batch", choices=["primary", "reserve"], default="primary")
+    p.add_argument("--ablation", type=Path, default=None)
     p.add_argument("--repo", type=Path, default=TOOLS.parent)
     args = p.parse_args()
-    evaluate_ablation(args.ablation, args.repo)
+    ablation = args.ablation or (args.repo / "experiments" / (
+        "primary-dev-ablation.json" if args.batch == "primary" else "reserve-independent-ablation.json"
+    ))
+    evaluate_ablation(ablation, args.repo, batch=args.batch)
 
 
 if __name__ == "__main__":

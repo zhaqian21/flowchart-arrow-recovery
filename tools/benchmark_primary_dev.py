@@ -117,14 +117,19 @@ def _match_addition_to_gt(add: dict, anno: dict) -> str:
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--batch", choices=["primary", "reserve"], default="primary")
     p.add_argument("--repo", type=Path, default=TOOLS.parent)
     p.add_argument("--cache", type=Path, default=Path(r"D:\ICME\independent-validation-data\frozen-inputs"))
-    p.add_argument("--out", type=Path, default=TOOLS.parent / "experiments" / "primary-dev-ablation.json")
+    p.add_argument("--out", type=Path, default=None)
     p.add_argument("--workers", type=int, default=6)
     args = p.parse_args()
+    if args.out is None:
+        args.out = args.repo / "experiments" / (
+            "primary-dev-ablation.json" if args.batch == "primary" else "reserve-independent-ablation.json"
+        )
 
     manifest = json.loads((args.repo / "experiments/independent-validation/test-manifest.json").read_text(encoding="utf-8"))
-    by_sha = {d["image_sha256"]: d for d in manifest["samples"] if d.get("batch") == "primary"}
+    by_sha = {d["image_sha256"]: d for d in manifest["samples"] if d.get("batch") == args.batch}
 
     png_by_sha = {}
     for root, _, fs in os.walk(args.cache):
@@ -135,16 +140,21 @@ def main():
                 if h in by_sha:
                     png_by_sha[h] = fp
 
+    anno_dir = args.repo / ("experiments/independent-annotations" if args.batch == "primary" else "experiments/reserve-annotations")
     annos = {}
-    for root, _, fs in os.walk(args.repo / "experiments/independent-annotations"):
+    for root, _, fs in os.walk(anno_dir):
         for fn in fs:
             if fn.endswith(".json"):
                 d = json.loads(Path(root, fn).read_text(encoding="utf-8"))
                 if "image_sha256" in d:
                     annos[d["image_sha256"]] = d
 
-    # Extract all valid primary first-generation SVGs from primary-60.tar.gz
-    tar_path = args.repo / "experiments/primary-results/primary-baseline/primary-60.tar.gz"
+    # Extract all valid first-generation SVGs from the batch archive
+    tar_path = args.repo / (
+        "experiments/primary-results/primary-baseline/primary-60.tar.gz"
+        if args.batch == "primary"
+        else "experiments/paired-validation/reserve-60.tar.gz"
+    )
     samples = []
     with tarfile.open(tar_path) as tf:
         members = {m.name: m for m in tf.getmembers()}
