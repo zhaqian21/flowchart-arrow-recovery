@@ -1,0 +1,99 @@
+{
+  "mode": "CPU, registry-bound Studio source and exposed recordings; simulated token IDs, no model inference",
+  "archive_layer_sha256_lf": "7b59a739e5c78f260580ea1262632e600410f53ffd849d6a3c428ebb159ef785",
+  "exposed_svg_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+  "exposed_truncated_preview_sha256": "2496b28705d2ced1bb2e4b0eb0191c3135468f696f23f11c55e5579a6c85da9e",
+  "cases": [
+    {
+      "case": "success",
+      "state": "success",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "30b97e54ead3029ad1a3e4e277c2fffecefd4b8c026e7d889ae1a5f73b0cd090",
+        "raw-decoded.txt": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+        "raw-output.txt": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+        "result.svg": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622"
+      },
+      "archived_tokens": 5260
+    },
+    {
+      "case": "normalized",
+      "state": "success",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "30b97e54ead3029ad1a3e4e277c2fffecefd4b8c026e7d889ae1a5f73b0cd090",
+        "raw-decoded.txt": "b125f479dc4b3c30cd1cb3965b29b9532fcea833f0d30e9198e3efb0a8b02b2a",
+        "raw-output.txt": "b125f479dc4b3c30cd1cb3965b29b9532fcea833f0d30e9198e3efb0a8b02b2a",
+        "result.svg": "5503a75d21994188403708458d72080095666c593b2cc9cfd177da03c4634927"
+      },
+      "archived_tokens": 5260
+    },
+    {
+      "case": "invalid_svg",
+      "state": "invalid_svg",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "30b97e54ead3029ad1a3e4e277c2fffecefd4b8c026e7d889ae1a5f73b0cd090",
+        "raw-decoded.txt": "6315f73c319adce56d331e7fe74f2ddf7c5a3cdf0023567bd0ca912f014fba38",
+        "raw-output.txt": "6315f73c319adce56d331e7fe74f2ddf7c5a3cdf0023567bd0ca912f014fba38"
+      },
+      "archived_tokens": 5260
+    },
+    {
+      "case": "incomplete_svg",
+      "state": "incomplete_svg",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "30b97e54ead3029ad1a3e4e277c2fffecefd4b8c026e7d889ae1a5f73b0cd090",
+        "raw-decoded.txt": "7c79debbcbeaba88271b4773632b2e8c72c3fe0d676a474c5bb1963fc3397a0d",
+        "raw-output.txt": "7c79debbcbeaba88271b4773632b2e8c72c3fe0d676a474c5bb1963fc3397a0d"
+      },
+      "archived_tokens": 5260
+    },
+    {
+      "case": "truncated",
+      "state": "truncated",
+      "sample": "graphviz_72",
+      "input_sha256": "27f76dd346f56cec0f74a1b1b0ea6df59956c7252d2ca8ab23d9234f416c3c6c",
+      "archived_sha256": {
+        "tokens.jsonl": "ac13b869a55098e6ec4af974da46932877ccdefec9a9d9f57357009273a7d7bf",
+        "raw-decoded.txt": "2496b28705d2ced1bb2e4b0eb0191c3135468f696f23f11c55e5579a6c85da9e",
+        "raw-output.txt": "2496b28705d2ced1bb2e4b0eb0191c3135468f696f23f11c55e5579a6c85da9e"
+      },
+      "archived_tokens": 30000
+    },
+    {
+      "case": "cancelled",
+      "state": "cancelled",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "54a240192d3c89957a00a0e7da15d925b8825517cf3b7540363cf3e77a62ce08",
+        "raw-decoded.txt": "11b3a6472cd8b1de5c53638031338f6e53cd2b52dff4fc30d595a6653ba3d80e",
+        "raw-output.txt": "11b3a6472cd8b1de5c53638031338f6e53cd2b52dff4fc30d595a6653ba3d80e"
+      },
+      "archived_tokens": 2630
+    },
+    {
+      "case": "error",
+      "state": "error",
+      "sample": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "archived_sha256": {
+        "tokens.jsonl": "54a240192d3c89957a00a0e7da15d925b8825517cf3b7540363cf3e77a62ce08",
+        "raw-decoded.txt": "11b3a6472cd8b1de5c53638031338f6e53cd2b52dff4fc30d595a6653ba3d80e",
+        "raw-output.txt": "11b3a6472cd8b1de5c53638031338f6e53cd2b52dff4fc30d595a6653ba3d80e"
+      },
+      "archived_tokens": 2630
+    },
+    {
+      "case": "interrupted",
+      "state": "interrupted",
+      "archived_tokens": 2
+    }
+  ]
+}

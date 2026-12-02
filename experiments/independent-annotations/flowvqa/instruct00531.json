@@ -1,0 +1,474 @@
+{
+  "sample_id": "flowvqa:test:instruct00531",
+  "image_sha256": "bb508eee2b539c5cd90768c8d607d92dd8534ebe9ec5d5e82eb1363c2efb88e7",
+  "image_size_px": [
+    1568,
+    7276
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        606,
+        25,
+        806,
+        141
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Crush Graham Crackers",
+      "bbox_xyxy_px": [
+        399,
+        368,
+        1013,
+        484
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Choose Base Variation?",
+      "bbox_xyxy_px": [
+        349,
+        710,
+        1063,
+        1425
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Substitute Base",
+      "bbox_xyxy_px": [
+        303,
+        1652,
+        728,
+        1767
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Prepare Mug",
+      "bbox_xyxy_px": [
+        520,
+        1933,
+        871,
+        2048
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Create Base Layer",
+      "bbox_xyxy_px": [
+        451,
+        2276,
+        940,
+        2391
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Beat the Egg",
+      "bbox_xyxy_px": [
+        516,
+        2619,
+        874,
+        2734
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Mix Cream Cheese and Egg",
+      "bbox_xyxy_px": [
+        347,
+        2962,
+        1043,
+        3077
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Add Sour Cream and Mix",
+      "bbox_xyxy_px": [
+        376,
+        3305,
+        1015,
+        3420
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Add Sugar and Vanilla",
+      "bbox_xyxy_px": [
+        409,
+        3647,
+        982,
+        3763
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Assemble Cheesecake",
+      "bbox_xyxy_px": [
+        407,
+        3990,
+        984,
+        4106
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Cook the Cheesecake",
+      "bbox_xyxy_px": [
+        412,
+        4271,
+        978,
+        4387
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Check If Cheesecake Is Done",
+      "bbox_xyxy_px": [
+        270,
+        4614,
+        1121,
+        5465
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Cool and Chill",
+      "bbox_xyxy_px": [
+        501,
+        5692,
+        889,
+        5808
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Choose Toppings?",
+      "bbox_xyxy_px": [
+        406,
+        5972,
+        985,
+        6552
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Add Toppings",
+      "bbox_xyxy_px": [
+        367,
+        6779,
+        735,
+        6894
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "End",
+      "bbox_xyxy_px": [
+        632,
+        7059,
+        801,
+        7175
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        643,
+        366
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        707,
+        710
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        453,
+        1650
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        613,
+        1931
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "C",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        864,
+        1932
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        592,
+        2274
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        2617
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        633,
+        2960
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        3303
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        551,
+        3646
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        553,
+        3988
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        4269
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        663,
+        4644
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        5690
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        713,
+        4389
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        5972
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        499,
+        6777
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        649,
+        7060
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "O",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        802,
+        7073
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        778,
+        366
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "C",
+      "target": "D",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        595,
+        1650
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "E",
+      "target": "F",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        819,
+        2274
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "G",
+      "target": "H",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        758,
+        2960
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "I",
+      "target": "J",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        853,
+        3646
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "J",
+      "target": "K",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        851,
+        3989
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "O",
+      "target": "P",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        603,
+        6777
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used.",
+  "parallel_edges": "The two A to B arrows are visually distinct solid strokes. Six other node pairs carry a solid arrow on the left and a dashed arrow on the right. Distinguish the physical arrows by their tips."
+}

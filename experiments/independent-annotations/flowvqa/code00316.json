@@ -1,0 +1,460 @@
+{
+  "sample_id": "flowvqa:test:code00316",
+  "image_sha256": "2c22381284513eb8db1bb71c440ec2bd0e9c432b7201c9ef74fee210f2d05872",
+  "image_size_px": [
+    1568,
+    5854
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        734,
+        18,
+        877,
+        101
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Input: Accept an array 'arr' as input",
+      "bbox_xyxy_px": [
+        453,
+        220,
+        1158,
+        303
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Set 'n' to the length of 'arr'",
+      "bbox_xyxy_px": [
+        557,
+        422,
+        1055,
+        505
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Create an array 'lis' of size 'n' with all elements initialized to 1",
+      "bbox_xyxy_px": [
+        246,
+        624,
+        1365,
+        707
+      ]
+    },
+    {
+      "id": "E",
+      "label": "For 'i' from 1 to 'n' - 1",
+      "bbox_xyxy_px": [
+        603,
+        826,
+        1009,
+        909
+      ]
+    },
+    {
+      "id": "F",
+      "label": "For 'j' from 0 to 'i' - 1",
+      "bbox_xyxy_px": [
+        464,
+        1028,
+        864,
+        1111
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Is 'arr[i]' > 'arr[j]' AND 'lis[i]' < 'lis[j]' + 1?",
+      "bbox_xyxy_px": [
+        18,
+        1229,
+        824,
+        2036
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Update 'lis[i]' to 'lis[j]' + 1",
+      "bbox_xyxy_px": [
+        354,
+        2199,
+        835,
+        2282
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Continue to the next 'j'",
+      "bbox_xyxy_px": [
+        202,
+        2401,
+        639,
+        2484
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Is 'j' < 'i' - 1?",
+      "bbox_xyxy_px": [
+        502,
+        2603,
+        826,
+        2926
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Is 'i' < 'n' - 1?",
+      "bbox_xyxy_px": [
+        640,
+        3089,
+        971,
+        3420
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Initialize 'maximum' to 0",
+      "bbox_xyxy_px": [
+        575,
+        3538,
+        1037,
+        3621
+      ]
+    },
+    {
+      "id": "M",
+      "label": "For 'i' from 0 to 'n' - 1",
+      "bbox_xyxy_px": [
+        603,
+        3740,
+        1009,
+        3823
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Is 'lis[i]' > 'maximum'?",
+      "bbox_xyxy_px": [
+        381,
+        3942,
+        867,
+        4428
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Update 'maximum' to 'lis[i]'",
+      "bbox_xyxy_px": [
+        551,
+        4592,
+        1056,
+        4675
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Continue to the next 'i'",
+      "bbox_xyxy_px": [
+        407,
+        4794,
+        841,
+        4877
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Is 'i' < 'n' - 1?",
+      "bbox_xyxy_px": [
+        640,
+        4995,
+        971,
+        5326
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Output: Return 'maximum' as the length of the longest increasing subsequence",
+      "bbox_xyxy_px": [
+        77,
+        5489,
+        1534,
+        5572
+      ]
+    },
+    {
+      "id": "S",
+      "label": "End",
+      "bbox_xyxy_px": [
+        745,
+        5691,
+        867,
+        5774
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        807,
+        218
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        420
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        806,
+        622
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        824
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        664,
+        1026
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        422,
+        1228
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        594,
+        2197
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        334,
+        2399
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        507,
+        2399
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        578,
+        2686
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        820,
+        1112
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        745,
+        3147
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "K",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        982,
+        910
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        3536
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        3738
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        625,
+        3941
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        803,
+        4590
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "N",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        535,
+        4792
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        713,
+        4792
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        731,
+        5068
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "Q",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        967,
+        3824
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        807,
+        5487
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        806,
+        5689
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

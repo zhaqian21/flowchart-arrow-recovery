@@ -1,0 +1,386 @@
+{
+  "sample_id": "flowvqa:test:wiki00599",
+  "image_sha256": "de1f065112b8272e619727ad44224332ed890169280598bf9402fae7ff480793",
+  "image_size_px": [
+    1568,
+    5080
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        749,
+        14,
+        859,
+        77
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Identify Alligator Aggression",
+      "bbox_xyxy_px": [
+        604,
+        168,
+        1003,
+        232
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Is the alligator showing aggression?",
+      "bbox_xyxy_px": [
+        526,
+        323,
+        1082,
+        879
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Run away at a 45-degree angle",
+      "bbox_xyxy_px": [
+        380,
+        1004,
+        818,
+        1068
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Is the alligator still pursuing?",
+      "bbox_xyxy_px": [
+        362,
+        1159,
+        837,
+        1634
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Run in a zig-zag motion",
+      "bbox_xyxy_px": [
+        634,
+        1759,
+        974,
+        1822
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Has the alligator clamped down on someone?",
+      "bbox_xyxy_px": [
+        459,
+        1913,
+        1149,
+        2604
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Create lots of movement",
+      "bbox_xyxy_px": [
+        286,
+        2729,
+        646,
+        2792
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Poke the alligator in the eye",
+      "bbox_xyxy_px": [
+        939,
+        2729,
+        1346,
+        2792
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Is the alligator deterred by movement?",
+      "bbox_xyxy_px": [
+        161,
+        2917,
+        770,
+        3527
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Discourage the alligator with movement",
+      "bbox_xyxy_px": [
+        861,
+        3191,
+        1423,
+        3254
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Make loud noises",
+      "bbox_xyxy_px": [
+        650,
+        3652,
+        902,
+        3716
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Has loud noise attracted attention for help?",
+      "bbox_xyxy_px": [
+        439,
+        3841,
+        1113,
+        4515
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Seek help from others",
+      "bbox_xyxy_px": [
+        615,
+        4640,
+        937,
+        4703
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Seek professional medical treatment",
+      "bbox_xyxy_px": [
+        517,
+        4794,
+        1035,
+        4858
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "End",
+      "bbox_xyxy_px": [
+        419,
+        4949,
+        512,
+        5012
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        804,
+        167
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        322
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        600,
+        1003
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        600,
+        1158
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        419,
+        4973
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        804,
+        1758
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        805,
+        1913
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        466,
+        2728
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "G",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1142,
+        2728
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1142,
+        3190
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "H",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        466,
+        2917
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        419,
+        4964
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        3651
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        671,
+        3945
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        4639
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "M",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        846,
+        3717
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        4793
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "O",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        513,
+        4969
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "C",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        513,
+        4978
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

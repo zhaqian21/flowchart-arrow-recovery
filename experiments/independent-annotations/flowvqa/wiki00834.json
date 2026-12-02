@@ -1,0 +1,511 @@
+{
+  "sample_id": "flowvqa:test:wiki00834",
+  "image_sha256": "acdca485a8084cb535445f77809085c0198cb53984873852b4a10890facbfdcb",
+  "image_size_px": [
+    1568,
+    8208
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start Acquiring Materials",
+      "bbox_xyxy_px": [
+        412,
+        27,
+        1139,
+        152
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Visit local hardware or home improvement store",
+      "bbox_xyxy_px": [
+        116,
+        330,
+        1435,
+        455
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Purchase required items",
+      "bbox_xyxy_px": [
+        389,
+        633,
+        1162,
+        757
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Use tin snips to cut hardware cloth circle",
+      "bbox_xyxy_px": [
+        210,
+        935,
+        1341,
+        1060
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Ensure circle is 1 inch larger than stovepipe",
+      "bbox_xyxy_px": [
+        135,
+        1238,
+        1416,
+        1363
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Cut small hole in hardware cloth",
+      "bbox_xyxy_px": [
+        322,
+        1541,
+        1229,
+        1666
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Hole matches mounting pole diameter",
+      "bbox_xyxy_px": [
+        207,
+        1844,
+        1344,
+        1969
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Bend edges of hardware cloth down",
+      "bbox_xyxy_px": [
+        281,
+        2147,
+        1270,
+        2272
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Fit hardware cloth inside stovepipe",
+      "bbox_xyxy_px": [
+        287,
+        2450,
+        1264,
+        2574
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Is the fit tight?",
+      "bbox_xyxy_px": [
+        493,
+        2819,
+        1058,
+        3383
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Cut three tabs at top of stovepipe",
+      "bbox_xyxy_px": [
+        303,
+        3628,
+        1248,
+        3753
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Bend tabs inward to secure hardware cloth",
+      "bbox_xyxy_px": [
+        187,
+        3931,
+        1364,
+        4056
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Bolt hanger straps around pole center",
+      "bbox_xyxy_px": [
+        254,
+        4234,
+        1297,
+        4359
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Position straps no more than a foot from top of pole",
+      "bbox_xyxy_px": [
+        26,
+        4537,
+        1525,
+        4662
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Top of baffle at least four feet off ground",
+      "bbox_xyxy_px": [
+        205,
+        4840,
+        1346,
+        4964
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Bend edges of straps outward",
+      "bbox_xyxy_px": [
+        362,
+        5142,
+        1189,
+        5267
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Apply duct tape or hose clamp under straps",
+      "bbox_xyxy_px": [
+        180,
+        5445,
+        1371,
+        5570
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Ensure straps held firmly",
+      "bbox_xyxy_px": [
+        423,
+        5748,
+        1128,
+        5873
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Slip stovepipe over pole onto hanger clips",
+      "bbox_xyxy_px": [
+        203,
+        6051,
+        1348,
+        6176
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Does baffle wobble?",
+      "bbox_xyxy_px": [
+        425,
+        6421,
+        1126,
+        7121
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Mount nesting box on pole",
+      "bbox_xyxy_px": [
+        405,
+        7366,
+        1146,
+        7490
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Bottom of box 3-4 inches from baffle top",
+      "bbox_xyxy_px": [
+        172,
+        7668,
+        1379,
+        7793
+      ]
+    },
+    {
+      "id": "W",
+      "label": "End Baffle System Complete",
+      "bbox_xyxy_px": [
+        364,
+        7971,
+        1187,
+        8096
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        328
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        631
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        933
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        1236
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        1539
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        1842
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        2145
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        2448
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        746,
+        2846
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        3626
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        794,
+        2576
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        3929
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        4232
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        4535
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        4838
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        5140
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        5443
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        5746
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        6049
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        743,
+        6450
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        7364
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "T",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        795,
+        6178
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        7666
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        7969
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

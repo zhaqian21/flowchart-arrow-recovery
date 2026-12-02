@@ -1,0 +1,594 @@
+{
+  "sample_id": "flowvqa:test:wiki00974",
+  "image_sha256": "401053cd29ce28f3af1155f74e3bdcdec2b7700d1e86d81c23baa3ab8cc8007e",
+  "image_size_px": [
+    1568,
+    3092
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        606,
+        11,
+        692,
+        61
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Check Application Deadline",
+      "bbox_xyxy_px": [
+        495,
+        132,
+        803,
+        182
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Application Deadline Passed?",
+      "bbox_xyxy_px": [
+        463,
+        254,
+        835,
+        627
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Research Company's Hiring Process Information",
+      "bbox_xyxy_px": [
+        210,
+        725,
+        723,
+        775
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "End",
+      "bbox_xyxy_px": [
+        795,
+        725,
+        869,
+        775
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Employment Process Info Provided?",
+      "bbox_xyxy_px": [
+        247,
+        847,
+        686,
+        1286
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Note Anticipated Time Frame",
+      "bbox_xyxy_px": [
+        90,
+        1385,
+        419,
+        1434
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Contact Company for Time Frame",
+      "bbox_xyxy_px": [
+        491,
+        1385,
+        866,
+        1434
+      ]
+    },
+    {
+      "id": "H",
+      "label": "End",
+      "bbox_xyxy_px": [
+        224,
+        1506,
+        285,
+        1556
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Call Company for Hiring Process Timeline",
+      "bbox_xyxy_px": [
+        452,
+        1506,
+        905,
+        1556
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Interviewing Process Started?",
+      "bbox_xyxy_px": [
+        490,
+        1628,
+        867,
+        2005
+      ]
+    },
+    {
+      "id": "K",
+      "label": "End",
+      "bbox_xyxy_px": [
+        511,
+        2104,
+        584,
+        2154
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Confirm Receipt of Resume",
+      "bbox_xyxy_px": [
+        656,
+        2104,
+        962,
+        2154
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Was Resume Received?",
+      "bbox_xyxy_px": [
+        655,
+        2226,
+        963,
+        2534
+      ]
+    },
+    {
+      "id": "N",
+      "label": "End",
+      "bbox_xyxy_px": [
+        202,
+        2632,
+        276,
+        2682
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Offer to Send Resume Again",
+      "bbox_xyxy_px": [
+        653,
+        2632,
+        966,
+        2682
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Leverage Insider Information",
+      "bbox_xyxy_px": [
+        1190,
+        2632,
+        1514,
+        2682
+      ]
+    },
+    {
+      "id": "Y",
+      "label": "Write Appreciation Letter Upon Rejection",
+      "bbox_xyxy_px": [
+        11,
+        2754,
+        467,
+        2804
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Send Inquiry Email",
+      "bbox_xyxy_px": [
+        539,
+        2754,
+        756,
+        2804
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Send Inquiry Letter",
+      "bbox_xyxy_px": [
+        859,
+        2754,
+        1083,
+        2804
+      ]
+    },
+    {
+      "id": "W",
+      "label": "Acquire Information from Contact",
+      "bbox_xyxy_px": [
+        1164,
+        2754,
+        1540,
+        2804
+      ]
+    },
+    {
+      "id": "Z1",
+      "label": "Send Letter & Await Feedback",
+      "bbox_xyxy_px": [
+        70,
+        2876,
+        408,
+        2926
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Await Email Response",
+      "bbox_xyxy_px": [
+        523,
+        2876,
+        772,
+        2926
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Await Letter Response",
+      "bbox_xyxy_px": [
+        843,
+        2876,
+        1099,
+        2926
+      ]
+    },
+    {
+      "id": "X",
+      "label": "End",
+      "bbox_xyxy_px": [
+        1321,
+        2876,
+        1383,
+        2926
+      ]
+    },
+    {
+      "id": "Z2",
+      "label": "End",
+      "bbox_xyxy_px": [
+        208,
+        2997,
+        270,
+        3047
+      ]
+    },
+    {
+      "id": "R",
+      "label": "End",
+      "bbox_xyxy_px": [
+        617,
+        2997,
+        678,
+        3047
+      ]
+    },
+    {
+      "id": "U",
+      "label": "End",
+      "bbox_xyxy_px": [
+        940,
+        2997,
+        1002,
+        3047
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        649,
+        131
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        650,
+        253
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        467,
+        724
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "C",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        832,
+        724
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        467,
+        846
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        255,
+        1384
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "E",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        678,
+        1384
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "F",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        255,
+        1505
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "G",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        678,
+        1505
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        679,
+        1627
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        548,
+        2103
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "J",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        809,
+        2103
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        810,
+        2225
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        239,
+        2631
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        809,
+        2631
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        648,
+        2753
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        648,
+        2875
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        648,
+        2996
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "O",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        971,
+        2753
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        971,
+        2875
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        971,
+        2996
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "M",
+      "target": "V",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        1352,
+        2631
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1352,
+        2753
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "W",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1352,
+        2875
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "N",
+      "target": "Y",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        239,
+        2753
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "Y",
+      "target": "Z1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        239,
+        2875
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "Z1",
+      "target": "Z2",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        239,
+        2996
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

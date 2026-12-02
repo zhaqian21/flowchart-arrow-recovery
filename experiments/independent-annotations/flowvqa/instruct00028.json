@@ -1,0 +1,606 @@
+{
+  "sample_id": "flowvqa:test:instruct00028",
+  "image_sha256": "83588edc74a702a942b54ecd7eaf7634b95fe8b82f6ffbed3a56e7589e7239a6",
+  "image_size_px": [
+    1568,
+    11230
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        665,
+        25,
+        869,
+        144
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Gather Materials",
+      "bbox_xyxy_px": [
+        496,
+        312,
+        1039,
+        431
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Prepare the Shirt",
+      "bbox_xyxy_px": [
+        530,
+        600,
+        1005,
+        718
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Is it difficult to tighten the zip ties by hand?",
+      "bbox_xyxy_px": [
+        136,
+        886,
+        1398,
+        2149
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Use pliers to tighten the zip ties",
+      "bbox_xyxy_px": [
+        630,
+        2381,
+        1481,
+        2499
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Rinse and wring out shirt",
+      "bbox_xyxy_px": [
+        433,
+        2668,
+        1102,
+        2786
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Dye the Shirt",
+      "bbox_xyxy_px": [
+        579,
+        2955,
+        955,
+        3073
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Wrap shirt in plastic cover",
+      "bbox_xyxy_px": [
+        417,
+        3242,
+        1118,
+        3360
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Let shirt set for 6-8 hours",
+      "bbox_xyxy_px": [
+        425,
+        3529,
+        1110,
+        3647
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Wash Out the Dye",
+      "bbox_xyxy_px": [
+        522,
+        3816,
+        1013,
+        3934
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Shirt with excess dye removed",
+      "bbox_xyxy_px": [
+        325,
+        4103,
+        1209,
+        4221
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Cut off zip ties",
+      "bbox_xyxy_px": [
+        556,
+        4390,
+        978,
+        4508
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Wash and Dry the Shirt",
+      "bbox_xyxy_px": [
+        460,
+        4677,
+        1075,
+        4795
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Clean, dry tie-dyed shirt",
+      "bbox_xyxy_px": [
+        399,
+        4964,
+        1136,
+        5083
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Create and Apply the Star Stencil",
+      "bbox_xyxy_px": [
+        330,
+        5251,
+        1204,
+        5370
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Cut out the star",
+      "bbox_xyxy_px": [
+        544,
+        5538,
+        991,
+        5657
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Iron the stencil onto the shirt",
+      "bbox_xyxy_px": [
+        376,
+        5825,
+        1159,
+        5944
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Paint the Star",
+      "bbox_xyxy_px": [
+        571,
+        6112,
+        964,
+        6231
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Do you want a distressed look for the star?",
+      "bbox_xyxy_px": [
+        157,
+        6399,
+        1378,
+        7620
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Use fabric spray paint",
+      "bbox_xyxy_px": [
+        62,
+        7852,
+        656,
+        7971
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Use Tulip Soft Fabric Paint",
+      "bbox_xyxy_px": [
+        825,
+        7852,
+        1526,
+        7971
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Use hair dryer to speed drying",
+      "bbox_xyxy_px": [
+        368,
+        8139,
+        1167,
+        8258
+      ]
+    },
+    {
+      "id": "W",
+      "label": "Peel off the stencil",
+      "bbox_xyxy_px": [
+        505,
+        8426,
+        1029,
+        8545
+      ]
+    },
+    {
+      "id": "X",
+      "label": "Finished Captain America tie-dye shirt with star design",
+      "bbox_xyxy_px": [
+        25,
+        8713,
+        1510,
+        8832
+      ]
+    },
+    {
+      "id": "Y",
+      "label": "Do you want to apply this technique to other items?",
+      "bbox_xyxy_px": [
+        42,
+        9000,
+        1493,
+        10451
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "Repeat with other items",
+      "bbox_xyxy_px": [
+        680,
+        10683,
+        1332,
+        10802
+      ]
+    },
+    {
+      "id": "AA",
+      "label": "End",
+      "bbox_xyxy_px": [
+        680,
+        10970,
+        854,
+        11089
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        769,
+        310
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        598
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        768,
+        886
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1056,
+        2379
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        628,
+        2667
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        907,
+        2666
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        2953
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        3240
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        3527
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        3814
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        769,
+        4101
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        4388
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        4675
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        769,
+        4962
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        5249
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        5536
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        5823
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        6110
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        768,
+        6398
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        359,
+        7850
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "S",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1175,
+        7850
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "T",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        580,
+        8138
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        954,
+        8138
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        767,
+        8424
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "W",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        769,
+        8711
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "X",
+      "target": "Y",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        768,
+        8999
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "Y",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1006,
+        10681
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e28",
+      "source": "Y",
+      "target": "AA",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        681,
+        10978
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e29",
+      "source": "Z",
+      "target": "AA",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        854,
+        10978
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

@@ -1,0 +1,590 @@
+{
+  "sample_id": "flowvqa:test:wiki00442",
+  "image_sha256": "67a2a3ae796bca5a09a14d15dae165f517bd3273300c844bf83fa798e9c014d5",
+  "image_size_px": [
+    1568,
+    3284
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        234,
+        7,
+        294,
+        42
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Flashlight, Screwdriver, Spray Bottle, Ohm Meter, Service Manual",
+      "bbox_xyxy_px": [
+        7,
+        92,
+        521,
+        127
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Visual Inspection",
+      "bbox_xyxy_px": [
+        195,
+        178,
+        334,
+        212
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Visible Damage?",
+      "bbox_xyxy_px": [
+        181,
+        263,
+        348,
+        430
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Check for High Heat Damage",
+      "bbox_xyxy_px": [
+        226,
+        499,
+        451,
+        534
+      ]
+    },
+    {
+      "id": "F",
+      "label": "High Heat Damage?",
+      "bbox_xyxy_px": [
+        243,
+        584,
+        434,
+        775
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Check for Corrosion",
+      "bbox_xyxy_px": [
+        316,
+        844,
+        476,
+        879
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Corrosion?",
+      "bbox_xyxy_px": [
+        334,
+        929,
+        458,
+        1054
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Test for Electrical Leaks",
+      "bbox_xyxy_px": [
+        385,
+        1123,
+        577,
+        1158
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Arc from Wire to Screwdriver?",
+      "bbox_xyxy_px": [
+        346,
+        1208,
+        616,
+        1478
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Spray Test for Arcing",
+      "bbox_xyxy_px": [
+        474,
+        1547,
+        640,
+        1582
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Arcing When Sprayed?",
+      "bbox_xyxy_px": [
+        452,
+        1651,
+        662,
+        1862
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Turn off Engine and Inspect Boot",
+      "bbox_xyxy_px": [
+        511,
+        1931,
+        765,
+        1966
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Carbon Tracking Present?",
+      "bbox_xyxy_px": [
+        522,
+        2035,
+        754,
+        2267
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Measure Resistance",
+      "bbox_xyxy_px": [
+        402,
+        2336,
+        560,
+        2371
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Resistance Within Range?",
+      "bbox_xyxy_px": [
+        364,
+        2421,
+        598,
+        2655
+      ]
+    },
+    {
+      "id": "E1",
+      "label": "Defective Wire Indication",
+      "bbox_xyxy_px": [
+        108,
+        2724,
+        332,
+        2759
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Check Wire Positioning",
+      "bbox_xyxy_px": [
+        1066,
+        2724,
+        1249,
+        2759
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Wires Properly Positioned?",
+      "bbox_xyxy_px": [
+        1037,
+        2810,
+        1278,
+        3051
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Defective Wire and Plug Indication",
+      "bbox_xyxy_px": [
+        507,
+        3121,
+        799,
+        3156
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Wires are in Good Condition",
+      "bbox_xyxy_px": [
+        850,
+        3121,
+        1093,
+        3156
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Potential for Energy Drain or Misplacement Issues",
+      "bbox_xyxy_px": [
+        1144,
+        3121,
+        1544,
+        3156
+      ]
+    },
+    {
+      "id": "V",
+      "label": "End",
+      "bbox_xyxy_px": [
+        787,
+        3206,
+        838,
+        3241
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        265,
+        91
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        265,
+        177
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        265,
+        262
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        157,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        338,
+        498
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        339,
+        583
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        192,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        396,
+        843
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        397,
+        928
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "H",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        224,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        481,
+        1122
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        481,
+        1207
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "J",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        264,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        557,
+        1546
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        558,
+        1650
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        639,
+        1930
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "L",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        459,
+        2335
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        638,
+        2034
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        653,
+        3120
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "O",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        515,
+        2335
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "N",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        481,
+        2420
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1158,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "Q",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        316,
+        2723
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1158,
+        2809
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        972,
+        3120
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "S",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1344,
+        3120
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "E1",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        786,
+        3221
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e28",
+      "source": "P",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        786,
+        3217
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e29",
+      "source": "T",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        839,
+        3217
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e30",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        839,
+        3221
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [
+    {
+      "edge_ids": [
+        "e19",
+        "e22"
+      ],
+      "point_px": [
+        654,
+        2577
+      ],
+      "reading": "O to P runs down the vertical stroke; Q to R follows the sloping stroke to the right. Both solid shafts continue through the intersection.",
+      "determinate": true
+    }
+  ],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

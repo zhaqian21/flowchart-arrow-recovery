@@ -1,0 +1,460 @@
+{
+  "sample_id": "flowvqa:test:wiki01201",
+  "image_sha256": "acfbccbdf3340c0420451ec604aa67c122aa9cfbecc02b1a982afced39b740bf",
+  "image_size_px": [
+    1568,
+    6972
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        334,
+        15,
+        453,
+        84
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Assess Exemplary Behavior",
+      "bbox_xyxy_px": [
+        186,
+        183,
+        601,
+        252
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Individual demonstrated exemplary behavior?",
+      "bbox_xyxy_px": [
+        15,
+        351,
+        772,
+        1108
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Check for Additional Crimes",
+      "bbox_xyxy_px": [
+        420,
+        1245,
+        853,
+        1314
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Individual charged/convicted of additional crimes?",
+      "bbox_xyxy_px": [
+        220,
+        1413,
+        1052,
+        2245
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Determine Time Since Discharge",
+      "bbox_xyxy_px": [
+        596,
+        2381,
+        1093,
+        2450
+      ]
+    },
+    {
+      "id": "G",
+      "label": "At least ten years since discharge?",
+      "bbox_xyxy_px": [
+        547,
+        2586,
+        1142,
+        3182
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "End",
+      "bbox_xyxy_px": [
+        336,
+        3318,
+        438,
+        3387
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Consideration for Certificate of Rehabilitation",
+      "bbox_xyxy_px": [
+        537,
+        3318,
+        1234,
+        3387
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Eligible for Certificate of Rehabilitation within 3-5 years?",
+      "bbox_xyxy_px": [
+        423,
+        3523,
+        1348,
+        4449
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Record eligibility for Certificate of Rehabilitation",
+      "bbox_xyxy_px": [
+        514,
+        4586,
+        1257,
+        4655
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Assess Additional Contributions to Society",
+      "bbox_xyxy_px": [
+        569,
+        4754,
+        1202,
+        4823
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Exemplary character through contributions?",
+      "bbox_xyxy_px": [
+        146,
+        4922,
+        878,
+        5654
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Calculate Average Time From Discharge Until Pardon",
+      "bbox_xyxy_px": [
+        77,
+        5790,
+        866,
+        5859
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Provide feedback to improve chances",
+      "bbox_xyxy_px": [
+        965,
+        5790,
+        1536,
+        5859
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Meet all criteria and stand out?",
+      "bbox_xyxy_px": [
+        195,
+        5958,
+        747,
+        6510
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Grant Pardon",
+      "bbox_xyxy_px": [
+        133,
+        6646,
+        400,
+        6715
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Pardon not granted",
+      "bbox_xyxy_px": [
+        499,
+        6646,
+        853,
+        6715
+      ]
+    },
+    {
+      "id": "R",
+      "label": "End",
+      "bbox_xyxy_px": [
+        420,
+        6814,
+        522,
+        6883
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        393,
+        182
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        394,
+        350
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        636,
+        1243
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "C",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        336,
+        3335
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        637,
+        1412
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        377,
+        3318
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        845,
+        2380
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        845,
+        2585
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        886,
+        3317
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "G",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        438,
+        3329
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        863,
+        3543
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        885,
+        4584
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "I",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        896,
+        3389
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        886,
+        4753
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        513,
+        4921
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        471,
+        5788
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "L",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1123,
+        5789
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "N",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1058,
+        4824
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        472,
+        5957
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        268,
+        6644
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "O",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        677,
+        6645
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "P",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        420,
+        6827
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        523,
+        6828
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

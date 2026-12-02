@@ -1,0 +1,164 @@
+{
+  "sample_id": "flowvqa:test:code00002",
+  "image_sha256": "8b77d02a080ad783229f8540fdf2fe0ec2992aebc5614c43f84c436569f5be00",
+  "image_size_px": [
+    1568,
+    1908
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        703,
+        18,
+        848,
+        102
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Access the `MODES` dictionary and the `mode` attribute from the `self` object.",
+      "bbox_xyxy_px": [
+        17,
+        221,
+        1534,
+        305
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Set up a loop to iterate over each item in the `MODES` dictionary",
+      "bbox_xyxy_px": [
+        179,
+        424,
+        1372,
+        508
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Compare the `id` with `self.mode`",
+      "bbox_xyxy_px": [
+        162,
+        672,
+        907,
+        1418
+      ]
+    },
+    {
+      "id": "G",
+      "label": "End",
+      "bbox_xyxy_px": [
+        1027,
+        1003,
+        1149,
+        1087
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Return the `name` corresponding to the `id`.",
+      "bbox_xyxy_px": [
+        84,
+        1582,
+        985,
+        1666
+      ]
+    },
+    {
+      "id": "F",
+      "label": "End",
+      "bbox_xyxy_px": [
+        473,
+        1785,
+        596,
+        1869
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        219
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        422
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        510,
+        695
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        536,
+        1580
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        535,
+        1783
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "D",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        510
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "C",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1088,
+        1001
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

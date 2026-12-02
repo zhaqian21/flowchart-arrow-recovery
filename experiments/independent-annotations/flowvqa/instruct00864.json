@@ -1,0 +1,459 @@
+{
+  "sample_id": "flowvqa:test:instruct00864",
+  "image_sha256": "1a38b1b496178c25d7c000475b1dffd04ffa509d0961246b2b665565cc4c3307",
+  "image_size_px": [
+    1568,
+    4342
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        741,
+        15,
+        861,
+        85
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Acquire Necessary Components",
+      "bbox_xyxy_px": [
+        558,
+        185,
+        1045,
+        255
+      ]
+    },
+    {
+      "id": "I1",
+      "label": "Order a laser pointer",
+      "bbox_xyxy_px": [
+        291,
+        355,
+        675,
+        425
+      ]
+    },
+    {
+      "id": "I2",
+      "label": "Locate an old set of broken helping hands",
+      "bbox_xyxy_px": [
+        775,
+        355,
+        1464,
+        425
+      ]
+    },
+    {
+      "id": "C1",
+      "label": "Is the laser pointer too big and bright?",
+      "bbox_xyxy_px": [
+        471,
+        525,
+        1131,
+        1185
+      ]
+    },
+    {
+      "id": "D1",
+      "label": "Cut the housing of the laser pointer",
+      "bbox_xyxy_px": [
+        351,
+        1323,
+        904,
+        1393
+      ]
+    },
+    {
+      "id": "E1",
+      "label": "Mend it with epoxy",
+      "bbox_xyxy_px": [
+        472,
+        1493,
+        783,
+        1563
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "Reconnect it with a resistor",
+      "bbox_xyxy_px": [
+        410,
+        1663,
+        845,
+        1733
+      ]
+    },
+    {
+      "id": "H1",
+      "label": "Proceed with the current state of the laser pointer",
+      "bbox_xyxy_px": [
+        413,
+        1833,
+        1189,
+        1903
+      ]
+    },
+    {
+      "id": "J1",
+      "label": "Attach Laser to Helping Hands",
+      "bbox_xyxy_px": [
+        565,
+        2003,
+        1038,
+        2073
+      ]
+    },
+    {
+      "id": "K1",
+      "label": "Connect the end of the helping hands to the clip on the laser pen",
+      "bbox_xyxy_px": [
+        306,
+        2173,
+        1296,
+        2243
+      ]
+    },
+    {
+      "id": "L1",
+      "label": "Use a tie strap slightly loose to depress the switch by turning it",
+      "bbox_xyxy_px": [
+        322,
+        2343,
+        1280,
+        2413
+      ]
+    },
+    {
+      "id": "M1",
+      "label": "Secure the switching strap with additional tight tie straps",
+      "bbox_xyxy_px": [
+        363,
+        2513,
+        1239,
+        2583
+      ]
+    },
+    {
+      "id": "N1",
+      "label": "Calibrate Laser",
+      "bbox_xyxy_px": [
+        675,
+        2683,
+        928,
+        2753
+      ]
+    },
+    {
+      "id": "O1",
+      "label": "Aim the laser pointer at the precise point where the drill bit will descend",
+      "bbox_xyxy_px": [
+        246,
+        2853,
+        1356,
+        2923
+      ]
+    },
+    {
+      "id": "P1",
+      "label": "Is the laser pointer accurately calibrated?",
+      "bbox_xyxy_px": [
+        82,
+        3022,
+        793,
+        3734
+      ]
+    },
+    {
+      "id": "Q1",
+      "label": "Laser-assisted drill press is ready for operation",
+      "bbox_xyxy_px": [
+        15,
+        3871,
+        777,
+        3941
+      ]
+    },
+    {
+      "id": "R1",
+      "label": "Adjust the laser pointer and recalibrate",
+      "bbox_xyxy_px": [
+        877,
+        3871,
+        1536,
+        3941
+      ]
+    },
+    {
+      "id": "S1",
+      "label": "Enhanced Drill Press for Circuit Board Drilling",
+      "bbox_xyxy_px": [
+        26,
+        4041,
+        766,
+        4111
+      ]
+    },
+    {
+      "id": "T",
+      "label": "End",
+      "bbox_xyxy_px": [
+        345,
+        4211,
+        447,
+        4281
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        183
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "I1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        484,
+        353
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "B",
+      "target": "I2",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1121,
+        353
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "I1",
+      "target": "C1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        650,
+        675
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "I2",
+      "target": "C1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        954,
+        675
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "C1",
+      "target": "D1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        627,
+        1321
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "D1",
+      "target": "E1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        628,
+        1491
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "E1",
+      "target": "F1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        628,
+        1661
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "F1",
+      "target": "H1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        717,
+        1832
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "C1",
+      "target": "H1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        885,
+        1832
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "H1",
+      "target": "J1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2001
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "J1",
+      "target": "K1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2171
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "K1",
+      "target": "L1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2341
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "L1",
+      "target": "M1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2511
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M1",
+      "target": "N1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2681
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N1",
+      "target": "O1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        801,
+        2851
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O1",
+      "target": "P1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        438,
+        3021
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P1",
+      "target": "Q1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        397,
+        3869
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "P1",
+      "target": "R1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1074,
+        3870
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "R1",
+      "target": "O1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        990,
+        2925
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "Q1",
+      "target": "S1",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        397,
+        4039
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "S1",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        396,
+        4209
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

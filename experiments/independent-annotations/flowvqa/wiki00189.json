@@ -1,0 +1,543 @@
+{
+  "sample_id": "flowvqa:test:wiki00189",
+  "image_sha256": "e5f2112aa8179715a66f3f456661325b0aabde51cc2b903efc62122d83ccdfc2",
+  "image_size_px": [
+    1568,
+    3798
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        718,
+        11,
+        808,
+        64
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Lift the left thigh",
+      "bbox_xyxy_px": [
+        655,
+        139,
+        871,
+        191
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Lift up your left thigh",
+      "bbox_xyxy_px": [
+        632,
+        295,
+        894,
+        347
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Is the stretch comfortable?",
+      "bbox_xyxy_px": [
+        577,
+        423,
+        949,
+        794
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Stabilize your body",
+      "bbox_xyxy_px": [
+        858,
+        898,
+        1092,
+        950
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Position the left arm",
+      "bbox_xyxy_px": [
+        850,
+        1025,
+        1100,
+        1078
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Bring left arm around and under the knee",
+      "bbox_xyxy_px": [
+        734,
+        1181,
+        1216,
+        1234
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Reach towards your back with left arm",
+      "bbox_xyxy_px": [
+        750,
+        1309,
+        1200,
+        1362
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Position the right arm",
+      "bbox_xyxy_px": [
+        843,
+        1437,
+        1106,
+        1489
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Put right arm behind your back",
+      "bbox_xyxy_px": [
+        792,
+        1593,
+        1158,
+        1645
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Can you grasp hands?",
+      "bbox_xyxy_px": [
+        821,
+        1721,
+        1129,
+        2028
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Use a towel",
+      "bbox_xyxy_px": [
+        1076,
+        2132,
+        1229,
+        2184
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Hold the towel in left hand",
+      "bbox_xyxy_px": [
+        992,
+        2288,
+        1314,
+        2340
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Grab the towel with right hand",
+      "bbox_xyxy_px": [
+        970,
+        2415,
+        1335,
+        2468
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Lift the left foot",
+      "bbox_xyxy_px": [
+        1050,
+        2543,
+        1255,
+        2595
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Lift the left foot into the air",
+      "bbox_xyxy_px": [
+        985,
+        2699,
+        1321,
+        2752
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Point the toe",
+      "bbox_xyxy_px": [
+        1069,
+        2827,
+        1236,
+        2879
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Point toe outward",
+      "bbox_xyxy_px": [
+        1042,
+        2983,
+        1263,
+        3035
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Is the leg fully extended?",
+      "bbox_xyxy_px": [
+        977,
+        3111,
+        1328,
+        3462
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Reduce the stretch or exit",
+      "bbox_xyxy_px": [
+        11,
+        3566,
+        357,
+        3618
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Keep hands tightly clasped",
+      "bbox_xyxy_px": [
+        432,
+        3566,
+        784,
+        3618
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Hold the pose",
+      "bbox_xyxy_px": [
+        859,
+        3566,
+        1069,
+        3618
+      ]
+    },
+    {
+      "id": "W",
+      "label": "Continue working on flexibility",
+      "bbox_xyxy_px": [
+        1143,
+        3566,
+        1540,
+        3618
+      ]
+    },
+    {
+      "id": "X",
+      "label": "End",
+      "bbox_xyxy_px": [
+        747,
+        3693,
+        824,
+        3746
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        763,
+        138
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        763,
+        294
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        764,
+        422
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        897
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        185,
+        3565
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        1024
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        1180
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        1308
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        1436
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        975,
+        1592
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        976,
+        1720
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        609,
+        3565
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1152,
+        2131
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1152,
+        2287
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        2414
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        2542
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        2698
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        2826
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        2982
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1153,
+        3110
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        965,
+        3565
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "U",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1343,
+        3565
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "F",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        747,
+        3716
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "M",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        747,
+        3707
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "V",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        825,
+        3708
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "W",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        825,
+        3716
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

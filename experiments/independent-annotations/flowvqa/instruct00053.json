@@ -1,0 +1,522 @@
+{
+  "sample_id": "flowvqa:test:instruct00053",
+  "image_sha256": "739386378dc1aba214b486a9e53ef497dc8a60d961b2959515e859176717f568",
+  "image_size_px": [
+    1568,
+    8052
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        591,
+        26,
+        800,
+        147
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Gather Materials",
+      "bbox_xyxy_px": [
+        418,
+        320,
+        973,
+        441
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Measure and mark 8-inch piece on PVC pipe",
+      "bbox_xyxy_px": [
+        115,
+        614,
+        1276,
+        735
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Cut the 8-inch PVC piece",
+      "bbox_xyxy_px": [
+        353,
+        907,
+        1038,
+        1029
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Holes in the cap?",
+      "bbox_xyxy_px": [
+        394,
+        1201,
+        997,
+        1804
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Create holes in cap",
+      "bbox_xyxy_px": [
+        641,
+        2041,
+        1183,
+        2162
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Glue test cap on caulk gun",
+      "bbox_xyxy_px": [
+        332,
+        2335,
+        1059,
+        2456
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Trim test cap",
+      "bbox_xyxy_px": [
+        501,
+        2629,
+        889,
+        2750
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Apply glue to caulk gun piston",
+      "bbox_xyxy_px": [
+        287,
+        2923,
+        1104,
+        3044
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Attach test cap to piston",
+      "bbox_xyxy_px": [
+        354,
+        3216,
+        1037,
+        3337
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Allow glue to dry",
+      "bbox_xyxy_px": [
+        453,
+        3510,
+        938,
+        3631
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Caps and pipe fit?",
+      "bbox_xyxy_px": [
+        384,
+        3804,
+        1007,
+        4427
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Trim caps or pipe",
+      "bbox_xyxy_px": [
+        653,
+        4665,
+        1145,
+        4786
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Roll clay into rope",
+      "bbox_xyxy_px": [
+        437,
+        4959,
+        954,
+        5080
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Insert clay rope into PVC cylinder",
+      "bbox_xyxy_px": [
+        245,
+        5253,
+        1146,
+        5374
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Load cylinder onto caulk gun",
+      "bbox_xyxy_px": [
+        304,
+        5546,
+        1087,
+        5667
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Extrude clay through die head",
+      "bbox_xyxy_px": [
+        287,
+        5840,
+        1104,
+        5961
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Extruded clay shapes",
+      "bbox_xyxy_px": [
+        362,
+        6134,
+        1029,
+        6255
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Clean PVC pipe",
+      "bbox_xyxy_px": [
+        476,
+        6428,
+        915,
+        6549
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Use again soon?",
+      "bbox_xyxy_px": [
+        412,
+        6721,
+        979,
+        7289
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Store in dry place",
+      "bbox_xyxy_px": [
+        26,
+        7526,
+        529,
+        7647
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Submerge in water for storage",
+      "bbox_xyxy_px": [
+        702,
+        7526,
+        1525,
+        7647
+      ]
+    },
+    {
+      "id": "W",
+      "label": "End",
+      "bbox_xyxy_px": [
+        607,
+        7820,
+        784,
+        7941
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        697,
+        318
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        613
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        906
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        697,
+        1200
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        593,
+        2333
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        912,
+        2039
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        798,
+        2333
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "F",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        2628
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        2921
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        3215
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        3509
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        697,
+        3803
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        601,
+        4957
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "L",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        899,
+        4663
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "N",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        790,
+        4957
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        5251
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        5545
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        696,
+        5839
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        697,
+        6132
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        695,
+        6427
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        697,
+        6720
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        278,
+        7525
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "T",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1113,
+        7525
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "U",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        605,
+        7849
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        785,
+        7849
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}
