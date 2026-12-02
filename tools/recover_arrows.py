@@ -106,9 +106,11 @@ def add_arrow(root, used_ids, points, color, width, dash, pitch, source, target)
 
 def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized", tile_size=1024,
             node_check=False, port_dedup=False, stroke_dedup=False, endpoint_recheck=False,
-            endpoint_search=False):
+            endpoint_search=False, orientation="template"):
     if extraction not in {"resized", "native"}:
         raise ValueError("extraction must be resized or native")
+    if orientation not in {"template", "learned", "hybrid"}:
+        raise ValueError("orientation must be template, learned, or hybrid")
     if stroke_dedup and (extraction != "native" or port_dedup or node_check):
         raise ValueError("stroke_dedup requires native extraction and unchanged node/port guards")
     if endpoint_recheck and not stroke_dedup:
@@ -118,6 +120,10 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     original = svg.read_bytes()
     root = ET.fromstring(original)
     inputs = load_inputs(png, svg)
+    native_rgb = None
+    if orientation != "template":
+        from recovery_arrowhead_net import load_native_rgb
+        native_rgb = load_native_rgb(png)
     node_evidence = verify_nodes(png, inputs) if node_check else []
     stages = {}
     dashes = extract_native(png, inputs, stages, tile_size) if extraction == "native" else None
@@ -146,7 +152,7 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
     shafts = list(inputs.predicted_shafts)
     duplicates = 0
     for route in routes:
-        arrow = orient_route(route, inputs)
+        arrow = orient_route(route, inputs, orientation=orientation, native_rgb=native_rgb)
         if arrow is None:
             if geometry is not None:
                 geometry["route_decisions"].append("orientation")
@@ -221,8 +227,8 @@ def recover(png, svg, *, method="v2", trace_geometry=False, extraction="resized"
                   rejected_duplicate=duplicates, deferred_duplicates=deferred,
                   deferred_endpoints=deferred_endpoints, added=len(additions))
     report = dict(input_sha256=digest(png.read_bytes()), prediction_sha256=digest(original),
-                  method=method, extraction=extraction, stages=stages, candidate_count=len(routes),
-                  skipped_duplicates=duplicates, added=additions)
+                  method=method, extraction=extraction, orientation=orientation, stages=stages,
+                  candidate_count=len(routes), skipped_duplicates=duplicates, added=additions)
     report.update(node_check=node_check, port_dedup=port_dedup, node_evidence=node_evidence)
     report.update(stroke_dedup=stroke_dedup, stroke_decisions=stroke_decisions)
     report.update(endpoint_recheck=endpoint_recheck, endpoint_search=endpoint_search,
@@ -264,13 +270,16 @@ def main():
     p.add_argument("--endpoint-recheck", action="store_true", help="compare terminal and pass-through node hypotheses")
     p.add_argument("--endpoint-search", action="store_true",
                    help="search unknown source endpoints and compare incoming terminal evidence")
+    p.add_argument("--orientation", choices=["template", "learned", "hybrid"], default="template",
+                   help="arrowhead orientation backend: template (baseline), learned (native CNN), or hybrid")
     args = p.parse_args()
     if len({v.resolve() for v in [args.png, args.prediction, args.out, args.report]}) != 4:
         p.error("input, prediction and output paths must be distinct")
     result, report = recover(args.png, args.prediction, method=args.method, trace_geometry=args.trace_geometry,
                              extraction=args.extraction, tile_size=args.tile_size,
                              node_check=args.node_check, port_dedup=args.port_dedup, stroke_dedup=args.stroke_dedup,
-                             endpoint_recheck=args.endpoint_recheck, endpoint_search=args.endpoint_search)
+                             endpoint_recheck=args.endpoint_recheck, endpoint_search=args.endpoint_search,
+                             orientation=args.orientation)
     atomic_write(args.out, result)
     atomic_write(args.report, (json.dumps(report, ensure_ascii=False, indent=2)+"\n").encode())
     print(f"{report['candidate_count']} candidate routes; {len(report['added'])} additions")
