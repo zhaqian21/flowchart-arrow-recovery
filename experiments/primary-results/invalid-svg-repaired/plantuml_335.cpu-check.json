@@ -1,0 +1,24 @@
+{
+  "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_335.puml",
+  "scope": "post-hoc repaired copy, separate from frozen primary analysis",
+  "original_sha256": "22359ce10be94ebeb2e6f489f5f4300891678ed1da140bab7c7675bb4c870526",
+  "repaired_sha256": "3d6940e54097e8f2b1d2b3184f227905ab8d173710a110c84559bd577a6ddc22",
+  "image_sha256": "125d39a0d7c2b8e7e2bfb65cf6b78b34ea64dee997b3c0eb00149a8c67d31525",
+  "method_commit": "9d1d0736ce85484bbad4402220d65061319f2cba",
+  "flags": {
+    "method": "v2",
+    "extraction": "native",
+    "tile_size": 1024,
+    "node_check": false,
+    "port_dedup": false,
+    "stroke_dedup": true,
+    "endpoint_recheck": true,
+    "endpoint_search": false
+  },
+  "cpu_seconds": 2.823,
+  "candidate_routes": 5,
+  "added_paths": 1,
+  "cpu_output_sha256": "bcf8a7436ab38eac42251bffca68929c7282cfaf65dca7d4476a7a724ea915e1",
+  "baseline_changed": true,
+  "output_file": "plantuml_335.old.svg"
+}

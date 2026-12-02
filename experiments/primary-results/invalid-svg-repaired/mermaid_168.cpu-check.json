@@ -1,0 +1,29 @@
+{
+  "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_168.mmd",
+  "scope": "post-hoc repaired copy, separate from frozen primary analysis",
+  "original_sha256": "bbfd03b44d4c386ace6a1717aa93a0386319ce377d80d81e7d6b9dd70aa7870b",
+  "repaired_sha256": "3a1b12dc902eb3f09e125771e51c3c94b045e7e730d8b93579126e99cec60ba9",
+  "repair_line": 726,
+  "removed_unpaired_coordinate": "860",
+  "last_complete_point": [
+    "461",
+    "470"
+  ],
+  "complete_points_retained": 361,
+  "method_commit": "9d1d0736ce85484bbad4402220d65061319f2cba",
+  "flags": {
+    "method": "v2",
+    "extraction": "native",
+    "tile_size": 1024,
+    "node_check": false,
+    "port_dedup": false,
+    "stroke_dedup": true,
+    "endpoint_recheck": true,
+    "endpoint_search": false
+  },
+  "cpu_seconds": 5.407,
+  "candidate_routes": 0,
+  "added_paths": 0,
+  "cpu_output_sha256": "3a1b12dc902eb3f09e125771e51c3c94b045e7e730d8b93579126e99cec60ba9",
+  "baseline_changed": false
+}

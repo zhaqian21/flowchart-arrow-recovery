@@ -26,7 +26,7 @@ python tools/recover_arrows.py input.png prediction.svg --out repaired.svg --rep
 
 额外开启 `--endpoint-search` 后，源框证据未知也会进入局部候选搜索。改接仍需新源端口、原箭身和原箭尖支持，并比较争议框处的实测穿越笔画与独立入边箭尖。该开关与 `--extraction native --stroke-dedup --endpoint-recheck` 一起使用，默认关闭。[待定端点搜索的 CPU 回归与实际改接统计](experiments/endpoint-search/README.md)
 
-为检验端点搜索能否推广到新图，已完成历史曝光排除、3,833 张候选源图盘点及 60 张主测试图和 60 张备用图的冻结。名单绑定发布者原 PNG，评分以实际正确改接为核心，尚未运行新图推理或恢复评分。[独立验证名单与冻结协议](experiments/independent-validation/README.md)
+为检验端点搜索能否推广到新图，已从 3,833 张候选源图中冻结 60 张主测试图和 60 张备用图。首批已完成一次性推理，58 张首次 SVG 有效，57 张完成冻结旧版处理。逐边核查找到 2 条可改接机会，已按协议启用备用集。3 张事后修复版的 CPU 输出另行记录。[首批结果与逐图清单](experiments/primary-results/README.md) · [独立验证名单与冻结协议](experiments/independent-validation/README.md)
 
 ## 从 FlowGen 源码筛选交叉样本
 

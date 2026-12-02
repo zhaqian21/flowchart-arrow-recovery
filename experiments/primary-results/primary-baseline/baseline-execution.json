@@ -1,0 +1,2732 @@
+{
+  "completed_utc": "2026-12-02T04:29:27.637512+00:00",
+  "archive_sha256": "7d99a3d8870cc9845c38f808a5a774331b16381db9b48cdc26968586da59413f",
+  "method_commit": "9d1d0736ce85484bbad4402220d65061319f2cba",
+  "method_sha256_lf": {
+    "tools/recover_arrows.py": "9724aa205ba9f07bf1dbfca35913b6507d2b9253a5ac266243f57ed333e3f3ba",
+    "tools/recovery_boundary.py": "d7c61592d7672ddebd28162a1b7fd88451b9a7a8486b7602c9827776704abf32",
+    "tools/recovery_endpoints.py": "6560d5eac73c6ecde65b7db66cb2ad4c2bfb94a57ad228704b903500708be2d2",
+    "tools/recovery_guards.py": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "tools/recovery_inputs.py": "cc1edaf9402dc1330c14604575ef7de6376c6751156831a9ce9f050af2d7ea4c",
+    "tools/recovery_native.py": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "tools/recovery_ownership.py": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "tools/recovery_recheck.py": "aa0ff42d1383fbc48e80eb3cc35b031eee5f2f2083a4beee91ab2c9a3ad26a62",
+    "tools/recovery_terminal.py": "13ab366135eff272cfee610fa2bd9a98d47b264d377236ca456df36be344f2eb",
+    "tools/recovery_trace.py": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "flags": {
+    "method": "v2",
+    "extraction": "native",
+    "tile_size": 1024,
+    "node_check": false,
+    "port_dedup": false,
+    "stroke_dedup": true,
+    "endpoint_recheck": true,
+    "endpoint_search": false
+  },
+  "cpu_workers": 3,
+  "runner_sha256": "d0a86e13c74cc0f77c0d18f080339ef9eaad18c4e830f4f1a20fd43bccb78175",
+  "samples": [
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_69.dot",
+      "job_id": "fcbf4389a3c12d498192382580020a0adc0299a819ec9257e0abb2506329d97c",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.212,
+      "result_sha256": "d2873dd7e10ff069e2675896b7f4ad20b752c2496d52dc24de9ff01dec828b05",
+      "report_sha256": "663ad68a3e15acde601a0ebb1e80ab3350ec708bca87f9223198c45451eb5dd7",
+      "stages": {
+        "components": 518,
+        "rejected_components": {
+          "size": 162,
+          "area": 31,
+          "principal_axis": 62,
+          "length_to_width": 0,
+          "tile_boundary": 2
+        },
+        "native_tile_count": 2,
+        "native_overlap_dashes_discarded": 38,
+        "native_image_size": [
+          841,
+          1317
+        ],
+        "native_to_analysis_scale": [
+          1.5552913198573126,
+          1.5550493545937738
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 27,
+        "chains_after": 27,
+        "unchained_dashes_before": 87,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 24,
+        "rejected_explained": 3,
+        "proposed": 0,
+        "extracted_dashes": 223,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_166.dot",
+      "job_id": "4e9dcc8d1f8838ec1c66062a2cc90227e0c7c1c2862ab5134ba369d6b1810691",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.488,
+      "result_sha256": "b988592f0115bf99139645da75f76de5f97cbbc7f85e07e44389b3c08b352aaa",
+      "report_sha256": "d1c99e731794c7e210ef51ba42beacfed7f49912e4250155ee5deeb2e78bab5f",
+      "stages": {
+        "components": 1835,
+        "rejected_components": {
+          "size": 73,
+          "area": 12,
+          "principal_axis": 133,
+          "length_to_width": 4,
+          "tile_boundary": 33
+        },
+        "native_tile_count": 6,
+        "native_overlap_dashes_discarded": 650,
+        "native_image_size": [
+          5221,
+          304
+        ],
+        "native_to_analysis_scale": [
+          0.3922620187703505,
+          0.39144736842105265
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 33,
+        "chains_after": 31,
+        "unchained_dashes_before": 73,
+        "baseline_bridges": 2,
+        "periodic_bridges": 0,
+        "rejected_short": 19,
+        "rejected_explained": 9,
+        "proposed": 3,
+        "extracted_dashes": 930,
+        "rejected_orientation": 2,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 1
+      },
+      "candidates": 3,
+      "decisions": 1,
+      "added": 1
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_261.dot",
+      "job_id": "e8a17629f6cd60ceea4ea802f21c166f63a50520d946e8a6eba6ca67a020e84d",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.283,
+      "result_sha256": "09188d7e3a3671ac9e30637f5b5d0c5310d3f9708b1a752784edc3acaeac5d83",
+      "report_sha256": "2d35436073aeb0fb96cc005069105a52d3e7064b9625be8016d8db76c1299c69",
+      "stages": {
+        "components": 643,
+        "rejected_components": {
+          "size": 176,
+          "area": 34,
+          "principal_axis": 62,
+          "length_to_width": 4,
+          "tile_boundary": 6
+        },
+        "native_tile_count": 2,
+        "native_overlap_dashes_discarded": 37,
+        "native_image_size": [
+          998,
+          1522
+        ],
+        "native_to_analysis_scale": [
+          1.345691382765531,
+          1.3455978975032852
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 20,
+        "chains_after": 20,
+        "unchained_dashes_before": 134,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 16,
+        "rejected_explained": 3,
+        "proposed": 1,
+        "extracted_dashes": 324,
+        "rejected_orientation": 1,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 1,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_257.dot",
+      "job_id": "a99ec469d8de97e01a22068ebf37dccc6a6109b797a66d96564e85075d846f01",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.21,
+      "result_sha256": "bd00f204414314f71708c8e224f22f19bb02e272cca34fc0eb22bfb6b5b4dd1c",
+      "report_sha256": "f72943433c7dac774260784930e43554cfd51c7a66a17874eee6d95394aa42ac",
+      "stages": {
+        "components": 598,
+        "rejected_components": {
+          "size": 153,
+          "area": 7,
+          "principal_axis": 55,
+          "length_to_width": 4,
+          "tile_boundary": 17
+        },
+        "native_tile_count": 5,
+        "native_overlap_dashes_discarded": 115,
+        "native_image_size": [
+          4180,
+          220
+        ],
+        "native_to_analysis_scale": [
+          0.48995215311004786,
+          0.4909090909090909
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 13,
+        "chains_after": 13,
+        "unchained_dashes_before": 61,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 8,
+        "rejected_explained": 5,
+        "proposed": 0,
+        "extracted_dashes": 247,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_349.dot",
+      "job_id": "03dc6a1bb5a38aa152baabecead218afc784b81ffdc99084af81485a88ff47e9",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.181,
+      "result_sha256": "0ca4eef64b475d354b77fcce4fff36c0320da0060050401542572fc1b681e21d",
+      "report_sha256": "d7ef1d8aef0eed0032930a28a56f6265806ac632cc9c3d455ff46927c0d3ab46",
+      "stages": {
+        "components": 896,
+        "rejected_components": {
+          "size": 154,
+          "area": 24,
+          "principal_axis": 84,
+          "length_to_width": 1,
+          "tile_boundary": 17
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 164,
+        "native_image_size": [
+          1748,
+          1263
+        ],
+        "native_to_analysis_scale": [
+          1.17162471395881,
+          1.1718131433095804
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 29,
+        "chains_after": 29,
+        "unchained_dashes_before": 111,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 20,
+        "rejected_explained": 9,
+        "proposed": 0,
+        "extracted_dashes": 452,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_336.dot",
+      "job_id": "61b3b1eea5ebad94281abeb9b66f3dbe56345ac1d19c62ef814049e8d31cea85",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.877,
+      "result_sha256": "52ad2ad3e627d7145247ad8ebfd2fdef723f0c57cc5405b3e7ceca18caab1e34",
+      "report_sha256": "f9dad27944657c464cc995176c951f9ce8eddd57cd35d41a7cfe92fa020227f3",
+      "stages": {
+        "components": 1772,
+        "rejected_components": {
+          "size": 15,
+          "area": 0,
+          "principal_axis": 174,
+          "length_to_width": 0,
+          "tile_boundary": 25
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 764,
+        "native_image_size": [
+          7886,
+          252
+        ],
+        "native_to_analysis_scale": [
+          0.2597007354805985,
+          0.25793650793650796
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 22,
+        "chains_after": 21,
+        "unchained_dashes_before": 41,
+        "baseline_bridges": 1,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 3,
+        "proposed": 4,
+        "extracted_dashes": 794,
+        "rejected_orientation": 4,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 4,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_224.dot",
+      "job_id": "636b50078977136d2877a248f23a7897f97aae15d97bb9d0ebfe1851fa063d0b",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.781,
+      "result_sha256": "dbdfd165ef34174cb858e98caa1e328fedd4cd9581215f2898cae2618a12ff21",
+      "report_sha256": "f0d3a32e86cef54ef7a23ccfb4603697b0a012442b7ddc6e955e1e938aac9612",
+      "stages": {
+        "components": 747,
+        "rejected_components": {
+          "size": 215,
+          "area": 36,
+          "principal_axis": 92,
+          "length_to_width": 3,
+          "tile_boundary": 22
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 66,
+        "native_image_size": [
+          1199,
+          1092
+        ],
+        "native_to_analysis_scale": [
+          1.708090075062552,
+          1.7078754578754578
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 40,
+        "chains_after": 40,
+        "unchained_dashes_before": 121,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 35,
+        "rejected_explained": 5,
+        "proposed": 0,
+        "extracted_dashes": 313,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_299.dot",
+      "job_id": "70d790462bc04d2a7d7ef407ac898f0bc6155557c767ed3c3007065ee38d2280",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.448,
+      "result_sha256": "b4d084e305018a1047fb5f13f0ef6cbbd4a9406749cfa4770f4fcd32c9f8e7f3",
+      "report_sha256": "a93d123b55eff330cea162469de9da42897d56a06df9816ad242664e6c8daf0e",
+      "stages": {
+        "components": 698,
+        "rejected_components": {
+          "size": 42,
+          "area": 24,
+          "principal_axis": 107,
+          "length_to_width": 8,
+          "tile_boundary": 21
+        },
+        "native_tile_count": 6,
+        "native_overlap_dashes_discarded": 218,
+        "native_image_size": [
+          6105,
+          272
+        ],
+        "native_to_analysis_scale": [
+          0.3354627354627355,
+          0.33455882352941174
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 25,
+        "chains_after": 25,
+        "unchained_dashes_before": 42,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 16,
+        "rejected_explained": 7,
+        "proposed": 2,
+        "extracted_dashes": 278,
+        "rejected_orientation": 2,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 2,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_351.dot",
+      "job_id": "cc8823f5cbd270460079b9b1d53868689ddb5ccbf9f889a9b208e44060672c7a",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.352,
+      "result_sha256": "c6368b4a98dd2fe85d5b9670c0a8d5cef618cf848f06228eb5a56b67b0738443",
+      "report_sha256": "aba5b928548e110b785287ec546aca9eb816d16a4db9a3ca4b78a1fcd642eade",
+      "stages": {
+        "components": 925,
+        "rejected_components": {
+          "size": 43,
+          "area": 3,
+          "principal_axis": 204,
+          "length_to_width": 0,
+          "tile_boundary": 24
+        },
+        "native_tile_count": 5,
+        "native_overlap_dashes_discarded": 258,
+        "native_image_size": [
+          4784,
+          321
+        ],
+        "native_to_analysis_scale": [
+          0.4280936454849498,
+          0.42679127725856697
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 18,
+        "chains_after": 16,
+        "unchained_dashes_before": 21,
+        "baseline_bridges": 2,
+        "periodic_bridges": 0,
+        "rejected_short": 7,
+        "rejected_explained": 3,
+        "proposed": 6,
+        "extracted_dashes": 393,
+        "rejected_orientation": 6,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 6,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_191.dot",
+      "job_id": "8ffa8410f9603f9d4a8afe26dae1e89cb4aeb0cfab1986e778d4ff6ff4002b56",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.417,
+      "result_sha256": "13a8239457221a3b531f98e4a62fc7292b0fe9e9694f7fdf01dd59fe36e6b615",
+      "report_sha256": "d1e23769518be0de5bf0f858c342ab8eaea2e421ae254c74908b038e87d2e3c8",
+      "stages": {
+        "components": 821,
+        "rejected_components": {
+          "size": 145,
+          "area": 28,
+          "principal_axis": 68,
+          "length_to_width": 1,
+          "tile_boundary": 14
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 164,
+        "native_image_size": [
+          2862,
+          242
+        ],
+        "native_to_analysis_scale": [
+          0.7155835080363382,
+          0.7148760330578512
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 26,
+        "chains_after": 24,
+        "unchained_dashes_before": 76,
+        "baseline_bridges": 2,
+        "periodic_bridges": 0,
+        "rejected_short": 16,
+        "rejected_explained": 5,
+        "proposed": 3,
+        "extracted_dashes": 401,
+        "rejected_orientation": 1,
+        "rejected_duplicate": 1,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 1
+      },
+      "candidates": 3,
+      "decisions": 1,
+      "added": 1
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_270.dot",
+      "job_id": "2780eebdd033205d7bf145f7e37030cd0b80496d9c7b4354692e8d20138c8b88",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.361,
+      "result_sha256": "1bd47d42f561d1791091b1e96ab11565b87881912feec765826f96d44dfd2c90",
+      "report_sha256": "c80fd699df11f5679aada5822ae1f57cadb017f5a46583abb6e7a209ff57c095",
+      "stages": {
+        "components": 753,
+        "rejected_components": {
+          "size": 131,
+          "area": 15,
+          "principal_axis": 65,
+          "length_to_width": 0,
+          "tile_boundary": 20
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 143,
+        "native_image_size": [
+          3448,
+          323
+        ],
+        "native_to_analysis_scale": [
+          0.5939675174013921,
+          0.5944272445820433
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 37,
+        "chains_after": 35,
+        "unchained_dashes_before": 53,
+        "baseline_bridges": 1,
+        "periodic_bridges": 1,
+        "rejected_short": 24,
+        "rejected_explained": 10,
+        "proposed": 1,
+        "extracted_dashes": 379,
+        "rejected_orientation": 1,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 1,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_206.dot",
+      "job_id": "7788c1257c27bb300da1880d261478ac373bea8e90ae15465d18c8a7a11f24cf",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.346,
+      "result_sha256": "53ae6172c938bc49b779ff7d5d6468534ca2c523baa8ef97971f59b95291d896",
+      "report_sha256": "358cf87668108f9b5afd20d1f30ad5c52933be7aff87556684993df0a910a4da",
+      "stages": {
+        "components": 1142,
+        "rejected_components": {
+          "size": 257,
+          "area": 63,
+          "principal_axis": 94,
+          "length_to_width": 2,
+          "tile_boundary": 21
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 88,
+        "native_image_size": [
+          1617,
+          1436
+        ],
+        "native_to_analysis_scale": [
+          1.2665429808286952,
+          1.2667130919220055
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 36,
+        "chains_after": 36,
+        "unchained_dashes_before": 169,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 30,
+        "rejected_explained": 4,
+        "proposed": 2,
+        "extracted_dashes": 617,
+        "rejected_orientation": 1,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 1
+      },
+      "candidates": 2,
+      "decisions": 1,
+      "added": 1
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_82.dot",
+      "job_id": "af70aeabf11b02d9350369eda89187dab95aa9c88d8ba70f8c5edaae124f0667",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.313,
+      "result_sha256": "cf91bd9d0bd0c8e15cfe4e09e266280c7ec1d16c2cf1377932cf6794d71e81ac",
+      "report_sha256": "3b6771ff4d09c9e62b35aa304d88bcbc7796726acbe68b338efd263f9a71cfa2",
+      "stages": {
+        "components": 529,
+        "rejected_components": {
+          "size": 19,
+          "area": 7,
+          "principal_axis": 41,
+          "length_to_width": 2,
+          "tile_boundary": 20
+        },
+        "native_tile_count": 6,
+        "native_overlap_dashes_discarded": 182,
+        "native_image_size": [
+          5568,
+          280
+        ],
+        "native_to_analysis_scale": [
+          0.367816091954023,
+          0.3678571428571429
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 19,
+        "chains_after": 19,
+        "unchained_dashes_before": 33,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 15,
+        "rejected_explained": 4,
+        "proposed": 0,
+        "extracted_dashes": 258,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_medium/graphviz_91.dot",
+      "job_id": "0ee26231804f99e14d47028613f3f5905dec480eb3933bc3d7acd6da365f8acf",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.946,
+      "result_sha256": "c0f928ae949f6f5214bbb438f15494f4077f7389d855a6c56256364639021f6a",
+      "report_sha256": "da81bf8a07d1df402f1496f3a5e99a265f8ed80af1d74d256081eefd8bbfac76",
+      "stages": {
+        "components": 434,
+        "rejected_components": {
+          "size": 93,
+          "area": 25,
+          "principal_axis": 44,
+          "length_to_width": 1,
+          "tile_boundary": 1
+        },
+        "native_tile_count": 2,
+        "native_overlap_dashes_discarded": 4,
+        "native_image_size": [
+          1001,
+          1025
+        ],
+        "native_to_analysis_scale": [
+          1.998001998001998,
+          1.9980487804878049
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 25,
+        "chains_after": 24,
+        "unchained_dashes_before": 62,
+        "baseline_bridges": 0,
+        "periodic_bridges": 1,
+        "rejected_short": 16,
+        "rejected_explained": 8,
+        "proposed": 0,
+        "extracted_dashes": 266,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_165.dot",
+      "job_id": "08f276b70d7ee5493a556669c766718ea5b98aaeb56f7a3e0d7fd3c3bbe6c9d8",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.694,
+      "result_sha256": "92b11503e1449fdf68384c50c9628237a8245148da2ffb51590b08d6ab48905c",
+      "report_sha256": "93fd20023e0ff41b15a0d792ee8f523cb7f24f47573695158a607b13dd868347",
+      "stages": {
+        "components": 82,
+        "rejected_components": {
+          "size": 17,
+          "area": 0,
+          "principal_axis": 17,
+          "length_to_width": 0,
+          "tile_boundary": 11
+        },
+        "native_tile_count": 5,
+        "native_overlap_dashes_discarded": 6,
+        "native_image_size": [
+          4768,
+          110
+        ],
+        "native_to_analysis_scale": [
+          0.42953020134228187,
+          0.42727272727272725
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 5,
+        "chains_after": 5,
+        "unchained_dashes_before": 14,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 5,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 31,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_235.dot",
+      "job_id": "918e0ad1caf3f1419dbae6ca2e9f976462fd7fb1dcfc3ef58742efdfedd87aca",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.11,
+      "result_sha256": "22f82262e8caceff781980a792f7b0eddc28d93340965df2c395d1081cfe6cb3",
+      "report_sha256": "30edd68374cf117e49fc0c5cac5f4e58f701eca1ab7a77711a3786d0a6f5c2e8",
+      "stages": {
+        "components": 598,
+        "rejected_components": {
+          "size": 126,
+          "area": 53,
+          "principal_axis": 126,
+          "length_to_width": 1,
+          "tile_boundary": 15
+        },
+        "native_tile_count": 7,
+        "native_overlap_dashes_discarded": 115,
+        "native_image_size": [
+          6338,
+          104
+        ],
+        "native_to_analysis_scale": [
+          0.3231303250236668,
+          0.3269230769230769
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 23,
+        "chains_after": 23,
+        "unchained_dashes_before": 68,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 19,
+        "rejected_explained": 4,
+        "proposed": 0,
+        "extracted_dashes": 162,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_102.dot",
+      "job_id": "9a166539e3df1862531e1960f886ddaf9263d465c09e7372982471ec5dafd342",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.38,
+      "result_sha256": "e35ef74fc3b65a9141c537fff9cea403ac11ece3ad550cfc56d5b6a9e1b5e405",
+      "report_sha256": "bb55fc5275b7e0940bb7146d06c237a3642bd26fb2b936be6868ab9435d5472a",
+      "stages": {
+        "components": 248,
+        "rejected_components": {
+          "size": 61,
+          "area": 16,
+          "principal_axis": 35,
+          "length_to_width": 2,
+          "tile_boundary": 2
+        },
+        "native_tile_count": 2,
+        "native_overlap_dashes_discarded": 21,
+        "native_image_size": [
+          650,
+          1259
+        ],
+        "native_to_analysis_scale": [
+          1.626153846153846,
+          1.6266878474980142
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 14,
+        "chains_after": 14,
+        "unchained_dashes_before": 60,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 111,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_149.dot",
+      "job_id": "bf68397358c3a94cf20a5dca61b18b4902043382b343bdbbffc348a8e5498a1b",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 2.309,
+      "result_sha256": "e8994f9840b67b627e3214f83fac58e213cf905c1955873bdbdd7f524a94ee7d",
+      "report_sha256": "bae83960603d952d404a9e2cd3eb58db57481b210c245d1f3c326e6c17d8010d",
+      "stages": {
+        "components": 150,
+        "rejected_components": {
+          "size": 43,
+          "area": 12,
+          "principal_axis": 17,
+          "length_to_width": 1,
+          "tile_boundary": 0
+        },
+        "native_tile_count": 1,
+        "native_overlap_dashes_discarded": 0,
+        "native_image_size": [
+          591,
+          827
+        ],
+        "native_to_analysis_scale": [
+          2.4771573604060912,
+          2.476420798065296
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 1,
+        "chains_after": 1,
+        "unchained_dashes_before": 49,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 0,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 77,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_49.dot",
+      "job_id": "73d84b18167d7096cf00010f12f9735b8868a9108e89429639c16aac2e1019aa",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 1.987,
+      "result_sha256": "d3511114c00ae4dea9687b8e2dff2cb09f83fae9f43dd3eae8cdfb48ddea48af",
+      "report_sha256": "62ab91b8bb55221299f4d53183f1a4fe332e92354e6965d668873717b802b01e",
+      "stages": {
+        "components": 551,
+        "rejected_components": {
+          "size": 143,
+          "area": 5,
+          "principal_axis": 41,
+          "length_to_width": 0,
+          "tile_boundary": 9
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 128,
+        "native_image_size": [
+          3478,
+          104
+        ],
+        "native_to_analysis_scale": [
+          0.5888441633122484,
+          0.5865384615384616
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 14,
+        "chains_after": 14,
+        "unchained_dashes_before": 59,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 9,
+        "rejected_explained": 5,
+        "proposed": 0,
+        "extracted_dashes": 225,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_204.dot",
+      "job_id": "e60d08db187401489954a96a182e05ec66ac8f46f6457626a191df65809dc908",
+      "group": "graphviz",
+      "state": "ran",
+      "seconds": 3.827,
+      "result_sha256": "48ed7d3793b15c59bab28a8bbdc29a32122333eed65ae20cd79f9dde0eb7b0c4",
+      "report_sha256": "5209b0115cea9ce0ee6ede33649f5a4537e9ee4a5970533965a55212f26304ed",
+      "stages": {
+        "components": 635,
+        "rejected_components": {
+          "size": 193,
+          "area": 32,
+          "principal_axis": 99,
+          "length_to_width": 0,
+          "tile_boundary": 3
+        },
+        "native_tile_count": 2,
+        "native_overlap_dashes_discarded": 33,
+        "native_image_size": [
+          863,
+          1281
+        ],
+        "native_to_analysis_scale": [
+          1.5990730011587486,
+          1.5987509758001561
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 29,
+        "chains_after": 29,
+        "unchained_dashes_before": 130,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 27,
+        "rejected_explained": 2,
+        "proposed": 0,
+        "extracted_dashes": 275,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_164.mmd",
+      "job_id": "023a3e8b7e8427527a1994d657fcc8c1b923ba4e36987d6f15567c5ca529278d",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 3.518,
+      "result_sha256": "559d1f83291010e8b50e6fab4766370245266a4034425c75732d118c15747210",
+      "report_sha256": "938182f417d9eb9e44f7bd724c23817933b56b2d1c6578e176ad1776d5e22140",
+      "stages": {
+        "components": 2144,
+        "rejected_components": {
+          "size": 223,
+          "area": 18,
+          "principal_axis": 836,
+          "length_to_width": 16,
+          "tile_boundary": 64
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 576,
+        "native_image_size": [
+          1434,
+          3388
+        ],
+        "native_to_analysis_scale": [
+          0.604602510460251,
+          0.6044864226682408
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 58,
+        "chains_after": 58,
+        "unchained_dashes_before": 270,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 58,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 411,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_3.mmd",
+      "job_id": "d9a6a9d90f755c497fa818615306315599ace35c8609b6c350b5dce15f337ef5",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 4.04,
+      "result_sha256": "2a515ef22aa408488d7312397e23dd52671011209574a7afe21308082c8cf7fb",
+      "report_sha256": "c374511dbc69dd20578e5c2a6897ebf89e173dad5c8b121df9beb69df0f18ec2",
+      "stages": {
+        "components": 1235,
+        "rejected_components": {
+          "size": 130,
+          "area": 14,
+          "principal_axis": 896,
+          "length_to_width": 14,
+          "tile_boundary": 13
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 65,
+        "native_image_size": [
+          3968,
+          510
+        ],
+        "native_to_analysis_scale": [
+          0.5161290322580645,
+          0.515686274509804
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 15,
+        "chains_after": 15,
+        "unchained_dashes_before": 72,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 15,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 103,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_80.mmd",
+      "job_id": "978f9eaa5d649a68963ea94aefbf4e495881527f59118e43ec0694142d7701d1",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 3.467,
+      "result_sha256": "7c12c977ffc25ed4b3796966c2d26b8f9f37e307814899c9ec17c369c70dda42",
+      "report_sha256": "5a529ae368e630079efdc0293b73b6f7c6492d154f56424d18b670d08c32bb92",
+      "stages": {
+        "components": 3340,
+        "rejected_components": {
+          "size": 87,
+          "area": 5,
+          "principal_axis": 3034,
+          "length_to_width": 6,
+          "tile_boundary": 49
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 73,
+        "native_image_size": [
+          3968,
+          1112
+        ],
+        "native_to_analysis_scale": [
+          0.5161290322580645,
+          0.5161870503597122
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 7,
+        "chains_after": 7,
+        "unchained_dashes_before": 68,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 7,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 86,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_15.mmd",
+      "job_id": "993e7d47dffae3b8ce9ae099beec8016f4cc74ced0656c3ac46941c5f99de701",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 2.273,
+      "result_sha256": "a7857f7efddc2bd75bada575151316d73616eb00e6b7fff95670d6f4276a1bda",
+      "report_sha256": "abe44808fc365ab5367740775ffc220665cd8fd1638d118db6ca62fe344cbb0f",
+      "stages": {
+        "components": 163,
+        "rejected_components": {
+          "size": 41,
+          "area": 14,
+          "principal_axis": 38,
+          "length_to_width": 1,
+          "tile_boundary": 11
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 6,
+        "native_image_size": [
+          3968,
+          330
+        ],
+        "native_to_analysis_scale": [
+          0.5161290322580645,
+          0.5151515151515151
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 4,
+        "chains_after": 4,
+        "unchained_dashes_before": 44,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 4,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 52,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_190.mmd",
+      "job_id": "4617e2408a45ff0279b4e0dab06d7964f0d19927a03ff64614bab0cc14e2fc83",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 3.02,
+      "result_sha256": "84d0d0f2f29fc7ca4933fc1df7125f60f64c95e8cffe182db7255484f6e4f4d7",
+      "report_sha256": "86dbf60c4ae1531cefefe57161ea01ebbd116660b1f602b44c83ec9059f1b81e",
+      "stages": {
+        "components": 2049,
+        "rejected_components": {
+          "size": 299,
+          "area": 28,
+          "principal_axis": 1499,
+          "length_to_width": 7,
+          "tile_boundary": 28
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 76,
+        "native_image_size": [
+          3968,
+          914
+        ],
+        "native_to_analysis_scale": [
+          0.5161290322580645,
+          0.5164113785557987
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 11,
+        "chains_after": 11,
+        "unchained_dashes_before": 83,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 112,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_22.mmd",
+      "job_id": "1525d9432cd49cd63f7e7a90d2176a0804fb3d2badd016085e4aecf5ff7e4e33",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 2.486,
+      "result_sha256": "36c51bf2346d017fefb258e20118bccac4893aa70ce098174b3f90c04a54ff60",
+      "report_sha256": "f41907c3e0139f3c37cde86e982cba5c2db8b5ad42d3e0af24430afb9ee096b4",
+      "stages": {
+        "components": 652,
+        "rejected_components": {
+          "size": 99,
+          "area": 13,
+          "principal_axis": 385,
+          "length_to_width": 4,
+          "tile_boundary": 16
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 42,
+        "native_image_size": [
+          570,
+          2460
+        ],
+        "native_to_analysis_scale": [
+          0.8333333333333334,
+          0.832520325203252
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 17,
+        "chains_after": 17,
+        "unchained_dashes_before": 45,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 17,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 93,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_316.mmd",
+      "job_id": "7188879e155a31564680b87e2a02e7239b0d2564c3783a58c466fe85015ec2b1",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 3.29,
+      "result_sha256": "b709385c7453945cdebafeec231bb97baab4362cd1b9f93185aebe2c9d690923",
+      "report_sha256": "b4f72c8b509d47f48962cc3bc7254a222be1e3d8a37d5b34153a5e82cac1fe03",
+      "stages": {
+        "components": 1257,
+        "rejected_components": {
+          "size": 93,
+          "area": 12,
+          "principal_axis": 989,
+          "length_to_width": 0,
+          "tile_boundary": 36
+        },
+        "native_tile_count": 6,
+        "native_overlap_dashes_discarded": 45,
+        "native_image_size": [
+          1590,
+          2506
+        ],
+        "native_to_analysis_scale": [
+          0.8169811320754717,
+          0.8172386272944933
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 5,
+        "chains_after": 5,
+        "unchained_dashes_before": 71,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 5,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 82,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_easy/mermaid_151.mmd",
+      "job_id": "749889635b9cd6fe9ed550da5f04ee73c64c735c532d5d531e29279aae2915c2",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 2.185,
+      "result_sha256": "2f66da4ec368ef17643531ed86a51e15c158d356a39018b26e2228d658d77bd1",
+      "report_sha256": "b93b98c8c5b9842dd5f03959b207e1106fb9631e7d80b92b184021d50308b198",
+      "stages": {
+        "components": 448,
+        "rejected_components": {
+          "size": 122,
+          "area": 13,
+          "principal_axis": 170,
+          "length_to_width": 12,
+          "tile_boundary": 14
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 28,
+        "native_image_size": [
+          3968,
+          216
+        ],
+        "native_to_analysis_scale": [
+          0.5161290322580645,
+          0.5138888888888888
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 10,
+        "chains_after": 10,
+        "unchained_dashes_before": 66,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 89,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_medium/mermaid_87.mmd",
+      "job_id": "53372a2e24104e99ffc4d0506e1edaa3e78cce4ab9a97490aefb50c75b1e0c47",
+      "group": "mermaid",
+      "state": "ran",
+      "seconds": 3.316,
+      "result_sha256": "3ab479f56b9eb7eec8486f4e90caca97eb04e7eac03a636b5e5eec874d9b7342",
+      "report_sha256": "2578910677e5886d5687d3e0a09ea96c7c4fda084d0932185e1e666edc9e3f39",
+      "stages": {
+        "components": 1415,
+        "rejected_components": {
+          "size": 110,
+          "area": 21,
+          "principal_axis": 1156,
+          "length_to_width": 0,
+          "tile_boundary": 28
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 34,
+        "native_image_size": [
+          1310,
+          3232
+        ],
+        "native_to_analysis_scale": [
+          0.6335877862595419,
+          0.6336633663366337
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 8,
+        "chains_after": 8,
+        "unchained_dashes_before": 47,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 8,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 66,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/mermaid/graph_hard/mermaid_168.mmd",
+      "job_id": "72e17f6a307b171682e079c77f003138490929ea9e43a983df6dfd5a8f2608d4",
+      "group": "mermaid",
+      "state": "baseline_error",
+      "seconds": 2.964,
+      "error": "ValueError",
+      "detail": "",
+      "traceback": "Traceback (most recent call last):\n  File \"D:\\ICME\\independent-validation-data\\primary-baseline\\verify_and_run.py\", line 160, in run_one\n    result, report = recover(png,svg, trace_geometry=True, **FLAGS)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recover_arrows.py\", line 120, in recover\n    inputs = load_inputs(png, svg)\n             ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 259, in load_inputs\n    nodes, shafts = _layout(root, scale, (x0, y0))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 204, in _layout\n    visit(root, se.Matrix(scale, 0, 0, scale, -origin[0]*scale, -origin[1]*scale), {})\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 202, in visit\n    visit(child, matrix, inherited, edge_group)\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 202, in visit\n    visit(child, matrix, inherited, edge_group)\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 202, in visit\n    visit(child, matrix, inherited, edge_group)\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 168, in visit\n    path = _shape_path(el)\n           ^^^^^^^^^^^^^^^\n  File \"D:\\ICME\\arrow-recovery-pr-worktree\\tools\\recovery_inputs.py\", line 114, in _shape_path\n    return se.Path(el.get(\"d\", \"\"))\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\zhaqi\\AppData\\Local\\Temp\\flowchart-recovery-pr-312\\Lib\\site-packages\\svgelements\\svgelements.py\", line 5775, in __init__\n    self.parse(s)\n  File \"C:\\Users\\zhaqi\\AppData\\Local\\Temp\\flowchart-recovery-pr-312\\Lib\\site-packages\\svgelements\\svgelements.py\", line 5969, in parse\n    tokens.parse(self, pathdef)\n  File \"C:\\Users\\zhaqi\\AppData\\Local\\Temp\\flowchart-recovery-pr-312\\Lib\\site-packages\\svgelements\\svgelements.py\", line 372, in parse\n    coord = self._coord()\n            ^^^^^^^^^^^^^\n  File \"C:\\Users\\zhaqi\\AppData\\Local\\Temp\\flowchart-recovery-pr-312\\Lib\\site-packages\\svgelements\\svgelements.py\", line 330, in _coord\n    raise ValueError\nValueError\n"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_118.puml",
+      "job_id": "52e17571a6b15003f130bae3fc36a4b822a371f671278cddada1fd8f0eb2e15c",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 3.343,
+      "result_sha256": "a4d7ce11475466ad121c8bb7880c53da19c2ea7e0625198d57dbd9ed2b9c80f8",
+      "report_sha256": "2a96bf3077d3c11ff7c19d0755fbbb7568bbcbebfe7a01c82699a64a7aebbff2",
+      "stages": {
+        "components": 2156,
+        "rejected_components": {
+          "size": 18,
+          "area": 22,
+          "principal_axis": 52,
+          "length_to_width": 3,
+          "tile_boundary": 39
+        },
+        "native_tile_count": 7,
+        "native_overlap_dashes_discarded": 928,
+        "native_image_size": [
+          6689,
+          516
+        ],
+        "native_to_analysis_scale": [
+          0.3061743160412618,
+          0.3062015503875969
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 38,
+        "chains_after": 37,
+        "unchained_dashes_before": 50,
+        "baseline_bridges": 1,
+        "periodic_bridges": 0,
+        "rejected_short": 15,
+        "rejected_explained": 11,
+        "proposed": 11,
+        "extracted_dashes": 1094,
+        "rejected_orientation": 11,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 11,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_335.puml",
+      "job_id": "123624e54576d1990d216a48aaa0add70f2186114689a04fac10e1fbe9b17361",
+      "group": "plantuml",
+      "state": "generation_invalid_svg"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_153.puml",
+      "job_id": "a822b9fe3cba395f3509ab84af6f555203f17fa5d2a2cca09903a8a08f11c3fb",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 2.231,
+      "result_sha256": "ed7c2ea627c5f40ae0a276402d7f46e1177bb3a0fa64269aac3afcfd7e952114",
+      "report_sha256": "1966ba34469663a7972dd46d79192314a8152f30e081865cc8f1ed840be958b4",
+      "stages": {
+        "components": 662,
+        "rejected_components": {
+          "size": 149,
+          "area": 14,
+          "principal_axis": 60,
+          "length_to_width": 1,
+          "tile_boundary": 8
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 112,
+        "native_image_size": [
+          2788,
+          291
+        ],
+        "native_to_analysis_scale": [
+          0.7345767575322812,
+          0.7353951890034365
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 19,
+        "chains_after": 18,
+        "unchained_dashes_before": 73,
+        "baseline_bridges": 1,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 2,
+        "proposed": 2,
+        "extracted_dashes": 318,
+        "rejected_orientation": 1,
+        "rejected_duplicate": 1,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 2,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_283.puml",
+      "job_id": "da6c060197877c11febe35678d5ff0ace691174696dd3d0600b767a3371de798",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 2.952,
+      "result_sha256": "581976cec53d02f6b8ac6f0c053776843a2ab6f5b846299d1eec448d94677e01",
+      "report_sha256": "d65e78f00c5c69dd9072652dc13075a6b8bf1d7482ffbf9eafc9d723153690df",
+      "stages": {
+        "components": 840,
+        "rejected_components": {
+          "size": 187,
+          "area": 6,
+          "principal_axis": 46,
+          "length_to_width": 0,
+          "tile_boundary": 5
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 140,
+        "native_image_size": [
+          759,
+          2321
+        ],
+        "native_to_analysis_scale": [
+          0.8827404479578392,
+          0.8823782852218871
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 34,
+        "chains_after": 33,
+        "unchained_dashes_before": 61,
+        "baseline_bridges": 1,
+        "periodic_bridges": 0,
+        "rejected_short": 24,
+        "rejected_explained": 3,
+        "proposed": 6,
+        "extracted_dashes": 456,
+        "rejected_orientation": 3,
+        "rejected_duplicate": 2,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 1
+      },
+      "candidates": 6,
+      "decisions": 1,
+      "added": 1
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_150.puml",
+      "job_id": "b6477507cb03b42fbc3dd03958fb7c598b8c72f0131d34ca8f625274cfb16281",
+      "group": "plantuml",
+      "state": "generation_invalid_svg"
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_37.puml",
+      "job_id": "1600171d0c7e4b2f50443c0294b88abf58570da95ad297bed0a3c3917ad631f1",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 2.575,
+      "result_sha256": "f0d59670485e035c6791720add5772a227f012094b1ac93e54b2eb1b9a05bc7b",
+      "report_sha256": "f6bc3285e324c9be63a4a963b15b09141467281fd679d41383f3ff61ea725cfe",
+      "stages": {
+        "components": 1377,
+        "rejected_components": {
+          "size": 66,
+          "area": 8,
+          "principal_axis": 54,
+          "length_to_width": 10,
+          "tile_boundary": 25
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 380,
+        "native_image_size": [
+          4096,
+          430
+        ],
+        "native_to_analysis_scale": [
+          0.5,
+          0.5
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 23,
+        "chains_after": 23,
+        "unchained_dashes_before": 48,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 9,
+        "proposed": 4,
+        "extracted_dashes": 834,
+        "rejected_orientation": 4,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 4,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_249.puml",
+      "job_id": "f7d9f6352e310c5b57bdb7f5f3b765634ca831e35dcd8debb8abc3bc2830c025",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 2.921,
+      "result_sha256": "cb57afb3111438fd08adf7a609b563a86b4984799f251adc71250bbe97faec2c",
+      "report_sha256": "407f9f7a8899d0822ae3ea1c6a1e0a3ce7dc2d60882daa529b5bc3f1b04b0286",
+      "stages": {
+        "components": 791,
+        "rejected_components": {
+          "size": 34,
+          "area": 2,
+          "principal_axis": 56,
+          "length_to_width": 1,
+          "tile_boundary": 11
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 184,
+        "native_image_size": [
+          3782,
+          376
+        ],
+        "native_to_analysis_scale": [
+          0.5415124272871497,
+          0.5425531914893617
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 28,
+        "chains_after": 28,
+        "unchained_dashes_before": 33,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 15,
+        "rejected_explained": 11,
+        "proposed": 2,
+        "extracted_dashes": 503,
+        "rejected_orientation": 2,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 2,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_228.puml",
+      "job_id": "b7f1c2b0951db5397b6a63a139f89e5a57cbb790f7886f2d0fd383436e708e23",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 3.217,
+      "result_sha256": "77631d4df41d35190e1435d384e6ce59cbd2078f59e1623158f05d4a81175996",
+      "report_sha256": "39f05c3645c2032b4da343161c10dfe7fcd3b4d6fc7f4d6c94fb63d2f2b11d5b",
+      "stages": {
+        "components": 1319,
+        "rejected_components": {
+          "size": 169,
+          "area": 19,
+          "principal_axis": 47,
+          "length_to_width": 8,
+          "tile_boundary": 39
+        },
+        "native_tile_count": 6,
+        "native_overlap_dashes_discarded": 292,
+        "native_image_size": [
+          1210,
+          2459
+        ],
+        "native_to_analysis_scale": [
+          0.8330578512396695,
+          0.8328588857259048
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 32,
+        "chains_after": 32,
+        "unchained_dashes_before": 75,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 16,
+        "proposed": 6,
+        "extracted_dashes": 745,
+        "rejected_orientation": 5,
+        "rejected_duplicate": 1,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 6,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_medium/plantuml_79.puml",
+      "job_id": "ad5b7f3c03abd384753b9ae2b32adba51ce21aacde8ecf4b5215fb2e534b18e4",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 2.413,
+      "result_sha256": "3074732f932c655cb7468d4de22db6e45dfeb407af3d6c3961eb80391646e689",
+      "report_sha256": "81870a7516e1a64a14250e45425e5f2bf85faba4a7fbefd3e4a7c7545683b94b",
+      "stages": {
+        "components": 497,
+        "rejected_components": {
+          "size": 106,
+          "area": 10,
+          "principal_axis": 18,
+          "length_to_width": 5,
+          "tile_boundary": 6
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 63,
+        "native_image_size": [
+          615,
+          2351
+        ],
+        "native_to_analysis_scale": [
+          0.8715447154471545,
+          0.8711186729051468
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 19,
+        "chains_after": 19,
+        "unchained_dashes_before": 56,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 9,
+        "proposed": 0,
+        "extracted_dashes": 289,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowgen/test/plantuml/graph_hard/plantuml_78.puml",
+      "job_id": "dc8715afb81a0a8551b5ebd310ddcfd7cfc47f8f8260e05eb0a4cd82bc359433",
+      "group": "plantuml",
+      "state": "ran",
+      "seconds": 3.105,
+      "result_sha256": "7c6c1b49358af2893e45864a323de966edf3c7564ac7f056cce528b3b4842afa",
+      "report_sha256": "25279da256d52d24491654f072daf4dd0dc9ff2367e72db43c45e0fbafd6fd83",
+      "stages": {
+        "components": 1147,
+        "rejected_components": {
+          "size": 188,
+          "area": 10,
+          "principal_axis": 84,
+          "length_to_width": 6,
+          "tile_boundary": 38
+        },
+        "native_tile_count": 3,
+        "native_overlap_dashes_discarded": 171,
+        "native_image_size": [
+          698,
+          2872
+        ],
+        "native_to_analysis_scale": [
+          0.7134670487106017,
+          0.713091922005571
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 35,
+        "chains_after": 34,
+        "unchained_dashes_before": 92,
+        "baseline_bridges": 1,
+        "periodic_bridges": 0,
+        "rejected_short": 12,
+        "rejected_explained": 19,
+        "proposed": 3,
+        "extracted_dashes": 650,
+        "rejected_orientation": 3,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 3,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00666",
+      "job_id": "cbd098970fe3e2ae374a78db5aa8a9adaffa2af6a1b84602e15ca2fd1d2e218a",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 4.703,
+      "result_sha256": "552aae9d2491ff6b17377220e12c2379c38f2c83e3d5e8877d2145485194f50a",
+      "report_sha256": "9d9abf30493f33d2f09ce57140926204825fad8d9ce51879050371ec36b422e2",
+      "stages": {
+        "components": 453,
+        "rejected_components": {
+          "size": 78,
+          "area": 2,
+          "principal_axis": 98,
+          "length_to_width": 10,
+          "tile_boundary": 32
+        },
+        "native_tile_count": 10,
+        "native_overlap_dashes_discarded": 120,
+        "native_image_size": [
+          1568,
+          5032
+        ],
+        "native_to_analysis_scale": [
+          0.40688775510204084,
+          0.4069952305246423
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 13,
+        "chains_after": 13,
+        "unchained_dashes_before": 73,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 12,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 113,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00544",
+      "job_id": "0f1c4e3ba788843cbf72099d6720995037a1c393127964f3e0ae4cf14ca694d0",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.944,
+      "result_sha256": "8121762413da2f43c0e5ed6b94af4118fdc4e824b9949004ba15e6b5ed8e68fc",
+      "report_sha256": "d5f512a73deb1199d13564753c9a185a1faf4751c73f76920e67d5b7f5286f25",
+      "stages": {
+        "components": 544,
+        "rejected_components": {
+          "size": 85,
+          "area": 0,
+          "principal_axis": 193,
+          "length_to_width": 4,
+          "tile_boundary": 46
+        },
+        "native_tile_count": 10,
+        "native_overlap_dashes_discarded": 112,
+        "native_image_size": [
+          1568,
+          4656
+        ],
+        "native_to_analysis_scale": [
+          0.44005102040816324,
+          0.43986254295532645
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 17,
+        "chains_after": 17,
+        "unchained_dashes_before": 61,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 17,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 104,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00122",
+      "job_id": "8b429623039e6da0f946a13b9cf89a042cf50bcf8ce28c43e4375453b6538182",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 4.081,
+      "result_sha256": "7270d0094b802484a55a462f0e51bdc99d56acadc65dfa1b913bc45d8626f35e",
+      "report_sha256": "98bfc37bac8707e1109159d82a38d550ac0c1b39553618fe2d44fa9ca7d3359e",
+      "stages": {
+        "components": 500,
+        "rejected_components": {
+          "size": 50,
+          "area": 4,
+          "principal_axis": 121,
+          "length_to_width": 0,
+          "tile_boundary": 56
+        },
+        "native_tile_count": 10,
+        "native_overlap_dashes_discarded": 170,
+        "native_image_size": [
+          1568,
+          4554
+        ],
+        "native_to_analysis_scale": [
+          0.44961734693877553,
+          0.44971453667105843
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 15,
+        "chains_after": 15,
+        "unchained_dashes_before": 52,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 99,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00531",
+      "job_id": "275898d79cfcd2281230dad3dd6653d0735b4bedb41c928f6847a4602b347aab",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 6.05,
+      "result_sha256": "eba9b9c468493e4cd5d9e4cc6fedd891bb579ed7581d0df6fdca1a3d6b02664f",
+      "report_sha256": "a0edff71d75b36d0b5b2b8cb35ac36bf74deb3d863c05097588e791b6dd132c9",
+      "stages": {
+        "components": 1357,
+        "rejected_components": {
+          "size": 125,
+          "area": 26,
+          "principal_axis": 436,
+          "length_to_width": 16,
+          "tile_boundary": 64
+        },
+        "native_tile_count": 16,
+        "native_overlap_dashes_discarded": 473,
+        "native_image_size": [
+          1568,
+          7276
+        ],
+        "native_to_analysis_scale": [
+          0.28125,
+          0.28147333699835075
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 23,
+        "chains_after": 23,
+        "unchained_dashes_before": 164,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 23,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 217,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00974",
+      "job_id": "9ae7733f70cf375b9a6d4737e9c3de5dee344786eb27c2a9b7e8cfe5756d3dc2",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.347,
+      "result_sha256": "96d926ad4190c3129735c1a88e22c1078b9ca2db13cadf4370b7fc743c7bff31",
+      "report_sha256": "9dfe21285f8117dd391e837335e1434356589b2b4a139c4fc8789bfcaf02d034",
+      "stages": {
+        "components": 706,
+        "rejected_components": {
+          "size": 131,
+          "area": 10,
+          "principal_axis": 227,
+          "length_to_width": 8,
+          "tile_boundary": 27
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 95,
+        "native_image_size": [
+          1568,
+          3092
+        ],
+        "native_to_analysis_scale": [
+          0.6626275510204082,
+          0.6623544631306598
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 17,
+        "chains_after": 17,
+        "unchained_dashes_before": 171,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 17,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 208,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00442",
+      "job_id": "619a3659261caba36149a93ca6b7eec3357b516296b82e10fb20c7fa1d6177b5",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.525,
+      "result_sha256": "5e97a0a1450edca0b421b7b564dd0af0eb90d74f8b6ce3deac8ad02e25477f6c",
+      "report_sha256": "29905f84f6b3b6bd2f758776c6fa9fa9c2cb5d2ef38ebd4b6b8295bb62e15e34",
+      "stages": {
+        "components": 879,
+        "rejected_components": {
+          "size": 348,
+          "area": 29,
+          "principal_axis": 152,
+          "length_to_width": 13,
+          "tile_boundary": 32
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 116,
+        "native_image_size": [
+          1568,
+          3284
+        ],
+        "native_to_analysis_scale": [
+          0.6237244897959183,
+          0.6236297198538368
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 13,
+        "chains_after": 13,
+        "unchained_dashes_before": 152,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 13,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 189,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00028",
+      "job_id": "cbc1d2e29bb47ec2a8f031e0597077858d0d9f4e994b0052077ef66ca5988570",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 9.915,
+      "result_sha256": "9f93db79e16d36bccf0af9582d0e43dd2f4739a71e2cc4e1bf4d959766c88528",
+      "report_sha256": "d52c8fe38c81da48e6e9e9ae2b5f1e725089d4c37b1613bafbc0f077bba2235e",
+      "stages": {
+        "components": 1638,
+        "rejected_components": {
+          "size": 120,
+          "area": 38,
+          "principal_axis": 502,
+          "length_to_width": 47,
+          "tile_boundary": 60
+        },
+        "native_tile_count": 22,
+        "native_overlap_dashes_discarded": 680,
+        "native_image_size": [
+          1568,
+          11230
+        ],
+        "native_to_analysis_scale": [
+          0.18239795918367346,
+          0.1823686553873553
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 14,
+        "chains_after": 14,
+        "unchained_dashes_before": 158,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 191,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00412",
+      "job_id": "408677eff39e9d849c1ff913901f488d252ce98c798efc007886b9425a28d583",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 7.983,
+      "result_sha256": "908b5f8675ae1a7f4b17afa62d32ad7a3d19420955953be3447a8c74a52cf212",
+      "report_sha256": "28a5a0aca1536c6e2799f7ed02e3ed8955ee35476775a1c66ffe55f8eb2c799c",
+      "stages": {
+        "components": 1402,
+        "rejected_components": {
+          "size": 118,
+          "area": 3,
+          "principal_axis": 387,
+          "length_to_width": 35,
+          "tile_boundary": 127
+        },
+        "native_tile_count": 18,
+        "native_overlap_dashes_discarded": 545,
+        "native_image_size": [
+          1568,
+          9032
+        ],
+        "native_to_analysis_scale": [
+          0.22704081632653061,
+          0.2267493356953056
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 15,
+        "chains_after": 15,
+        "unchained_dashes_before": 131,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 14,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 187,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00599",
+      "job_id": "1b3f0e101a39bf93c9c5ebe960720cd3887fc3821e85f6632737ddbae319c4a2",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 5.034,
+      "result_sha256": "c3882ead8f2f23cc81d2213139bed6777663347f1ab449f1e9a3197944c2dab5",
+      "report_sha256": "4ab8f18106e1a643ac8a28d4ca2b84a7aeba1874b74249ed3a016e145223a5ab",
+      "stages": {
+        "components": 1367,
+        "rejected_components": {
+          "size": 202,
+          "area": 41,
+          "principal_axis": 345,
+          "length_to_width": 41,
+          "tile_boundary": 52
+        },
+        "native_tile_count": 10,
+        "native_overlap_dashes_discarded": 398,
+        "native_image_size": [
+          1568,
+          5080
+        ],
+        "native_to_analysis_scale": [
+          0.4030612244897959,
+          0.4031496062992126
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 28,
+        "chains_after": 28,
+        "unchained_dashes_before": 215,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 28,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 288,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00053",
+      "job_id": "61a539f34667b74a2b4facc5c64c1c0b4ddf906f385d77217a5d3e132327309c",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 6.681,
+      "result_sha256": "13d7937fa600f616df38d01f71dd1ef854547476c57ecdd4ad630944f0dfa5af",
+      "report_sha256": "0160da2500627e592434b40a1034740edbc83e52ce05900f919f3d26cba43377",
+      "stages": {
+        "components": 736,
+        "rejected_components": {
+          "size": 61,
+          "area": 14,
+          "principal_axis": 180,
+          "length_to_width": 4,
+          "tile_boundary": 49
+        },
+        "native_tile_count": 16,
+        "native_overlap_dashes_discarded": 301,
+        "native_image_size": [
+          1568,
+          8052
+        ],
+        "native_to_analysis_scale": [
+          0.2544642857142857,
+          0.25434674615002484
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 13,
+        "chains_after": 13,
+        "unchained_dashes_before": 92,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 13,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 127,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00102",
+      "job_id": "cdab52eaefcc6006ff6188a2f877615532288531ce2c04ccdcddcc77e17a240d",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 5.039,
+      "result_sha256": "e0876087d47a8c8805110438a29f3d995d8a2b18302eaeea1039b24ad799f4dc",
+      "report_sha256": "2ceb92d3c0aee6159164f605dab7e633c4439d77cd2df2efa7302884a5eb4a35",
+      "stages": {
+        "components": 806,
+        "rejected_components": {
+          "size": 118,
+          "area": 52,
+          "principal_axis": 203,
+          "length_to_width": 8,
+          "tile_boundary": 60
+        },
+        "native_tile_count": 12,
+        "native_overlap_dashes_discarded": 199,
+        "native_image_size": [
+          1568,
+          6102
+        ],
+        "native_to_analysis_scale": [
+          0.3354591836734694,
+          0.3356276630612914
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 9,
+        "chains_after": 9,
+        "unchained_dashes_before": 144,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 9,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 166,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00244",
+      "job_id": "17831889f98f127b0532c3cc89cff81de9b4007be8e7623f592f2814078447c5",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.752,
+      "result_sha256": "1bb04f057a9b68a06cab3300f48d068bf62cf82d4ffdc7f65bab554bb0303391",
+      "report_sha256": "8b77f7847e4f8bb13ed1838665f30946235e647481727a7e5583add88cfeb062",
+      "stages": {
+        "components": 1261,
+        "rejected_components": {
+          "size": 391,
+          "area": 42,
+          "principal_axis": 257,
+          "length_to_width": 13,
+          "tile_boundary": 34
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 258,
+        "native_image_size": [
+          1568,
+          3676
+        ],
+        "native_to_analysis_scale": [
+          0.5573979591836735,
+          0.5571273122959739
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 30,
+        "chains_after": 30,
+        "unchained_dashes_before": 183,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 30,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 266,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:code00002",
+      "job_id": "ee04c350c221c124026dce10557982234c65f9a0e8ebeafa095630c78721204c",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 2.834,
+      "result_sha256": "800ebbc635e489359ce6ae811c7c102f2b8929add71eb5e21ebb48734647d2fa",
+      "report_sha256": "260bc7e7709e48b2bb0b9991155c4b292fdf92fe3419b011b8cd7295551e6c6c",
+      "stages": {
+        "components": 202,
+        "rejected_components": {
+          "size": 33,
+          "area": 3,
+          "principal_axis": 33,
+          "length_to_width": 2,
+          "tile_boundary": 15
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 54,
+        "native_image_size": [
+          1568,
+          1908
+        ],
+        "native_to_analysis_scale": [
+          1.0733418367346939,
+          1.0733752620545074
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 8,
+        "chains_after": 8,
+        "unchained_dashes_before": 43,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 8,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 62,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki01201",
+      "job_id": "7786a0a02d8da92a4fd43145322dc78e84557eda0e1a8ca651ccc7a34169ccf5",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 5.854,
+      "result_sha256": "11ec74107e6412e832e3a41967f66f766798c13b8ce63f1225288c6e5d193834",
+      "report_sha256": "0817b60a9fcea5ec06ccad1304d37dc186b0a2cd7a10b7de95ac2d7a46955ef5",
+      "stages": {
+        "components": 2149,
+        "rejected_components": {
+          "size": 264,
+          "area": 104,
+          "principal_axis": 640,
+          "length_to_width": 52,
+          "tile_boundary": 69
+        },
+        "native_tile_count": 14,
+        "native_overlap_dashes_discarded": 690,
+        "native_image_size": [
+          1568,
+          6972
+        ],
+        "native_to_analysis_scale": [
+          0.2940051020408163,
+          0.2937464142283419
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 29,
+        "chains_after": 29,
+        "unchained_dashes_before": 249,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 28,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 330,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:code00316",
+      "job_id": "04db9b789aa97a1aebd3b2cd4f7f6106be812f96bcd1766edb81728f04267f96",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 4.9,
+      "result_sha256": "e0f5c13ddb755377093b1e859e2994a3a9bd0c57bd8a7fc324a8b86bf7355708",
+      "report_sha256": "708716b21e96fb1eb1e958b4b72fb07c839dfb5edc3790610f48f4cfa2edc868",
+      "stages": {
+        "components": 680,
+        "rejected_components": {
+          "size": 67,
+          "area": 10,
+          "principal_axis": 186,
+          "length_to_width": 20,
+          "tile_boundary": 45
+        },
+        "native_tile_count": 12,
+        "native_overlap_dashes_discarded": 204,
+        "native_image_size": [
+          1568,
+          5854
+        ],
+        "native_to_analysis_scale": [
+          0.35012755102040816,
+          0.34984625896822685
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 7,
+        "chains_after": 7,
+        "unchained_dashes_before": 132,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 7,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 148,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00189",
+      "job_id": "b5e2252d3c011a134bea4683523c9031c1446cabf220118404903a55045d57e7",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.685,
+      "result_sha256": "b1c941a4cb37b1aaa5eb452eaba5279115a482c49c49c4d6b86e4319940770d7",
+      "report_sha256": "af4739c20c11b34d6acff1f23442c339da8744124cd9d985deadec7052607215",
+      "stages": {
+        "components": 1057,
+        "rejected_components": {
+          "size": 242,
+          "area": 35,
+          "principal_axis": 195,
+          "length_to_width": 9,
+          "tile_boundary": 40
+        },
+        "native_tile_count": 8,
+        "native_overlap_dashes_discarded": 342,
+        "native_image_size": [
+          1568,
+          3798
+        ],
+        "native_to_analysis_scale": [
+          0.5395408163265306,
+          0.5392311743022643
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 12,
+        "chains_after": 12,
+        "unchained_dashes_before": 163,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 12,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 194,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00678",
+      "job_id": "211a1a44639ba3384447755b6690631497d939b7c991fdfed6526beba47ef676",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.189,
+      "result_sha256": "b9c10c43e2bf046fc7a8c42773af6fb5ec8201d3c6dfb0e6d4f7cf966aff9ad5",
+      "report_sha256": "2810fbae88bb0b1d9d6d05ba4506d58680606a8c12529a23dabc013c6bc99b99",
+      "stages": {
+        "components": 252,
+        "rejected_components": {
+          "size": 106,
+          "area": 16,
+          "principal_axis": 8,
+          "length_to_width": 0,
+          "tile_boundary": 18
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 1,
+        "native_image_size": [
+          1568,
+          1636
+        ],
+        "native_to_analysis_scale": [
+          1.2519132653061225,
+          1.2518337408312958
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 7,
+        "chains_after": 7,
+        "unchained_dashes_before": 89,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 7,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 103,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:code00126",
+      "job_id": "eee08ab532e186bde758b3d6a6bb061d2a5f6c33336a56cf8852e18bbc5a28dc",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 2.758,
+      "result_sha256": "75d6526371e5fbd57c65e4eebaba61d4164ccdda3c055dd44422a6395e855e12",
+      "report_sha256": "ec4f84cd179d2413a258893ae947b76e3ea240882b4cf9795e005fb6ec35b8c9",
+      "stages": {
+        "components": 113,
+        "rejected_components": {
+          "size": 44,
+          "area": 11,
+          "principal_axis": 1,
+          "length_to_width": 0,
+          "tile_boundary": 14
+        },
+        "native_tile_count": 4,
+        "native_overlap_dashes_discarded": 2,
+        "native_image_size": [
+          1568,
+          1114
+        ],
+        "native_to_analysis_scale": [
+          1.3061224489795917,
+          1.3061041292639137
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 4,
+        "chains_after": 4,
+        "unchained_dashes_before": 33,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 4,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 41,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:instruct00864",
+      "job_id": "9181cb1ddd7d4edc51002d6c4bbff60abcb97c1948c4fd0509cdabf5828eb77c",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 3.836,
+      "result_sha256": "bcf1af78a8854fd0745f784ab803477cbc47c4cdffd4e49952b0ac316cb4ed38",
+      "report_sha256": "6658c9d849a324d404234ba3fba281c2c1e4f739c77d3b1aa01e97cf07cbddae",
+      "stages": {
+        "components": 1298,
+        "rejected_components": {
+          "size": 170,
+          "area": 23,
+          "principal_axis": 297,
+          "length_to_width": 55,
+          "tile_boundary": 47
+        },
+        "native_tile_count": 10,
+        "native_overlap_dashes_discarded": 409,
+        "native_image_size": [
+          1568,
+          4342
+        ],
+        "native_to_analysis_scale": [
+          0.4719387755102041,
+          0.471672040534316
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 32,
+        "chains_after": 32,
+        "unchained_dashes_before": 222,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 32,
+        "rejected_explained": 0,
+        "proposed": 0,
+        "extracted_dashes": 297,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    },
+    {
+      "sample_id": "flowvqa:test:wiki00834",
+      "job_id": "79ce5fc2667dcc14d77b41fe6261869827557116a8cfbe1865a3a824153c6764",
+      "group": "flowvqa",
+      "state": "ran",
+      "seconds": 6.345,
+      "result_sha256": "c59b74af276241b633fc7183da07824d0a5e8b057968f5f7e86ffa868edb0db8",
+      "report_sha256": "4aef0c34f0b31328fc62efcb4362c4a5ccfc5914d7e0c37c7df05cbd776b191e",
+      "stages": {
+        "components": 682,
+        "rejected_components": {
+          "size": 59,
+          "area": 8,
+          "principal_axis": 154,
+          "length_to_width": 16,
+          "tile_boundary": 55
+        },
+        "native_tile_count": 18,
+        "native_overlap_dashes_discarded": 286,
+        "native_image_size": [
+          1568,
+          8208
+        ],
+        "native_to_analysis_scale": [
+          0.2493622448979592,
+          0.24951267056530213
+        ],
+        "native_tile_core": 1024,
+        "chains_before": 11,
+        "chains_after": 11,
+        "unchained_dashes_before": 67,
+        "baseline_bridges": 0,
+        "periodic_bridges": 0,
+        "rejected_short": 10,
+        "rejected_explained": 1,
+        "proposed": 0,
+        "extracted_dashes": 104,
+        "rejected_orientation": 0,
+        "rejected_duplicate": 0,
+        "deferred_duplicates": 0,
+        "deferred_endpoints": 0,
+        "added": 0
+      },
+      "candidates": 0,
+      "decisions": 0,
+      "added": 0
+    }
+  ]
+}
