@@ -1,0 +1,325 @@
+{
+  "method_commit": "8d8afee",
+  "method_source_sha256": {
+    "recover_arrows": "78764b5898ee51f8d94004b14b223f8c1fe5094fe89fffe43d96f6769b9af6ff",
+    "recovery_endpoints": "11d18c45f8d5fe3fdfd44168fdfdf8233deb914747d199c1295f6544d9d28513",
+    "recovery_guards": "4ea807fa6b7f37ce8a0f629e6bf9804c11aeab132e89b3ee2b750dbb87c2be8f",
+    "recovery_inputs": "24b26e3203b4387818d3430fc6c8f4236ec2ac9d3abf474b1b2fb4c36a3603f0",
+    "recovery_native": "5a261b9bc07b512a55a79622d5e117372b12fc432195527992d7e38c7c2172a9",
+    "recovery_ownership": "3ee01c7cc399cd4a4918c60e505d6383273b3131a48e6d1f674bfb7931ad5a7c",
+    "recovery_trace": "7509550757600636b9aeff01f4a08cb2b11591f47656f1052cbc6c96207b5346"
+  },
+  "scope": "Known diagnostic cases after freeze. Both input hashes and every retained added path match the prior spatially reviewed additions exactly.",
+  "prior_review": "../native-resolution/real-diagnostic.json",
+  "prior_review_sha256": "3e9f18e341f99ed3513b8e27ab49742164335b3cf090bf7dd6abe0b55dcc47d9",
+  "summary": {
+    "baseline": {
+      "correct_new": 3,
+      "wrong": 1,
+      "duplicate": 1,
+      "unresolved": 0,
+      "correct_edges_lost": 0,
+      "pending": 0
+    },
+    "ownership": {
+      "correct_new": 3,
+      "wrong": 1,
+      "duplicate": 0,
+      "unresolved": 0,
+      "correct_edges_lost": 0,
+      "pending": 0
+    }
+  },
+  "samples": [
+    {
+      "source": "graphviz_193",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "prediction_sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "predicted_pair": [
+                "Maven build flow",
+                "OpenShift Builds Export"
+              ],
+              "path_sha256": "5fdaa9311416fe0a7e3a0f7c8b99244dc4861ee344d1d91d69d8fbbf09d69255",
+              "status": "wrong",
+              "reference_edge": null,
+              "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+            },
+            {
+              "predicted_pair": [
+                "Zoozeit Synthesis zoo.html Static Subdomains Check",
+                "Zoozeit Builds Zoozeit Zookit"
+              ],
+              "path_sha256": "3ae548de2c3bfc0ee10633ba5b2ca6b3292063104c54904206f2616b196a9ce8",
+              "status": "duplicate",
+              "reference_edge": "edge18",
+              "note": "The original gray dashed path M453 490 427 496 with benchmark-arrow already represents Voting Systems to Private Blockchain. Its source port has an approximately 7-unit gap to the only nearby source box, and the marker points into the target ellipse. The new black path repeats this connection."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 1,
+            "duplicate": 1,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [],
+          "report_sha256": "46554f8158c5d4c98c10c972884daefb3dec55d2c7bd916d40244274e5fec8a5"
+        },
+        "ownership": {
+          "added": [
+            {
+              "predicted_pair": [
+                "OpenShift Builds Export",
+                "Toll Pool Tools build"
+              ],
+              "path_sha256": "a092ced8328d3c80a484bc1765cae56414e8dd11690c3e04fbbbde0f22412474",
+              "status": "correct_new",
+              "reference_edge": "edge6",
+              "note": "The cyan arrow now leaves the bottom-right Consensus Mechanism node (predicted OpenShift Builds Export) and points into Energy Trading (predicted Toll Pool Tools build). The whole shaft is absent from the original prediction. Endpoints, cyan tip and input PNG agree."
+            },
+            {
+              "predicted_pair": [
+                "Maven build flow",
+                "OpenShift Builds Export"
+              ],
+              "path_sha256": "5fdaa9311416fe0a7e3a0f7c8b99244dc4861ee344d1d91d69d8fbbf09d69255",
+              "status": "wrong",
+              "reference_edge": null,
+              "note": "Reference edge5 starts at Wallet Management, the large right ellipse. The added path instead starts at the separate predicted Maven build flow rectangle, which depicts the edge annotation manages real estate. The arrow reaches Consensus Mechanism, but its source node is wrong."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 1,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [
+            {
+              "source": "OpenShift Builds Export",
+              "target": "Toll Pool Tools build",
+              "dashes": 27,
+              "status": "unrelated",
+              "pair": [
+                14,
+                5
+              ],
+              "comparisons": []
+            },
+            {
+              "source": "Maven build flow",
+              "target": "OpenShift Builds Export",
+              "dashes": 26,
+              "status": "unrelated",
+              "pair": [
+                19,
+                14
+              ],
+              "comparisons": []
+            },
+            {
+              "source": "Zoozeit Synthesis zoo.html Static Subdomains Check",
+              "target": "Zoozeit Builds Zoozeit Zookit",
+              "dashes": 10,
+              "status": "duplicate",
+              "pair": [
+                1,
+                0
+              ],
+              "comparisons": [
+                {
+                  "existing_shaft": 33,
+                  "status": "duplicate",
+                  "proposed_tracks": [
+                    {
+                      "track": 2,
+                      "distance": 0.0174,
+                      "coverage": 0.746,
+                      "dash_ids": [
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52
+                      ]
+                    }
+                  ],
+                  "existing_tracks": [
+                    {
+                      "track": 2,
+                      "distance": 3.9077,
+                      "coverage": 0.9655,
+                      "dash_ids": [
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "report_sha256": "50fce6dda7b3b8baa024c1ce4d11891fad8773f8c716d3f1d59fc5e1c0b7f87c"
+        }
+      }
+    },
+    {
+      "source": "graphviz_89",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "prediction_sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [],
+          "report_sha256": "fd6b4c38073db185acc2a549f28d2b616c4625fe8a7f32425b4e9573fbc0b66f"
+        },
+        "ownership": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Custody Operations",
+                "Waste Reduction Field Management"
+              ],
+              "path_sha256": "3c5bc8b59995b3e79b9b4b7d7acfd8efeb3bcc5ed7592588a7e06d08682afd9f",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed rising diagonal leaves the Catering Operations diamond and points into the Waste Reduction ellipse. It crosses the already present descending diagonal. Both positions and the filled arrowhead agree with the PNG."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [
+            {
+              "source": "Custody Operations",
+              "target": "Waste Reduction Field Management",
+              "dashes": 18,
+              "status": "unrelated",
+              "pair": [
+                7,
+                8
+              ],
+              "comparisons": []
+            }
+          ],
+          "report_sha256": "dcb15cb6b2a83e7d56cfa77cce0ea4534d657375c367c9f065df636913969ea4"
+        }
+      }
+    },
+    {
+      "source": "graphviz_337",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "prediction_sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e",
+      "variants": {
+        "baseline": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [],
+          "report_sha256": "b08b302613b1b7f384dfd13521e5914accc7c18667494388a55e73cb386927d0"
+        },
+        "ownership": {
+          "added": [
+            {
+              "predicted_pair": [
+                "Corrective and Preventive Actions",
+                "Lean Principles in Quality"
+              ],
+              "path_sha256": "aa4821a0fd94afefa2bd1bee87d25da0dafaf41daae38806ef496d463cfaf2dc",
+              "status": "correct_new",
+              "reference_edge": "edge24",
+              "note": "The new black dashed shaft leaves the bottom of Corrective and Preventive Actions, crosses the red diagonal, and points into Lean Principles in Quality. Its route and visible terminal arrowhead agree with the PNG. The original predicted corridor has no such black shaft."
+            }
+          ],
+          "counts": {
+            "correct_new": 1,
+            "wrong": 0,
+            "duplicate": 0,
+            "unresolved": 0
+          },
+          "pending": 0,
+          "stroke_decisions": [
+            {
+              "source": "Corrective and Preventive Actions",
+              "target": "Lean Principles in Quality",
+              "dashes": 74,
+              "status": "unrelated",
+              "pair": [
+                5,
+                10
+              ],
+              "comparisons": []
+            }
+          ],
+          "report_sha256": "12a9c5cbc6f851b97b1835f3da6160211a48621d3139ff091b8975a812ba5abb"
+        }
+      }
+    }
+  ]
+}

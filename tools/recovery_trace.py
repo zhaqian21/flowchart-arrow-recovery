@@ -23,6 +23,7 @@ class Route:
     color: np.ndarray | None = None
     bridges: int = 0
     pitch: float = 0.
+    dash_ids: tuple[int, ...] = ()
 
 
 @dataclass
@@ -372,7 +373,7 @@ def propose_routes(ink, predicted_ink, node_mask, *, rgb=None, method="v2",
         pitches = [np.linalg.norm(centers[k+1] - centers[k]) for k in range(len(ds)-1)
                    if (chain[k], chain[k+1]) not in bridges]
         route = Route(np.array(points), len(ds), length, width, novelty,
-                      color, count, float(np.median(pitches)))
+                      color, count, float(np.median(pitches)), tuple(chain))
         routes.append((i, route))
         if geometry is not None:
             geometry["chain_results"].append("proposed")
