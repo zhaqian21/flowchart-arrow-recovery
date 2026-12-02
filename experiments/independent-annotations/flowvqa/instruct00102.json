@@ -1,0 +1,522 @@
+{
+  "sample_id": "flowvqa:test:instruct00102",
+  "image_sha256": "0075243ef2aad9900ef4faba6158afb24c2bbfe9a5b201abe68028b38f375cec",
+  "image_size_px": [
+    1568,
+    6102
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        643,
+        16,
+        774,
+        93
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Prepare Fondant Mixture",
+      "bbox_xyxy_px": [
+        494,
+        201,
+        922,
+        278
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Mix fondant with gumpaste in a 3:1 ratio",
+      "bbox_xyxy_px": [
+        367,
+        428,
+        1050,
+        504
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Store fondant mixture for overnight or 24 hours",
+      "bbox_xyxy_px": [
+        312,
+        613,
+        1105,
+        689
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Dust Work Area",
+      "bbox_xyxy_px": [
+        570,
+        798,
+        846,
+        874
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Dust the smooth working surface and the cutters",
+      "bbox_xyxy_px": [
+        302,
+        1024,
+        1114,
+        1100
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Is the fondant for covering cupcakes?",
+      "bbox_xyxy_px": [
+        357,
+        1209,
+        1059,
+        1911
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Roll fondant to 1/16 inch thick",
+      "bbox_xyxy_px": [
+        47,
+        2061,
+        571,
+        2137
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Roll fondant to 1/8 inch thick for other decorations",
+      "bbox_xyxy_px": [
+        680,
+        2061,
+        1535,
+        2137
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Cut Out Flowers and Leaves",
+      "bbox_xyxy_px": [
+        470,
+        2246,
+        947,
+        2322
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Use cutters to create flowers and leaves",
+      "bbox_xyxy_px": [
+        369,
+        2472,
+        1047,
+        2548
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Place flowers and leaves on trays for drying",
+      "bbox_xyxy_px": [
+        343,
+        2657,
+        1074,
+        2734
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Assemble Roses",
+      "bbox_xyxy_px": [
+        568,
+        2843,
+        848,
+        2919
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Has the bud dried completely?",
+      "bbox_xyxy_px": [
+        412,
+        3069,
+        1005,
+        3662
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Add the next ring of petals",
+      "bbox_xyxy_px": [
+        477,
+        3812,
+        939,
+        3888
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Ice Cupcakes",
+      "bbox_xyxy_px": [
+        588,
+        3997,
+        829,
+        4073
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Are cupcakes iced smoothly?",
+      "bbox_xyxy_px": [
+        426,
+        4223,
+        990,
+        4787
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Freeze cupcakes for about an hour",
+      "bbox_xyxy_px": [
+        415,
+        4937,
+        1002,
+        5013
+      ]
+    },
+    {
+      "id": "S",
+      "label": "Cover Cupcakes with Fondant",
+      "bbox_xyxy_px": [
+        456,
+        5122,
+        961,
+        5198
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Cover the cupcakes with fondant",
+      "bbox_xyxy_px": [
+        429,
+        5348,
+        988,
+        5424
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Decorate with Fondant Flowers and Leaves",
+      "bbox_xyxy_px": [
+        349,
+        5533,
+        1067,
+        5609
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Attach flowers and leaves to cupcakes",
+      "bbox_xyxy_px": [
+        386,
+        5759,
+        1031,
+        5836
+      ]
+    },
+    {
+      "id": "W",
+      "label": "End",
+      "bbox_xyxy_px": [
+        652,
+        5944,
+        764,
+        6021
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        199
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        426
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        611
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        796
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        1022
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        709,
+        1208
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        309,
+        2059
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1107,
+        2060
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        534,
+        2245
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        883,
+        2245
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        2470
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        2655
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        2841
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        605,
+        3171
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        3810
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        789,
+        2920
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        3995
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        591,
+        4338
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        4935
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "Q",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        806,
+        4074
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        5120
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "S",
+      "target": "T",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        5346
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        5531
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        5757
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        708,
+        5942
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

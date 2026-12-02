@@ -1,0 +1,185 @@
+{
+  "sample_id": "flowvqa:test:code00126",
+  "image_sha256": "1dc6ea0a6b872d708efddefe65c40047cabb91af3b629e61eabd2dff4cbcc9aa",
+  "image_size_px": [
+    1568,
+    1114
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        738,
+        11,
+        828,
+        63
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Receive the 'content' (a string in  format).",
+      "bbox_xyxy_px": [
+        527,
+        138,
+        1038,
+        191
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Convert the  'content' to HTML using a  parser.",
+      "bbox_xyxy_px": [
+        526,
+        266,
+        1040,
+        318
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Is 'html' not empty?",
+      "bbox_xyxy_px": [
+        640,
+        393,
+        926,
+        680
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Convert the HTML content to plain text using an HTML to text converter.",
+      "bbox_xyxy_px": [
+        11,
+        783,
+        830,
+        835
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Store the plain text in the variable 'text'.",
+      "bbox_xyxy_px": [
+        166,
+        910,
+        675,
+        963
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Set 'text' as 'None' since conversion failed or there was no content.",
+      "bbox_xyxy_px": [
+        750,
+        910,
+        1540,
+        963
+      ]
+    },
+    {
+      "id": "H",
+      "label": "End",
+      "bbox_xyxy_px": [
+        744,
+        1038,
+        821,
+        1090
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        784,
+        137
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        783,
+        265
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        783,
+        392
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        420,
+        782
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        421,
+        909
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        744,
+        1057
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "D",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1145,
+        909
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        822,
+        1057
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

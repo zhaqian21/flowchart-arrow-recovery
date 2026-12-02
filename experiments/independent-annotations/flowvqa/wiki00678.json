@@ -1,0 +1,605 @@
+{
+  "sample_id": "flowvqa:test:wiki00678",
+  "image_sha256": "7db6eb9de012cf8cd88c234d35563a6f6d7cd9438c911fe4be3e2a20ced971e2",
+  "image_size_px": [
+    1568,
+    1636
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start Whipped Cream Preparation",
+      "bbox_xyxy_px": [
+        126,
+        9,
+        451,
+        51
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Start Cocktail Preparation",
+      "bbox_xyxy_px": [
+        694,
+        9,
+        952,
+        51
+      ]
+    },
+    {
+      "id": "T",
+      "label": "Start Sparkling Water Preparation",
+      "bbox_xyxy_px": [
+        1148,
+        9,
+        1472,
+        51
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Gather whipped cream, fruit preserves, vanilla wafer cookies",
+      "bbox_xyxy_px": [
+        9,
+        111,
+        569,
+        153
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Gather whiskey/vodka and fruit preserves",
+      "bbox_xyxy_px": [
+        629,
+        111,
+        1017,
+        153
+      ]
+    },
+    {
+      "id": "U",
+      "label": "Gather fruit preserves, warm water, ice, club soda",
+      "bbox_xyxy_px": [
+        1078,
+        111,
+        1542,
+        153
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Crush vanilla wafer cookies",
+      "bbox_xyxy_px": [
+        159,
+        213,
+        418,
+        255
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Add alcohol and preserves to shaker",
+      "bbox_xyxy_px": [
+        655,
+        213,
+        991,
+        255
+      ]
+    },
+    {
+      "id": "V",
+      "label": "Scoop preserves into jar/shaker",
+      "bbox_xyxy_px": [
+        1160,
+        213,
+        1459,
+        255
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Combine whipped cream and fruit preserves",
+      "bbox_xyxy_px": [
+        85,
+        315,
+        493,
+        357
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Shake thoroughly",
+      "bbox_xyxy_px": [
+        738,
+        315,
+        908,
+        357
+      ]
+    },
+    {
+      "id": "W",
+      "label": "Add warm water",
+      "bbox_xyxy_px": [
+        1228,
+        315,
+        1392,
+        357
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Fold in crushed cookies",
+      "bbox_xyxy_px": [
+        177,
+        493,
+        401,
+        534
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Serve over ice?",
+      "bbox_xyxy_px": [
+        727,
+        418,
+        919,
+        609
+      ]
+    },
+    {
+      "id": "X",
+      "label": "Shake well to mix preserves and water",
+      "bbox_xyxy_px": [
+        1130,
+        493,
+        1489,
+        534
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Mixture thoroughly chilled?",
+      "bbox_xyxy_px": [
+        140,
+        692,
+        438,
+        990
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Pour drink over ice",
+      "bbox_xyxy_px": [
+        614,
+        820,
+        799,
+        862
+      ]
+    },
+    {
+      "id": "Y",
+      "label": "Add ice",
+      "bbox_xyxy_px": [
+        1268,
+        820,
+        1352,
+        862
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Strain the drink?",
+      "bbox_xyxy_px": [
+        721,
+        1073,
+        925,
+        1278
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Chill mixture for 30 minutes",
+      "bbox_xyxy_px": [
+        275,
+        1155,
+        541,
+        1197
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "Top off with club soda/sparkling water",
+      "bbox_xyxy_px": [
+        1130,
+        1155,
+        1489,
+        1197
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Serve whipped cream mixture",
+      "bbox_xyxy_px": [
+        148,
+        1361,
+        430,
+        1403
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "Strain the drink",
+      "bbox_xyxy_px": [
+        836,
+        1361,
+        992,
+        1403
+      ]
+    },
+    {
+      "id": "AA",
+      "label": "Serve fruit flavored sparkling water",
+      "bbox_xyxy_px": [
+        1144,
+        1361,
+        1476,
+        1403
+      ]
+    },
+    {
+      "id": "I",
+      "label": "End Whipped Cream",
+      "bbox_xyxy_px": [
+        186,
+        1463,
+        392,
+        1505
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Serve fruit preserve-infused cocktail",
+      "bbox_xyxy_px": [
+        653,
+        1463,
+        993,
+        1505
+      ]
+    },
+    {
+      "id": "AB",
+      "label": "End Sparkling Water",
+      "bbox_xyxy_px": [
+        1207,
+        1463,
+        1413,
+        1505
+      ]
+    },
+    {
+      "id": "S",
+      "label": "End Cocktail",
+      "bbox_xyxy_px": [
+        754,
+        1565,
+        892,
+        1607
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        289,
+        110
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        289,
+        212
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        289,
+        314
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        289,
+        492
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        289,
+        691
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        250,
+        1360
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        409,
+        1154
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "H",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        336,
+        1360
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "G",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        288,
+        1462
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        823,
+        110
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        823,
+        212
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        823,
+        314
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        824,
+        417
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        707,
+        819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        1118
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        884,
+        1132
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        914,
+        1360
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        747,
+        1462
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        869,
+        1462
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        823,
+        1564
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "T",
+      "target": "U",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        110
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e22",
+      "source": "U",
+      "target": "V",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        212
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e23",
+      "source": "V",
+      "target": "W",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        314
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e24",
+      "source": "W",
+      "target": "X",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        492
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e25",
+      "source": "X",
+      "target": "Y",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        819
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e26",
+      "source": "Y",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        1154
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e27",
+      "source": "Z",
+      "target": "AA",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        1360
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e28",
+      "source": "AA",
+      "target": "AB",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1310,
+        1462
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

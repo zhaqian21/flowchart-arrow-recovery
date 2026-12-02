@@ -1,0 +1,39 @@
+{
+  "freeze_lock_sha256_lf": "894c9b8fb9cf8b2d102656932a28549898441120221168521f331ed3e4e55998",
+  "runtime": {
+    "archive_layer_sha256_lf": "7b59a739e5c78f260580ea1262632e600410f53ffd849d6a3c428ebb159ef785",
+    "generation_config_sha256_lf": "15c7137604f0348e49cd0859212bdbf846d3b641b4aab4ec13d33730f7db2804",
+    "studio_source_sha256_lf": {
+      "engine.py": "de1629628da7952a5806b15a86c28b7eb644344d83d35a7826c2a678657e2907",
+      "svg_output.py": "06c8ff8e03bb03b0ff474c63c7fcbb79cb480cc6cff476cdf0e234ce5c2252db"
+    },
+    "model_source_sha256": {
+      "configuration_deepseek_v2.py": "6ab21f29a4722e26fa28c8e0d4277591689a598df17cf6c712330e8f62b3fc7c",
+      "conversation.py": "ec7b6ce89bcda643de1f43269ffa66a7b2e65dc3ed30e427958f776546b4ba03",
+      "deepencoder.py": "0ae2fb6d1e5ae8cf100fc32f854830acd08c821a0a1f23a94a76588c222ddcf2",
+      "modeling_deepseekv2.py": "fb290a754c1d7723114597a1b8f3401f5c10e07e0d8cfe590a91b707dd576597",
+      "modeling_unlimitedsvg.py": "70441ac5ab818a2f0f20b310f82b928939e26dc32d0d2c3a4d1a7c1b8b3f2911"
+    },
+    "model_config_sha256": {
+      "config.json": "3e2add1fd92fdb163f02be3af1ae9b765f3e1bf3cd018ea0b6fbce9207ca3f7f",
+      "configuration.json": "7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828",
+      "model.safetensors.index.json": "7176cc8c588a0f1e0bd4736f6dc0f507520adf197f0380d13a2aea3e4fcd2695",
+      "processor_config.json": "0fe7ba9aa6b967a90e4af40d43c8030cbdd3dbcfbb387b8907625d5e54f0dbbe",
+      "special_tokens_map.json": "ab4bd57ce17d62e39e0a39e739de1e407484f090f0b2c7e391312bca7a5b061a",
+      "tokenizer.json": "1c48b414abc79b697aeda45882188988393557ac349850e684fa1cd5c47304ad",
+      "tokenizer_config.json": "6c0effa3f079bc97fb363e3813c0d272adde38d6c8645a06e0e1d554fef87f94"
+    },
+    "weights_sha256": "50b172bc0f6537cb5c941f3fd0e449e0a96758f2dafde79d42799c648f818cdc",
+    "tokenizer_sha256": "1c48b414abc79b697aeda45882188988393557ac349850e684fa1cd5c47304ad",
+    "packages": {
+      "torch": "2.6.0",
+      "transformers": "4.46.3",
+      "Pillow": "13.0.0"
+    },
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "annotation_receipt_sha256": "9bb0e7732b1a0401346132273b6b88960dba19e31187d885f3ac5e74ba1552e5",
+  "runner_sha256_lf": "0eb8e13d27cc6bb78592e66c66e685d0317c34ed179e0665388100d6eff67f45",
+  "archive_preflight_sha256_lf": "f1992f83e7a9c0dcadebd0981edd867b306eb4c4d0b89b23106e1e6ba188c552"
+}

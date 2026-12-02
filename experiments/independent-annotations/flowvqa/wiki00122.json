@@ -1,0 +1,343 @@
+{
+  "sample_id": "flowvqa:test:wiki00122",
+  "image_sha256": "21289cfe585309fe3bd2ba9b68238b0ac7e8e86a169a1845c17645e2b8c9f434",
+  "image_size_px": [
+    1568,
+    4554
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        736,
+        22,
+        916,
+        126
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Open a web browser",
+      "bbox_xyxy_px": [
+        580,
+        275,
+        1072,
+        379
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Find router's IP in documentation",
+      "bbox_xyxy_px": [
+        442,
+        528,
+        1210,
+        632
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Is router's IP known?",
+      "bbox_xyxy_px": [
+        533,
+        780,
+        1119,
+        1367
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Enter known IP address in browser",
+      "bbox_xyxy_px": [
+        22,
+        1571,
+        816,
+        1675
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Try common router IPs",
+      "bbox_xyxy_px": [
+        965,
+        1571,
+        1501,
+        1675
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Navigate to Router Status/WAN Status",
+      "bbox_xyxy_px": [
+        390,
+        1824,
+        1262,
+        1928
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Is Status located?",
+      "bbox_xyxy_px": [
+        563,
+        2076,
+        1089,
+        2602
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Refer to documentation or seek help",
+      "bbox_xyxy_px": [
+        684,
+        2806,
+        1529,
+        2910
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Locate external IP in Internet Port",
+      "bbox_xyxy_px": [
+        429,
+        3115,
+        1222,
+        3219
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Identify external IP address format",
+      "bbox_xyxy_px": [
+        422,
+        3368,
+        1229,
+        3472
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Acknowledge ISP assigns external IP",
+      "bbox_xyxy_px": [
+        414,
+        3620,
+        1238,
+        3724
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Understand external IPs are dynamic",
+      "bbox_xyxy_px": [
+        402,
+        3873,
+        1249,
+        3977
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Recognize IP can be masked with proxies",
+      "bbox_xyxy_px": [
+        358,
+        4126,
+        1294,
+        4230
+      ]
+    },
+    {
+      "id": "O",
+      "label": "End",
+      "bbox_xyxy_px": [
+        750,
+        4379,
+        902,
+        4483
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        273
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        527
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        827,
+        779
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        419,
+        1569
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "D",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1233,
+        1569
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        643,
+        1823
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1009,
+        1823
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        827,
+        2075
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        712,
+        3114
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "H",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1106,
+        2804
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "I",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        3367
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "J",
+      "target": "I",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        939,
+        3114
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        3618
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        3871
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        4125
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        826,
+        4378
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

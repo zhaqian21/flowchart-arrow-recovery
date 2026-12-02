@@ -1,0 +1,385 @@
+{
+  "sample_id": "flowvqa:test:wiki00544",
+  "image_sha256": "6103ebd83a5cbbe6a15ace81efdf9a9323bcb1ccbc38f6944bd08fbfc8a5d5ee",
+  "image_size_px": [
+    1568,
+    4656
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        494,
+        19,
+        648,
+        108
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Observe Symptoms",
+      "bbox_xyxy_px": [
+        375,
+        236,
+        767,
+        325
+      ]
+    },
+    {
+      "id": "C",
+      "label": "List of observed symptoms",
+      "bbox_xyxy_px": [
+        274,
+        453,
+        868,
+        542
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Consult Veterinarian",
+      "bbox_xyxy_px": [
+        361,
+        669,
+        781,
+        758
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Veterinarian's initial assessment",
+      "bbox_xyxy_px": [
+        224,
+        886,
+        918,
+        975
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Further testing needed?",
+      "bbox_xyxy_px": [
+        285,
+        1102,
+        857,
+        1675
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Conduct Diagnostic Tests",
+      "bbox_xyxy_px": [
+        563,
+        1850,
+        1063,
+        1939
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Anesthesia may be required",
+      "bbox_xyxy_px": [
+        504,
+        2067,
+        1122,
+        2156
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Perform MRI, CT scan, X-rays, spinal tap",
+      "bbox_xyxy_px": [
+        418,
+        2283,
+        1208,
+        2373
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Images and samples for analysis",
+      "bbox_xyxy_px": [
+        467,
+        2500,
+        1159,
+        2589
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Analyze Test Results",
+      "bbox_xyxy_px": [
+        606,
+        2717,
+        1020,
+        2806
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Veterinarian's diagnosis",
+      "bbox_xyxy_px": [
+        547,
+        2933,
+        1079,
+        3023
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Symptoms indicative of a stroke?",
+      "bbox_xyxy_px": [
+        443,
+        3150,
+        1183,
+        3890
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Determine Stroke Type",
+      "bbox_xyxy_px": [
+        943,
+        4065,
+        1407,
+        4154
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Investigate other issues",
+      "bbox_xyxy_px": [
+        212,
+        4282,
+        690,
+        4371
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Determination of the stroke type",
+      "bbox_xyxy_px": [
+        817,
+        4282,
+        1532,
+        4371
+      ]
+    },
+    {
+      "id": "Z",
+      "label": "End",
+      "bbox_xyxy_px": [
+        386,
+        4499,
+        517,
+        4588
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        571,
+        234
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        572,
+        451
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        571,
+        668
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        572,
+        884
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        572,
+        1101
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        813,
+        1849
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "Z",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        385,
+        4526
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        814,
+        2065
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        813,
+        2282
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        814,
+        2498
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        813,
+        2715
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        814,
+        2931
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        814,
+        3149
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1175,
+        4064
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        451,
+        4280
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        1176,
+        4280
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O",
+      "target": "Z",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        451,
+        4497
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "Z",
+      "line_style": "dashed",
+      "arrow_tip_px": [
+        518,
+        4533
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

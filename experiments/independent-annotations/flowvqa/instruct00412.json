@@ -1,0 +1,438 @@
+{
+  "sample_id": "flowvqa:test:instruct00412",
+  "image_sha256": "4daefd091d857c3ea187c547a8a1a38ef033b0ab234aee21f5cde98d50e4f702",
+  "image_size_px": [
+    1568,
+    9032
+  ],
+  "coordinate_system": "native PNG xy, origin top left, bounding boxes inclusive; tip points approximate ink apex",
+  "review": "Single model-assisted visual reference pass on publisher PNG, source-assisted IDs and connectivity, with raster measurements. Independent human review count: 0.",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Start",
+      "bbox_xyxy_px": [
+        657,
+        30,
+        894,
+        167
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Measure 17 inches on paracord strands",
+      "bbox_xyxy_px": [
+        146,
+        362,
+        1405,
+        500
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Secure strands with masking tape at 17-inch mark",
+      "bbox_xyxy_px": [
+        30,
+        695,
+        1521,
+        833
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Begin braiding",
+      "bbox_xyxy_px": [
+        540,
+        1028,
+        1011,
+        1166
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Is braid length 3 inches?",
+      "bbox_xyxy_px": [
+        334,
+        1435,
+        1217,
+        2318
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Tape strands to hold braid in place",
+      "bbox_xyxy_px": [
+        202,
+        2587,
+        1349,
+        2725
+      ]
+    },
+    {
+      "id": "G",
+      "label": "Form a loop with taped ends",
+      "bbox_xyxy_px": [
+        334,
+        2920,
+        1217,
+        3057
+      ]
+    },
+    {
+      "id": "H",
+      "label": "Tape loop ends together",
+      "bbox_xyxy_px": [
+        398,
+        3253,
+        1153,
+        3390
+      ]
+    },
+    {
+      "id": "I",
+      "label": "Measure 2 inches down from loop tape",
+      "bbox_xyxy_px": [
+        147,
+        3586,
+        1404,
+        3723
+      ]
+    },
+    {
+      "id": "J",
+      "label": "Tape strands at 2-inch mark",
+      "bbox_xyxy_px": [
+        347,
+        3919,
+        1204,
+        4056
+      ]
+    },
+    {
+      "id": "K",
+      "label": "Begin Crown Sinnet",
+      "bbox_xyxy_px": [
+        467,
+        4252,
+        1084,
+        4389
+      ]
+    },
+    {
+      "id": "L",
+      "label": "Reached top of tape?",
+      "bbox_xyxy_px": [
+        375,
+        4658,
+        1176,
+        5459
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Start Footrope Knot",
+      "bbox_xyxy_px": [
+        462,
+        5728,
+        1089,
+        5865
+      ]
+    },
+    {
+      "id": "N",
+      "label": "Tuck strands to finish Footrope Knot",
+      "bbox_xyxy_px": [
+        229,
+        6061,
+        1322,
+        6198
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Trim excess paracord",
+      "bbox_xyxy_px": [
+        442,
+        6394,
+        1109,
+        6531
+      ]
+    },
+    {
+      "id": "P",
+      "label": "Singe ends with lighter",
+      "bbox_xyxy_px": [
+        150,
+        6727,
+        867,
+        6864
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "All strands trimmed and singed?",
+      "bbox_xyxy_px": [
+        221,
+        7059,
+        1330,
+        8168
+      ]
+    },
+    {
+      "id": "R",
+      "label": "Completed decorative fender keychain",
+      "bbox_xyxy_px": [
+        143,
+        8437,
+        1409,
+        8575
+      ]
+    },
+    {
+      "id": "S",
+      "label": "End",
+      "bbox_xyxy_px": [
+        675,
+        8770,
+        876,
+        8907
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e01",
+      "source": "A",
+      "target": "B",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        360
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e02",
+      "source": "B",
+      "target": "C",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        693
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e03",
+      "source": "C",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        1026
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e04",
+      "source": "D",
+      "target": "E",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        738,
+        1469
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e05",
+      "source": "E",
+      "target": "F",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        2585
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e06",
+      "source": "E",
+      "target": "D",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        797,
+        1168
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e07",
+      "source": "F",
+      "target": "G",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        2918
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e08",
+      "source": "G",
+      "target": "H",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        3251
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e09",
+      "source": "H",
+      "target": "I",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        777,
+        3584
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e10",
+      "source": "I",
+      "target": "J",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        3917
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e11",
+      "source": "J",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        4250
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e12",
+      "source": "K",
+      "target": "L",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        740,
+        4691
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e13",
+      "source": "L",
+      "target": "M",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        5726
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e14",
+      "source": "L",
+      "target": "K",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        796,
+        4391
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e15",
+      "source": "M",
+      "target": "N",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        6059
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e16",
+      "source": "N",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        775,
+        6392
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e17",
+      "source": "O",
+      "target": "P",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        509,
+        6725
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e18",
+      "source": "P",
+      "target": "Q",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        615,
+        7216
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e19",
+      "source": "Q",
+      "target": "R",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        778,
+        8435
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e20",
+      "source": "Q",
+      "target": "O",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        908,
+        6533
+      ],
+      "determinate": true
+    },
+    {
+      "edge_id": "e21",
+      "source": "R",
+      "target": "S",
+      "line_style": "solid",
+      "arrow_tip_px": [
+        776,
+        8768
+      ],
+      "determinate": true
+    }
+  ],
+  "crossings": [],
+  "crossing_assessment": "full figure inspected for visible interior shaft-to-shaft crossings; shared endpoints, loops that turn without crossing another shaft, and separate parallel routes omitted from crossings",
+  "geometry_method": "Boxes measured from native purple node components; every label matched to its crop. Tips located from thick terminal dark ink outside each silhouette; adjoining and displaced tip groups inspected on enlarged crops. Complete routes can be traced on the bound PNG; no source-layout reprojection used."
+}

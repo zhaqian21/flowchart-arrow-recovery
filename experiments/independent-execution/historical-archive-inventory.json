@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "scope": "Local archive of all 12 submissions recorded by the old prospective generation ledger. Counts refer to surviving files, not inferred model output.",
+  "ledger": {
+    "path": "experiments/dashed-recovery-v2/generation.json",
+    "sha256_lf": "c44f4ae81b8d331a63f875eecfa9874324ef98b860c7741d02b83a390945e7a5"
+  },
+  "artifact_path_base": "flowgen-graphviz-hard/real-output-audit-v1",
+  "summary": {
+    "jobs": 12,
+    "matched_local_job_records": 12,
+    "full_pre_finalization_model_texts": 0,
+    "raw_token_id_sequences": 0,
+    "complete_preview_event_streams": 0,
+    "truncated_preview_text_files": 1,
+    "verified_final_svgs": 9,
+    "jobs_with_status_and_no_surviving_output_content": 2
+  },
+  "audit_locations": [
+    "historical experiment ledger and local jobs, live-text, predictions and archive-notes directories",
+    "local project trees, matching Studio temp/cache directories and matching downloaded SVGs"
+  ],
+  "samples": [
+    {
+      "source": "graphviz_111.dot",
+      "job_id": "36b5a76a053944019882e9c58db2c266",
+      "input_sha256": "f8ed7503f22ad945187bc8a80cc3781fdd046752116e69784f537978c0ce146b",
+      "state": "done",
+      "reported_output_token_count": 3372,
+      "status_file": {
+        "path": "jobs/graphviz_111.json",
+        "size_bytes": 505,
+        "sha256": "acaec90e46e147b51f078a1bd7bef74a0d6c26422fc7b5b56567528777382190"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_111.svg",
+        "size_bytes": 10139,
+        "sha256": "55cf8640071aebfc60df82a8cdf2d8f5033abdb0e40a3ed308c92bf2ee01e79a"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_193.dot",
+      "job_id": "8f68f97e6d76454ebff2a3b5b415463b",
+      "input_sha256": "d68cc24ead1a2bf4e5ee370313c32a0a9a9f65dddf194a464392de8902ceb323",
+      "state": "done",
+      "reported_output_token_count": 5260,
+      "status_file": {
+        "path": "jobs/graphviz_193.json",
+        "size_bytes": 505,
+        "sha256": "0ef98c146064811d15a2eb9a8be60287512389e98f6dffac4f6ff4771da5ae9d"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_193.svg",
+        "size_bytes": 16140,
+        "sha256": "7d79868f6ffb74327093e02f472bdcdfdc62e455dd94b994c56e67be2802e622"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_89.dot",
+      "job_id": "2187b0eee8cd480f9f18240bc91467f4",
+      "input_sha256": "71967b2696595374d914679002e827d894f7b8ba76cdf6086bdaee2728f462d7",
+      "state": "done",
+      "reported_output_token_count": 3130,
+      "status_file": {
+        "path": "jobs/graphviz_89.json",
+        "size_bytes": 504,
+        "sha256": "2537333cca1f91843d8e9ce5b1ace5d1356657bace353cf9c745d7e372493632"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_89.svg",
+        "size_bytes": 9798,
+        "sha256": "c8e828350a7e53426a97c1c88f8365e2885079862837e763e8f2380bb6514378"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_5.dot",
+      "job_id": "4bc1adbe537047b0a28adde2d76e44f4",
+      "input_sha256": "f6af0f5b1d7668232563118dec8063f70fad9397b2da89b412f8abbb093b5f0d",
+      "state": "done",
+      "reported_output_token_count": 4116,
+      "status_file": {
+        "path": "jobs/graphviz_5.json",
+        "size_bytes": 503,
+        "sha256": "07d7639ea5e5752be8b9fe51abbf3feb6c870a89e317b47a935d4807638c1243"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_5.svg",
+        "size_bytes": 13594,
+        "sha256": "5148b8f97a215622c3d357b423270b08010f613cbb4668b560bbabf2819626c6"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_163.dot",
+      "job_id": "6207201e28fe4956a559378c368c2937",
+      "input_sha256": "4c6aec0cb5c88aebe1e1adf1dea3e8dbbd9778a650c604b9a130bcf268460a14",
+      "state": "done",
+      "reported_output_token_count": 2765,
+      "status_file": {
+        "path": "jobs/graphviz_163.json",
+        "size_bytes": 505,
+        "sha256": "a9278fdd143d8f4e6ea77fb53caa2363bca27341085461cd5753f1a264fb6591"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_163.svg",
+        "size_bytes": 9032,
+        "sha256": "69b4784e2ac959968a8fcef36cdb630408a568e4a81d39ce4ccbe49081c61217"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_218.dot",
+      "job_id": "dad64dec554e40528ad62ec166038a78",
+      "input_sha256": "d09d58caa823eb5080e7a68b6fdfa6aace49bae9d850396d778e3cf823ddb28c",
+      "state": "done",
+      "reported_output_token_count": 2891,
+      "status_file": {
+        "path": "jobs/graphviz_218.json",
+        "size_bytes": 505,
+        "sha256": "cf2f97a39e08ba06941dea3b19676edc2a55cb69f74842c0ad7f83f83fcccf47"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_218.svg",
+        "size_bytes": 10081,
+        "sha256": "5d58c62a220be3498ddbf19bc8f14d55eeb77b37991e7b4222170da9791dd785"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_99.dot",
+      "job_id": "2f668583c7354cdaa849a88fff375140",
+      "input_sha256": "2c5fe2fdff9dbf7db1d919c626d94b5a99ba4c41ad83f830f3ef4a634d3625d6",
+      "state": "error",
+      "reported_output_token_count": 3261,
+      "status_file": {
+        "path": "jobs/graphviz_99.json",
+        "size_bytes": 454,
+        "sha256": "db4b6a79532dccefaad5643a2a5b6ad78bdfd700addb8d5c0bb1cad1d24cd3fd"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": null,
+      "preview_text": null,
+      "stream_events": null,
+      "failure_from_generation_ledger": "XML mismatched tag, line 77 column 4. No raw SVG retained by this Studio job.",
+      "inspection_note": {
+        "path": "archive-notes/graphviz_99.json",
+        "size_bytes": 636,
+        "sha256": "37e47f99b75575fa26aadd860a792a2177ef93cc404ae57f3118ccc161df0dcc"
+      }
+    },
+    {
+      "source": "graphviz_337.dot",
+      "job_id": "6539baacf9e843ed9bc8e182ddb082d4",
+      "input_sha256": "788c2cd415b52e99e388701b25b876eb2fe79a1a210047846efa2476c75d8199",
+      "state": "done",
+      "reported_output_token_count": 3938,
+      "status_file": {
+        "path": "jobs/graphviz_337.json",
+        "size_bytes": 505,
+        "sha256": "22e92de2d56092c695faae6d2597d9e944d06298f576de51c1945d383262f0ca"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_337.svg",
+        "size_bytes": 12332,
+        "sha256": "6e7f917573daca0c78e5891661891e0396d5866fe060041a829f147597a6813e"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_173.dot",
+      "job_id": "97676bac7baa4fa3bc3f746e7319fb47",
+      "input_sha256": "60f7894bc6fe7fdfc3670aefcd9cc384f138059b86ce7e46a5e20b542042abdb",
+      "state": "done",
+      "reported_output_token_count": 2954,
+      "status_file": {
+        "path": "jobs/graphviz_173.json",
+        "size_bytes": 505,
+        "sha256": "343c1fc833575b7a4ca0c4d72706c81004beaccad8ec79cf556636034873174c"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_173.svg",
+        "size_bytes": 10371,
+        "sha256": "8ffbb4e5f2271fae473465ed127ca953e0fffa9adff706e5fc2a7d602254974f"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_110.dot",
+      "job_id": "57986711f7df466a8a1f5df7689e0935",
+      "input_sha256": "a6cf689b144b393941e931d7e7c90043cf68d0af26df908ad21c2e3a540f1493",
+      "state": "done",
+      "reported_output_token_count": 2788,
+      "status_file": {
+        "path": "jobs/graphviz_110.json",
+        "size_bytes": 505,
+        "sha256": "d09051f62875373db4431be60eb6d2096904aa66792f76dc8fceb1a4b86f7072"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": {
+        "path": "predictions/graphviz_110.svg",
+        "size_bytes": 9232,
+        "sha256": "c9944d75b9c6e69860c98d0df234a60118863bdd801954f00a92b8b3e2f461d4"
+      },
+      "preview_text": null,
+      "stream_events": null
+    },
+    {
+      "source": "graphviz_344.dot",
+      "job_id": "31df9682911943778e7fbe3b36023704",
+      "input_sha256": "28a89d92f559ef1ae476954e500a35dd9da49ce23f255e970784cacc441373c1",
+      "state": "error",
+      "reported_output_token_count": 18041,
+      "status_file": {
+        "path": "jobs/graphviz_344.json",
+        "size_bytes": 457,
+        "sha256": "7d9ce8c91b4af91757bb4dfebd85fdc26201c7665a4b1618d46d1f9db6be6e75"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": null,
+      "preview_text": null,
+      "stream_events": null,
+      "failure_from_generation_ledger": "Duplicate XML attribute, line 330 column 45. No raw SVG retained by this Studio job."
+    },
+    {
+      "source": "graphviz_72.dot",
+      "job_id": "72a04e12807649efb2cfa49ecfa8ff98",
+      "input_sha256": "27f76dd346f56cec0f74a1b1b0ea6df59956c7252d2ca8ab23d9234f416c3c6c",
+      "state": "error",
+      "reported_output_token_count": 30000,
+      "status_file": {
+        "path": "jobs/graphviz_72.json",
+        "size_bytes": 473,
+        "sha256": "b6f9168429f1fe012ae0ff9efd506e5b4e3e2cc5b1e55d5dbd33075311faade1"
+      },
+      "native_token_ids": null,
+      "original_decoder_text": null,
+      "finalized_svg": null,
+      "preview_text": {
+        "path": "live-text/graphviz_72.txt",
+        "size_bytes": 86275,
+        "sha256": "2496b28705d2ced1bb2e4b0eb0191c3135468f696f23f11c55e5579a6c85da9e",
+        "provenance": "Saved live decoder preview text; incomplete SVG, exact file bytes preserved.",
+        "contains_closing_svg": false
+      },
+      "stream_events": null,
+      "failure_from_generation_ledger": "Reached the 30000-token limit. The archived preview text has no closing SVG tag."
+    }
+  ],
+  "other_exposed_pilot_artifacts": [
+    {
+      "source": "graphviz_28.dot",
+      "job_id": "e00b2423cb5b40be998069cbc3b87aef",
+      "path": "%TEMP%/unlimited-svg-4090-studio/graphviz_28-e00b2423cb5b40be998069cbc3b87aef.ndjson",
+      "sha256": "04c9f4a8498a5de086d9414c2725edd604a6c5a897525c5da24c4d5fea02f276",
+      "size_bytes": 14946,
+      "stream_records": 288,
+      "has_end_event": true,
+      "contains_closing_svg": true,
+      "replayed_preview_sha256": "6436bd0734ac7951ab5052609a5c4742519a28db51e01cc2aa5f9daaa29d5751",
+      "kind": "Earlier pilot, outside the twelve jobs. Recorded live preview events with an end marker; excludes special token IDs."
+    }
+  ],
+  "interpretation": "A finalized SVG records the selected validated element; surrounding decoder text, special tokens and exact token IDs cannot be reconstructed from it. The graphviz_72 file records an observed text prefix. No inference or reverse tokenization was performed."
+}
