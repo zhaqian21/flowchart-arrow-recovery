@@ -189,13 +189,17 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
     width_native = max(1.0, float(route.stroke_width) / max(area_scale, 1e-6))
     net = load_arrowhead_net()
 
+    is_solid = bool(getattr(route, "is_solid", False))
+    eff_threshold = max(threshold, 0.80) if is_solid else threshold
+    allow_native = extended_attachment and (not is_solid)
+
     def _attach(origin, direction, r_lim):
         if extended_attachment:
-            return attach_endpoint_extended(inputs, origin, direction, r_lim, route.stroke_width, native_rgb=rgb)
+            return attach_endpoint_extended(inputs, origin, direction, r_lim, route.stroke_width,
+                                            native_rgb=rgb, allow_native_fallback=allow_native)
         hit = _node_attachment(inputs.nodes, origin, direction, r_lim, route.stroke_width)
         return hit, ("svg_strict" if hit is not None else "none")
 
-    is_solid = bool(getattr(route, "is_solid", False))
     total_len = float(np.linalg.norm(np.diff(points, axis=0), axis=1).sum())
     backoff = min(6.0 * route.stroke_width, 0.25 * total_len) if is_solid else 0.0
 
@@ -221,7 +225,7 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
     p_fwd, p_none, p_rev, oriented, source, src_mode, target_pre, tgt_mode, target_dir, tip = best
     if source is None or target_pre is None:
         return None
-    if p_fwd < threshold or (p_fwd - max(p_none, p_rev)) < margin:
+    if p_fwd < eff_threshold or (p_fwd - max(p_none, p_rev)) < margin:
         return None
     if (p_fwd - other[0]) < end_margin:
         return None
@@ -229,6 +233,9 @@ def _orient_learned(route, inputs, points, reach, native_rgb, *, threshold=0.70,
     if target is None:
         target, tip_mode = target_pre, tgt_mode
     if target is None or source[3] == target[3]:
+        return None
+    # Precision guard: never emit a route where NEITHER endpoint is grounded in a predicted SVG node.
+    if src_mode == "native_node" and tip_mode == "native_node":
         return None
     traced = np.vstack([source[2], oriented, tip]).tolist()
     evidence = dict(

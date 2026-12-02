@@ -54,10 +54,12 @@ class AttachmentAndSolidTests(unittest.TestCase):
         # but predicted SVG omitted the Target box (only Source is in inputs.nodes!).
         img = np.full((200, 300, 3), 255, dtype=np.uint8)
         cv2.rectangle(img, (20, 70), (80, 130), (40, 40, 40), 2, cv2.LINE_AA)
+        cv2.rectangle(img, (220, 70), (280, 130), (220, 234, 254), -1)
         cv2.rectangle(img, (220, 70), (280, 130), (40, 40, 40), 2, cv2.LINE_AA)
-        # Draw solid arrow from Source -> Target
-        cv2.line(img, (81, 100), (212, 100), (30, 30, 30), 2, cv2.LINE_AA)
-        tip = np.array([[219, 100], [205, 94], [205, 106]], dtype=np.int32)
+        # Draw dashed arrow from Source -> Target (native_node fallback is enabled for dashed routes)
+        for x in range(86, 200, 14):
+            cv2.line(img, (x, 100), (min(x + 8, 200), 100), (30, 30, 30), 2, cv2.LINE_AA)
+        tip = np.array([[217, 100], [203, 94], [203, 106]], dtype=np.int32)
         cv2.fillConvexPoly(img, tip, (30, 30, 30), cv2.LINE_AA)
 
         ink = img.min(axis=2) < 235

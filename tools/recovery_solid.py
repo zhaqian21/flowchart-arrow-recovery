@@ -248,8 +248,8 @@ def propose_solid_routes(
     min_length_px: float | None = None,
 ) -> list[SolidRoute]:
     """Extract unexplained solid arrow routes and stitch them across crossings."""
-    # Dilate predicted_ink slightly to ignore 1-2px layout drift on already-drawn edges
-    dil_k = max(3, int(round(2.5 * scale)) | 1)
+    # Dilate predicted_ink generously to suppress layout-drifted copies of already-drawn solid edges
+    dil_k = max(5, int(round(4.0 * scale)) | 1)
     explained = cv2.dilate(predicted_ink.astype(np.uint8), np.ones((dil_k, dil_k), np.uint8)) > 0
     residual = (ink & (~explained) & (~node_mask)).astype(np.uint8)
 
@@ -298,7 +298,7 @@ def propose_solid_routes(
         xs = np.clip(np.rint(mid[:, 0]).astype(int), 0, dist.shape[1] - 1)
         ys = np.clip(np.rint(mid[:, 1]).astype(int), 0, dist.shape[0] - 1)
         dvals = dist[ys, xs]
-        widths = np.maximum(1.0, 2.0 * dvals - 1.5)
+        widths = np.maximum(1.0, 1.5 * dvals - 0.5)
         sw = float(np.clip(np.median(widths[dvals > 0]) if (dvals > 0).any() else scale, 1.0, 6.0 * scale))
         col = _branch_color(pts, rgb)
         col_tuple = tuple(float(c) for c in col) if col is not None else None

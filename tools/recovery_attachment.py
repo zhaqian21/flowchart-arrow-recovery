@@ -108,10 +108,7 @@ def _native_node_attachment(native_rgb, inputs, origin_analysis, direction_analy
     # Detect both dark outlines and non-white filled node bodies
     non_white = (crop.min(axis=2) < 238) | (gray < 232)
     mask = non_white.astype(np.uint8)
-    # Close tiny gaps along outlines so boxes/junction dots form solid contours
-    k = max(3, int(round(2.0 * w_nat)) | 1)
-    closed = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((k, k), np.uint8))
-    contours, _ = cv2.findContours(closed, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
 
     local_orig = orig_nat - np.array([x0, y0], dtype=float)
     normal = np.array([-dir_nat[1], dir_nat[0]], dtype=float)
@@ -125,6 +122,12 @@ def _native_node_attachment(native_rgb, inputs, origin_analysis, direction_analy
         bx, by, bw, bh = cv2.boundingRect(cnt)
         # Reject thin 1D line segments; keep compact shapes (boxes, ovals, junction dots)
         if min(bw, bh) < max(5.0, 3.5 * w_nat):
+            continue
+        if max(bw, bh) / max(min(bw, bh), 1) > 8.0:
+            continue
+        hull = cv2.convexHull(cnt)
+        hull_area = float(cv2.contourArea(hull))
+        if hull_area <= 0 or (area / hull_area) < 0.65:
             continue
         # Ensure the contour isn't the entire crop background
         if bw > 0.92 * (x1 - x0) and bh > 0.92 * (y1 - y0):
