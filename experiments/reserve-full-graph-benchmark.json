@@ -97,6 +97,34 @@
     "partial_crossings": 4,
     "crossing_edge_recall": 0.9576
   },
+  "gpt-4o (Raw)": {
+    "valid_svgs": 46,
+    "gt_edges": 1299,
+    "pred_edges": 274,
+    "TP": 7,
+    "REV": 9,
+    "precision": 0.0255,
+    "recall": 0.0054,
+    "f1": 0.0089,
+    "crossings_total": 118,
+    "complete_crossings": 0,
+    "partial_crossings": 0,
+    "crossing_edge_recall": 0.0
+  },
+  "gpt-4o + ours_full": {
+    "valid_svgs": 46,
+    "gt_edges": 1299,
+    "pred_edges": 277,
+    "TP": 9,
+    "REV": 9,
+    "precision": 0.0325,
+    "recall": 0.0069,
+    "f1": 0.0114,
+    "crossings_total": 118,
+    "complete_crossings": 0,
+    "partial_crossings": 0,
+    "crossing_edge_recall": 0.0
+  },
   "Qwen2.5-VL-7B (Raw)": {
     "valid_svgs": 12,
     "gt_edges": 1299,

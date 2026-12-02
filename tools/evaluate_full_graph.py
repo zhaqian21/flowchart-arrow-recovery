@@ -425,6 +425,14 @@ def main():
         if sp.exists():
             gpt_raw[sha] = extract_svg_directed_edges(sp.read_bytes())
 
+    # 2b. gpt-4o raw SVGs
+    gpt4o_dir = Path(r"D:\ICME\independent-validation-data\gpt4o-reserve-svgs")
+    gpt4o_raw = {}
+    for sha in reserve_shas:
+        sp = gpt4o_dir / sha / "result.svg"
+        if sp.exists():
+            gpt4o_raw[sha] = extract_svg_directed_edges(sp.read_bytes())
+
     # 3. Qwen2.5-VL-7B raw SVGs from qwen-reserve-archive.tar.gz
     qwen_raw = {}
     qwen_tar = Path(r"D:\ICME\independent-validation-data\qwen-reserve-archive.tar.gz")
@@ -451,6 +459,8 @@ def main():
         ("Unlimited-SVG + ours_full", usvg_raw, _load_added_from_json(args.repo / "experiments/reserve-independent-ablation.json", "solid")),
         ("gpt-6.2-sol (Raw)", gpt_raw, {}),
         ("gpt-6.2-sol + ours_full", gpt_raw, _load_added_from_json(args.repo / "experiments/reserve-gpt62sol.json", "ours_full")),
+        ("gpt-4o (Raw)", gpt4o_raw, {}),
+        ("gpt-4o + ours_full", gpt4o_raw, _load_added_from_json(args.repo / "experiments/reserve-gpt4o.json", "ours_full")),
         ("Qwen2.5-VL-7B (Raw)", qwen_raw, {}),
         ("Qwen2.5-VL-7B + ours_full", qwen_raw, _load_added_from_json(args.repo / "experiments/reserve-qwen25vl.json", "ours_full")),
         ("VTracer (Raw)", empty_raw, {}),
