@@ -29,9 +29,14 @@ class SolidRoute:
     is_solid: bool = True
 
 
-def _zhang_suen_thin(binary: np.ndarray, max_iter: int = 40) -> np.ndarray:
-    """Fast vectorized Zhang-Suen skeletonization in pure NumPy (no ximgproc needed)."""
-    img = (binary > 0).astype(np.uint8)
+def _zhang_suen_thin(binary: np.ndarray, max_iter: int = 16) -> np.ndarray:
+    """Fast vectorized Zhang-Suen skeletonization cropped to the active bounding box."""
+    ys, xs = np.nonzero(binary)
+    if len(ys) == 0:
+        return np.zeros_like(binary, dtype=np.uint8)
+    y0, y1 = max(0, int(ys.min()) - 1), min(binary.shape[0], int(ys.max()) + 2)
+    x0, x1 = max(0, int(xs.min()) - 1), min(binary.shape[1], int(xs.max()) + 2)
+    img = (binary[y0:y1, x0:x1] > 0).astype(np.uint8)
     for _ in range(max_iter):
         changed = False
         for step in (0, 1):
@@ -68,7 +73,9 @@ def _zhang_suen_thin(binary: np.ndarray, max_iter: int = 40) -> np.ndarray:
                 changed = True
         if not changed:
             break
-    return img
+    out = np.zeros_like(binary, dtype=np.uint8)
+    out[y0:y1, x0:x1] = img
+    return out
 
 
 def _trace_skeleton_branches(skel: np.ndarray) -> list[np.ndarray]:
@@ -155,13 +162,17 @@ def _pair_branches_across_crossings(
     max_gap: float,
     cos_threshold: float = 0.82,
     color_tol: float = 48.0,
+    max_branches: int = 120,
 ) -> list[np.ndarray]:
     """Greedily stitch collinear, color-consistent branches across crossings/junctions."""
     if len(branches) <= 1:
         return branches
+    if len(branches) > max_branches:
+        branches = sorted(branches, key=len, reverse=True)[:max_branches]
 
     active = [b.copy() for b in branches]
     colors = [_branch_color(b, rgb) for b in active]
+    tangs = [(_endpoint_tangent(b, True), _endpoint_tangent(b, False)) for b in active]
 
     merged = True
     while merged:
@@ -170,31 +181,39 @@ def _pair_branches_across_crossings(
         best_cost = float("inf")
         n = len(active)
         for i in range(n):
-            if active[i] is None:
+            bi = active[i]
+            if bi is None:
                 continue
+            ci = colors[i]
+            pi0, pi1 = bi[0], bi[-1]
+            ti0, ti1 = tangs[i]
             for j in range(i + 1, n):
-                if active[j] is None:
+                bj = active[j]
+                if bj is None:
                     continue
-                if colors[i] is not None and colors[j] is not None:
-                    if float(np.max(np.abs(colors[i] - colors[j]))) > color_tol:
+                cj = colors[j]
+                if ci is not None and cj is not None:
+                    if float(np.max(np.abs(ci - cj))) > color_tol:
                         continue
-                # Test all 4 end-to-end combinations
-                for end_i in (0, 1):
-                    pi = active[i][0] if end_i == 0 else active[i][-1]
-                    ti = _endpoint_tangent(active[i], at_start=(end_i == 0))
-                    for end_j in (0, 1):
-                        pj = active[j][0] if end_j == 0 else active[j][-1]
-                        gap = float(np.linalg.norm(pj - pi))
+                pj0, pj1 = bj[0], bj[-1]
+                tj0, tj1 = tangs[j]
+                for end_i, pi, ti in ((0, pi0, ti0), (1, pi1, ti1)):
+                    for end_j, pj, tj in ((0, pj0, tj0), (1, pj1, tj1)):
+                        dx = pj[0] - pi[0]
+                        if abs(dx) > max_gap:
+                            continue
+                        dy = pj[1] - pi[1]
+                        if abs(dy) > max_gap:
+                            continue
+                        gap = math.hypot(dx, dy)
                         if gap > max_gap:
                             continue
-                        tj = _endpoint_tangent(active[j], at_start=(end_j == 0))
-                        # Outward tangents must point toward each other (dot <= -cos_threshold)
-                        align = -float(ti @ tj)
+                        align = -(ti[0] * tj[0] + ti[1] * tj[1])
                         if align < cos_threshold:
                             continue
                         if gap > 2.0:
-                            bridge = (pj - pi) / gap
-                            if float(ti @ bridge) < cos_threshold or float(-tj @ bridge) < cos_threshold:
+                            bx, by = dx / gap, dy / gap
+                            if (ti[0] * bx + ti[1] * by) < cos_threshold or (-tj[0] * bx - tj[1] * by) < cos_threshold:
                                 continue
                         cost = gap + 15.0 * (1.0 - align)
                         if cost < best_cost:
@@ -206,6 +225,7 @@ def _pair_branches_across_crossings(
             bj = active[j] if end_j == 0 else active[j][::-1]
             active[i] = np.vstack([bi, bj])
             colors[i] = _branch_color(active[i], rgb)
+            tangs[i] = (_endpoint_tangent(active[i], True), _endpoint_tangent(active[i], False))
             active[j] = None
             merged = True
 

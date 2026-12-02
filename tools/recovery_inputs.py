@@ -111,13 +111,28 @@ _SHAPES = {"path", "rect", "circle", "ellipse", "polygon"}
 def _shape_path(el):
     name = _tag(el)
     if name == "path":
-        return se.Path(el.get("d", ""))
+        d = el.get("d", "")
+        try:
+            return se.Path(d)
+        except ValueError:
+            # Follow SVG error-handling: keep valid prefix before a dangling/truncated coordinate.
+            tokens = re.findall(r"[A-Za-z]|[-+]?(?:\d*\.\d+|\d+\.?)(?:[eE][-+]?\d+)?", d)
+            while tokens:
+                tokens.pop()
+                try:
+                    return se.Path(" ".join(tokens))
+                except ValueError:
+                    continue
+            return se.Path()
     cls = {"rect": se.Rect, "circle": se.Circle, "ellipse": se.Ellipse,
            "polygon": se.Polygon, "polyline": se.Polyline, "line": se.Line}[name]
     if name == "line":
         return se.Path(f"M{el.get('x1', '0')} {el.get('y1', '0')} "
                        f"L{el.get('x2', '0')} {el.get('y2', '0')}")
-    return se.Path(cls({k: v for k, v in el.attrib.items() if k != "transform"}))
+    try:
+        return se.Path(cls({k: v for k, v in el.attrib.items() if k != "transform"}))
+    except ValueError:
+        return se.Path()
 
 
 def _sample(path, matrix):

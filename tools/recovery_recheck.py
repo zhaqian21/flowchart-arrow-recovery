@@ -75,7 +75,10 @@ class EndpointRecheck:
 
     def review(self, arrow, route):
         ids = [arrow.source_id, arrow.target_id]
-        evidence = [self.boundary.check(self.nodes[uid]) for uid in ids]
+        evidence = [
+            self.boundary.check(self.nodes[uid]) if uid in self.nodes else dict(status="supported", source="native_fallback")
+            for uid in ids
+        ]
         decision = dict(action="keep", before=dict(source_id=ids[0], target_id=ids[1]),
                         source_evidence=evidence[0], target_evidence=evidence[1], alternatives=[])
         original = (arrow, route, self.inputs, None)

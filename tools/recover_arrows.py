@@ -56,8 +56,8 @@ def already_drawn(arrow, route, inputs, shafts, *, port_dedup=False):
             continue
         # Both ends of the existing shaft must also approach the same nodes
         # in the same direction. Otherwise two crossing arrows can look close.
-        if any(cv2.pointPolygonTest(nodes[label].contour.astype("float32"),
-                                    tuple(map(float, xy)), True) < -tolerance
+        if any(label in nodes and cv2.pointPolygonTest(nodes[label].contour.astype("float32"),
+                                                       tuple(map(float, xy)), True) < -tolerance
                for xy, label in ((shaft[0], source_key), (shaft[-1], target_key))):
             continue
         other = arclength_samples(shaft)
