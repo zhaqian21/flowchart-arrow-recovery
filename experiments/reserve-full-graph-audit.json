@@ -1,0 +1,63 @@
+{
+  "batch": "reserve",
+  "total_flips": 17,
+  "docs_flipped": 12,
+  "results": {
+    "Unlimited-SVG (Raw)": {
+      "valid_svgs": 60,
+      "gt_edges": 1299,
+      "pred_edges": 1144,
+      "TP": 914,
+      "REV": 47,
+      "precision": 0.799,
+      "recall": 0.7036,
+      "f1": 0.7483,
+      "crossings_total": 118,
+      "complete_crossings": 46,
+      "partial_crossings": 47,
+      "crossing_edge_recall": 0.589
+    },
+    "Unlimited-SVG + direction_audit": {
+      "valid_svgs": 60,
+      "gt_edges": 1299,
+      "pred_edges": 1145,
+      "TP": 916,
+      "REV": 43,
+      "precision": 0.8,
+      "recall": 0.7052,
+      "f1": 0.7496,
+      "crossings_total": 118,
+      "complete_crossings": 48,
+      "partial_crossings": 48,
+      "crossing_edge_recall": 0.6102
+    },
+    "Unlimited-SVG + ours_full (add only)": {
+      "valid_svgs": 60,
+      "gt_edges": 1299,
+      "pred_edges": 1189,
+      "TP": 950,
+      "REV": 48,
+      "precision": 0.799,
+      "recall": 0.7313,
+      "f1": 0.7637,
+      "crossings_total": 118,
+      "complete_crossings": 46,
+      "partial_crossings": 49,
+      "crossing_edge_recall": 0.5975
+    },
+    "Unlimited-SVG + ours_full + dir_audit": {
+      "valid_svgs": 60,
+      "gt_edges": 1299,
+      "pred_edges": 1190,
+      "TP": 952,
+      "REV": 44,
+      "precision": 0.8,
+      "recall": 0.7329,
+      "f1": 0.765,
+      "crossings_total": 118,
+      "complete_crossings": 48,
+      "partial_crossings": 50,
+      "crossing_edge_recall": 0.6186
+    }
+  }
+}
