@@ -1,0 +1,610 @@
+{
+ "sample_id": "flowvqa:test:code00330",
+ "group": "flowvqa",
+ "batch": "reserve",
+ "image_sha256": "07b1a15338fd61314f954eeccfc9c57278b7ad8eeb11df3fcc949b7c7eea8a0b",
+ "image_size_px": [
+  1568,
+  3000
+ ],
+ "nodes": [
+  {
+   "id": "A",
+   "label": "Start",
+   "bbox_xyxy_px": [
+    621,
+    37,
+    916,
+    208
+   ],
+   "ocr": "Start",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "B",
+   "label": "Receive an integer n",
+   "bbox_xyxy_px": [
+    308,
+    451,
+    1229,
+    622
+   ],
+   "ocr": "Receive an integer n",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "C",
+   "label": "Is n XOR 1 equal to n + 1?",
+   "bbox_xyxy_px": [
+    195,
+    864,
+    1342,
+    2012
+   ],
+   "ocr": "",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 0.0
+  },
+  {
+   "id": "D",
+   "label": "Return True",
+   "bbox_xyxy_px": [
+    35,
+    2346,
+    641,
+    2517
+   ],
+   "ocr": "Return True",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "E",
+   "label": "End",
+   "bbox_xyxy_px": [
+    643,
+    2760,
+    894,
+    2931
+   ],
+   "ocr": "End",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  },
+  {
+   "id": "F",
+   "label": "Return False",
+   "bbox_xyxy_px": [
+    881,
+    2346,
+    1516,
+    2517
+   ],
+   "ocr": "Return False",
+   "identity": "geometry_and_native_label",
+   "ocr_similarity": 1.0
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "e01",
+   "source": "A",
+   "target": "B",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    771,
+    449
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     768.6,
+     206.9
+    ],
+    [
+     770.6,
+     428.0
+    ]
+   ],
+   "registered_tip": [
+    770.6,
+    428.0
+   ],
+   "tip_offset_px": 21.0,
+   "visible_route_segments_px": [
+    [
+     [
+      768.6,
+      206.9
+     ],
+     [
+      770.6,
+      428.0
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e02",
+   "source": "B",
+   "target": "C",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    770,
+    864
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     771.1,
+     624.3
+    ],
+    [
+     769.4,
+     738.8
+    ],
+    [
+     770.7,
+     845.0
+    ]
+   ],
+   "registered_tip": [
+    770.7,
+    845.0
+   ],
+   "tip_offset_px": 19.0,
+   "visible_route_segments_px": [
+    [
+     [
+      771.1,
+      624.3
+     ],
+     [
+      769.4,
+      738.3
+     ],
+     [
+      770.7,
+      844.3
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e03",
+   "source": "C",
+   "target": "D",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    340,
+    2344
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     559.0,
+     1798.2
+    ],
+    [
+     441.8,
+     1997.6
+    ],
+    [
+     403.3,
+     2070.4
+    ],
+    [
+     374.8,
+     2131.6
+    ],
+    [
+     356.4,
+     2180.8
+    ],
+    [
+     343.3,
+     2231.8
+    ],
+    [
+     338.7,
+     2269.2
+    ],
+    [
+     339.2,
+     2322.1
+    ]
+   ],
+   "registered_tip": [
+    339.2,
+    2322.1
+   ],
+   "tip_offset_px": 21.9,
+   "visible_route_segments_px": [
+    [
+     [
+      559.0,
+      1798.2
+     ],
+     [
+      435.9,
+      2008.9
+     ],
+     [
+      404.1,
+      2069.0
+     ],
+     [
+      374.5,
+      2132.4
+     ],
+     [
+      371.0,
+      2146.0
+     ],
+     [
+      376.9,
+      2156.8
+     ],
+     [
+      377.5,
+      2161.3
+     ],
+     [
+      373.4,
+      2166.1
+     ],
+     [
+      357.9,
+      2177.4
+     ],
+     [
+      351.0,
+      2200.4
+     ],
+     [
+      345.1,
+      2209.2
+     ],
+     [
+      345.7,
+      2221.7
+     ],
+     [
+      338.7,
+      2269.2
+     ],
+     [
+      339.2,
+      2321.2
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.934,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e04",
+   "source": "D",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    644,
+    2783
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     339.7,
+     2519.4
+    ],
+    [
+     339.6,
+     2564.5
+    ],
+    [
+     346.9,
+     2593.3
+    ],
+    [
+     361.4,
+     2619.2
+    ],
+    [
+     386.4,
+     2646.5
+    ],
+    [
+     422.0,
+     2673.1
+    ],
+    [
+     472.8,
+     2703.3
+    ],
+    [
+     525.4,
+     2730.0
+    ],
+    [
+     619.2,
+     2773.7
+    ]
+   ],
+   "registered_tip": [
+    619.2,
+    2773.7
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      339.7,
+      2519.4
+     ],
+     [
+      339.6,
+      2563.4
+     ],
+     [
+      346.7,
+      2592.5
+     ],
+     [
+      361.2,
+      2618.8
+     ],
+     [
+      386.8,
+      2646.8
+     ],
+     [
+      422.0,
+      2673.1
+     ],
+     [
+      473.6,
+      2703.7
+     ],
+     [
+      525.4,
+      2730.0
+     ],
+     [
+      619.2,
+      2773.7
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true,
+   "reason": "Native endpoint crop reviewed: physical incoming arrowhead apex, separated by side of target."
+  },
+  {
+   "edge_id": "e05",
+   "source": "C",
+   "target": "F",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    1201,
+    2344
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     981.7,
+     1798.6
+    ],
+    [
+     1096.2,
+     2001.2
+    ],
+    [
+     1137.6,
+     2081.7
+    ],
+    [
+     1165.7,
+     2142.9
+    ],
+    [
+     1183.8,
+     2191.6
+    ],
+    [
+     1195.1,
+     2234.4
+    ],
+    [
+     1200.4,
+     2271.0
+    ],
+    [
+     1201.6,
+     2322.9
+    ]
+   ],
+   "registered_tip": [
+    1201.6,
+    2322.9
+   ],
+   "tip_offset_px": 21.1,
+   "visible_route_segments_px": [
+    [
+     [
+      981.7,
+      1798.6
+     ],
+     [
+      1096.8,
+      2002.3
+     ],
+     [
+      1137.0,
+      2080.6
+     ],
+     [
+      1161.9,
+      2133.0
+     ],
+     [
+      1160.0,
+      2146.6
+     ],
+     [
+      1161.0,
+      2150.4
+     ],
+     [
+      1176.2,
+      2172.5
+     ],
+     [
+      1182.5,
+      2187.2
+     ],
+     [
+      1192.0,
+      2203.4
+     ],
+     [
+      1193.5,
+      2211.2
+     ],
+     [
+      1191.0,
+      2222.2
+     ],
+     [
+      1195.3,
+      2235.6
+     ],
+     [
+      1200.4,
+      2271.2
+     ],
+     [
+      1201.6,
+      2322.9
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 0.969,
+   "reference_scorable": true
+  },
+  {
+   "edge_id": "e06",
+   "source": "F",
+   "target": "E",
+   "line_style": "solid",
+   "arrow_tip_px": [
+    893,
+    2784
+   ],
+   "determinate": true,
+   "guide_route_px": [
+    [
+     1201.8,
+     2519.7
+    ],
+    [
+     1200.9,
+     2557.6
+    ],
+    [
+     1194.4,
+     2587.0
+    ],
+    [
+     1188.5,
+     2600.7
+    ],
+    [
+     1176.6,
+     2619.8
+    ],
+    [
+     1151.3,
+     2647.0
+    ],
+    [
+     1115.6,
+     2673.7
+    ],
+    [
+     1064.6,
+     2704.2
+    ],
+    [
+     1011.7,
+     2731.5
+    ],
+    [
+     917.1,
+     2775.9
+    ]
+   ],
+   "registered_tip": [
+    917.1,
+    2775.9
+   ],
+   "visible_route_segments_px": [
+    [
+     [
+      1201.8,
+      2519.7
+     ],
+     [
+      1200.9,
+      2557.7
+     ],
+     [
+      1194.4,
+      2587.0
+     ],
+     [
+      1187.9,
+      2601.6
+     ],
+     [
+      1176.2,
+      2620.2
+     ],
+     [
+      1151.7,
+      2646.6
+     ],
+     [
+      1114.9,
+      2674.1
+     ],
+     [
+      1065.1,
+      2703.9
+     ],
+     [
+      1011.8,
+      2731.4
+     ],
+     [
+      917.7,
+      2775.6
+     ]
+    ]
+   ],
+   "shaft_ink_fraction": 1.0,
+   "reference_scorable": true,
+   "reason": "Native endpoint crop reviewed: physical incoming arrowhead apex, separated by side of target."
+  }
+ ],
+ "crossings": [],
+ "coordinate_system": "native publisher PNG pixels, x right, y down",
+ "review": "Native fill components, label OCR, source topology and native terminal ink; single AI-assisted reference review.",
+ "group_index": 11,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}

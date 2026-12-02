@@ -1,0 +1,1104 @@
+{
+ "sample_id": "flowgen/test/graphviz/graph_easy/graphviz_146.dot",
+ "image_sha256": "55c2f7d9a790e4f8e07af0d83d1519fd02849632d4ae4b8523b77c21079dd1c0",
+ "size_px": [
+  747,
+  946
+ ],
+ "coordinate_system": "publisher PNG pixels, x right, y down",
+ "review_method": "Source-aided registration to the original PNG, measured node shapes, native ink and arrowhead evidence. Single AI-assisted pass.",
+ "nodes": [
+  {
+   "id": "N0",
+   "label": "Mitigation Strategies",
+   "shape": "ellipse",
+   "center_px": [
+    583.52,
+    29.33
+   ],
+   "bbox_px": [
+    425.45,
+    5.33,
+    741.59,
+    53.33
+   ],
+   "common_fill_bbox_px": [
+    427,
+    6,
+    739,
+    51
+   ],
+   "matched_fill_pixels": 9567,
+   "fill_recall": 0.93859,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N1",
+   "label": "Economic Recovery Initiatives",
+   "shape": "box",
+   "center_px": [
+    583.52,
+    126.67
+   ],
+   "bbox_px": [
+    428.85,
+    102.67,
+    738.19,
+    150.67
+   ],
+   "common_fill_bbox_px": [
+    430,
+    104,
+    736,
+    149
+   ],
+   "matched_fill_pixels": 12341,
+   "fill_recall": 0.95578,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N2",
+   "label": "Hazard Mapping",
+   "shape": "box",
+   "center_px": [
+    583.52,
+    245.67
+   ],
+   "bbox_px": [
+    493.35,
+    221.67,
+    673.69,
+    269.67
+   ],
+   "common_fill_bbox_px": [
+    495,
+    223,
+    672,
+    268
+   ],
+   "matched_fill_pixels": 7231,
+   "fill_recall": 0.97374,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N3",
+   "label": "Policy and Legislation Review",
+   "shape": "plaintext",
+   "center_px": [
+    583.52,
+    364.67
+   ],
+   "bbox_px": [
+    431.36,
+    340.67,
+    735.68,
+    388.67
+   ],
+   "common_fill_bbox_px": [
+    432,
+    341,
+    734,
+    387
+   ],
+   "matched_fill_pixels": 12664,
+   "fill_recall": 0.97415,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N4",
+   "label": "Resource Mobilization",
+   "shape": "box",
+   "center_px": [
+    458.19,
+    483.67
+   ],
+   "bbox_px": [
+    341.52,
+    459.67,
+    574.86,
+    507.67
+   ],
+   "common_fill_bbox_px": [
+    343,
+    461,
+    573,
+    506
+   ],
+   "matched_fill_pixels": 9406,
+   "fill_recall": 0.9722,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N5",
+   "label": "International Aid Coordination",
+   "shape": "diamond",
+   "center_px": [
+    314.19,
+    602.67
+   ],
+   "bbox_px": [
+    5.33,
+    578.67,
+    623.04,
+    626.67
+   ],
+   "common_fill_bbox_px": [
+    23,
+    580,
+    605,
+    624
+   ],
+   "matched_fill_pixels": 11821,
+   "fill_recall": 0.97005,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N6",
+   "label": "Resilience Building",
+   "shape": "diamond",
+   "center_px": [
+    394.19,
+    700.0
+   ],
+   "bbox_px": [
+    191.48,
+    676.0,
+    596.9,
+    724.0
+   ],
+   "common_fill_bbox_px": [
+    206,
+    677,
+    584,
+    722
+   ],
+   "matched_fill_pixels": 7544,
+   "fill_recall": 0.94989,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N7",
+   "label": "Satellite Imagery Analysis",
+   "shape": "folder",
+   "center_px": [
+    458.19,
+    797.33
+   ],
+   "bbox_px": [
+    322.52,
+    773.33,
+    593.85,
+    821.33
+   ],
+   "common_fill_bbox_px": [
+    324,
+    770,
+    592,
+    819
+   ],
+   "matched_fill_pixels": 10833,
+   "fill_recall": 0.95177,
+   "geometry_status": "native_fill_supported"
+  },
+  {
+   "id": "N8",
+   "label": "Evacuation Procedures",
+   "shape": "ellipse",
+   "center_px": [
+    559.52,
+    916.33
+   ],
+   "bbox_px": [
+    390.23,
+    892.33,
+    728.81,
+    940.33
+   ],
+   "common_fill_bbox_px": [
+    391,
+    893,
+    727,
+    938
+   ],
+   "matched_fill_pixels": 10412,
+   "fill_recall": 0.94466,
+   "geometry_status": "native_fill_supported"
+  }
+ ],
+ "edges": [
+  {
+   "id": "N0->N1",
+   "source": "N0",
+   "target": "N1",
+   "line_style": "dashed",
+   "shaft_cubic_px": [
+    [
+     583.52,
+     53.59
+    ],
+    [
+     583.52,
+     63.47
+    ],
+    [
+     583.52,
+     75.31
+    ],
+    [
+     583.52,
+     86.49
+    ]
+   ],
+   "stroke_rgb": "#CB9BE1",
+   "arrowhead_polygon_px": [
+    [
+     588.19,
+     86.27
+    ],
+    [
+     583.52,
+     99.6
+    ],
+    [
+     578.85,
+     86.27
+    ]
+   ],
+   "arrow_tip_px": [
+    583.52,
+    102.63
+   ],
+   "shaft_mask": {
+    "native_pixels": 32,
+    "reference_pixels": 32,
+    "ink_recall": 1.0,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 32,
+    "bbox": [
+     581,
+     54,
+     587,
+     89
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 74,
+    "reference_pixels": 73,
+    "ink_recall": 1.0,
+    "ink_precision": 0.98649,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 73,
+    "bbox": [
+     579,
+     86,
+     588,
+     98
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      583.52,
+      53.59
+     ],
+     [
+      583.52,
+      86.49
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N1->N2",
+   "source": "N1",
+   "target": "N2",
+   "line_style": "solid",
+   "shaft_cubic_px": [
+    [
+     583.52,
+     150.99
+    ],
+    [
+     583.52,
+     166.44
+    ],
+    [
+     583.52,
+     187.2
+    ],
+    [
+     583.52,
+     205.23
+    ]
+   ],
+   "stroke_rgb": "#A1887F",
+   "arrowhead_polygon_px": [
+    [
+     588.19,
+     205.04
+    ],
+    [
+     583.52,
+     218.37
+    ],
+    [
+     578.85,
+     205.04
+    ]
+   ],
+   "arrow_tip_px": [
+    583.52,
+    221.4
+   ],
+   "shaft_mask": {
+    "native_pixels": 72,
+    "reference_pixels": 74,
+    "ink_recall": 0.97297,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 72,
+    "bbox": [
+     581,
+     151,
+     587,
+     208
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 70,
+    "reference_pixels": 68,
+    "ink_recall": 1.0,
+    "ink_precision": 0.97143,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 68,
+    "bbox": [
+     579,
+     205,
+     588,
+     217
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      583.52,
+      150.99
+     ],
+     [
+      583.52,
+      205.23
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N2->N3",
+   "source": "N2",
+   "target": "N3",
+   "line_style": "dashed",
+   "shaft_cubic_px": [
+    [
+     583.52,
+     269.99
+    ],
+    [
+     583.52,
+     285.53
+    ],
+    [
+     583.52,
+     306.47
+    ],
+    [
+     583.52,
+     324.57
+    ]
+   ],
+   "stroke_rgb": "#A1887F",
+   "arrowhead_polygon_px": [
+    [
+     588.19,
+     324.43
+    ],
+    [
+     583.52,
+     337.76
+    ],
+    [
+     578.85,
+     324.43
+    ]
+   ],
+   "arrow_tip_px": [
+    583.52,
+    340.79
+   ],
+   "shaft_mask": {
+    "native_pixels": 55,
+    "reference_pixels": 55,
+    "ink_recall": 1.0,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 55,
+    "bbox": [
+     581,
+     270,
+     587,
+     328
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 74,
+    "reference_pixels": 73,
+    "ink_recall": 1.0,
+    "ink_precision": 0.98649,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 73,
+    "bbox": [
+     579,
+     324,
+     588,
+     336
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      583.52,
+      269.99
+     ],
+     [
+      583.52,
+      324.57
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N3->N4",
+   "source": "N3",
+   "target": "N4",
+   "line_style": "solid",
+   "shaft_cubic_px": [
+    [
+     559.36,
+     388.43
+    ],
+    [
+     541.04,
+     405.43
+    ],
+    [
+     515.56,
+     429.08
+    ],
+    [
+     494.76,
+     448.39
+    ]
+   ],
+   "stroke_rgb": "#CB9BE1",
+   "arrowhead_polygon_px": [
+    [
+     498.31,
+     451.47
+    ],
+    [
+     485.36,
+     457.12
+    ],
+    [
+     491.96,
+     444.63
+    ]
+   ],
+   "arrow_tip_px": [
+    483.13,
+    459.17
+   ],
+   "shaft_mask": {
+    "native_pixels": 119,
+    "reference_pixels": 124,
+    "ink_recall": 0.95968,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 119,
+    "bbox": [
+     492,
+     388,
+     558,
+     451
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 67,
+    "reference_pixels": 72,
+    "ink_recall": 0.90278,
+    "ink_precision": 0.97015,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 65,
+    "bbox": [
+     485,
+     446,
+     497,
+     457
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      559.36,
+      388.43
+     ],
+     [
+      494.76,
+      448.39
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N4->N5",
+   "source": "N4",
+   "target": "N5",
+   "line_style": "solid",
+   "shaft_cubic_px": [
+    [
+     429.4,
+     508.27
+    ],
+    [
+     407.51,
+     525.95
+    ],
+    [
+     377.17,
+     550.45
+    ],
+    [
+     353.13,
+     569.88
+    ]
+   ],
+   "stroke_rgb": "#A1887F",
+   "arrowhead_polygon_px": [
+    [
+     356.17,
+     573.41
+    ],
+    [
+     342.87,
+     578.17
+    ],
+    [
+     350.31,
+     566.16
+    ]
+   ],
+   "arrow_tip_px": [
+    340.51,
+    580.07
+   ],
+   "shaft_mask": {
+    "native_pixels": 122,
+    "reference_pixels": 128,
+    "ink_recall": 0.95312,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 122,
+    "bbox": [
+     350,
+     508,
+     428,
+     573
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 69,
+    "reference_pixels": 74,
+    "ink_recall": 0.89189,
+    "ink_precision": 0.95652,
+    "ink_recall_within_one_px": 0.98649,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 66,
+    "bbox": [
+     343,
+     567,
+     354,
+     578
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      429.4,
+      508.27
+     ],
+     [
+      353.13,
+      569.88
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N5->N6",
+   "source": "N5",
+   "target": "N6",
+   "line_style": "dashed",
+   "shaft_cubic_px": [
+    [
+     332.35,
+     625.48
+    ],
+    [
+     342.4,
+     637.39
+    ],
+    [
+     355.12,
+     652.44
+    ],
+    [
+     366.41,
+     665.8
+    ]
+   ],
+   "stroke_rgb": "#81C784",
+   "arrowhead_polygon_px": [
+    [
+     369.67,
+     662.41
+    ],
+    [
+     374.71,
+     675.61
+    ],
+    [
+     362.53,
+     668.44
+    ]
+   ],
+   "arrow_tip_px": [
+    376.65,
+    677.92
+   ],
+   "shaft_mask": {
+    "native_pixels": 51,
+    "reference_pixels": 58,
+    "ink_recall": 0.87931,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 51,
+    "bbox": [
+     329,
+     625,
+     369,
+     669
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 74,
+    "reference_pixels": 74,
+    "ink_recall": 0.95946,
+    "ink_precision": 0.95946,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 71,
+    "bbox": [
+     363,
+     663,
+     375,
+     676
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      332.35,
+      625.48
+     ],
+     [
+      366.41,
+      665.8
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N6->N7",
+   "source": "N6",
+   "target": "N7",
+   "line_style": "solid",
+   "shaft_cubic_px": [
+    [
+     408.71,
+     722.81
+    ],
+    [
+     416.11,
+     733.76
+    ],
+    [
+     425.29,
+     747.35
+    ],
+    [
+     433.75,
+     759.84
+    ]
+   ],
+   "stroke_rgb": "#CB9BE1",
+   "arrowhead_polygon_px": [
+    [
+     437.53,
+     757.12
+    ],
+    [
+     441.13,
+     770.77
+    ],
+    [
+     429.8,
+     762.35
+    ]
+   ],
+   "arrow_tip_px": [
+    442.83,
+    773.28
+   ],
+   "shaft_mask": {
+    "native_pixels": 70,
+    "reference_pixels": 78,
+    "ink_recall": 0.89744,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 0.98718,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 70,
+    "bbox": [
+     409,
+     723,
+     437,
+     763
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 72,
+    "reference_pixels": 75,
+    "ink_recall": 0.96,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 72,
+    "bbox": [
+     431,
+     758,
+     441,
+     771
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      408.71,
+      722.81
+     ],
+     [
+      433.75,
+      759.84
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N7->N8",
+   "source": "N7",
+   "target": "N8",
+   "line_style": "dashed",
+   "shaft_cubic_px": [
+    [
+     478.21,
+     821.65
+    ],
+    [
+     492.64,
+     838.23
+    ],
+    [
+     512.39,
+     860.89
+    ],
+    [
+     528.81,
+     879.75
+    ]
+   ],
+   "stroke_rgb": "#81C784",
+   "arrowhead_polygon_px": [
+    [
+     532.32,
+     876.67
+    ],
+    [
+     537.56,
+     889.79
+    ],
+    [
+     525.28,
+     882.79
+    ]
+   ],
+   "arrow_tip_px": [
+    539.55,
+    892.06
+   ],
+   "shaft_mask": {
+    "native_pixels": 56,
+    "reference_pixels": 64,
+    "ink_recall": 0.875,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 56,
+    "bbox": [
+     478,
+     822,
+     532,
+     883
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 77,
+    "reference_pixels": 74,
+    "ink_recall": 0.95946,
+    "ink_precision": 0.92208,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 71,
+    "bbox": [
+     525,
+     877,
+     538,
+     890
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      478.21,
+      821.65
+     ],
+     [
+      528.81,
+      879.75
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  },
+  {
+   "id": "N8->N3",
+   "source": "N8",
+   "target": "N3",
+   "line_style": "dashed",
+   "shaft_cubic_px": [
+    [
+     597.25,
+     892.35
+    ],
+    [
+     626.07,
+     871.88
+    ],
+    [
+     660.85,
+     838.84
+    ],
+    [
+     660.85,
+     798.67
+    ],
+    [
+     660.85,
+     482.33
+    ],
+    [
+     660.85,
+     482.33
+    ],
+    [
+     660.85,
+     482.33
+    ],
+    [
+     660.85,
+     450.91
+    ],
+    [
+     641.04,
+     421.49
+    ],
+    [
+     621.48,
+     400.11
+    ]
+   ],
+   "stroke_rgb": "#CB9BE1",
+   "arrowhead_polygon_px": [
+    [
+     618.23,
+     403.45
+    ],
+    [
+     612.25,
+     390.65
+    ],
+    [
+     624.91,
+     396.93
+    ]
+   ],
+   "arrow_tip_px": [
+    610.13,
+    388.48
+   ],
+   "shaft_mask": {
+    "native_pixels": 257,
+    "reference_pixels": 266,
+    "ink_recall": 0.96617,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 0.99248,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 257,
+    "bbox": [
+     597,
+     397,
+     660,
+     891
+    ]
+   },
+   "head_mask": {
+    "native_pixels": 64,
+    "reference_pixels": 76,
+    "ink_recall": 0.84211,
+    "ink_precision": 1.0,
+    "ink_recall_within_one_px": 1.0,
+    "ink_precision_within_one_px": 1.0,
+    "overlap_pixels": 64,
+    "bbox": [
+     612,
+     391,
+     623,
+     402
+    ]
+   },
+   "pixel_registration": "supported",
+   "visible_route_segments_px": [
+    [
+     [
+      597.25,
+      892.35
+     ],
+     [
+      608.26,
+      884.1
+     ],
+     [
+      624.77,
+      869.64
+     ],
+     [
+      635.09,
+      858.72
+     ],
+     [
+      644.29,
+      846.84
+     ],
+     [
+      651.9,
+      834.07
+     ],
+     [
+      657.45,
+      820.48
+     ],
+     [
+      660.45,
+      806.12
+     ],
+     [
+      660.85,
+      798.67
+     ],
+     [
+      660.62,
+      476.46
+     ],
+     [
+      657.45,
+      459.23
+     ],
+     [
+      653.55,
+      448.14
+     ],
+     [
+      648.5,
+      437.46
+     ],
+     [
+      635.88,
+      417.56
+     ],
+     [
+      621.48,
+      400.11
+     ]
+    ]
+   ],
+   "reference_scorable": true,
+   "determinability": "traceable_between_visible_nodes"
+  }
+ ],
+ "crossings": [],
+ "group": "graphviz",
+ "batch": "reserve",
+ "group_index": 15,
+ "uncertain_crossings": [],
+ "annotation_pass": "Original PNG only, source-assisted single AI review; no independent human reviewer. Geometric measurements are approximate. Unresolved labels remain in the ledger."
+}
