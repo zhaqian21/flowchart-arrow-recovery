@@ -84,6 +84,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for arg in ("data","gate","out"):
         parser.add_argument("--"+arg,type=Path,required=True)
+    parser.add_argument("--batch",choices=("primary","reserve"),help="Run one registered batch on its old CPU platform.")
     args=parser.parse_args()
     gate=read(args.gate)
     require(gate["stage"]=="reserve_old_only_locked" and gate["freeze_lock"]==LOCK,"Reserve gate")
@@ -96,7 +97,7 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     for var in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS"):
         os.environ[var]="1"
-    for batch in ("primary","reserve"):
+    for batch in ((args.batch,) if args.batch else ("primary","reserve")):
         base=args.data/(batch+"-baseline")
         bundle=args.data/(batch+"-dispatch")
         verification=read(base/"archive-verification.json")
