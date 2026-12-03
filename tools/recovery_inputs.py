@@ -143,13 +143,23 @@ def _sample(path, matrix):
         if isinstance(seg, se.Move):
             if points:  # Compound glyphs and shapes are unsuitable node outlines.
                 return None
+            if seg.end is None or seg.end.x is None or seg.end.y is None:
+                return None
             points.append((seg.end.x, seg.end.y))
         else:
-            steps = max(1, math.ceil(seg.length() / 5))
-            for i in range(1, steps + 1):
-                p = seg.point(i / steps)
-                points.append((p.x, p.y))
-    return np.asarray(points, dtype=np.float32) if len(points) >= 2 else None
+            try:
+                steps = max(1, math.ceil(seg.length() / 5))
+                for i in range(1, steps + 1):
+                    p = seg.point(i / steps)
+                    if p is None or p.x is None or p.y is None:
+                        return None
+                    points.append((p.x, p.y))
+            except (TypeError, ValueError):
+                return None
+    if len(points) < 2:
+        return None
+    arr = np.asarray(points, dtype=np.float32)
+    return arr if np.isfinite(arr).all() else None
 
 
 def _layout(root, scale, origin):
