@@ -1,0 +1,42 @@
+{
+  "n_diagrams": 20,
+  "device": "CPU (single-thread, zero GPU)",
+  "stages": {
+    "load_and_raster": {
+      "median_ms": 1997.4,
+      "mean_ms": 1955.3,
+      "p95_ms": 2556.2,
+      "share_pct": 47.2
+    },
+    "dashed_trace": {
+      "median_ms": 530.1,
+      "mean_ms": 552.2,
+      "p95_ms": 689.5,
+      "share_pct": 13.3
+    },
+    "solid_skeleton_crossing": {
+      "median_ms": 611.9,
+      "mean_ms": 1228.4,
+      "p95_ms": 3222.7,
+      "share_pct": 29.7
+    },
+    "orient_and_attach": {
+      "median_ms": 96.4,
+      "mean_ms": 207.7,
+      "p95_ms": 708.5,
+      "share_pct": 5.0
+    },
+    "direction_audit": {
+      "median_ms": 193.4,
+      "mean_ms": 195.4,
+      "p95_ms": 357.5,
+      "share_pct": 4.7
+    },
+    "total": {
+      "median_ms": 3783.2,
+      "mean_ms": 4138.9,
+      "p95_ms": 6664.8,
+      "share_pct": 100.0
+    }
+  }
+}
