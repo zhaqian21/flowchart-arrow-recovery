@@ -1,0 +1,120 @@
+{
+  "dataset": "pritamdeka/BPMN-VLM (Unlimited-SVG Exp C)",
+  "valid_svgs": 201,
+  "total_diagrams": 202,
+  "total_added_full": 8,
+  "total_flips": 5,
+  "elapsed_sec": 379.5,
+  "summary": {
+    "Unlimited-SVG (Raw)": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4464,
+      "TP": 4055,
+      "REV": 40,
+      "precision_pct": 90.84,
+      "recall_pct": 86.98,
+      "f1_pct": 88.87,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    },
+    "+ Residual-LSD + WidthFlare": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4473,
+      "TP": 4057,
+      "REV": 40,
+      "precision_pct": 90.7,
+      "recall_pct": 87.02,
+      "f1_pct": 88.82,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    },
+    "+ Residual-HoughLinesP + Template": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4468,
+      "TP": 4056,
+      "REV": 40,
+      "precision_pct": 90.78,
+      "recall_pct": 87.0,
+      "f1_pct": 88.85,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    },
+    "+ Template-Only (baseline)": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4464,
+      "TP": 4055,
+      "REV": 40,
+      "precision_pct": 90.84,
+      "recall_pct": 86.98,
+      "f1_pct": 88.87,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    },
+    "+ Ours Full (add only)": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4472,
+      "TP": 4058,
+      "REV": 41,
+      "precision_pct": 90.74,
+      "recall_pct": 87.04,
+      "f1_pct": 88.85,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    },
+    "+ Ours Full + DirAudit (Final)": {
+      "valid_svgs": 201,
+      "gt_edges": 4662,
+      "pred_edges": 4472,
+      "TP": 4060,
+      "REV": 39,
+      "precision_pct": 90.79,
+      "recall_pct": 87.09,
+      "f1_pct": 88.9,
+      "x_tot": 160,
+      "x_comp": 78,
+      "x_edge_recall_pct": 67.81
+    }
+  },
+  "significance": {
+    "ours_full_vs_raw": {
+      "delta_TP": 3,
+      "boot95_delta_TP": [
+        0.0,
+        8.0
+      ],
+      "wilcoxon_p": 0.25,
+      "sign_p": 0.25,
+      "win_tie_loss": [
+        2,
+        199,
+        0
+      ],
+      "damage_rate_pct": 0.0
+    },
+    "ours_audit_vs_raw": {
+      "delta_TP": 5,
+      "boot95_delta_TP": [
+        0.0,
+        11.0
+      ],
+      "wilcoxon_p": 0.09375,
+      "sign_p": 0.1094,
+      "win_tie_loss": [
+        5,
+        195,
+        1
+      ],
+      "damage_rate_pct": 0.5
+    }
+  }
+}
