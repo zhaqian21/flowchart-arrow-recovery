@@ -1,0 +1,81 @@
+{
+  "dataset": "VFIG-Bench-100 (real arXiv scientific figures)",
+  "elapsed_sec": 140.0,
+  "levels": {
+    "10pct": {
+      "flip_rate_pct": 10,
+      "total_arrows": 1525,
+      "gt_flipped": 197,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 18,
+          "fp": 343,
+          "fn": 179,
+          "precision_pct": 4.99,
+          "recall_pct": 9.14,
+          "f1_pct": 6.45,
+          "unflipped_damage_pct": 25.83
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 64,
+          "fp": 23,
+          "fn": 133,
+          "precision_pct": 73.56,
+          "recall_pct": 32.49,
+          "f1_pct": 45.07,
+          "unflipped_damage_pct": 1.73
+        }
+      }
+    },
+    "25pct": {
+      "flip_rate_pct": 25,
+      "total_arrows": 1525,
+      "gt_flipped": 390,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 51,
+          "fp": 290,
+          "fn": 339,
+          "precision_pct": 14.96,
+          "recall_pct": 13.08,
+          "f1_pct": 13.95,
+          "unflipped_damage_pct": 25.55
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 107,
+          "fp": 56,
+          "fn": 283,
+          "precision_pct": 65.64,
+          "recall_pct": 27.44,
+          "f1_pct": 38.7,
+          "unflipped_damage_pct": 4.93
+        }
+      }
+    },
+    "50pct": {
+      "flip_rate_pct": 50,
+      "total_arrows": 1525,
+      "gt_flipped": 758,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 86,
+          "fp": 193,
+          "fn": 672,
+          "precision_pct": 30.82,
+          "recall_pct": 11.35,
+          "f1_pct": 16.59,
+          "unflipped_damage_pct": 25.16
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 241,
+          "fp": 109,
+          "fn": 517,
+          "precision_pct": 68.86,
+          "recall_pct": 31.79,
+          "f1_pct": 43.5,
+          "unflipped_damage_pct": 14.21
+        }
+      }
+    }
+  }
+}

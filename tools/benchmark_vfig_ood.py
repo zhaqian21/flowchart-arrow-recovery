@@ -54,7 +54,7 @@ def _render_svg_to_png(svg_bytes: bytes, out_png: Path):
     out_png.write_bytes(png_bytes)
 
 
-def _select_vfig100(svg_dir: Path, out_dir: Path, n_samples: int = 100, seed: int = 20261203) -> list[dict]:
+def _select_vfig100(svg_dir: Path, out_dir: Path, n_samples: int = 100, seed: int = 20261203, max_edges: int = 30) -> list[dict]:
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = out_dir / "vfig100-manifest.json"
     if manifest_path.exists():
@@ -65,7 +65,8 @@ def _select_vfig100(svg_dir: Path, out_dir: Path, n_samples: int = 100, seed: in
         try:
             sb = sp.read_bytes()
             vp, edges = extract_svg_directed_edges(sb)
-            if 4 <= len(edges) <= 30 and vp[2] >= 100 and vp[3] >= 100:
+            ok_max = (max_edges <= 0) or (len(edges) <= max_edges)
+            if len(edges) >= 4 and ok_max and vp[2] >= 100 and vp[3] >= 100:
                 candidates.append((sp, len(edges), vp))
         except Exception:
             continue
@@ -263,12 +264,13 @@ def main():
     p.add_argument("--svg-dir", type=Path, default=Path(r"D:\ICME\independent-validation-data\vfig-bench\svgs"))
     p.add_argument("--work-dir", type=Path, default=Path(r"D:\ICME\independent-validation-data\vfig-bench\vfig100"))
     p.add_argument("--n-samples", type=int, default=100)
+    p.add_argument("--max-edges", type=int, default=30)
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--out", type=Path, default=TOOLS.parent / "experiments" / "vfig-bench-100-ood.json")
     args = p.parse_args()
 
     t0 = time.perf_counter()
-    items = _select_vfig100(args.svg_dir, args.work_dir, n_samples=args.n_samples)
+    items = _select_vfig100(args.svg_dir, args.work_dir, n_samples=args.n_samples, max_edges=args.max_edges)
     print(f"Prepared VFIG-Bench-{len(items)} ({sum(x['gt_edges'] for x in items)} GT directed edges) in {time.perf_counter()-t0:.1f}s.")
 
     tasks = [(it, 20261203 + i, 0.25, 0.25) for i, it in enumerate(items)]

@@ -198,16 +198,16 @@
   "VTracer + ours_full": {
     "valid_svgs": 60,
     "gt_edges": 1299,
-    "pred_edges": 8,
-    "TP": 7,
+    "pred_edges": 29,
+    "TP": 27,
     "REV": 0,
-    "precision": 0.875,
-    "recall": 0.0054,
-    "f1": 0.0107,
+    "precision": 0.931,
+    "recall": 0.0208,
+    "f1": 0.0407,
     "crossings_total": 118,
     "complete_crossings": 0,
-    "partial_crossings": 1,
-    "crossing_edge_recall": 0.0042
+    "partial_crossings": 3,
+    "crossing_edge_recall": 0.0127
   },
   "CV-FlowVec (Raw)": {
     "valid_svgs": 60,
@@ -226,15 +226,15 @@
   "CV-FlowVec + ours_full": {
     "valid_svgs": 60,
     "gt_edges": 1299,
-    "pred_edges": 8,
-    "TP": 7,
+    "pred_edges": 28,
+    "TP": 26,
     "REV": 0,
-    "precision": 0.875,
-    "recall": 0.0054,
-    "f1": 0.0107,
+    "precision": 0.9286,
+    "recall": 0.02,
+    "f1": 0.0392,
     "crossings_total": 118,
     "complete_crossings": 0,
-    "partial_crossings": 1,
-    "crossing_edge_recall": 0.0042
+    "partial_crossings": 3,
+    "crossing_edge_recall": 0.0127
   }
 }
