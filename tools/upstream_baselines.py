@@ -30,32 +30,97 @@ def _load_rgb(png_path: Path) -> np.ndarray:
         return np.asarray(white)
 
 
+def _box_iou(a: tuple[int, int, int, int], b: tuple[int, int, int, int]) -> float:
+    ax0, ay0, aw, ah = a
+    bx0, by0, bw, bh = b
+    ix0, iy0 = max(ax0, bx0), max(ay0, by0)
+    ix1, iy1 = min(ax0 + aw, bx0 + bw), min(ay0 + ah, by0 + bh)
+    inter = max(0, ix1 - ix0) * max(0, iy1 - iy0)
+    if inter <= 0:
+        return 0.0
+    return inter / max(aw * ah + bw * bh - inter, 1)
+
+
 def _detect_node_boxes(rgb: np.ndarray) -> list[tuple[int, int, int, int, np.ndarray]]:
-    """Detect compact closed flowchart node shapes (boxes, rounded rects, ovals, diamonds)."""
+    """Detect compact closed flowchart/BPMN node shapes (boxes, rounded rects, ovals, diamonds).
+
+    Combines two classical CV cues so touching arrows and swimlane borders do not merge
+    distinct nodes into one giant connected component:
+      1. Enclosed light/pastel interior components bounded by dark borders;
+      2. Morphologically opened non-white foreground blobs (detaches thin 1-3px arrows).
+    """
     h, w = rgb.shape[:2]
     gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    # Non-white foreground (catches both filled pastel nodes and dark outlines)
-    fg = ((rgb.min(axis=2) < 238) | (gray < 232)).astype(np.uint8)
-    contours, _ = cv2.findContours(fg, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-    min_area = max(300.0, 0.00025 * w * h)
-    max_area = 0.25 * w * h
-    boxes = []
-    for cnt in contours:
+    min_area = max(220.0, 0.00018 * w * h)
+    max_area = 0.12 * w * h
+    candidates = []
+
+    def _consider_contour(cnt, expand_px: int = 0):
         area = float(cv2.contourArea(cnt))
         if area < min_area or area > max_area:
-            continue
+            return
         bx, by, bw, bh = cv2.boundingRect(cnt)
-        if min(bw, bh) < 14 or max(bw, bh) / max(min(bw, bh), 1) > 12.0:
-            continue
+        if min(bw, bh) < 14 or max(bw, bh) / max(min(bw, bh), 1) > 8.0:
+            return
         hull = cv2.convexHull(cnt)
         hull_area = float(cv2.contourArea(hull))
-        if hull_area <= 0 or (area / hull_area) < 0.65:
-            continue
+        if hull_area <= 0 or (area / hull_area) < 0.72:
+            return
         approx = cv2.approxPolyDP(cnt, 0.015 * cv2.arcLength(cnt, True), True).reshape(-1, 2)
-        if len(approx) >= 3:
-            boxes.append((bx, by, bw, bh, approx))
-    boxes.sort(key=lambda b: (b[1], b[0]))
-    return boxes
+        if len(approx) < 3:
+            return
+        if expand_px > 0:
+            cx, cy = bx + bw / 2.0, by + bh / 2.0
+            sx = (bw + 2 * expand_px) / max(bw, 1.0)
+            sy = (bh + 2 * expand_px) / max(bh, 1.0)
+            approx = np.column_stack([cx + (approx[:, 0] - cx) * sx, cy + (approx[:, 1] - cy) * sy])
+            approx[:, 0] = np.clip(approx[:, 0], 0, w - 1)
+            approx[:, 1] = np.clip(approx[:, 1], 0, h - 1)
+            bx = max(0, bx - expand_px)
+            by = max(0, by - expand_px)
+            bw = min(w - bx, bw + 2 * expand_px)
+            bh = min(h - by, bh + 2 * expand_px)
+        candidates.append((area, bx, by, bw, bh, approx.astype(np.float64)))
+
+    # Cue 1: Enclosed interior regions bounded by dark strokes (immune to touching arrows!)
+    border = (gray < 195).astype(np.uint8)
+    # Close 1px anti-aliased hairline gaps in thin outlines
+    border = cv2.dilate(border, np.ones((2, 2), np.uint8), iterations=1)
+    interior = (1 - border).astype(np.uint8)
+    num, labels, stats, _ = cv2.connectedComponentsWithStats(interior, connectivity=4)
+    for cid in range(1, num):
+        x, y, bw, bh, area = stats[cid]
+        # Skip outer canvas background touching image border
+        if x <= 1 or y <= 1 or (x + bw) >= w - 1 or (y + bh) >= h - 1:
+            continue
+        if area < min_area or area > max_area:
+            continue
+        if min(bw, bh) < 14 or max(bw, bh) / max(min(bw, bh), 1) > 8.0:
+            continue
+        comp_mask = (labels[y : y + bh, x : x + bw] == cid).astype(np.uint8)
+        cnts, _ = cv2.findContours(comp_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        if cnts:
+            cnt = max(cnts, key=cv2.contourArea)
+            cnt = cnt + np.array([[[x, y]]], dtype=cnt.dtype)
+            _consider_contour(cnt, expand_px=2)
+
+    # Cue 2: Morphologically opened non-white filled shapes (catches borderless pastel nodes)
+    fg = ((rgb.min(axis=2) < 238) | (gray < 232)).astype(np.uint8)
+    opened = cv2.morphologyEx(fg, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    contours, _ = cv2.findContours(opened, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    for cnt in contours:
+        _consider_contour(cnt, expand_px=0)
+
+    # Deduplicate overlapping detections (prefer smaller/tighter node boxes over enclosing pools)
+    candidates.sort(key=lambda c: c[0])
+    kept = []
+    for _, bx, by, bw, bh, approx in candidates:
+        rect = (bx, by, bw, bh)
+        if any(_box_iou(rect, (kbx, kby, kbw, kbh)) > 0.45 for kbx, kby, kbw, kbh, _ in kept):
+            continue
+        kept.append((bx, by, bw, bh, approx))
+    kept.sort(key=lambda b: (b[1], b[0]))
+    return kept
 
 
 def generate_vtracer_svg(png_path: Path, out_svg: Path) -> Path:
