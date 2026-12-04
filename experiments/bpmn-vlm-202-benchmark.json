@@ -1,0 +1,160 @@
+{
+  "dataset": "pritamdeka/BPMN-VLM (all 202 industrial BPMN diagrams, zero-shot OOD)",
+  "n_diagrams": 202,
+  "gt_edges": 4686,
+  "dashed_edges": 652,
+  "crossings": 160,
+  "elapsed_sec": 1001.5,
+  "expA_semanticless_upstreams": {
+    "vtracer": {
+      "pred": 139,
+      "tp": 94,
+      "rev": 15,
+      "fp": 30,
+      "dashed_tp": 31,
+      "solid_tp": 63,
+      "x_comp": 0,
+      "precision_pct": 67.63,
+      "recall_pct": 2.01,
+      "f1_pct": 3.9
+    },
+    "cv_flowvec": {
+      "pred": 549,
+      "tp": 488,
+      "rev": 17,
+      "fp": 44,
+      "dashed_tp": 30,
+      "solid_tp": 458,
+      "x_comp": 0,
+      "precision_pct": 88.89,
+      "recall_pct": 10.41,
+      "f1_pct": 18.64
+    }
+  },
+  "expB1_direction_audit_stress": {
+    "10pct": {
+      "flip_rate_pct": 10,
+      "total_arrows": 4686,
+      "gt_flipped": 479,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 67,
+          "fp": 84,
+          "fn": 412,
+          "precision_pct": 44.37,
+          "recall_pct": 13.99,
+          "f1_pct": 21.27,
+          "unflipped_damage_pct": 2.0
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 269,
+          "fp": 0,
+          "fn": 210,
+          "precision_pct": 100.0,
+          "recall_pct": 56.16,
+          "f1_pct": 71.93,
+          "unflipped_damage_pct": 0.0
+        }
+      }
+    },
+    "25pct": {
+      "flip_rate_pct": 25,
+      "total_arrows": 4686,
+      "gt_flipped": 1172,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 172,
+          "fp": 67,
+          "fn": 1000,
+          "precision_pct": 71.97,
+          "recall_pct": 14.68,
+          "f1_pct": 24.38,
+          "unflipped_damage_pct": 1.91
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 662,
+          "fp": 0,
+          "fn": 510,
+          "precision_pct": 100.0,
+          "recall_pct": 56.48,
+          "f1_pct": 72.19,
+          "unflipped_damage_pct": 0.0
+        }
+      }
+    },
+    "50pct": {
+      "flip_rate_pct": 50,
+      "total_arrows": 4686,
+      "gt_flipped": 2349,
+      "methods": {
+        "WidthFlare (Classical CV)": {
+          "tp": 366,
+          "fp": 55,
+          "fn": 1983,
+          "precision_pct": 86.94,
+          "recall_pct": 15.58,
+          "f1_pct": 26.43,
+          "unflipped_damage_pct": 2.35
+        },
+        "ArrowheadNet Audit (Ours)": {
+          "tp": 1313,
+          "fp": 0,
+          "fn": 1036,
+          "precision_pct": 100.0,
+          "recall_pct": 55.9,
+          "f1_pct": 71.71,
+          "unflipped_damage_pct": 0.0
+        }
+      }
+    }
+  },
+  "expB2_missing_arrow_recovery": {
+    "gt_dropped": 1172,
+    "methods": {
+      "Template-Only (baseline)": {
+        "pred": 0,
+        "tp": 0,
+        "rev": 0,
+        "fp": 0,
+        "dashed_tp": 0,
+        "solid_tp": 0,
+        "precision_pct": 0.0,
+        "recall_pct": 0.0,
+        "f1_pct": 0.0
+      },
+      "Residual-LSD + WidthFlare": {
+        "pred": 0,
+        "tp": 0,
+        "rev": 0,
+        "fp": 0,
+        "dashed_tp": 0,
+        "solid_tp": 0,
+        "precision_pct": 0.0,
+        "recall_pct": 0.0,
+        "f1_pct": 0.0
+      },
+      "Residual-HoughLinesP + Template": {
+        "pred": 32,
+        "tp": 32,
+        "rev": 0,
+        "fp": 0,
+        "dashed_tp": 0,
+        "solid_tp": 32,
+        "precision_pct": 100.0,
+        "recall_pct": 2.73,
+        "f1_pct": 5.32
+      },
+      "Ours Full (+solid crossing)": {
+        "pred": 54,
+        "tp": 53,
+        "rev": 1,
+        "fp": 0,
+        "dashed_tp": 0,
+        "solid_tp": 53,
+        "precision_pct": 98.15,
+        "recall_pct": 4.52,
+        "f1_pct": 8.65
+      }
+    }
+  }
+}
