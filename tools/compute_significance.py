@@ -1,149 +1,71 @@
-"""Paired statistical significance tests (Bootstrap 95% CI, Wilcoxon signed-rank, Sign test).
+"""Paired document-level tests and micro scores for cached Unlimited-SVG predictions.
 
-Computes per-diagram paired deltas across Primary-58, Reserve-60, and Combined-118
-valid diagrams using the unified 1-to-1 Hungarian full-graph evaluator:
-  1. Unlimited-SVG + ours_full (add only) vs Unlimited-SVG (Raw)
-  2. Unlimited-SVG + ours_full + dir_audit vs Unlimited-SVG (Raw)
-  3. Unlimited-SVG + ours_full (add only) vs Unlimited-SVG + baseline
+Keep valid-output and all-assigned cohorts separate. The same audited predictions,
+reference annotations and cached additions drive all stages of the ablation.
 """
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import ProcessPoolExecutor
 import csv
-import hashlib
 import json
-import os
 from pathlib import Path
 import sys
-import tarfile
-import tempfile
-import xml.etree.ElementTree as ET
 
 import numpy as np
-from PIL import Image
 from scipy import stats
 
 TOOLS = Path(__file__).resolve().parent
 if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
-from evaluate_full_graph import (
-    _load_added_from_json,
-    extract_svg_directed_edges,
-    score_full_graph_batch,
-)
-from recovery_arrowhead_net import load_native_rgb
-from recovery_direction_audit import audit_and_flip_directions
-from recovery_inputs import load_inputs
+from benchmark_direction_audit import audit_report, load_audited_batch, methods
+from evaluate_full_graph import score_full_graph_batch
 
 
-def _audit_one(task):
-    sha, png_p, svg_bytes = task
-    with tempfile.TemporaryDirectory() as td:
-        sp = Path(td) / "in.svg"
-        sp.write_bytes(svg_bytes)
-        root = ET.fromstring(svg_bytes)
-        inputs = load_inputs(Path(png_p), sp)
-        native_rgb = load_native_rgb(Path(png_p))
-        flips = audit_and_flip_directions(root, inputs, native_rgb, flip_hi=0.92, flip_lo=0.08, min_margin=0.80)
-        out_bytes = ET.tostring(root, encoding="utf-8") if flips else svg_bytes
-        return sha, extract_svg_directed_edges(out_bytes)
-
-
-def _load_batch_data(batch: str, repo: Path, cache: Path, workers: int = 6):
-    manifest = json.loads((repo / "experiments/independent-validation/test-manifest.json").read_text(encoding="utf-8"))
-    samples = [d for d in manifest["samples"] if d.get("batch") == batch]
-    batch_shas = {d["image_sha256"] for d in samples}
-
-    png_by_sha, size_by_sha = {}, {}
-    for root, _, fs in os.walk(cache):
-        for fn in fs:
-            if fn.lower().endswith(".png"):
-                fp = Path(root, fn)
-                h = hashlib.sha256(fp.read_bytes()).hexdigest()
-                if h in batch_shas:
-                    png_by_sha[h] = str(fp)
-                    with Image.open(fp) as im:
-                        size_by_sha[h] = im.size
-
-    anno_dir = repo / ("experiments/independent-annotations" if batch == "primary" else "experiments/reserve-annotations")
-    annos = {}
-    for root, _, fs in os.walk(anno_dir):
-        for fn in fs:
-            if fn.endswith(".json"):
-                d = json.loads(Path(root, fn).read_text(encoding="utf-8"))
-                if "image_sha256" in d:
-                    annos[d["image_sha256"]] = d
-
-    crossing_csv = repo / (
-        "experiments/paired-validation/primary-crossings.csv"
-        if batch == "primary"
-        else "experiments/paired-validation/reserve-crossings.csv"
-    )
-    crossings_by_sid = {}
-    with open(crossing_csv, encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            crossings_by_sid.setdefault(r["sample_id"], []).append((r["edge_a"], r["edge_b"]))
-
-    tar_path = repo / (
-        "experiments/primary-results/primary-baseline/primary-60.tar.gz"
-        if batch == "primary"
-        else "experiments/paired-validation/reserve-60.tar.gz"
-    )
-    raw_bytes_by_sha, raw_edges = {}, {}
-    with tarfile.open(tar_path) as tf:
-        members = {m.name: m for m in tf.getmembers()}
-        for name, m in members.items():
-            if not name.endswith("/status.json"):
-                continue
-            st = json.loads(tf.extractfile(m).read())
-            sha = st.get("input_sha256")
-            svg_name = name.replace("/status.json", "/result.svg")
-            if sha in batch_shas and svg_name in members and st.get("final_svg_valid"):
-                sb = tf.extractfile(members[svg_name]).read()
-                raw_bytes_by_sha[sha] = sb
-                raw_edges[sha] = extract_svg_directed_edges(sb)
-
-    tasks = [(sha, png_by_sha[sha], sb) for sha, sb in raw_bytes_by_sha.items() if sha in png_by_sha]
-    audited_edges = {}
-    with ProcessPoolExecutor(max_workers=workers) as ex:
-        for sha, edges_tuple in ex.map(_audit_one, tasks):
-            audited_edges[sha] = edges_tuple
-
-    ablation_json = repo / (
-        "experiments/primary-dev-ablation.json"
-        if batch == "primary"
-        else "experiments/reserve-independent-ablation.json"
-    )
-    added_base = _load_added_from_json(ablation_json, "baseline")
-    added_full = _load_added_from_json(ablation_json, "solid")
-
-    # Compute per-diagram scores for all 4 methods
-    valid_samples = [s for s in samples if s["image_sha256"] in raw_edges and s["image_sha256"] in annos]
-    methods = {
-        "raw": (raw_edges, {}),
-        "baseline": (raw_edges, added_base),
-        "ours_full": (raw_edges, added_full),
-        "ours_full_audit": (audited_edges, added_full),
-    }
-    per_doc = {k: [] for k in methods}
-    for s in valid_samples:
-        sha = s["image_sha256"]
-        for mname, (rmap, amap) in methods.items():
-            sub_raw = {sha: rmap[sha]}
-            sub_add = {sha: amap[sha]} if sha in amap else {}
-            sc = score_full_graph_batch(sub_raw, sub_add, [s], annos, size_by_sha, crossings_by_sid)
-            sc["sample_id"] = s.get("sample_id") or s.get("id") or sha
-            sc["sha"] = sha
-            per_doc[mname].append(sc)
+def _score_documents(pack):
+    per_doc = {}
+    for method, (edges, additions) in methods(pack).items():
+        rows = []
+        for sample in pack["samples"]:
+            sha = sample["image_sha256"]
+            prediction = {sha: edges[sha]} if sha in edges else {}
+            score = score_full_graph_batch(
+                prediction, additions, [sample], pack["annos"], pack["size_by_sha"], pack["crossings_by_sid"]
+            )
+            rows.append(dict(batch=pack["batch"], sample_id=sample["id"], sha=sha, method=method, **score))
+        per_doc[method] = rows
     return per_doc
+
+
+def _valid_only(scores):
+    return {key: [row for row in rows if row["valid_svgs"]] for key, rows in scores.items()}
+
+
+def _micro_scores(rows):
+    totals = {key: sum(row[key] for row in rows) for key in (
+        "valid_svgs", "gt_edges", "pred_edges", "TP", "REV", "crossings_total",
+        "complete_crossings", "partial_crossings",
+    )}
+    tp, pred, gt = totals["TP"], totals["pred_edges"], totals["gt_edges"]
+    return dict(n_diagrams=len(rows), **totals, precision=round(tp / max(1, pred), 6),
+                recall=round(tp / max(1, gt), 6), f1=round(2 * tp / max(1, gt + pred), 6))
+
+
+def _write_csv(path, rows):
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
 
 
 def _paired_bootstrap_and_tests(docs_a: list[dict], docs_b: list[dict], *, n_boot: int = 10000, seed: int = 20261204) -> dict:
     """Compare treatment docs_b vs control docs_a across paired diagrams."""
     n = len(docs_a)
-    assert n == len(docs_b) and n > 0
+    if n == 0 or n != len(docs_b):
+        raise ValueError("Expected equal, non-empty paired document lists")
+    for a, b in zip(docs_a, docs_b):
+        if a["sha"] != b["sha"] or a["gt_edges"] != b["gt_edges"]:
+            raise ValueError("Paired scores must use the same document and reference edges")
 
     tp_a = np.array([d["TP"] for d in docs_a], dtype=np.float64)
     tp_b = np.array([d["TP"] for d in docs_b], dtype=np.float64)
@@ -154,11 +76,13 @@ def _paired_bootstrap_and_tests(docs_a: list[dict], docs_b: list[dict], *, n_boo
     rev_b = np.array([d["REV"] for d in docs_b], dtype=np.float64)
     xc_a = np.array([d["complete_crossings"] for d in docs_a], dtype=np.float64)
     xc_b = np.array([d["complete_crossings"] for d in docs_b], dtype=np.float64)
-    f1_a = np.array([d["f1"] for d in docs_a], dtype=np.float64)
-    f1_b = np.array([d["f1"] for d in docs_b], dtype=np.float64)
-
     d_tp = tp_b - tp_a
-    d_f1 = f1_b - f1_a
+    d_crossings = xc_b - xc_a
+    # The per-document CSV displays rounded F1. Rank differences from counts
+    # instead, rounding only floating-point noise for tied signed ranks.
+    f1_a = 2 * tp_a / np.maximum(pred_a + gt, 1)
+    f1_b = 2 * tp_b / np.maximum(pred_b + gt, 1)
+    d_f1 = np.round(f1_b - f1_a, decimals=12)
 
     def _micro_f1(tp_v, pred_v, gt_v):
         p = np.sum(tp_v) / max(np.sum(pred_v), 1.0)
@@ -173,6 +97,7 @@ def _paired_bootstrap_and_tests(docs_a: list[dict], docs_b: list[dict], *, n_boo
     idx = rng.integers(0, n, size=(n_boot, n))
     boot_total_dtp = np.sum(d_tp[idx], axis=1)
     boot_mean_dtp = boot_total_dtp / n
+    boot_crossings = d_crossings[idx].sum(axis=1)
 
     b_tp_a = np.sum(tp_a[idx], axis=1)
     b_tp_b = np.sum(tp_b[idx], axis=1)
@@ -190,19 +115,26 @@ def _paired_bootstrap_and_tests(docs_a: list[dict], docs_b: list[dict], *, n_boo
     # Wilcoxon signed-rank test (one-sided, treatment > control)
     nz_tp = d_tp[d_tp != 0]
     w_tp_p = float(stats.wilcoxon(nz_tp, alternative="greater").pvalue) if len(nz_tp) > 0 else 1.0
-    nz_f1 = d_f1[np.abs(d_f1) > 1e-9]
+    nz_f1 = d_f1[d_f1 != 0]
     w_f1_p = float(stats.wilcoxon(nz_f1, alternative="greater").pvalue) if len(nz_f1) > 0 else 1.0
 
     n_imp = int(np.sum(d_tp > 0))
     n_hurt = int(np.sum(d_tp < 0))
     n_tie = int(np.sum(d_tp == 0))
     sign_p = float(stats.binomtest(n_imp, n_imp + n_hurt, 0.5, alternative="greater").pvalue) if (n_imp + n_hurt) > 0 else 1.0
+    x_imp = int(np.sum(d_crossings > 0))
+    x_hurt = int(np.sum(d_crossings < 0))
+    x_sign_p = (stats.binomtest(x_imp, x_imp + x_hurt, 0.5, alternative="greater").pvalue
+                if x_imp + x_hurt else 1.0)
 
     return dict(
         n_diagrams=n,
         delta_TP_total=int(obs_total_dtp),
         delta_REV_total=int(np.sum(rev_b - rev_a)),
-        delta_complete_crossings=int(np.sum(xc_b - xc_a)),
+        delta_complete_crossings=int(np.sum(d_crossings)),
+        boot95_delta_complete_crossings=np.percentile(boot_crossings, [2.5, 97.5]).round(1).tolist(),
+        complete_crossings_win_tie_loss=[x_imp, n - x_imp - x_hurt, x_hurt],
+        sign_test_complete_crossings_p=float(f"{x_sign_p:.3e}"),
         delta_TP_mean_per_doc=round(obs_mean_dtp, 4),
         boot95_delta_TP_total=[round(float(np.percentile(boot_total_dtp, 2.5)), 1), round(float(np.percentile(boot_total_dtp, 97.5)), 1)],
         boot95_delta_TP_mean=[round(float(np.percentile(boot_mean_dtp, 2.5)), 4), round(float(np.percentile(boot_mean_dtp, 97.5)), 4)],
@@ -210,6 +142,7 @@ def _paired_bootstrap_and_tests(docs_a: list[dict], docs_b: list[dict], *, n_boo
         boot95_micro_delta_F1_pp=[round(float(np.percentile(boot_micro_df1, 2.5)), 3), round(float(np.percentile(boot_micro_df1, 97.5)), 3)],
         wilcoxon_TP_p=float(f"{w_tp_p:.3e}"),
         wilcoxon_F1_p=float(f"{w_f1_p:.3e}"),
+        F1_win_tie_loss=[int(np.sum(d_f1 > 0)), int(np.sum(d_f1 == 0)), int(np.sum(d_f1 < 0))],
         sign_test_TP_p=float(f"{sign_p:.3e}"),
         docs_improved=n_imp,
         docs_tied=n_tie,
@@ -225,23 +158,53 @@ def main():
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--n-boot", type=int, default=10000)
     p.add_argument("--out", type=Path, default=TOOLS.parent / "experiments" / "statistical-significance.json")
+    p.add_argument("--tables-dir", type=Path, help="Also write audit, ablation and topology tables from the same runs")
     args = p.parse_args()
 
-    print("Scoring Primary-58...")
-    pri = _load_batch_data("primary", args.repo, args.cache, workers=args.workers)
-    print("Scoring Reserve-60...")
-    res = _load_batch_data("reserve", args.repo, args.cache, workers=args.workers)
+    pri = load_audited_batch("primary", args.repo, args.cache, args.workers)
+    res = load_audited_batch("reserve", args.repo, args.cache, args.workers)
+    primary = _score_documents(pri)
+    reserve = _score_documents(res)
+    combined = {key: primary[key] + reserve[key] for key in primary}
+    cohorts = {
+        "Primary-58": _valid_only(primary),
+        "Reserve-60": reserve,
+        "Combined-118": _valid_only(combined),
+        "Primary-60": primary,
+        "Combined-120": combined,
+    }
 
-    comb = {k: pri[k] + res[k] for k in pri}
+    if args.tables_dir:
+        from evaluate_topology_and_breakdown import topology_report
+
+        args.tables_dir.mkdir(parents=True, exist_ok=True)
+        for pack in (pri, res):
+            path = args.tables_dir / f"{pack['batch']}-full-graph-audit.json"
+            path.write_text(json.dumps(audit_report(pack), indent=2) + "\n", encoding="utf-8")
+        topology = topology_report(pri, res)
+        (args.tables_dir / "topology-and-breakdown.json").write_text(
+            json.dumps(topology, indent=2) + "\n", encoding="utf-8"
+        )
+        _write_csv(args.tables_dir / "full-graph-documents.csv", [
+            row for rows in combined.values() for row in rows
+        ])
+        _write_csv(args.tables_dir / "full-graph-ablation.csv", [
+            dict(split=split, method=key, **_micro_scores(rows))
+            for split, scores in cohorts.items() for key, rows in scores.items()
+        ])
 
     comparisons = [
         ("ours_full_vs_raw", "raw", "ours_full"),
         ("ours_full_audit_vs_raw", "raw", "ours_full_audit"),
         ("ours_full_vs_baseline", "baseline", "ours_full"),
+        ("ours_full_audit_vs_baseline", "baseline", "ours_full_audit"),
+        ("ours_full_audit_vs_ours_full", "ours_full", "ours_full_audit"),
     ]
 
-    report = {"n_bootstrap": args.n_boot, "splits": {}}
-    for split_name, split_data in [("Primary-58", pri), ("Reserve-60", res), ("Combined-118", comb)]:
+    report = {"n_bootstrap": args.n_boot, "seed": 20261204, "alternative": "greater", "splits": {}}
+    for split_name, split_data in cohorts.items():
+        if len(split_data["raw"]) != int(split_name.rsplit("-", 1)[1]):
+            raise ValueError(f"Unexpected cohort size for {split_name}")
         report["splits"][split_name] = {}
         print(f"\n=== {split_name} ===")
         for cname, ctrl, trt in comparisons:

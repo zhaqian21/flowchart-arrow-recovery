@@ -224,6 +224,16 @@ def _paired_stats(rows: list[dict], ctrl: str, trt: str, n_boot: int = 10000) ->
     rng = np.random.default_rng(20261204)
     idx = rng.integers(0, len(rows), size=(n_boot, len(rows)))
     b_dtp = np.sum(d_tp[idx], axis=1)
+
+    def micro_f1_pct(key):
+        tp = np.array([r[key]["tp"] for r in rows])
+        denom = np.array([r[key]["pred"] + r[key]["gt"] for r in rows])
+        observed = 200.0 * tp.sum() / max(denom.sum(), 1)
+        sampled = 200.0 * tp[idx].sum(axis=1) / np.maximum(denom[idx].sum(axis=1), 1)
+        return observed, sampled
+
+    f1_a, boot_a = micro_f1_pct(ctrl)
+    f1_b, boot_b = micro_f1_pct(trt)
     nz = d_tp[d_tp != 0]
     wp = float(stats.wilcoxon(nz, alternative="greater").pvalue) if len(nz) > 0 else 1.0
     n_imp = int(np.sum(d_tp > 0))
@@ -231,6 +241,8 @@ def _paired_stats(rows: list[dict], ctrl: str, trt: str, n_boot: int = 10000) ->
     sp = float(stats.binomtest(n_imp, n_imp + n_hurt, 0.5, alternative="greater").pvalue) if (n_imp + n_hurt) > 0 else 1.0
     return dict(
         delta_TP=int(np.sum(d_tp)),
+        micro_delta_F1_pp=round(float(f1_b - f1_a), 3),
+        boot95_micro_delta_F1_pp=np.percentile(boot_b - boot_a, [2.5, 97.5]).round(3).tolist(),
         boot95_delta_TP=[round(float(np.percentile(b_dtp, 2.5)), 1), round(float(np.percentile(b_dtp, 97.5)), 1)],
         wilcoxon_p=float(f"{wp:.3e}"),
         sign_p=float(f"{sp:.3e}"),

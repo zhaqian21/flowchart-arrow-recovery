@@ -149,6 +149,7 @@ def main():
     p.add_argument("--cache", type=Path, default=Path(r"D:\ICME\independent-validation-data\frozen-inputs"))
     p.add_argument("--out", type=Path, default=TOOLS.parent / "experiments" / "reserve-multi-upstream.json")
     p.add_argument("--workers", type=int, default=6)
+    p.add_argument("--rescore", type=Path, help="Reuse the saved per-document outputs from a benchmark JSON")
     args = p.parse_args()
 
     manifest = json.loads((args.repo / "experiments/independent-validation/test-manifest.json").read_text(encoding="utf-8"))
@@ -173,19 +174,30 @@ def main():
                 if "image_sha256" in d:
                     annos[d["image_sha256"]] = d
 
+    cached = None
+    if args.rescore:
+        cached = json.loads(args.rescore.read_text(encoding="utf-8"))["results"]
+        expected = {d["image_sha256"] for d in samples}
+        if expected - size_by_sha.keys() or expected - annos.keys():
+            raise ValueError("Missing reserve images or annotations")
     all_results = []
     summary = {}
     for upstream in ["vtracer", "cv_flowvec"]:
         summary[upstream] = {}
         for cfg_name, cfg_kwargs in CONFIGS.items():
             t0 = time.perf_counter()
-            tasks = [
-                (upstream, d["id"], d["group"], d["image_sha256"], png_by_sha[d["image_sha256"]], cfg_name, cfg_kwargs)
-                for d in samples
-                if d["image_sha256"] in png_by_sha
-            ]
-            with ProcessPoolExecutor(max_workers=args.workers) as ex:
-                rows = list(ex.map(_run_one, tasks))
+            if cached is not None:
+                rows = [r for r in cached if r["upstream"] == upstream and r["config"] == cfg_name]
+                if len(rows) != len(samples) or {r["sha"] for r in rows} != expected:
+                    raise ValueError(f"Missing or duplicate records for {upstream} {cfg_name}")
+            else:
+                tasks = [
+                    (upstream, d["id"], d["group"], d["image_sha256"], png_by_sha[d["image_sha256"]], cfg_name, cfg_kwargs)
+                    for d in samples
+                    if d["image_sha256"] in png_by_sha
+                ]
+                with ProcessPoolExecutor(max_workers=args.workers) as ex:
+                    rows = list(ex.map(_run_one, tasks))
             all_results.extend(rows)
             ok = sum(1 for r in rows if r["status"] == "ok")
             med_t = float(np.median([r["elapsed"] for r in rows if r["status"] == "ok"])) if ok else 0.0

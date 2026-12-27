@@ -1,6 +1,8 @@
 # flowchart-arrow-recovery
 Research on recovering directed connections at arrow crossings in raster flowcharts.
 
+[全图有向边评分修复与 CPU 复算](experiments/full-graph-rescore.md)覆盖原始 SVG、补线消融、方向纠正及 BPMN 外部验证。118 张有效图的有向边 F1 从 77.09% 提高到 78.18%，交叉边对的改善集中在 3 张图上。
+
 ## 从原图补回 SVG 漏掉的虚线箭头
 
 已有流程图 PNG 和同一张图的 Unlimited-SVG 输出时，可以在 CPU 上运行后处理。以下命令使用 Python 3.12。
