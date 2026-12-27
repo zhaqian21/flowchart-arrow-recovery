@@ -27,12 +27,12 @@
       },
       "ours_full": {
         "total": 29,
-        "TP": 26,
-        "dashed_TP": 25,
+        "TP": 27,
+        "dashed_TP": 26,
         "solid_TP": 1,
         "REV": 0,
-        "FP": 3,
-        "precision": 0.8966,
+        "FP": 2,
+        "precision": 0.931,
         "ok": 60,
         "total_docs": 60,
         "median_sec": 19.96
@@ -65,12 +65,12 @@
       },
       "ours_full": {
         "total": 28,
-        "TP": 25,
-        "dashed_TP": 25,
+        "TP": 26,
+        "dashed_TP": 26,
         "solid_TP": 0,
         "REV": 0,
-        "FP": 3,
-        "precision": 0.8929,
+        "FP": 2,
+        "precision": 0.9286,
         "ok": 60,
         "total_docs": 60,
         "median_sec": 21.34

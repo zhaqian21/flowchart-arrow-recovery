@@ -1,4 +1,4 @@
-"""Unified full-diagram directed-edge P/R/F1 and complete-crossing evaluator across all 5 upstreams.
+"""Full-diagram directed-edge scores and paired endpoint matches for crossing arrows.
 
 Fairly extracts directed edges from ANY upstream SVG by supporting:
   1. Inline marker-end / marker-start / style attributes;
@@ -10,6 +10,8 @@ in native PNG pixel coordinates and evaluates:
   - Directed Edge Precision, Recall, F1 (micro across all 60 diagrams)
   - Reversed Edge Count
   - Crossing Edge Recall (out of 2 * N_crossings) and Complete Crossings (both edges matched)
+
+This spatial metric checks endpoint compatibility, not the interior route through a crossing.
 """
 from __future__ import annotations
 
@@ -33,7 +35,10 @@ TOOLS = Path(__file__).resolve().parent
 if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
-from evaluate_spatial_gt import _edge_tip_and_boxes, _parse_svg_path_points, _point_to_bbox_dist, _svg_viewport
+from evaluate_spatial_gt import (
+    _edge_tip_and_boxes, _parse_svg_path_points, _point_to_bbox_dist, _svg_viewport,
+    reference_edge_id,
+)
 from recovery_arrowhead_net import fit_native_transform
 from recovery_inputs import _shape_path, _tag
 
@@ -244,16 +249,26 @@ def score_full_graph_batch(
         anno = annos.get(sha)
         nsz = size_by_sha.get(sha)
         if not anno or not nsz:
-            continue
+            raise ValueError(f"Missing annotation or native PNG size for {sid}")
         gt_edges = []
+        reference_ids = set()
         nodes_by_id = {n["id"]: n for n in anno.get("nodes", [])}
         for e in anno.get("edges", []):
+            eid = reference_edge_id(e)
+            if eid in reference_ids:
+                raise ValueError(f"Duplicate reference edge {eid} in {sid}")
+            reference_ids.add(eid)
             tip_pt, src_pt, src_box, tgt_box = _edge_tip_and_boxes(e, nodes_by_id)
             if tip_pt is not None:
-                gt_edges.append((e.get("id", ""), tip_pt, src_pt, src_box))
+                if src_pt is None and src_box is None and e.get("reference_scorable", True):
+                    raise ValueError(f"Missing source geometry for {sid} edge {eid}")
+                gt_edges.append((eid, tip_pt, src_pt, src_box))
         total_gt_edges += len(gt_edges)
 
         c_pairs = crossings_by_sid.get(sid, [])
+        for ea, eb in c_pairs:
+            if ea not in reference_ids or eb not in reference_ids:
+                raise ValueError(f"Unknown crossing reference in {sid}: {ea}, {eb}")
         total_crossings += len(c_pairs)
         total_crossing_edges += 2 * len(c_pairs)
 

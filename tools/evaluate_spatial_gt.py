@@ -51,13 +51,36 @@ def _point_to_bbox_dist(pt: np.ndarray, bbox) -> float:
     return float(np.hypot(dx, dy))
 
 
+def native_node_box(node: dict | None):
+    """Read an xyxy box in the original PNG frame, never a source layout box."""
+    if node is None:
+        return None
+    for key in ("bbox_px", "bbox_xyxy_px", "native_bbox"):
+        box = node.get(key)
+        if box is None:
+            continue
+        if (len(box) != 4 or not all(np.isfinite(value) for value in box)
+                or box[0] > box[2] or box[1] > box[3]):
+            raise ValueError(f"Invalid {key} for node {node.get('id')}: {box}")
+        return box
+    return None
+
+
+def reference_edge_id(edge: dict) -> str:
+    """Keep explicit edge identity, including parallel arrows with the same endpoints."""
+    identifier = edge.get("id") or edge.get("edge_id")
+    if not identifier:
+        raise ValueError("Missing reference edge id or edge_id")
+    return identifier
+
+
 def _edge_tip_and_boxes(edge: dict, nodes_by_id: dict):
     tip = edge.get("arrow_tip_px")
     tip_pt = np.asarray(tip, dtype=float) if tip and len(tip) == 2 else None
     src_node = nodes_by_id.get(edge.get("source"))
     tgt_node = nodes_by_id.get(edge.get("target"))
-    src_box = src_node.get("bbox_px") if src_node else None
-    tgt_box = tgt_node.get("bbox_px") if tgt_node else None
+    src_box = native_node_box(src_node)
+    tgt_box = native_node_box(tgt_node)
     if tip_pt is None and edge.get("visible_route_segments_px"):
         segs = edge["visible_route_segments_px"]
         if segs and segs[-1]:
@@ -200,7 +223,7 @@ def evaluate_ablation(ablation_path: Path, repo: Path, *, batch: str = "primary"
 
                 if best_match is not None:
                     verdict = "TP"
-                    eid = best_match[1].get("id")
+                    eid = reference_edge_id(best_match[1])
                     if (r["sample_id"], eid) in crossing_edges:
                         crossing_hits.add((r["sample_id"], eid))
                 elif best_rev is not None:

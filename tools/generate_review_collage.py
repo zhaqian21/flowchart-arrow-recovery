@@ -29,6 +29,7 @@ from evaluate_spatial_gt import (
     _parse_svg_path_points,
     _point_to_bbox_dist,
     _svg_viewport,
+    reference_edge_id,
 )
 from recovery_arrowhead_net import fit_native_transform, load_native_rgb
 
@@ -212,10 +213,10 @@ def main():
 
             if best_match is not None:
                 verdict = "TP"
-                matched_id = best_match[1].get("id", "")
+                matched_id = reference_edge_id(best_match[1])
             elif best_rev is not None:
                 verdict = "REV"
-                matched_id = best_rev.get("id", "")
+                matched_id = reference_edge_id(best_rev)
             else:
                 verdict = "FP"
                 matched_id = ""

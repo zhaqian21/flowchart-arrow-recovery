@@ -1,20 +1,20 @@
 {
-  "elapsed_sec": 35.5,
+  "elapsed_sec": 124.6,
   "methods": {
     "Unlimited-SVG (Raw)": {
       "full_graph": {
         "valid_svgs": 60,
         "gt_edges": 1299,
         "pred_edges": 1144,
-        "TP": 914,
+        "TP": 928,
         "REV": 47,
-        "precision": 0.799,
-        "recall": 0.7036,
-        "f1": 0.7483,
+        "precision": 0.8112,
+        "recall": 0.7144,
+        "f1": 0.7597,
         "crossings_total": 118,
-        "complete_crossings": 46,
-        "partial_crossings": 47,
-        "crossing_edge_recall": 0.589
+        "complete_crossings": 50,
+        "partial_crossings": 48,
+        "crossing_edge_recall": 0.6271
       },
       "added_spatial": null
     },
@@ -23,15 +23,15 @@
         "valid_svgs": 60,
         "gt_edges": 1299,
         "pred_edges": 1161,
-        "TP": 928,
+        "TP": 942,
         "REV": 47,
-        "precision": 0.7993,
-        "recall": 0.7144,
-        "f1": 0.7545,
+        "precision": 0.8114,
+        "recall": 0.7252,
+        "f1": 0.7659,
         "crossings_total": 118,
-        "complete_crossings": 46,
-        "partial_crossings": 47,
-        "crossing_edge_recall": 0.589
+        "complete_crossings": 50,
+        "partial_crossings": 48,
+        "crossing_edge_recall": 0.6271
       },
       "added_spatial": {
         "added_total": 17,
@@ -46,15 +46,15 @@
         "valid_svgs": 60,
         "gt_edges": 1299,
         "pred_edges": 1180,
-        "TP": 931,
+        "TP": 946,
         "REV": 51,
-        "precision": 0.789,
-        "recall": 0.7167,
-        "f1": 0.7511,
+        "precision": 0.8017,
+        "recall": 0.7283,
+        "f1": 0.7632,
         "crossings_total": 118,
-        "complete_crossings": 46,
-        "partial_crossings": 47,
-        "crossing_edge_recall": 0.589
+        "complete_crossings": 50,
+        "partial_crossings": 48,
+        "crossing_edge_recall": 0.6271
       },
       "added_spatial": {
         "added_total": 36,

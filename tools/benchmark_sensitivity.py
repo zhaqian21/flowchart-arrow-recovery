@@ -1,12 +1,4 @@
-"""Opt 3: Hyperparameter sensitivity sweep for Direction Audit & ArrowheadNet thresholds.
-
-Sweeps:
-  1. Direction Audit confidence threshold flip_hi in [0.75, 0.80, 0.85, 0.90, 0.92, 0.95, 0.98]
-     on Primary-58 (Dev) and Reserve-60 (Frozen Test), measuring total flips, dTP, dREV,
-     dF1 (pp), and diagram damage rate.
-  2. ArrowheadNet recovery acceptance threshold p_fwd on Reserve-60 & Primary-58 additions
-     (filtering by learned_probs.p_forward) showing stable high Precision across [0.65, 0.90].
-"""
+"""Replay the original direction-audit sweep for the two valid-output cohorts."""
 from __future__ import annotations
 
 import argparse
@@ -135,9 +127,9 @@ def _run_batch_sweep(batch: str, repo: Path, cache: Path, workers: int) -> list[
                 by_hi_edges[hi][sha] = et
                 by_hi_flips[hi] += nf
 
-    sc_raw = score_full_graph_batch(raw_edges, {}, samples, annos, size_by_sha, crossings_by_sid)
-    sc_add = score_full_graph_batch(raw_edges, added_full, samples, annos, size_by_sha, crossings_by_sid)
-    valid_samples = [s for s in samples if s["image_sha256"] in raw_edges and s["image_sha256"] in annos]
+    valid_samples = [s for s in samples if s["image_sha256"] in raw_edges]
+    sc_raw = score_full_graph_batch(raw_edges, {}, valid_samples, annos, size_by_sha, crossings_by_sid)
+    sc_add = score_full_graph_batch(raw_edges, added_full, valid_samples, annos, size_by_sha, crossings_by_sid)
     raw_per_doc = {
         s["image_sha256"]: score_full_graph_batch({s["image_sha256"]: raw_edges[s["image_sha256"]]}, {}, [s], annos, size_by_sha, crossings_by_sid)["TP"]
         for s in valid_samples
@@ -145,7 +137,7 @@ def _run_batch_sweep(batch: str, repo: Path, cache: Path, workers: int) -> list[
 
     curve = []
     for hi, lo, mg in THRESHOLDS:
-        sc_tot = score_full_graph_batch(by_hi_edges[hi], added_full, samples, annos, size_by_sha, crossings_by_sid)
+        sc_tot = score_full_graph_batch(by_hi_edges[hi], added_full, valid_samples, annos, size_by_sha, crossings_by_sid)
         hurt = 0
         for s in valid_samples:
             sha = s["image_sha256"]

@@ -4,7 +4,7 @@
   "total_diagrams": 202,
   "total_added_full": 8,
   "total_flips": 5,
-  "elapsed_sec": 379.5,
+  "elapsed_sec": 497.1,
   "summary": {
     "Unlimited-SVG (Raw)": {
       "valid_svgs": 201,
@@ -88,6 +88,11 @@
   "significance": {
     "ours_full_vs_raw": {
       "delta_TP": 3,
+      "micro_delta_F1_pp": -0.012,
+      "boot95_micro_delta_F1_pp": [
+        -0.092,
+        0.069
+      ],
       "boot95_delta_TP": [
         0.0,
         8.0
@@ -103,6 +108,11 @@
     },
     "ours_audit_vs_raw": {
       "delta_TP": 5,
+      "micro_delta_F1_pp": 0.032,
+      "boot95_micro_delta_F1_pp": [
+        -0.081,
+        0.153
+      ],
       "boot95_delta_TP": [
         0.0,
         11.0

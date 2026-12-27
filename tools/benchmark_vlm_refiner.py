@@ -115,9 +115,10 @@ def main():
     p.add_argument("--svg-out", type=Path, default=Path(r"D:\ICME\independent-validation-data\gpt4o-refiner-reserve-svgs"))
     p.add_argument("--out", type=Path, default=TOOLS.parent / "experiments" / "reserve-gpt4o-refiner.json")
     p.add_argument("--workers", type=int, default=6)
+    p.add_argument("--cache-only", action="store_true", help="Rescore saved valid and failed attempts offline")
     args = p.parse_args()
 
-    api_key = _read_api_key(args.api_key, args.api_key_file)
+    api_key = None if args.cache_only else _read_api_key(args.api_key, args.api_key_file)
     manifest = json.loads((args.repo / "experiments/independent-validation/test-manifest.json").read_text(encoding="utf-8"))
     samples = [d for d in manifest["samples"] if d.get("batch") == "reserve"]
     reserve_shas = {d["image_sha256"] for d in samples}
@@ -161,13 +162,19 @@ def main():
                 raw_bytes[sha] = sb
                 raw_edges[sha] = extract_svg_directed_edges(sb)
 
-    args.svg_out.mkdir(parents=True, exist_ok=True)
+    if not args.cache_only:
+        args.svg_out.mkdir(parents=True, exist_ok=True)
     t0 = time.perf_counter()
 
     def _work(sha):
         out_dir = args.svg_out / sha
         out_svg = out_dir / "result.svg"
         out_st = out_dir / "status.json"
+        if args.cache_only:
+            st = json.loads(out_st.read_text(encoding="utf-8"))
+            if st["sha"] != sha:
+                raise ValueError(f"Cached result does not match input {sha}")
+            return sha, st["valid"], out_svg.read_bytes() if st["valid"] else None, st
         if out_svg.exists() and out_st.exists():
             st = json.loads(out_st.read_text(encoding="utf-8"))
             return sha, st.get("valid", False), out_svg.read_bytes(), st
@@ -236,7 +243,7 @@ def main():
         model=args.model,
         valid_refined_svgs=valid_cnt,
         invalid_refined_svgs=fail_cnt,
-        elapsed_sec=round(time.perf_counter() - t0, 1),
+        elapsed_sec=None if args.cache_only else round(time.perf_counter() - t0, 1),
         raw=sc_raw,
         refined_strict=sc_strict,
         refined_with_raw_fallback=sc_fallback,
